@@ -23,3 +23,11 @@ python3 -m unittest discover -s tests -p "test_*.py" -v
 Add targeted tests when changing installer ownership, parsing, component selection, migration,
 or integrity behavior. Structural validation is not evidence that a scientific method works.
 Document any task-level evaluation separately.
+
+## Moved upstream links
+
+To report moved links, attach your `.spontalign-link-updates.json` to an issue or PR (format
+in [docs/SOURCE_LINKS.md](docs/SOURCE_LINKS.md)). Maintainers apply it with
+`python3 scripts/apply_link_updates.py FILE --check`, then regenerate `integrity.json` and run
+the suite above. Do not hand-edit `url` fields. Edit `docs/RESEARCH_CONTRACT.md` only
+together with every bundled `references/research-contract.md` copy.

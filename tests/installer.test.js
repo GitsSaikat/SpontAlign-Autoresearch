@@ -38,6 +38,15 @@ test('locally modified files block both update and uninstall without data loss',
   for(const command of ['update','uninstall'])assert.throws(()=>operate(command,one,dir),/Locally modified/);
   assert.match(fs.readFileSync(file,'utf8'),/User addition/);
 });
+test('agent link-update file next to installed skills survives install, update, and uninstall',t=>{
+  const dir=temporary(t);operate('install',one,dir);
+  assert.match(fs.readFileSync(path.join(dir,one[0].name,'references/research-contract.md'),'utf8'),/## Source links[\s\S]*\.spontalign-link-updates\.json/);
+  const links=path.join(dir,'.spontalign-link-updates.json');
+  const body=JSON.stringify({schema_version:1,updates:[{original_url:'https://example.org/old',current_url:'https://example.org/new',status:'moved',method:'redirect',evidence:'301',checked_at:'2026-12-02'}]},null,2)+'\n';
+  fs.writeFileSync(links,body);
+  operate('update',one,dir);operate('uninstall',one,dir);
+  assert.equal(fs.readFileSync(links,'utf8'),body);
+});
 test('unowned same-name directory is never overwritten',t=>{
   const dir=temporary(t),dest=path.join(dir,one[0].name);fs.mkdirSync(dest);fs.writeFileSync(path.join(dest,'custom'),'mine');
   assert.throws(()=>operate('install',one,dir),/Unowned destination/);

@@ -119,6 +119,8 @@ Choose a standalone component based on the question you want to answer or the ev
 
 The `sources/` directory holds upstream provenance metadata, version/commit pins, license links, and section indexes (not verbatim third-party documentation mirrors or package archives). The assistant uses these provenance records to locate official upstream documentation, verify installed package interfaces before running them, and record which sources, methods, and settings support each result. [Documented operations](docs/DOCUMENTED_OPERATIONS.md)
 
+When an upstream link has moved, agents recover the current page from the old link (same project only) and record the replacement in `.spontalign-link-updates.json` next to the installed skills, so later runs use it. Maintainers fold collected fixes back into the skill records with `scripts/apply_link_updates.py`. [Source links](docs/SOURCE_LINKS.md)
+
 ## Validation
 
 Use **Python 3.10+** for the checks. The validators cover catalog structure, aliases, bundled resources, source fidelity, and release integrity. Installer tests cover selection, updates, and file ownership. Domain execution and scientific confirmation are recorded separately. [Validation guide](docs/VALIDATION.md)

@@ -10,7 +10,7 @@ files = {
     if p.is_file()
     and '.git' not in p.parts
     and '__pycache__' not in p.parts
-    and p.name != 'integrity.json'
+    and p.name not in {'integrity.json', '.spontalign-link-updates.json'}
 }
 (root / 'integrity.json').write_text(
     json.dumps({'schema_version': 1, 'algorithm': 'sha256', 'files': files}, indent=2) + '\n',

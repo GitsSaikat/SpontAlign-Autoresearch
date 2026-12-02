@@ -137,3 +137,4 @@ git checkout
 - Follow the `## Workflow` and `## Checks and failure handling` sections inside each `SKILL.md`.
 - Keep installed package APIs verified against the local environment; treat `references/` snapshots as documented guidance rather than proof of local execution.
 - Record evidence states honestly (proposed vs. checked vs. independently confirmed) per [docs/RESEARCH_CONTRACT.md](RESEARCH_CONTRACT.md).
+- When an upstream link fails, follow [Source links](SOURCE_LINKS.md). Record replacements in `.spontalign-link-updates.json` in the folder that contains the skill folders: the CLI target, the manual copy destination, or the repository root when reading in place. Never edit the skill folders themselves; the CLI leaves this file untouched on `update` and `uninstall`.

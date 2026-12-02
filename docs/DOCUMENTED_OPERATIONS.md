@@ -11,3 +11,5 @@ Instead, each skill's reference metadata retains:
 - **Content role classification:** `definition` / `defined_operation` vs. `context` vs. `provenance`, so agents know which upstream API references govern executable operations versus background context.
 
 Before executing any third-party API or workflow, agents and users should consult the linked official upstream documentation and verify exact signatures against the locally installed package version. Keep measured results, numerical checks, and independent scientific confirmation distinct.
+
+When a recorded link fails, follow [Source links](SOURCE_LINKS.md): recover the current page from the old link within the same upstream project, record the replacement in `.spontalign-link-updates.json`, and never edit installed skill files.
