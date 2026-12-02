@@ -9,6 +9,6 @@ The supplied archive contains 20 collections and 1,094 retained source units. Ta
 
 Workflows retain the scientific sequence: define the question and competing explanations, choose an informative bounded calculation, test a known-answer case, compare an appropriate baseline, challenge the selected explanation and independently confirm the claim. Instructions select available concrete definitions. Scientific assumptions, numerical error, uncertainty and adverse results remain explicit.
 
-Validation passed 17 structural/domain validators, 30 installer tests and 84 Python checks, with one optional integration test skipped. Isolated application checks handled GPU compilation/transfer accounting and RL terminal/truncation semantics correctly using standard-library calculations. The release adds a standalone installation regression for the new definitions and their upstream attribution.
+At that internal build, validation passed 17 structural/domain validators, 30 installer tests and 84 Python checks, with one optional integration test skipped. Isolated application checks handled GPU compilation/transfer accounting and RL terminal/truncation semantics correctly using standard-library calculations. The release adds a standalone installation regression for the new definitions and their upstream attribution.
 
 Version metadata, category registration, routing, migration notes, CI, indexes, integrity records and both complete and ML/GPU TXT exports are refreshed. Source inspection, API execution and empirical confirmation are recorded separately.

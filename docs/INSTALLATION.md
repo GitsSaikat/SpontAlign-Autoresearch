@@ -1,7 +1,9 @@
 # Installation and compatibility
 
-The local CLI requires Node.js 18+. It uses only built-in modules and reads the
-extracted release; no npm install, network clone, or account is required. The package
+The local CLI requires Node.js 18+. It uses only built-in modules and reads the local
+repository; no npm install or account is required. Get the code with
+`git clone https://github.com/GitsSaikat/SpontAlign-AutoResearch.git` (or download a
+release source archive) and run the commands below from the repository root. The package
 directory retains its seed path so existing wrapper scripts can still locate the
 CLI file. The CLI is not published to npm in this release.
 

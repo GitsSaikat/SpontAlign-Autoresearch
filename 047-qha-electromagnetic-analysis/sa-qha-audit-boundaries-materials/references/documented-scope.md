@@ -17,6 +17,6 @@ Choose the operation actually defined at these locations, then use the workflow 
 - `meep-0256` — What is a Good Rule of Thumb for the PML thickness?.
 - `palace-0038` — [Superconductor](#config-boundaries-superconductor).
 - `meep-0036` — Floating-Point Precision of the Fields and Materials Arrays.
-- `qtcad-0276` — Perfect electric conductor boundaries ([`API reference`](../../API_reference/qtcad.device.device/#qtcad.device.device.Device.new_pec_bnd "qtcad.device.device.Device.new_pec_bnd")).
+- `qtcad-0276` — Perfect electric conductor boundaries ([`API reference`](https://docs.nanoacademic.com/qtcad/API_reference/qtcad.device.device/#qtcad.device.device.Device.new_pec_bnd "qtcad.device.device.Device.new_pec_bnd")).
 - `palace-0203` — [Interior boundaries](#Interior-boundaries).
 - `gdsfactory-1723` — Background materials.

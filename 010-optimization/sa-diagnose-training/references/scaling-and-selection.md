@@ -283,7 +283,7 @@ This is now standard practice at most large-scale training labs.
 | CPU-GPU interconnect | NVLink C2C (~900 GB/s) | N/A (discrete) |
 | FP4 Tensor Core | Yes (Blackwell) | No |
 | FP8 Tensor Core | Yes | Yes |
-| bf16 peak TFLOPS | ~TBD (Blackwell arch) | 989.5 |
+| bf16 peak TFLOPS | Not officially published (NVIDIA lists up to 1 PFLOP FP4 with sparsity); measure with a matmul benchmark | 989.5 |
 | Power | ~300W total system | 700W GPU alone |
 | Form factor | Desktop workstation | Data center |
 

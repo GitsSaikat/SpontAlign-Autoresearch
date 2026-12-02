@@ -7,10 +7,10 @@ SpontAlign-Autoresearch `1.0.0` contains **1,077 skills** across **186 categorie
 ```bash
 npm run validate                                        # All 21 structural, domain, and provenance-only validators
 node --test                                             # Node.js installer, selector, component, and fallback test suite
-python3 -m unittest discover -s tests -p "test_*.py" -v # Python stdlib + optional-NumPy reference unit tests
+python3 -m unittest discover -s tests -p "test_*.py" -v # Python stdlib + optional NumPy/Stim/PyMatching reference unit tests
 ```
 
-GitHub Actions (`.github/workflows/validate.yml`) executes `npm run validate`, `node --test`, and the stdlib-only Python suite across `ubuntu-latest`, `macos-latest`, and `windows-latest` on Node 18 and 22, plus a dedicated `python-numpy-tests` job on `ubuntu-latest` that installs NumPy and executes all 94 Python unit tests with zero skips.
+GitHub Actions (`.github/workflows/validate.yml`) executes `npm run validate`, `node --test`, and the stdlib-only Python suite across `ubuntu-latest`, `macos-latest`, and `windows-latest` on Node 18 and 22, plus a dedicated `python-numpy-tests` job on `ubuntu-latest` that installs the optional NumPy, Stim, and PyMatching dependencies and executes all 94 Python unit tests with zero skips. Without NumPy, 20 tests skip cleanly; with NumPy but without Stim/PyMatching, one QEC memory test skips.
 
 Structural, provenance, and installer checks do not execute third-party domain frameworks or prove independent scientific discovery. See [release-validation.json](release-validation.json) and [DOCUMENTED_OPERATIONS.md](DOCUMENTED_OPERATIONS.md) for current release details.
 
@@ -29,23 +29,25 @@ The five relevant standard-library helper suites passed 47 tests: feature contra
 
 Two independent task applications are preserved under `tests/fixtures/data-generation/`. The feature/format task generated a plan and executed tiny positive/negative contract cases plus JSON/Unicode/as-of assertions. Its original combined-control assertion failed because the checker returns early on invalid fit metadata; separate controls then verified protected-fit and late-source rejection. The utility/privacy task produced a prospective independent real-data study and a release/accounting audit. The record identifies actual execution separately from proposed framework or empirical work.
 
-## Earlier release validation records
+## Earlier internal build records
 
-# Release 2.9.0 validation
+> [!NOTE]
+> Version numbers such as `2.0.0`–`2.14.0` below are **internal pre-public build numbers**. They predate the public `1.0.0` numbering and were never published. Counts, source descriptions, and CI statements in these sections describe that build at that time, not the current release. Current counts are listed at the top of this file.
 
-The current catalog contains 523 skills in 95 categories. The AI for Social Science extension adds 76 workflows in 12 categories. All 447 preceding skill entry documents, names, paths and aliases are fingerprinted and checked unchanged.
+### Internal build 2.9.0 (historical)
 
-Run `npm run validate` for the root and eight domain validators. The social-science validator checks the supplied archive, all 53 original TXT collections, coverage and pin records, 452 indexed source sections, 393 exact task excerpts, scientific contracts, study templates, central/domain routing and previous selectors.
+At that internal build, the catalog contained 523 skills in 95 categories. The AI for Social Science extension added 76 workflows in 12 categories. All 447 preceding skill entry documents, names, paths and aliases were fingerprinted and checked unchanged.
+
+At that build, `npm run validate` ran the root and eight domain validators. The social-science validator then checked the supplied source archive, its 53 TXT collections, coverage and pin records, 452 indexed source sections, 393 task excerpts, scientific contracts, study templates, central/domain routing and previous selectors. For public release `1.0.0`, the archive, TXT collections and verbatim excerpts were removed and replaced with provenance-only records (`sources/ai-social-science/`); the current validator checks those records instead.
 
 Run `node --test` for the installer lifecycle and selector tests. Run `python -m unittest discover -s tests -p "test_survey_routing.py"` for explicit questionnaire-graph validation. The graph helper checks response-route coverage, references, reachability, cycles and termination; fielding-system predicates and respondent interpretation have their own workflow checks.
 
 The recorded forward tasks exercise bilingual questionnaire/pretest design and a staggered-policy analysis plan on concrete prompts. Their artifacts and review records are under `tests/fixtures/social-science/`.
 
-## Earlier release validation history
+### Internal build 2.4.0 (historical)
 
-
-Release 2.4.0 contains 297 active skills in 55 categories: the 144-skill baseline,
-35 QML, 34 QEC, 38 QKD and 46 QHA skills. All 251 previous entry documents are unchanged.
+Internal build 2.4.0 contained 297 active skills in 55 categories: the 144-skill baseline,
+35 QML, 34 QEC, 38 QKD and 46 QHA skills. All 251 previous entry documents were unchanged.
 
 ## Structural checks
 
@@ -69,11 +71,11 @@ Run `node --test`. Isolated temporary-directory tests cover all 98 seed-name/pat
 mappings; non-mutating dry runs; install, update, and uninstall; preservation of
 unrelated files and local edits; unowned destinations; preflight failure; symlinks;
 tampered ownership; modified source detection; CLI parsing; and a complete lifecycle
-of all 297 skill bundles. No live user skill directories are modified by tests.
+of every registered skill bundle (currently 1,077). No live user skill directories are modified by tests.
 
-The included CI matrix proposes Node.js 18/22 on Linux, macOS, and Windows. Local
-test results do not imply that this remote matrix has run or every host discovers
-these skills. Symlink tests may be skipped on Windows because privilege rules vary.
+The CI matrix runs Node.js 18/22 on Linux, macOS, and Windows for every push and pull
+request. Passing CI does not imply that every agent host discovers these skills.
+Symlink tests may be skipped on Windows because privilege rules vary.
 
 ## Task-level sample
 
@@ -99,8 +101,8 @@ text are not release claims.
 
 ## Empirical limits
 
-The 2.0.0 rewrite did not conduct model training or scientific replication.
-The 2.1.0 QML extension ran a small NumPy synthetic regression pilot and actual
+The internal 2.0.0 rewrite did not conduct model training or scientific replication.
+The internal 2.1.0 QML extension ran a small NumPy synthetic regression pilot and actual
 PennyLane/Aer/Mitiq API smoke checks. No paid hardware, cloud provisioning,
 clinical/human-subject study, or robotic deployment was conducted. Improved structure,
 bounded execution, and clearer checks are design changes. Their effect on research
@@ -163,8 +165,8 @@ source passages and reached the same scoped conclusion; both raw answers are ret
 This is one bounded task scenario,
 not validation of all 34 workflows or evidence of autonomous discovery.
 
-The source and installer validators passed locally. The remote CI matrix has not
-been executed here. No QPU, paid service, protected dataset, or external publication
+The source and installer validators passed locally. At that internal build the remote CI
+matrix had not yet been executed (it now runs on every push and pull request). No QPU, paid service, protected dataset, or external publication
 was used for this extension.
 
 ## QKD extension validation
@@ -209,8 +211,8 @@ verification/authentication assumptions, and proposed theorem-linked next work.
 The raw fixture and analytical answer are retained. This is one task-level case,
 not validation of every workflow or evidence that the system can discover independently.
 
-All source, structural, compatibility, and installer validation is local. The remote
-cross-platform CI matrix has not run here. Offline toy/reference code is not production
+At that internal build, all source, structural, compatibility, and installer validation was local;
+the remote cross-platform CI matrix had not yet run (it now runs on every push and pull request). Offline toy/reference code is not production
 cryptography or a QKD implementation certification.
 
 ## Quantum hardware extension validation
@@ -260,7 +262,7 @@ retained. One bounded task does not validate all 46 workflows or autonomous disc
 KQCircuits, SQcircuit, pyEPR, Palace, Meep and QTCAD were source-reviewed but not
 executed. No full electromagnetic/FEM/FDTD solve, licensed QTCAD activation,
 fabrication, laboratory control or physical measurement was performed. Remote
-cross-platform CI has not run here. Source provenance and task/API/numerical checks
+cross-platform CI had not yet run at that internal build (it now runs on every push and pull request). Source provenance and task/API/numerical checks
 must not be presented as full scientific or hardware validation.
 
 ## Economics validation scope
@@ -285,7 +287,7 @@ Run `python scripts/validate_chem_module.py`, all previous validators, helper te
 
 ## Documented operations review
 
-All 950 skills include an operation scope and source-use record. Select retained definitions for executable operations, context for interpretation and provenance for attribution. See [documented operations](DOCUMENTED_OPERATIONS.md). Names, paths and aliases remain stable.
+All skills (950 at that internal build; 1,077 in release `1.0.0`) include an operation scope and source-use record. Select retained definitions for executable operations, context for interpretation and provenance for attribution. See [documented operations](DOCUMENTED_OPERATIONS.md). Names, paths and aliases remain stable.
 
 ## ML/GPU research module
 
@@ -294,15 +296,15 @@ Added 20 focused workflows across six categories and enriched 13 existing resear
 
 ## Agent, security and predictive research module
 
-Run the full 18-validator chain, Node installer tests and Python helper tests. The module validator checks all supplied archive bytes, native source hashes, complete selected source units, additive source scopes and all 970 prior selectors. Isolated task applications assess reasoning and evidence-state discipline. Package/API execution and independent empirical confirmation are recorded separately.
+Run the full validator chain (`npm run validate`), Node installer tests and Python helper tests. The module validator checks all supplied archive bytes, native source hashes, complete selected source units, additive source scopes and all 970 prior selectors. Isolated task applications assess reasoning and evidence-state discipline. Package/API execution and independent empirical confirmation are recorded separately.
 
 ## Journal manuscript writing module
 
-Run all 19 validators, Node installer tests and Python helper tests. Verify source-byte preservation, all prior selectors, journal identity gating, evidence invariants, section workflows and standalone project records. Forward applications distinguish plausible prose from preserved scientific claims. Current journal policies are verified when a named-journal task is performed.
+Run the full validator chain (`npm run validate`), Node installer tests and Python helper tests. Verify source-byte preservation, all prior selectors, journal identity gating, evidence invariants, section workflows and standalone project records. Forward applications distinguish plausible prose from preserved scientific claims. Current journal policies are verified when a named-journal task is performed.
 
 ## Simulated peer review module
 
-Run all 20 validators, Node installer tests and Python helpers. Check source-byte fidelity, all 999 prior selectors, isolated reviewer inputs, anchored comments, separate necessity/severity, preserved research and evidence-based resolution. Forward applications test editor synthesis and revision closure without changing any actual manuscript or contacting a journal.
+Run the full validator chain (`npm run validate`), Node installer tests and Python helpers. Check source-byte fidelity, all 999 prior selectors, isolated reviewer inputs, anchored comments, separate necessity/severity, preserved research and evidence-based resolution. Forward applications test editor synthesis and revision closure without changing any actual manuscript or contacting a journal.
 
 ## Photonics, optics and electromagnetism module
 

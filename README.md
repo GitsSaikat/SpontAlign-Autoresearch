@@ -33,7 +33,12 @@ The assistant uses discipline-specific skills and source references to work thro
 
 ## Quick start
 
-Use **Node.js 18+** and run these commands from the extracted repository root. The installer uses the local catalog and has no npm dependencies.
+Use **Node.js 18+**. Clone the repository and run these commands from its root. The installer uses the local catalog and has no npm dependencies.
+
+```bash
+git clone https://github.com/GitsSaikat/SpontAlign-AutoResearch.git
+cd SpontAlign-AutoResearch
+```
 
 **1. Discover standalone components and pick only what you need.**
 
@@ -82,14 +87,18 @@ node packages/spontalign-autoresearch/bin/cli.js install \
   --categories 011-evaluation --local --agents codex --dry-run
 ```
 
-Update or remove previously installed bundles:
+Update or remove previously installed bundles (these match the Quick start installs above):
 
 ```bash
 node packages/spontalign-autoresearch/bin/cli.js update \
   --target ../research-skills
 node packages/spontalign-autoresearch/bin/cli.js uninstall \
-  --components qml --target ../research-skills
+  --skills sa-lead-research --target ../research-skills
+node packages/spontalign-autoresearch/bin/cli.js uninstall \
+  --components qml --local --agents claude
 ```
+
+`update` and `uninstall` only act on bundles this installer placed in that destination; selecting a skill that was never installed there stops the operation before any change.
 
 </details>
 

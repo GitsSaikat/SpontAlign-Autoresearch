@@ -20,6 +20,6 @@ First public release of **SpontAlign-Autoresearch** by **GitsSaikat** (SpontAlig
 - **Provenance-only public distribution:**
   - Every skill bundle is self-contained with scientific contracts, study templates, positive operation scopes, and upstream URL/version provenance pointers—with **no** redistributed third-party documentation mirrors, upstream source snapshots, publisher PDFs, or package archives.
 - **Cross-platform verification suite:**
-  - 21 structural, domain, and provenance-compliance validators (`npm run validate`), 38 Node installer tests (`node --test`), and 94 Python unit tests (`python -m unittest discover -s tests -p "test_*.py"`) passing on Linux, macOS, and Windows.
+  - 21 structural, domain, and provenance-compliance validators (`npm run validate`), 40 Node installer tests (`node --test`), and 94 Python unit tests (`python -m unittest discover -s tests -p "test_*.py"`) passing on Linux, macOS, and Windows.
 
 This is a source release, not an npm publication or certification of host/runtime compatibility.
