@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design incremental ingestion"
+  short_description: "Design incremental ingestion"
+  default_prompt: "Use $sa-de-design-incremental-loads to advance source watermarks only when durable target state supports safe replay."

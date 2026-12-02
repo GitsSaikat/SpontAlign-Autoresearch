@@ -1,0 +1,36 @@
+{
+  "source_pins": {
+    "imbalanced_learn": [
+      {
+        "component": "main",
+        "repository": "https://github.com/scikit-learn-contrib/imbalanced-learn.git",
+        "commit": "8504e95f0160f61d1b617ca66f779646d2ee609e",
+        "requested_ref": "HEAD",
+        "exact_tags": [
+          "0.14.2"
+        ],
+        "snapshot_class": "tagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:08.985124+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "imbalanced_learn": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/scikit-learn-contrib/imbalanced-learn/blob/8504e95f0160f61d1b617ca66f779646d2ee609e/LICENSE",
+        "component": "main",
+        "sha256": "fbcab88e3daf0f2f9248f5a774e97915b7a1a36da76a78c6a5baaa07095ef644",
+        "git_object_id": "f703318e0f6bdaf9153b48adcac1b01329842119",
+        "retrieved_at": "2026-11-06T02:17:09.656184+00:00",
+        "original": "originals/imbalanced_learn/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

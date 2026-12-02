@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-study-temporal-social-networks",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "tergm-0004",
+      "source_sha256": "8514ea38fbff888c93a8362d6b28638a42dd357ae3a53b7b17d04047a5ee45db",
+      "start_line": 201,
+      "end_line": 513,
+      "url": "https://cran.r-project.org/src/contrib/tergm_4.2.2.tar.gz#man/simulate.tergm.Rd",
+      "file": "tergm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tergm-0007",
+      "source_sha256": "8514ea38fbff888c93a8362d6b28638a42dd357ae3a53b7b17d04047a5ee45db",
+      "start_line": 888,
+      "end_line": 1511,
+      "url": "https://cran.r-project.org/src/contrib/tergm_4.2.2.tar.gz#vignettes/tergm4_conversion.Rmd",
+      "file": "tergm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "network-0008",
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "start_line": 972,
+      "end_line": 1963,
+      "url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz#vignettes/networkVignette.Rnw",
+      "file": "network.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "network-0006",
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "start_line": 593,
+      "end_line": 909,
+      "url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz#man/network.Rd",
+      "file": "network.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ergm-0008",
+      "source_sha256": "23029e9d591bb3f692a600c1a2713b820c82f0c4ba651cad3283fb0fb8000c03",
+      "start_line": 1607,
+      "end_line": 2705,
+      "url": "https://cran.r-project.org/src/contrib/ergm_4.12.0.tar.gz#vignettes/ergm.Rmd",
+      "file": "ergm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ergm-0004",
+      "source_sha256": "23029e9d591bb3f692a600c1a2713b820c82f0c4ba651cad3283fb0fb8000c03",
+      "start_line": 283,
+      "end_line": 742,
+      "url": "https://cran.r-project.org/src/contrib/ergm_4.12.0.tar.gz#man/ergm.Rd",
+      "file": "ergm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

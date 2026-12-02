@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-select-discriminating-observables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sympy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 3114,
+      "end_line": 3559,
+      "source_label": "doc/src/tutorials/intro-tutorial/calculus.rst",
+      "excerpt_sha256": "39b6384323e59cc3d63b85dafbea9ebb4c70114de2bd018c72805c6fa325be75",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "source_label": "doc/src/guides/assumptions.rst",
+      "excerpt_sha256": "de9259c9f52dcd0d7c6b7894ab007b4042a3ef7c5e01c880b7aacb269f6bfab0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lmfit.txt",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 1350,
+      "end_line": 2768,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "4f0aebf97a35616635a477c8a907a29fd21f8907c24696e7bad793e609a19ad2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lmfit.txt",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 1124,
+      "end_line": 1349,
+      "source_label": "doc/constraints.rst",
+      "excerpt_sha256": "fc0399686af12863cea39f2ec5f674399549dddc4d81e385e1a78fa66261b841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "emcee:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/emcee.txt",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 37,
+      "end_line": 59,
+      "source_label": "docs/user/autocorr.rst",
+      "excerpt_sha256": "6167aafea09249c33b58d1be0b7bfdf1098da97bf34a7073e5fb9cb266908517"
+    },
+    {
+      "source_id": "emcee:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/emcee.txt",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 170,
+      "end_line": 892,
+      "source_label": "src/emcee/ensemble.py",
+      "excerpt_sha256": "92501c684f0059c26cc3160eeb4427e6ec0d88602b51fc571d4f084bcd011169",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

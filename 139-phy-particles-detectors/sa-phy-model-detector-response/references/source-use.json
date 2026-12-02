@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-model-detector-response",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "geant4:62",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/geant4.txt",
+      "source_sha256": "b7af55cfab22dd770dcbaa3854f0135f4c4074763a9868d2e1a20a6c0ecbffb8",
+      "start_line": 5522,
+      "end_line": 5849,
+      "source_label": "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/commandScore.html",
+      "excerpt_sha256": "3e5b9747d7f3e924bbd3388feabe5218918c66b9d4a679907bc635cf82496c57",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "geant4:53",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/geant4.txt",
+      "source_sha256": "b7af55cfab22dd770dcbaa3854f0135f4c4074763a9868d2e1a20a6c0ecbffb8",
+      "start_line": 6233,
+      "end_line": 6702,
+      "source_label": "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomNav.html",
+      "excerpt_sha256": "e80129038d84ff7b9c0ef79b19210532aced905eff255e157a33aeb862bd6485",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "root:18",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 55,
+      "end_line": 256,
+      "source_label": "tutorials/roofit/roostats/IntervalExamples.C",
+      "excerpt_sha256": "1e28ef1198de36884b50c71fbe917f4ded9f9cc0fc063c3b2ee3a283af979005",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "root:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 257,
+      "end_line": 313,
+      "source_label": "tutorials/hist/histv7/hist101_RDataFrame_Hist.C",
+      "excerpt_sha256": "a5c0b65450938b15292a071bee96d7b3872d63ce01aa8744bc9447e621c9c9d4"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-audit-detector-error-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "stim-api-0106",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 9506,
+      "end_line": 9607,
+      "source_label": "stim.Circuit.detector_error_model",
+      "excerpt_sha256": "8a2d9744f9d5cc19bc506363890b80199a0131690b7b223337b0f092e587b3f1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0075",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 1213,
+      "end_line": 1217,
+      "source_label": "separator target",
+      "excerpt_sha256": "282a24a0164bc9f296cd0e8d60c51e7787aeb4eb68676fa3d26774b2093b7852"
+    },
+    {
+      "source_id": "stim-api-0253",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 15234,
+      "end_line": 15257,
+      "source_label": "stim.DemTarget.is_separator",
+      "excerpt_sha256": "b3df1c1523625decdd73d4cb2df940733d3769d5394be1e88d828e4a280c3bc7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0021",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 697,
+      "end_line": 722,
+      "source_label": "sinter.Task.strong_id_bytes",
+      "excerpt_sha256": "55d92a214d94031c09cd691acea31f26150df3a1dd695863ac84ff3f0c0f5e40",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0022",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 723,
+      "end_line": 749,
+      "source_label": "sinter.Task.strong_id_text",
+      "excerpt_sha256": "4d56c68d37494726f5ba3fe5f197cde50955de195082ed66d11a0474d989c1ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0023",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 750,
+      "end_line": 777,
+      "source_label": "sinter.Task.strong_id_value",
+      "excerpt_sha256": "e2ac45cc83d557ea6e94c6c6792852460c2ee2e71818cf3f77e6d347e8b704d0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 101,
+      "end_line": 163,
+      "source_label": "Decoding Stim circuits",
+      "excerpt_sha256": "a13c9c17d88669e55f09c471d25ea016c27e141b8c2fcdcb843a749805cc82ad"
+    }
+  ]
+}

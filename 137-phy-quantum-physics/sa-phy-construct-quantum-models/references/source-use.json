@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-construct-quantum-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quspin:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 491,
+      "end_line": 3855,
+      "source_label": "docs/modules/quspin/operators/hamiltonian_core.html",
+      "excerpt_sha256": "f047c35c35eb31aceb8adf09f395bec67f06700ca069767984932380f5fc5cd6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quspin:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 5237,
+      "end_line": 8527,
+      "source_label": "src/quspin/operators/hamiltonian_core.py",
+      "excerpt_sha256": "32a90da908e8b57b7e269aa188c81d20e7c9fda1d7adb3f2943a02a5ed11df19",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 6865,
+      "end_line": 7471,
+      "source_label": "qutip/core/superoperator.py",
+      "excerpt_sha256": "e2e501197a149d9d3606cdd592b3ff944f1cf288fbab93d016a328138172b13f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 7472,
+      "end_line": 8797,
+      "source_label": "qutip/core/operators.py",
+      "excerpt_sha256": "ee3065ffa9e59adf33f6cd5fa60f46071c39009278c8fb59ec3add4121d5f582",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 1924,
+      "end_line": 2054,
+      "source_label": "doc/src/modules/physics/units/examples.rst",
+      "excerpt_sha256": "221a4a358893cd9f23f6c3339009523f51af1c52548287aad6f19ae71db752a7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "source_label": "doc/src/guides/assumptions.rst",
+      "excerpt_sha256": "f11db0dfb3e9f02a8f88371dee3fa9a9a3833b8b5a3065f2cce304d4c6656a7c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

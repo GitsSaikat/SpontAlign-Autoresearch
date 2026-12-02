@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-compile-numerical-python",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "numba:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numba.txt",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 735,
+      "end_line": 966,
+      "source_label": "docs/source/user/jit.rst",
+      "excerpt_sha256": "f4f85387a9151d73ca6dda26578bf93ed12da8f59378321c055435c0e78bfe41",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numba:10",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numba.txt",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 1,
+      "end_line": 734,
+      "source_label": "docs/source/user/parallel.rst",
+      "excerpt_sha256": "13937b763e6ba8d33327dcbdc2aa78e47d6a1780bca633ae1db526eb2ed0f0d7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numba:8",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numba.txt",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 967,
+      "end_line": 1507,
+      "source_label": "docs/source/user/vectorize.rst",
+      "excerpt_sha256": "4197d7e18c905ca6e1eeee6e4f8fdb1dc9a96f2407747a73c8f1c5814301a6e7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numba:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numba.txt",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 1508,
+      "end_line": 1787,
+      "source_label": "docs/source/user/performance-tips.rst",
+      "excerpt_sha256": "b83635cf2b8ad1ca0b10c8e753baad636342e25efd8eaf3abd837fae669392f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numba:15",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numba.txt",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 1788,
+      "end_line": 2105,
+      "source_label": "docs/source/user/threading-layer.rst",
+      "excerpt_sha256": "3b6c935a08abd568e5216948d2142fcb05deebd184f745a2789448e40463ea07",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numba:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numba.txt",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 3918,
+      "end_line": 4048,
+      "source_label": "numba/tests/doc_examples/test_parallel_chunksize.py",
+      "excerpt_sha256": "dfe2a04f556f2f58bb5d7588814aedb73657584998e84b1cb18eba85ef32f885",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

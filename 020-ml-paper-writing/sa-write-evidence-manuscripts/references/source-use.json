@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-write-evidence-manuscripts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "checklists.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "1a7a4b158ae1b85fd8b2674b760ee5c76e7929bd288fcc0bb6f5362e04fb675d"
+    },
+    {
+      "resource": "citation-workflow.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "26cd7e03b6dbbe078fea50ae2e2f6d8701e02e3f78cbaf320e7aebda0288859f"
+    },
+    {
+      "resource": "reviewer-guidelines.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "2cef9ee517832a0e507ab8a4c7e1a6740a73e74d9a9b58aea1d431d166a9752a"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c91df7f358be44b076993552cbb19c9bbdef49b7e90c37582ac73dd6c05fcbb6"
+    },
+    {
+      "resource": "sources.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "fa31b7af146501923ec61b1eb20703012884fbb46d6e7beff3a0709631ee0219"
+    },
+    {
+      "resource": "writing-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "f0693c35d464456089084a8e2cd11e566dcfdad6f2c1907ac2c8b226ae2f3b88"
+    }
+  ]
+}

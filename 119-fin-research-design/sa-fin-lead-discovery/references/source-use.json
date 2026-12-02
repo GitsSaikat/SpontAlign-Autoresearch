@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-lead-discovery",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "linearmodels:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2764,
+      "end_line": 4486,
+      "source_label": "linearmodels/asset_pricing/model.py",
+      "excerpt_sha256": "1cf512c3fd7d07ab4d5d9d22485ba7b4ddfe8d1feefd220b7a86bcc5af294b91",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 874,
+      "end_line": 1592,
+      "source_label": "linearmodels/iv/gmm.py",
+      "excerpt_sha256": "384f8886b7d127573b0456b7366f6b77177937d877b43239dbcde5d50e0fb4e5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 21764,
+      "end_line": 31163,
+      "source_label": "Examples/XvaRisk/Input/marketdata.csv",
+      "excerpt_sha256": "c60a28b7637cda2d2a9031052e6fc670deceff5ac0fd655a87daf822356b7c26",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "8fc82aef0fc69d87a0add1c83840ffb1a6612a23d6843a9031793def49c0f7b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:14",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 3084,
+      "end_line": 3553,
+      "source_label": "examples/LifecycleModel/EstimationParameters.py",
+      "excerpt_sha256": "0290a453589b59d848b257ef2eb1021207881e999f86e95d68510e9b37ad509c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:42",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "source_label": "examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "excerpt_sha256": "d5fc9ce8825a2bb88ae2ec3f45563d96a5bfca656924a05fb6c54766be98a251",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

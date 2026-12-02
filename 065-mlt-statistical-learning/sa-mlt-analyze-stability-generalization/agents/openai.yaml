@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze stability-based generalization"
+  short_description: "Analyze stability-based generalization"
+  default_prompt: "Use $sa-mlt-analyze-stability-generalization to connect replace-one sensitivity of a learning algorithm to a valid risk guarantee."

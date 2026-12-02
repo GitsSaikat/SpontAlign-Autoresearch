@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-calibrate-camera-and-motion-acquisition",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "pylablib:8",
+      "role": "definition",
+      "use_for": "calibrate camera and motion acquisition",
+      "source_file": "sources/photonics/pylablib.txt",
+      "source_sha256": "050de6ae33f8e7bb335963f0412db26e3a6958e0702a9bb4df2c8dab8665a9c1",
+      "start_line": 189,
+      "end_line": 469,
+      "source_label": "Cameras control basics — pylablib 1.4.5 documentation",
+      "excerpt_sha256": "bc35a66a8261a923c83c46c798169bf46ee0ad1ee5741848690b038539fd9c66",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pylablib:5",
+      "role": "definition",
+      "use_for": "calibrate camera and motion acquisition",
+      "source_file": "sources/photonics/pylablib.txt",
+      "source_sha256": "050de6ae33f8e7bb335963f0412db26e3a6958e0702a9bb4df2c8dab8665a9c1",
+      "start_line": 56,
+      "end_line": 188,
+      "source_label": "Andor cameras — pylablib 1.4.5 documentation",
+      "excerpt_sha256": "69732f6c68c256e889f9aaeb8d218f65ddb43afb3ce85318a067536839354ef8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pylablib:4",
+      "role": "definition",
+      "use_for": "calibrate camera and motion acquisition",
+      "source_file": "sources/photonics/pylablib.txt",
+      "source_sha256": "050de6ae33f8e7bb335963f0412db26e3a6958e0702a9bb4df2c8dab8665a9c1",
+      "start_line": 1,
+      "end_line": 23,
+      "source_label": "Stages — pylablib 1.4.5 documentation",
+      "excerpt_sha256": "d1412b501acdd0204db0b7388a8f1a7de8782f4070d559ccc306b6c6d6c3c4e6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "harvesters:2",
+      "role": "definition",
+      "use_for": "calibrate camera and motion acquisition",
+      "source_file": "sources/photonics/harvesters.txt",
+      "source_sha256": "26354be90e480f24f09c4fb60fc515f8880e90e1d546c5f9da76db0268b5c4a8",
+      "start_line": 1,
+      "end_line": 1302,
+      "source_label": "Harvester API Reference — Harvester 1.4.2.post.dev3",
+      "excerpt_sha256": "2ed562fe660205ca12b0a7231582dd257314ecece19a69ac7bdf059f2ac86bba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "harvesters:3",
+      "role": "definition",
+      "use_for": "calibrate camera and motion acquisition",
+      "source_file": "sources/photonics/harvesters.txt",
+      "source_sha256": "26354be90e480f24f09c4fb60fc515f8880e90e1d546c5f9da76db0268b5c4a8",
+      "start_line": 1303,
+      "end_line": 1685,
+      "source_label": "Tutorial — Harvester 1.4.2.post.dev3",
+      "excerpt_sha256": "8a7976eff58e958f512882bb8a188d16421b5b835d2bbc427b961871d4204c04",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

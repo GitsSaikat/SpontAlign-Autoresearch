@@ -1,0 +1,4 @@
+interface:
+  display_name: "Identify cell states"
+  short_description: "Identify cell states for research"
+  default_prompt: "Use $sa-bio-identify-cell-states to investigate this biological question. Recover state, derive rival predictions, run a bounded informative study, challenge findings and preserve biological-unit evidence."

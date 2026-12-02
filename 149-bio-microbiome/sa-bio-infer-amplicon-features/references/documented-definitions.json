@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-infer-amplicon-features",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dada2:9",
+      "source_sha256": "d47b284e0da66210b0f13c854718c85aeb2892fdbe54ca79a64098281aeeeaa5",
+      "start_line": 416,
+      "end_line": 616,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/dada2_1.40.0.tar.gz#man/filterAndTrim.Rd",
+      "file": "dada2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dada2:8",
+      "source_sha256": "d47b284e0da66210b0f13c854718c85aeb2892fdbe54ca79a64098281aeeeaa5",
+      "start_line": 1030,
+      "end_line": 1170,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/dada2_1.40.0.tar.gz#man/fastqFilter.Rd",
+      "file": "dada2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "Biostrings:5",
+      "source_sha256": "c9608bf2637962c9ef0fb40d0beb235fb67bd075bbc7a229f4ffd0d65ce08623",
+      "start_line": 1772,
+      "end_line": 2075,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/Biostrings_2.80.2.tar.gz#vignettes/Biostrings2Classes.Rnw",
+      "file": "Biostrings.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "Biostrings:26",
+      "source_sha256": "c9608bf2637962c9ef0fb40d0beb235fb67bd075bbc7a229f4ffd0d65ce08623",
+      "start_line": 3145,
+      "end_line": 3638,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/Biostrings_2.80.2.tar.gz#man/XStringSet-class.Rd",
+      "file": "Biostrings.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

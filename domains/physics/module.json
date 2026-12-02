@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "name": "physics",
+  "version": "1.0.0",
+  "entry_skill": "sa-phy-lead-discovery",
+  "skills": 70,
+  "categories": [
+    {
+      "path": "131-phy-research-design",
+      "title": "Physical inquiry, ideation and study design",
+      "skills": [
+        "sa-phy-lead-discovery",
+        "sa-phy-generate-research-ideas",
+        "sa-phy-build-competing-physical-models",
+        "sa-phy-design-physical-studies",
+        "sa-phy-select-discriminating-observables",
+        "sa-phy-audit-physics-source-support"
+      ]
+    },
+    {
+      "path": "132-phy-mathematical-models",
+      "title": "Equations, units, symmetries and analytical reasoning",
+      "skills": [
+        "sa-phy-specify-physical-models",
+        "sa-phy-verify-units-and-conventions",
+        "sa-phy-nondimensionalize-physical-systems",
+        "sa-phy-derive-and-check-physical-relations",
+        "sa-phy-analyze-symmetries-and-conservation",
+        "sa-phy-study-limits-and-precision"
+      ]
+    },
+    {
+      "path": "133-phy-numerical-methods",
+      "title": "Numerical solvers, differentiation and scalable computation",
+      "skills": [
+        "sa-phy-solve-physical-linear-systems",
+        "sa-phy-solve-physical-eigenproblems",
+        "sa-phy-integrate-physical-dynamics",
+        "sa-phy-differentiate-physical-models",
+        "sa-phy-analyze-numerical-error-budgets",
+        "sa-phy-scale-reproducible-physics-computation"
+      ]
+    },
+    {
+      "path": "134-phy-continuum-pde",
+      "title": "Continuum models, discretization and multiphysics",
+      "skills": [
+        "sa-phy-derive-weak-physical-formulations",
+        "sa-phy-design-meshes-and-boundaries",
+        "sa-phy-solve-finite-element-physics",
+        "sa-phy-solve-spectral-physical-systems",
+        "sa-phy-couple-physical-subsystems",
+        "sa-phy-test-reduced-physical-models"
+      ]
+    },
+    {
+      "path": "135-phy-electromagnetics",
+      "title": "Electromagnetics, photonics and scattering",
+      "skills": [
+        "sa-phy-simulate-electromagnetic-fields",
+        "sa-phy-study-photonic-bands",
+        "sa-phy-solve-boundary-electromagnetics",
+        "sa-phy-measure-scattering-and-resonances",
+        "sa-phy-design-and-challenge-photonic-structures"
+      ]
+    },
+    {
+      "path": "136-phy-materials-atomistics",
+      "title": "Atomistics, materials and thermodynamic evidence",
+      "skills": [
+        "sa-phy-simulate-atomistic-dynamics",
+        "sa-phy-estimate-thermodynamic-observables",
+        "sa-phy-study-electronic-structure",
+        "sa-phy-analyze-crystals-and-phases",
+        "sa-phy-study-vibrations-and-phonons",
+        "sa-phy-analyze-molecular-transport"
+      ]
+    },
+    {
+      "path": "137-phy-quantum-physics",
+      "title": "Quantum dynamics, transport and many-body models",
+      "skills": [
+        "sa-phy-construct-quantum-models",
+        "sa-phy-simulate-open-quantum-dynamics",
+        "sa-phy-study-quantum-many-body-states",
+        "sa-phy-study-quantum-transport",
+        "sa-phy-study-quantum-quenches",
+        "sa-phy-interpret-quantum-observables"
+      ]
+    },
+    {
+      "path": "138-phy-fluids-transport",
+      "title": "Fluids, diffusion and conservation-law dynamics",
+      "skills": [
+        "sa-phy-solve-conservation-laws",
+        "sa-phy-study-incompressible-flow",
+        "sa-phy-study-compressible-waves",
+        "sa-phy-study-diffusion-and-phase-fields",
+        "sa-phy-challenge-flow-closures"
+      ]
+    },
+    {
+      "path": "139-phy-particles-detectors",
+      "title": "Particle transport, detectors and event evidence",
+      "skills": [
+        "sa-phy-simulate-particle-transport",
+        "sa-phy-model-detector-response",
+        "sa-phy-analyze-weighted-physical-events",
+        "sa-phy-test-physical-signal-models",
+        "sa-phy-preserve-ragged-event-data"
+      ]
+    },
+    {
+      "path": "140-phy-astro-plasma",
+      "title": "Astrophysics, gravitation and plasma physics",
+      "skills": [
+        "sa-phy-verify-space-time-coordinates",
+        "sa-phy-study-gravitational-dynamics",
+        "sa-phy-analyze-astrophysical-fields",
+        "sa-phy-study-solar-observations",
+        "sa-phy-evaluate-plasma-regimes",
+        "sa-phy-simulate-kinetic-plasmas",
+        "sa-phy-test-plasma-instabilities"
+      ]
+    },
+    {
+      "path": "141-phy-experimental-inference",
+      "title": "Experiments, calibration, inverse problems and uncertainty",
+      "skills": [
+        "sa-phy-design-calibrated-physical-measurements",
+        "sa-phy-fit-identifiable-physical-models",
+        "sa-phy-quantify-physical-uncertainty",
+        "sa-phy-perform-bayesian-physical-inference",
+        "sa-phy-design-physical-inverse-studies",
+        "sa-phy-design-next-physical-experiments"
+      ]
+    },
+    {
+      "path": "142-phy-validation-discovery",
+      "title": "Physical verification, replication and discovery confirmation",
+      "skills": [
+        "sa-phy-verify-physical-reference-cases",
+        "sa-phy-challenge-physical-findings",
+        "sa-phy-confirm-physical-discoveries",
+        "sa-phy-replicate-physics-studies",
+        "sa-phy-audit-physical-discovery-evidence",
+        "sa-phy-prioritize-physics-learning"
+      ]
+    }
+  ],
+  "source_manifest": "sources/physics/manifest.json",
+  "purpose": "Autonomous physical inquiry through competing models, analytical reasoning, verified computation, calibrated evidence and independent confirmation."
+}

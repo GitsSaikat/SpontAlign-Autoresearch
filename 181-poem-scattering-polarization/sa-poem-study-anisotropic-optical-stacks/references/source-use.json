@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-anisotropic-optical-stacks",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "dtmm:1",
+      "role": "definition",
+      "use_for": "study anisotropic and birefringent stacks",
+      "source_file": "sources/photonics/dtmm.txt",
+      "source_sha256": "ce59d6818c8435e0465d08a6d94e837c33ca099a73b09dc36287cb268ed6c975",
+      "start_line": 481,
+      "end_line": 1119,
+      "source_label": "tutorial.rst",
+      "excerpt_sha256": "ad506b8a5162541bf1e037e014272bbafef837dbd8725cea355e926627221109",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dtmm:5",
+      "role": "definition",
+      "use_for": "study anisotropic and birefringent stacks",
+      "source_file": "sources/photonics/dtmm.txt",
+      "source_sha256": "ce59d6818c8435e0465d08a6d94e837c33ca099a73b09dc36287cb268ed6c975",
+      "start_line": 1,
+      "end_line": 101,
+      "source_label": "tmm_reflection_reference.py",
+      "excerpt_sha256": "81a22565394fc2101e2612d63f0aef38c1d954fd9140a110bc70afdfc6caabb9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dtmm:6",
+      "role": "definition",
+      "use_for": "study anisotropic and birefringent stacks",
+      "source_file": "sources/photonics/dtmm.txt",
+      "source_sha256": "ce59d6818c8435e0465d08a6d94e837c33ca099a73b09dc36287cb268ed6c975",
+      "start_line": 182,
+      "end_line": 324,
+      "source_label": "tmm_reflection.py",
+      "excerpt_sha256": "babe3861023bd0fce4a8060d204fd373bda1f3618c10ef251d80409cff8bf54f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dtmm:7",
+      "role": "definition",
+      "use_for": "study anisotropic and birefringent stacks",
+      "source_file": "sources/photonics/dtmm.txt",
+      "source_sha256": "ce59d6818c8435e0465d08a6d94e837c33ca099a73b09dc36287cb268ed6c975",
+      "start_line": 102,
+      "end_line": 181,
+      "source_label": "jones_twisted_nematic.py",
+      "excerpt_sha256": "3ff38727905b171f964f306ec0e7296b703af7ddc1067da11d11833a53d52282",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dtmm:8",
+      "role": "definition",
+      "use_for": "study anisotropic and birefringent stacks",
+      "source_file": "sources/photonics/dtmm.txt",
+      "source_sha256": "ce59d6818c8435e0465d08a6d94e837c33ca099a73b09dc36287cb268ed6c975",
+      "start_line": 325,
+      "end_line": 480,
+      "source_label": "tmm_cholesteric.py",
+      "excerpt_sha256": "0cdbc9d96e51ed2cdbf7249d2219b8245fdd510d1255cfa00b8677d53c5dfca9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:6",
+      "role": "definition",
+      "use_for": "study anisotropic and birefringent stacks",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 318,
+      "end_line": 675,
+      "source_label": "Basic usage of pyElli — pyElli latest documentation",
+      "excerpt_sha256": "a9bd297545d82abce9be80032ecba6a08ebfe56580556c3ce573dc3271ea0163",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

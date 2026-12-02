@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-execute-pennylane",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0055",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1375,
+      "end_line": 1401,
+      "source_label": "CODE EXAMPLE: Adjoint with finite shots raises DeviceError",
+      "excerpt_sha256": "43f664935bc90ec491eaa9699ec4e4460167b6a0ee0ffef2d6a77d10aea5ce05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0128",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3277,
+      "end_line": 3318,
+      "source_label": "DOCUMENTATION: Introduction > Circuits > Parameter Broadcasting in QNodes",
+      "excerpt_sha256": "6ca9bc849bf17e8c24cb222808d7918e7c4143cefaf9e6e4f8fd2598cff7ff9a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0129",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3319,
+      "end_line": 3333,
+      "source_label": "CODE EXAMPLE: Parameter Broadcasting: Run QNode on Array of Parameters (Python REPL)",
+      "excerpt_sha256": "4b37ab4c62a716be057180072c8dac53c5b2be8e1532c571e3516ae874e8045d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 313,
+      "end_line": 324,
+      "source_label": "CODE EXAMPLE: Load a default.qubit device with 2 wires",
+      "excerpt_sha256": "6675d51f9d3e49eac6323827e8ee64f677eb20595e5aa70a4729e7dc47092022",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0031",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 848,
+      "end_line": 855,
+      "source_label": "Device Backend Noise Model",
+      "excerpt_sha256": "74fa60f54849e9e80cb2b4273915072bcdaf2f3c9c3a7a3548be9987725d83c8"
+    },
+    {
+      "source_id": "qiskit_aer-0033",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 864,
+      "end_line": 875,
+      "source_label": "Create a noisy simulator from a device backend",
+      "excerpt_sha256": "39e58766518009571faa5c6d1f0103cbd3bc50c09653231e2389fc010673726d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

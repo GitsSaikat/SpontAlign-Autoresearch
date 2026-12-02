@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-analyze-scale-reliability",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "psych-0006",
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "start_line": 840,
+      "end_line": 991,
+      "url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz#man/reverse.code.Rd",
+      "file": "psych.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "psych-0005",
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "start_line": 420,
+      "end_line": 831,
+      "url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz#man/fa.Rd",
+      "file": "psych.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lavaan-0006",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 645,
+      "end_line": 1750,
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/lavOptions.Rd",
+      "file": "lavaan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lavaan-0007",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 1760,
+      "end_line": 2464,
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/model.syntax.Rd",
+      "file": "lavaan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

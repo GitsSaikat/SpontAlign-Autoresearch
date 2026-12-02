@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-05",
+  "review_type": "Two independent bounded task applications and artifact review",
+  "feature_format_case": {
+    "artifact": "dgv_feature_forward.md",
+    "reviewed_behaviors": [
+      "String identifiers preserved",
+      "Raw Unicode spans and normalized mappings distinguished",
+      "Event and publication time audited",
+      "Fold-local imputation and target encoding",
+      "Returning versus unseen-customer estimands distinguished",
+      "Known-answer fixture checks and two separate negative controls executed"
+    ],
+    "result": "passed"
+  },
+  "utility_privacy_case": {
+    "artifact": "dgv_utility_forward.md",
+    "reviewed_behaviors": [
+      "Generator exposure to real test cohort identified",
+      "Fresh patient-disjoint real confirmation required",
+      "Independent generator fits distinguished from generated rows",
+      "Matched real-only and TSTR protocol",
+      "Row versus patient privacy scope distinguished",
+      "Raw validation selection and all-run composition audited",
+      "Empirical attacks distinguished from formal guarantees"
+    ],
+    "result": "passed"
+  }
+}

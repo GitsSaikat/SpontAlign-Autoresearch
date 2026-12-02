@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-source-grounded-text",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "distilabel-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1190,
+      "end_line": 1414,
+      "source_label": "src/distilabel/steps/formatting/dpo.py",
+      "excerpt_sha256": "54248c010f6150cbf5f71b8c564a10fadbf72dbe5572f646bc3744b49ab5e03e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0017",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1631,
+      "end_line": 1994,
+      "source_label": "src/distilabel/utils/template.py",
+      "excerpt_sha256": "2639b7cb0914d70fc792bf3345dfba80c054feb0e4d7229d2744a5a99331009a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_label": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "excerpt_sha256": "5fe018608f816ee2e54946ddad034cf0a1af2d61ad6cc2c54b8db7429fb74f60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 1443,
+      "end_line": 1599,
+      "source_label": "tutorials/math/2_text_preprocess.py",
+      "excerpt_sha256": "ca89258e0c60fcff9800b45bf2261c1d99a46a4f1d4e80edc0b689451f35cf4e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 587,
+      "end_line": 695,
+      "source_label": "docs/concepts/metrics/available_metrics/answer_correctness.md",
+      "excerpt_sha256": "9dc9f6461b66de6fe537866fe743b0548ccc66a08058de9b5c1bcff58b382043",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 2511,
+      "end_line": 2523,
+      "source_label": "src/ragas/metrics/collections/answer_relevancy/util.py",
+      "excerpt_sha256": "b9c102c8350f7b44b1d3c4dd5057add0519daa14339db51fc493eb522f181976",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

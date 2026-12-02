@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-biological-network-explanations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pysb:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 42,
+      "end_line": 56,
+      "source_label": "doc/modules/simulator.rst",
+      "excerpt_sha256": "d2680b09578c26671539e61218973e52a28444df42ec06378a270fc83a7d45c6"
+    },
+    {
+      "source_id": "pysb:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 57,
+      "end_line": 71,
+      "source_label": "doc/modules/modeltests.rst",
+      "excerpt_sha256": "d03543af2437a22560cf9be6c4b45b4996bbb23eac4e056d09635a493719113d"
+    },
+    {
+      "source_id": "cobrapy:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cobrapy.txt",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 2424,
+      "end_line": 2599,
+      "source_label": "src/cobra/flux_analysis/moma.py",
+      "excerpt_sha256": "7f376879d1925c1a3f7ca02ba6e1f3c80806cc77c6f137f030f325f769c07f63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cobrapy:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cobrapy.txt",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 2247,
+      "end_line": 2423,
+      "source_label": "src/cobra/flux_analysis/room.py",
+      "excerpt_sha256": "109fa82c19427bf2669a65d98bc8589f07d58eaf8523a6c2d0841998ab973f9e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "decoupler:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/decoupler.txt",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 587,
+      "end_line": 930,
+      "source_label": "src/decoupler/pl/_network.py",
+      "excerpt_sha256": "8289504813aaf6149430470703a869203067d60392f1136fe94d64b5c1a36aea",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "decoupler:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/decoupler.txt",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 46,
+      "end_line": 137,
+      "source_label": "src/decoupler/_skills/data/references/resources.md",
+      "excerpt_sha256": "965f405c78325134a35c4490979823cb364b540c22327129fdaa41f3d703b533",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

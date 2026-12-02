@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-study-differentiable-vision",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "kornia:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 1,
+      "end_line": 1408,
+      "source_label": "docs/source/get-started/conventions.rst",
+      "excerpt_sha256": "1baf4238e582a659edad0f30f731fb626d97f9dd9e0d0114bb70aef79070bb7b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kornia:14",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 2379,
+      "end_line": 4028,
+      "source_label": "kornia/geometry/transform/affwarp.py",
+      "excerpt_sha256": "8598318d1f0ede2bbd874b8ffcc01d7b2fe80c136072c1a609dbdc0a784b7450",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kornia:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 7367,
+      "end_line": 8544,
+      "source_label": "kornia/feature/matching.py",
+      "excerpt_sha256": "05f3d3547f8b32e15fc14d2643de3f4092e546b170d634436bb560075aa6e3a1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kornia:20",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 5461,
+      "end_line": 7085,
+      "source_label": "kornia/geometry/ransac.py",
+      "excerpt_sha256": "2d51eb9420d1ffbc3afa1a39011b779d879a5eb7a8d73e9f69a08013db5e96b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kornia:10",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 1752,
+      "end_line": 1837,
+      "source_label": "docs/source/geometry.rst",
+      "excerpt_sha256": "2a9f8d692ac8d28517dd94de732a5a729faafbe0d9ea7d9a4f51fe765cc1c4f1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kornia:4",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 2230,
+      "end_line": 2273,
+      "source_label": "docs/source/filters.rst",
+      "excerpt_sha256": "96058b7ba04992bd0c4fc97def73f06b48d37b0cde9ed75ec93a1ff4e5044f51",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

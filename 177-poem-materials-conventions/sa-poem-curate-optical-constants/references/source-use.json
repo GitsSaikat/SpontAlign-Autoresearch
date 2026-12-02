@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-curate-optical-constants",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "refractiveindex_info_dataset:1",
+      "role": "definition",
+      "use_for": "curate optical material constants",
+      "source_file": "sources/photonics/refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "start_line": 24,
+      "end_line": 91,
+      "source_label": "Aspnes.yml",
+      "excerpt_sha256": "05815a81e6d778c60274952aafbdb4a67edb02f1ff7512071c22a004f765c432",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:2",
+      "role": "definition",
+      "use_for": "curate optical material constants",
+      "source_file": "sources/photonics/refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "start_line": 1,
+      "end_line": 23,
+      "source_label": "Arosa.yml",
+      "excerpt_sha256": "4c71e698e9ba268e3b684699e40c3066a6a6b2375d5bf355e6571479143c3dea",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:3",
+      "role": "definition",
+      "use_for": "curate optical material constants",
+      "source_file": "sources/photonics/refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "start_line": 92,
+      "end_line": 180,
+      "source_label": "Babar.yml",
+      "excerpt_sha256": "a5d2203d4da5e59177071c96b5502d49ea4a9169eb1694e9872e41d91b6b31b1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:4",
+      "role": "definition",
+      "use_for": "curate optical material constants",
+      "source_file": "sources/photonics/refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "start_line": 181,
+      "end_line": 269,
+      "source_label": "Babar.yml",
+      "excerpt_sha256": "7da0de7ec4692ab29dfa50b1ba0521695e265eb5c34841573bffe996bc821953",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:3",
+      "role": "definition",
+      "use_for": "curate optical material constants",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 676,
+      "end_line": 1395,
+      "source_label": "Dispersions — pyElli latest documentation",
+      "excerpt_sha256": "2763ccf4ddf847618078e3d52d412c6be17f403370f89beb64641123aa82a7f8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

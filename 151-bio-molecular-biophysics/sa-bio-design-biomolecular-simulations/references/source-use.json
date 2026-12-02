@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-biomolecular-simulations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openmm:23",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/openmm.txt",
+      "source_sha256": "847ba598426c2caeea6a7986d9bf569a1d5b421819759f9eaf33c47ae51f45ad",
+      "start_line": 261,
+      "end_line": 1942,
+      "source_label": "docs-source/usersguide/application/02_running_sims.rst",
+      "excerpt_sha256": "5cd15fd213208f8bd374024ed418e91fac04557526231c0b2d86e2918c2bcc6a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openmm:27",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/openmm.txt",
+      "source_sha256": "847ba598426c2caeea6a7986d9bf569a1d5b421819759f9eaf33c47ae51f45ad",
+      "start_line": 3764,
+      "end_line": 3945,
+      "source_label": "docs-source/usersguide/library/07_testing_validation.rst",
+      "excerpt_sha256": "ceea7eb986dabc034c6fc3b2b1d7733763cc63291046d51b755f1bd001eb8a60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mdtraj.txt",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 518,
+      "end_line": 592,
+      "source_label": "docs/load_functions.rst",
+      "excerpt_sha256": "3d84b15a4ce03db3abeadd14081db8b744744693f3a061ff354f03547301fcf5"
+    },
+    {
+      "source_id": "mdtraj:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdtraj.txt",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 710,
+      "end_line": 836,
+      "source_label": "docs/atom_selection.rst",
+      "excerpt_sha256": "05c2550ae352606d14844e4045e23c89982e4ba46d14896f187896254406456c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

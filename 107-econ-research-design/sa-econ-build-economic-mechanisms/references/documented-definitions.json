@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-build-economic-mechanisms",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hark-0003",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "url": "https://github.com/econ-ark/HARK/blob/269085077b84cb50feb49d0cd54bbf4da5fa3199/docs/ConsumptionSavingModels.pdf",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark-0014",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 2421,
+      "end_line": 2668,
+      "url": "https://github.com/econ-ark/HARK/blob/269085077b84cb50feb49d0cd54bbf4da5fa3199/examples/LifecycleModel/LifecycleModel.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyblp-0003",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 219,
+      "end_line": 600,
+      "url": "https://github.com/jeffgortmaker/pyblp/blob/16536807004b16c24fb40b931531b45b33884e00/docs/background.rst",
+      "file": "pyblp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyblp-0009",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 3142,
+      "end_line": 3710,
+      "url": "https://github.com/jeffgortmaker/pyblp/blob/16536807004b16c24fb40b931531b45b33884e00/pyblp/economies/simulation.py",
+      "file": "pyblp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

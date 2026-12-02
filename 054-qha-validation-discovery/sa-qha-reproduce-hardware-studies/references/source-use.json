@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-reproduce-hardware-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-0537",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 32087,
+      "end_line": 32137,
+      "source_label": "1.5.1. Preamble, file paths, and base simulation parameters",
+      "excerpt_sha256": "b82df67e58896126c5558a0ffe391ef49f87afa8a82fc9a3fc9069d62d67711f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0190",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 18778,
+      "end_line": 18836,
+      "source_label": "Example Floquet Simulation",
+      "excerpt_sha256": "d09cd203ebf463103f7e949f0f582e95fec5bda4f53d96e12a68ee150f6106b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0119",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 6792,
+      "end_line": 6847,
+      "source_label": "kqcircuits.simulations.epr.example",
+      "excerpt_sha256": "70dc347a290a1ba319034b999b9c273cbc8f6107f0ec7a8b4b741af8a2fecb8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0563",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 33305,
+      "end_line": 33363,
+      "source_label": "2.5.1. Preamble, file paths and base simulation parameters",
+      "excerpt_sha256": "f7a6165759fcec67009094a2533b585e4de74768a6f7893810d17838c1c18532",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0500",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 31117,
+      "end_line": 31120,
+      "source_label": "Example: Constructing composite Hamiltonians",
+      "excerpt_sha256": "4891e73d56b51463f075e0ed7f37bb39c602711106ed3358d9353b0907cd2c0e"
+    },
+    {
+      "source_id": "pyepr-0032",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 8244,
+      "end_line": 8300,
+      "source_label": "[Example 1 — Full HFSS-to-Hamiltonian pipeline](#id1)",
+      "excerpt_sha256": "a745089892ba4862a43963980794619ba39e31c8b6f70232a35649b7fa76fd2c"
+    },
+    {
+      "source_id": "scqubits-0163",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17912,
+      "end_line": 17919,
+      "source_label": "Branch types and parameters:",
+      "excerpt_sha256": "6a7e86bc7a3dcee08478c17f26c212717acdc5813e31d001e882a05455a6b169",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

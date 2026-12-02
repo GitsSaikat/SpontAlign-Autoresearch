@@ -1,0 +1,67 @@
+{
+  "status": "completed",
+  "checks": {
+    "status": "passed",
+    "intercept_resend_sifted_qber_exact": "1/4",
+    "toeplitz_nonzero_differences_checked": 15,
+    "seeds_per_difference": 32,
+    "collisions_each": 8,
+    "zero_observed_errors_bound_example": {
+      "remaining_error_count_upper": 12,
+      "remaining_population": 80,
+      "alpha": 0.05,
+      "scope": "Simple random sample without replacement of a fixed binary population; not a QKD phase-error theorem."
+    },
+    "scope": "Tiny scientific references; no cryptographic RNG, authenticated exchange, entropy proof, or production security certification."
+  },
+  "protocol_sha256": "2b9a7530af6bb0d02ae9bb2ed6f6700798b1c5a24bc912fac7b5842ee72f4eda",
+  "results": [
+    {
+      "configuration": "ideal",
+      "emitted_pulses": 2000,
+      "sifted": 1015,
+      "basis_discarded": 985,
+      "public_estimation_bits": 253,
+      "sample_bit_errors": 0,
+      "sample_qber": 0.0,
+      "remaining_candidate_bits": 762,
+      "remaining_error_upper": {
+        "remaining_error_count_upper": 10,
+        "remaining_population": 762,
+        "alpha": 0.05,
+        "scope": "Simple random sample without replacement of a fixed binary population; not a QKD phase-error theorem."
+      },
+      "synthetic_evaluation_only_full_sifted_errors": 0,
+      "synthetic_evaluation_only_full_sifted_qber": 0.0,
+      "synthetic_evaluation_only_remaining_errors": 0,
+      "inference_note": "Synthetic truth is evaluation-only; estimator sees sample errors and lengths. A 95% bound is not guaranteed to cover every realized run.",
+      "secret_bits_certified": null,
+      "key_status": "No secret key emitted; retained candidates are unprocessed, potentially compromised synthetic bits."
+    },
+    {
+      "configuration": "intercept-resend",
+      "emitted_pulses": 2000,
+      "sifted": 996,
+      "basis_discarded": 1004,
+      "public_estimation_bits": 249,
+      "sample_bit_errors": 73,
+      "sample_qber": 0.2931726907630522,
+      "remaining_candidate_bits": 747,
+      "remaining_error_upper": {
+        "remaining_error_count_upper": 263,
+        "remaining_population": 747,
+        "alpha": 0.05,
+        "scope": "Simple random sample without replacement of a fixed binary population; not a QKD phase-error theorem."
+      },
+      "synthetic_evaluation_only_full_sifted_errors": 248,
+      "synthetic_evaluation_only_full_sifted_qber": 0.24899598393574296,
+      "synthetic_evaluation_only_remaining_errors": 175,
+      "inference_note": "Synthetic truth is evaluation-only; estimator sees sample errors and lengths. A 95% bound is not guaranteed to cover every realized run.",
+      "secret_bits_certified": null,
+      "key_status": "No secret key emitted; retained candidates are unprocessed, potentially compromised synthetic bits."
+    }
+  ],
+  "wall_seconds": 0.019138677999762876,
+  "claim_scope": "Known synthetic protocol effect and sample-count correctness only; neither general attack detection nor end-to-end QKD secrecy.",
+  "next_decision": "Audit applicable phase-error/entropy proof, authentication, leakage and finite-key budget before proposing a security calculation."
+}

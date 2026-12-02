@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "stm-0012",
+      "file": "stm.txt",
+      "source_path": "vignettes/stmVignette.Rnw",
+      "url": "https://cran.r-project.org/src/contrib/stm_1.3.8.tar.gz#vignettes/stmVignette.Rnw",
+      "reported_payload_sha256": "27d8d7f9728829f2afe5b8121f1729deabd6c19643645162913f084c0e49084e",
+      "start_line": 1224,
+      "end_line": 2167,
+      "source_sha256": "4bcb45797aed43a04c8a3f3e2d13e800a6b5a1d749e66e610aec991ed4d90396",
+      "excerpt_start_line": 1224,
+      "excerpt_end_line": 1273,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "stm-0011",
+      "file": "stm.txt",
+      "source_path": "man/stm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/stm_1.3.8.tar.gz#man/stm.Rd",
+      "reported_payload_sha256": "e0e545974cd53a56f401344d287d37f3ad3ba754049da7b4d4fdcc465df49a3a",
+      "start_line": 746,
+      "end_line": 1214,
+      "source_sha256": "4bcb45797aed43a04c8a3f3e2d13e800a6b5a1d749e66e610aec991ed4d90396",
+      "excerpt_start_line": 746,
+      "excerpt_end_line": 795,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda.textstats-0004",
+      "file": "quanteda.textstats.txt",
+      "source_path": "man/textstat_collocations.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz#man/textstat_collocations.Rd",
+      "reported_payload_sha256": "d670d9f2be47c0e5425bf8ce7b577a6f9ac0a91bda05687f8f92e1f9c67c8597",
+      "start_line": 177,
+      "end_line": 313,
+      "source_sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "excerpt_start_line": 177,
+      "excerpt_end_line": 226,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda.textstats-0005",
+      "file": "quanteda.textstats.txt",
+      "source_path": "man/textstat_frequency.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz#man/textstat_frequency.Rd",
+      "reported_payload_sha256": "8e40999917ce4ab568a9b1f021e10d9bc059a1b39ca206a0bab65b88cba7fe06",
+      "start_line": 323,
+      "end_line": 433,
+      "source_sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "excerpt_start_line": 323,
+      "excerpt_end_line": 372,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

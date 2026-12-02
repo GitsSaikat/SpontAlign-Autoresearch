@@ -1,0 +1,71 @@
+{
+  "source_pins": {
+    "femwell": {
+      "requested_url": "https://helgegehring.github.io/femwell/",
+      "resolved_url": "https://helgegehring.github.io/femwell/",
+      "scope": "https://helgegehring.github.io/femwell/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.300492+00:00",
+      "reported_versions": []
+    },
+    "gplugins": {
+      "requested_url": "https://gdsfactory.github.io/gplugins/",
+      "resolved_url": "https://gdsfactory.github.io/gplugins/",
+      "scope": "https://gdsfactory.github.io/gplugins/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.371923+00:00",
+      "reported_versions": []
+    },
+    "tidy3d": {
+      "requested_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "resolved_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "scope": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.487179+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "femwell": [],
+    "gplugins": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gplugins"
+    ],
+    "tidy3d": [
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/api/_autosummary/tidy3d.web.refresh_licenses.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/configuration/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/license.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/third_party_licenses.html",
+      "https://img.shields.io/github/license/flexcompute/tidy3d"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "femwell:3",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/waveguide_modes.html",
+      "original_sha256": "e46e2622c40dce6c65214e3cbd3e42ddbdb822d4750bc53ded2fb7ba5db83aa6"
+    },
+    {
+      "id": "tidy3d:5",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/api/_autosummary/tidy3d.ModeSimulation.html",
+      "original_sha256": "6be0fd3b5b6b33ccbb87cbd8bd240a0eb2fee83a132339279b27ad41bcb95300"
+    },
+    {
+      "id": "gplugins:3",
+      "url": "https://gdsfactory.github.io/gplugins/notebooks/femwell_01_modes/",
+      "original_sha256": "739aa436ecb2854f56c8357852c6b90363651b7f68fb3aa33c27765684f7c5e4"
+    },
+    {
+      "id": "gplugins:5",
+      "url": "https://gdsfactory.github.io/gplugins/notebooks/mpb_001_mpb_waveguide/",
+      "original_sha256": "672a257f8adce5f3ea84e988e0d86a7b42edf31043ba9793772dc07dcabf5892"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-lock-theory-study",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pantograph-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/pantograph.txt",
+      "source_sha256": "64558cf223e995e7002df22c916176320f7b4432f6e6540f56e6e59307926484",
+      "start_line": 127,
+      "end_line": 130,
+      "source_label": "lean-toolchain",
+      "excerpt_sha256": "5c7f136aee493a409d34ff9cf00aba8b7da4b4e5071dbee0616bf532daadeb8e"
+    },
+    {
+      "source_id": "pepit-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 27,
+      "end_line": 734,
+      "source_label": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "excerpt_sha256": "0c73688dd7aed0525f5b53a277bb1cf47653391921f078515569f2507f7c743f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lean-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/lean.txt",
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "start_line": 1698,
+      "end_line": 2585,
+      "source_label": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "excerpt_sha256": "50cb07ada388ed886ec24d321a2ea59ac8a57302be788bca9369e048d7a26553",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

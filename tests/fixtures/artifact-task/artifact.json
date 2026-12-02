@@ -1,0 +1,131 @@
+{
+  "artifact_id": "ARA01",
+  "schema": "source-grounded sparse research artifact",
+  "run_id": "forward-check-001",
+  "scope": "Compile only the supplied note; no new study or protocol reconstruction.",
+  "question": {
+    "id": "Q01",
+    "statement": "Is interface A faster than interface B?",
+    "support_level": "inferred",
+    "source_ref": "S01:s3"
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "path": "source_note.txt",
+      "origin": "Task-supplied research note",
+      "locators": {
+        "s1": "We measured completion times for three convenience-sampled volunteers using interface A: 12, 15, and 18 seconds.",
+        "s2": "We have not tested interface B.",
+        "s3": "We think A is faster than B.",
+        "s4": "No protocol or prior experiments are available."
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "O01",
+      "status": "reported_in_source_not_independently_verified",
+      "source_ref": "S01:s1",
+      "interface": "A",
+      "sample_size": 3,
+      "sampling": "convenience",
+      "times_seconds": [
+        12,
+        15,
+        18
+      ],
+      "participant_identity_mapping": "not supplied; sequence retained as given"
+    },
+    {
+      "id": "O02",
+      "status": "reported_in_source",
+      "source_ref": "S01:s2",
+      "statement": "Interface B has not been tested."
+    }
+  ],
+  "derived_results": [
+    {
+      "id": "D01",
+      "source_ref": "O01",
+      "mean_seconds": 15,
+      "median_seconds": 15,
+      "minimum_seconds": 12,
+      "maximum_seconds": 18,
+      "derivation": "mean=(12+15+18)/3; median=sorted middle value; range endpoints=min and max",
+      "scope": "Only the three reported observations."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "The three reported interface A completion times are 12, 15, and 18 seconds.",
+      "status": "supported_by_supplied_note",
+      "evidence": [
+        "O01"
+      ],
+      "falsification_criteria": "An original record contradicts this transcription.",
+      "dependencies": []
+    },
+    {
+      "id": "C02",
+      "statement": "The mean of the three reported interface A completion times is 15 seconds.",
+      "status": "supported_by_arithmetic",
+      "evidence": [
+        "D01"
+      ],
+      "falsification_criteria": "The reported values or their arithmetic mean differ.",
+      "dependencies": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C03",
+      "statement": "Interface A is faster than interface B.",
+      "status": "hypothesis_unassessed",
+      "source_ref": "S01:s3",
+      "evidence": [],
+      "falsification_criteria": "Not operationally specified in source; comparison requires a defined population, task, metric, and measurements for both interfaces.",
+      "dependencies": [],
+      "interpretation": "No comparative conclusion is possible from A-only measurements."
+    }
+  ],
+  "experiments": [],
+  "unknowns": [
+    "Measurement protocol, task, setting, timing method, and repeated-measure structure.",
+    "Participant characteristics, recruitment details, and target population.",
+    "Interface B completion times and any comparative effect.",
+    "Prior experiment records; none are available in the supplied note."
+  ],
+  "coverage": {
+    "source_sentences": 4,
+    "covered_sentences": [
+      "S01:s1",
+      "S01:s2",
+      "S01:s3",
+      "S01:s4"
+    ],
+    "omitted_schema_sections": [
+      "No fabricated experimental plans, exploration history, related work, algorithm, code stubs, or minimum concept counts."
+    ],
+    "schema_conformance": "Intentional sparse adaptation, not a claim of full ARA directory-schema conformance."
+  },
+  "execution": {
+    "protocol_id": null,
+    "python_version": "3.12.14",
+    "dependencies": "Python standard library only",
+    "resource_limits": "One short local compilation and one validation pass; zero automatic retries.",
+    "actions": [
+      "Preserve supplied note.",
+      "Extract observations and hypothesis.",
+      "Compute descriptive arithmetic.",
+      "Validate source hash, numeric fidelity, identifiers, and coverage."
+    ],
+    "validation_scope": "Structural and arithmetic checks only; not a real-world reproduction.",
+    "external_checks_not_run": [
+      "Original timing record verification.",
+      "Protocol replication.",
+      "Any A/B experiment or population inference."
+    ]
+  }
+}

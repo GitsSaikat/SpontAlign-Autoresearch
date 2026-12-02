@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove Lean cost and asymptotic bounds"
+  short_description: "Prove Lean cost and asymptotic bounds"
+  default_prompt: "Use $sa-cc-prove-lean-cost-bounds to formalize a justified algorithm-cost theorem in Lean using explicit cost functions and mathlib asymptotics."

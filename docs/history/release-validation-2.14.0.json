@@ -1,0 +1,33 @@
+{
+  "release": "SpontAlign-Autoresearch 2.14.0",
+  "date": "2026-11-06",
+  "skills": 879,
+  "categories": 156,
+  "biology_skills": 76,
+  "biology_categories": 13,
+  "previous_entry_documents_unchanged": 803,
+  "source_collections_preserved": 46,
+  "source_sections": 1315,
+  "native_files_verified": 167,
+  "exact_excerpts": 418,
+  "structural_and_domain_validators": {
+    "passed": 14,
+    "failed": 0
+  },
+  "installer_tests": {
+    "passed": 26,
+    "failed": 0
+  },
+  "helper_tests": {
+    "run": 80,
+    "passed": 79,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Optional Stim/PyMatching backend unavailable"
+  },
+  "task_applications": {
+    "single_cell_design": "passed bounded response review",
+    "mechanistic_ideation": "passed bounded response review"
+  },
+  "evidence_scope": "Source/native fidelity, structure/integrity, preserved selectors, isolated local installer lifecycle, standard-library unit-table checks, prior helper regressions and two context-isolated fictional task applications. No biology-package execution, actual laboratory experiment, independent biological confirmation or proven autonomous discovery capability. Cross-platform CI is configured, not remotely executed."
+}

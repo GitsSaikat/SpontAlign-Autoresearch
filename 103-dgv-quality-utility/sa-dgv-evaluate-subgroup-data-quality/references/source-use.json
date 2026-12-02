@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-evaluate-subgroup-data-quality",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdmetrics-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 668,
+      "end_line": 672,
+      "source_label": "sdmetrics/reports/quality_report.py",
+      "excerpt_sha256": "7bc385167b7ce744cdf91c8e5850a6c0eca738832410f0785af1940b3cbb584d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 570,
+      "end_line": 658,
+      "source_label": "sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "excerpt_sha256": "17af104992bf246a3a34293fe926e6ea5bcc7fc8fb38d8cc965a97774ddd82fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_label": "doc/modules/model_evaluation.rst",
+      "excerpt_sha256": "64bf054cced7be3330003e59fe9c9f130af244d1eda58752d40a1b8feeed1182",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1178,
+      "end_line": 1536,
+      "source_label": "doc/modules/calibration.rst",
+      "excerpt_sha256": "967565c380af51966c9def16ce87be0c5a2e71dcfc6a01954daba298dc4af0d2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evidently-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 1883,
+      "end_line": 1918,
+      "source_label": "src/evidently/metrics/data_quality.py",
+      "excerpt_sha256": "546269a7ce8c39864fc4a8ebe17f9ff8f674870000d22d3cd320fe854f8b0c61",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evidently-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 481,
+      "end_line": 1079,
+      "source_label": "examples/cookbook/descriptors.ipynb",
+      "excerpt_sha256": "91caebf4b501527420b8f80b4122f86b89e6333e2fb48c6ee3b1e2200ebfb2a0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

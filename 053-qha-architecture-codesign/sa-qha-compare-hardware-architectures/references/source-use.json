@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-compare-hardware-architectures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "kqcircuits-0030",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 1295,
+      "end_line": 1332,
+      "source_label": "kqcircuits.chips.xmons\\_direct\\_coupling",
+      "excerpt_sha256": "2e93ea1eb4d018c58570b3eb4e09845e9e03c0a21a3c485527f111a905570439",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0206",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19336,
+      "end_line": 19380,
+      "source_label": "Charge-coupled impedance noise",
+      "excerpt_sha256": "3fb08f4b1c690438c1aebfe3afa42a07db42981a7b098d532e0b13096ac0b152",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0210",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11605,
+      "end_line": 11662,
+      "source_label": "2 — Transmon coupled to a readout resonator",
+      "excerpt_sha256": "5749d652e1db0dc33dbad7f3948996895ebc5306b63d6e7eea191db4fe7bfa4c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0152",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 8938,
+      "end_line": 9005,
+      "source_label": "kqcircuits.simulations.xmons\\_direct\\_coupling\\_full\\_chip\\_sim",
+      "excerpt_sha256": "5dd35038d3e5beb5efe05cb58d629df3a0c219fd4e9f9f15fbc709a142d30872",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0212",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19547,
+      "end_line": 19664,
+      "source_label": "Basic coherence time calculations: noise channels",
+      "excerpt_sha256": "c5b496b7e0e7d941d335e8bc6f78e84b780f785fb53e81bb8bf8a27b4ba0e8cc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1393",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 76921,
+      "end_line": 76935,
+      "source_label": "3.4. Constructing a valley-coupling map",
+      "excerpt_sha256": "a8644535fc99138dc43d1a8926972c67d71c54fc65ce62876fc3921cf02b3bdb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0409",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 27182,
+      "end_line": 27200,
+      "source_label": "Spin–orbit coupling",
+      "excerpt_sha256": "61ec8243d48bcbe9ab27fa66013d216a200f41ec3922ccffb3bd7ecc355fd209",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

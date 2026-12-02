@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-synthesize-statistical-microdata",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "synthpop-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthpop.txt",
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "start_line": 463,
+      "end_line": 1014,
+      "source_label": "man/syn.Rd",
+      "excerpt_sha256": "ca5a3581a51f1ec265b0e33670519fdef4cccd9c79d7ade226916bd6c79a76e3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthpop-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthpop.txt",
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "start_line": 158,
+      "end_line": 361,
+      "source_label": "man/disclosure.Rd",
+      "excerpt_sha256": "9975783043b76dc363a0a439959072582d38c1a8711d14f3d1df3f05def5338a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdt-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/rdt.txt",
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "start_line": 911,
+      "end_line": 1142,
+      "source_label": "rdt/transformers/categorical.py",
+      "excerpt_sha256": "211d3b3765dff9ff4ab892c08b91767093f38f46b70800ac54fea3ff256a804e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdt-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/rdt.txt",
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "start_line": 1438,
+      "end_line": 1932,
+      "source_label": "rdt/transformers/numerical.py",
+      "excerpt_sha256": "ab3b604b3f62594c2a1440653896e882cd056ff40c404231f08b720d278d24eb",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

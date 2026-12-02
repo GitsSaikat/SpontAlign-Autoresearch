@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-build-financial-mechanisms",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hark:4",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 576,
+      "end_line": 1061,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/docs/ConsumptionSavingModels.pdf",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:7",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 1114,
+      "end_line": 1755,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/ConsHabitModel/HabitConsumerType.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dynare:2",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 257,
+      "end_line": 17362,
+      "url": "https://www.dynare.org/manual/the-model-file.html",
+      "file": "dynare.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dynare:3",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 17375,
+      "end_line": 17539,
+      "url": "https://www.dynare.org/manual/examples.html",
+      "file": "dynare.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "networkx:23",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 7643,
+      "end_line": 8246,
+      "url": "https://github.com/networkx/networkx/blob/e59d71890e745effb3724dc4b5620b23f92e0ee3/networkx/algorithms/bipartite/generators.py",
+      "file": "networkx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dsge_jl:4",
+      "source_sha256": "110ccf432098cd3559978d685f6bfe8ec909b4fe5cc4289565b3f98f5dc09dce",
+      "start_line": 264,
+      "end_line": 309,
+      "url": "https://github.com/FRBNY-DSGE/DSGE.jl/blob/c09dfe881f8809f65b8c0f08a761ec6cc456a6fb/docs/src/model_design.md",
+      "file": "dsge_jl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dsge_jl:6",
+      "source_sha256": "110ccf432098cd3559978d685f6bfe8ec909b4fe5cc4289565b3f98f5dc09dce",
+      "start_line": 493,
+      "end_line": 625,
+      "url": "https://github.com/FRBNY-DSGE/DSGE.jl/blob/c09dfe881f8809f65b8c0f08a761ec6cc456a6fb/docs/src/running_existing_model.md",
+      "file": "dsge_jl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-dialogues-and-preferences",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "distilabel-0015",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1424,
+      "end_line": 1596,
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/steps/tasks/quality_scorer.py",
+      "file": "distilabel.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "distilabel-0017",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1631,
+      "end_line": 1994,
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/utils/template.py",
+      "file": "distilabel.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "transformers-0012",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 2587,
+      "end_line": 3150,
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/src/transformers/generation/stopping_criteria.py",
+      "file": "transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "transformers-0004",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 678,
+      "end_line": 917,
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/chat_templating.md",
+      "file": "transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "argilla-0015",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 2936,
+      "end_line": 3637,
+      "url": "https://github.com/argilla-io/argilla/blob/78cb5183f72e59857cf4da3015c42a91c3b46205/docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb",
+      "file": "argilla.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "argilla-0011",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 1510,
+      "end_line": 2007,
+      "url": "https://github.com/argilla-io/argilla/blob/78cb5183f72e59857cf4da3015c42a91c3b46205/docs/_source/practical_guides/collect_responses.md",
+      "file": "argilla.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

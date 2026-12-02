@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-acquire-economic-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdmx1-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sdmx1.txt",
+      "source_sha256": "f05eefa622aeb1daaf3913ad680ee6b922169cb635c5337f9ae9793df36da6d6",
+      "start_line": 2163,
+      "end_line": 2526,
+      "source_label": "item_structure.py",
+      "excerpt_sha256": "a154e75b7fe37f84d7e667934d3e5a5bed8ea3f913b9c03147044eb1d8ef7a69",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmx1-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sdmx1.txt",
+      "source_sha256": "f05eefa622aeb1daaf3913ad680ee6b922169cb635c5337f9ae9793df36da6d6",
+      "start_line": 389,
+      "end_line": 534,
+      "source_label": "format.rst",
+      "excerpt_sha256": "8347f59d833e4fa532e60b495eb9d422d4283534c53aa06b01a71dd163d55719",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WDI-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/WDI.txt",
+      "source_sha256": "3d63760f634764e98bdea15062004e1f6a7669ebbb942a73aacce6510eb3d4aa",
+      "start_line": 70,
+      "end_line": 247,
+      "source_label": "README.md",
+      "excerpt_sha256": "2eea95937b0ec745e41cd387790790eca38ce8f18c11c167c19f449ee75d92ba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WDI-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/WDI.txt",
+      "source_sha256": "3d63760f634764e98bdea15062004e1f6a7669ebbb942a73aacce6510eb3d4aa",
+      "start_line": 382,
+      "end_line": 512,
+      "source_label": "man/WDIsearch.Rd",
+      "excerpt_sha256": "93c3ca70852071599013c58fb6beef43ae112b5f78a26656a2b49bca1c3032d6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 617,
+      "end_line": 1029,
+      "source_label": "man/get_eurostat.Rd",
+      "excerpt_sha256": "fb8a801f091a34410f20870a74c6d796b4a549ad9b3e8fa779e31caed318087f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 1035,
+      "end_line": 1155,
+      "source_label": "man/get_eurostat_toc.Rd",
+      "excerpt_sha256": "9f3a14dcb0e0fe50d14789f16c6f886601307c4413919c61bd0b96d142b7345e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

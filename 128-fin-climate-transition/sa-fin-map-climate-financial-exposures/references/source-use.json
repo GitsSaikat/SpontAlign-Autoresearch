@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-map-climate-financial-exposures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ecb_stress:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 1916,
+      "end_line": 4646,
+      "source_label": "/ecb/pub/pdf/ssm.climate_stress_test_report.20220708~2e3cc0999f.en.pdf",
+      "excerpt_sha256": "40a35d36653cb926a79f94223b2805736462f7235b41a76dac27984d787af360",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ecb_stress:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 216,
+      "end_line": 351,
+      "source_label": "/ecb/pub/pdf/ssm.macrofinancialscenariosclimateriskstresstest2022~bcac934986.en.pdf",
+      "excerpt_sha256": "a287a2e5fafd53a634ff0b8e3ff47aab6e2b91ce26f11b35dab92dd42dec59ea"
+    },
+    {
+      "source_id": "bis_statistics:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/bis_statistics.txt",
+      "source_sha256": "8c3b9c2e5bb12f5ec3637c871cbd95ceede065874acc99ffa41ce18833d59465",
+      "start_line": 955,
+      "end_line": 1596,
+      "source_label": "/help/glossary",
+      "excerpt_sha256": "3e4b5c211df6668131f8968d57f03eb3953ffa2d23b924825be2a40ac95fa2de",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "bis_statistics:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/bis_statistics.txt",
+      "source_sha256": "8c3b9c2e5bb12f5ec3637c871cbd95ceede065874acc99ffa41ce18833d59465",
+      "start_line": 2771,
+      "end_line": 3811,
+      "source_label": "/topics/CBS",
+      "excerpt_sha256": "78dea7335f83176504dd584b9b8b79e06a81bfb99cdaa4238a43cbd48054b9eb"
+    },
+    {
+      "source_id": "edgartools:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 1592,
+      "end_line": 2085,
+      "source_label": "docs/company-subsets.md",
+      "excerpt_sha256": "14fe14f0761fecb67d0e7c40f7479bdf0537d2612a7356e610d3e49a1b7ff067",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 14277,
+      "end_line": 14729,
+      "source_label": "edgar/ownership/docs/Form3.md",
+      "excerpt_sha256": "134d2d1f48b7386cba0127d9b0c21e4d2263b6ff030eea554fda92411419c9af",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prioritize informative theory obligations"
+  short_description: "Prioritize informative theory obligations"
+  default_prompt: "Use $sa-mlt-prioritize-theory-obligations to choose the next lemma, model, or counterexample search that most reduces uncertainty."

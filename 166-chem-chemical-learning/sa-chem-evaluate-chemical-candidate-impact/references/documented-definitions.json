@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-evaluate-chemical-candidate-impact",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pandas:5",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 5089,
+      "end_line": 8497,
+      "url": "https://github.com/pandas-dev/pandas/blob/5db5929d07629538ddba99853696bc3c42dc8e0a/pandas/core/reshape/merge.py",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "botorch:16",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 1243,
+      "end_line": 2406,
+      "url": "https://github.com/pytorch/botorch/blob/6a8d09d9197b70dcda2544df6bb14b02213f56d6/tutorials/multi_objective_bo/multi_objective_bo.ipynb",
+      "file": "botorch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "botorch:28",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 34,
+      "end_line": 119,
+      "url": "https://github.com/pytorch/botorch/blob/6a8d09d9197b70dcda2544df6bb14b02213f56d6/docs/objectives.md",
+      "file": "botorch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

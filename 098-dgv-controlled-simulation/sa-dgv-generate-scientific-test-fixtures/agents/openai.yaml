@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate deterministic research test fixtures"
+  short_description: "Generate deterministic research test fixtures"
+  default_prompt: "Use $sa-dgv-generate-scientific-test-fixtures to construct small data examples that exercise scientific edge cases."

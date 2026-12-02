@@ -1,0 +1,51 @@
+{
+  "source_pins": {
+    "skops": [
+      {
+        "component": "main",
+        "repository": "https://github.com/skops-dev/skops.git",
+        "commit": "5f0fc47f45d67457285b1dac4a0bb46452b2a0a3",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:06.238504+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/skops-dev/skops/blob/5f0fc47f45d67457285b1dac4a0bb46452b2a0a3/pyproject.toml",
+            "component": "main",
+            "sha256": "d92f17645e3cf75608d356d201c65f79fb263f1761e1ebdd7fc33c90a5872a21",
+            "git_object_id": "a0ca2667788ed598b44988a14051b78d3d0ac46a",
+            "retrieved_at": "2026-11-06T20:27:07.506917+00:00",
+            "original": "originals/skops/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "skops": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/skops-dev/skops/blob/5f0fc47f45d67457285b1dac4a0bb46452b2a0a3/LICENSE",
+        "component": "main",
+        "sha256": "dc6e9951e4c7948f0ef73d5febe90f6cf72561094557c9ae5404ea3cd2ba45dd",
+        "git_object_id": "217df658d7d10c9217542e961e61e722e3b219d7",
+        "retrieved_at": "2026-11-06T20:27:07.470342+00:00",
+        "original": "originals/skops/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "skops:1",
+    "skops:2",
+    "skops:3"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

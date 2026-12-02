@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate feature meaning and stability"
+  short_description: "Validate feature meaning and stability"
+  default_prompt: "Use $sa-dgv-validate-feature-stability to test whether engineered features retain their meaning under change."

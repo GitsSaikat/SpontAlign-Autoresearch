@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-chemical-speciation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "thermo:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 60,
+      "end_line": 72,
+      "source_label": "docs/thermo.activity.rst",
+      "excerpt_sha256": "0f01965cff7a1f280ce527d1ed4a8e764bbc497d22b5220f03405c68d3c209cb"
+    },
+    {
+      "source_id": "thermo:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 1110,
+      "end_line": 2503,
+      "source_label": "thermo/activity.py",
+      "excerpt_sha256": "670853808430194dd8511f271e3b3832d3245a0c2186a853026950ec6b79bf67",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 4312,
+      "end_line": 5099,
+      "source_label": "doc/source/tutorial/integrate.rst",
+      "excerpt_sha256": "d1147a6ba1cf0a2331dea8559df05746bcb6fd2bfb475059dca788e988000994",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 5158,
+      "end_line": 6330,
+      "source_label": "scipy/integrate/_bvp.py",
+      "excerpt_sha256": "4c738b5d4a85a4e7bb52c821b99d49704b7fbc0dc86ff391d5200952776cf36f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymc.txt",
+      "source_sha256": "44bf030d3fb17d9e8b84608b42d6abecc16701f18fb1f52916b0d50df9dedce7",
+      "start_line": 7409,
+      "end_line": 7644,
+      "source_label": "examples/case_studies/hierarchical_partial_pooling.ipynb",
+      "excerpt_sha256": "2353def12507caf255b10b37b6ca8cbe15f20dd2ca4bf5eef4811a16c4cc7839",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymc.txt",
+      "source_sha256": "44bf030d3fb17d9e8b84608b42d6abecc16701f18fb1f52916b0d50df9dedce7",
+      "start_line": 1789,
+      "end_line": 2399,
+      "source_label": "docs/source/learn/core_notebooks/posterior_predictive.ipynb",
+      "excerpt_sha256": "b5eab02d2b9d96cc5949a4a038500f7128038aa752d577b11dee76ce9c1d8518",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

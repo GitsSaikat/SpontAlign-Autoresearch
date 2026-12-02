@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-diagnose-package-crosstalk",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "palace-0222",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 6055,
+      "end_line": 6062,
+      "url": "https://awslabs.github.io/palace/stable/guide/problem/",
+      "title": "[Eigenmode problems](#Eigenmode-problems)",
+      "file": "palace.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0356",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15246,
+      "end_line": 15265,
+      "url": "https://iqm-finland.github.io/KQCircuits/user_guide/simulation/simulation_features.html",
+      "title": "Eigenmode",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0582",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 27224,
+      "end_line": 27259,
+      "url": "https://meep.readthedocs.io/en/master/Scheme_User_Interface/",
+      "title": "eigenmode-source",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

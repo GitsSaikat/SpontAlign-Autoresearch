@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-discriminate-nonlinear-mechanisms",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "meep:2",
+      "role": "definition",
+      "use_for": "discriminate nonlinear optical mechanisms",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 1,
+      "end_line": 45,
+      "source_label": "Units and Nonlinearity - MEEP Documentation",
+      "excerpt_sha256": "affcfa9a20bc5b0a467af74e32348dfb44d298e505416d04434b7bb2bf0e2cdc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "luna_jl:2",
+      "role": "definition",
+      "use_for": "discriminate nonlinear optical mechanisms",
+      "source_file": "sources/photonics/luna_jl.txt",
+      "source_sha256": "573de3d9e72d5f505a21e76ba54cb5dc0a33cb5ef43056570d8725b2e5a39935",
+      "start_line": 1,
+      "end_line": 15,
+      "source_label": "Nonlinear responses · Luna Documentation",
+      "excerpt_sha256": "cfed37fea6ca0aa4063ea16b4c0d3a3e67c05fba6c782ced4f49e1f18c6b0ae0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "luna_jl:8",
+      "role": "definition",
+      "use_for": "discriminate nonlinear optical mechanisms",
+      "source_file": "sources/photonics/luna_jl.txt",
+      "source_sha256": "573de3d9e72d5f505a21e76ba54cb5dc0a33cb5ef43056570d8725b2e5a39935",
+      "start_line": 16,
+      "end_line": 130,
+      "source_label": "Nonlinear.jl · Luna Documentation",
+      "excerpt_sha256": "537320188af133022a5e897bfd51294a5e7676b3c287a9e2959ad2d939926782",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gnlse_python:4",
+      "role": "definition",
+      "use_for": "discriminate nonlinear optical mechanisms",
+      "source_file": "sources/photonics/gnlse_python.txt",
+      "source_sha256": "3a7fcc2e2bd058922fd8dee90e4fba1cb7cf20bce2703a4a71dfa521dcf939d4",
+      "start_line": 78,
+      "end_line": 167,
+      "source_label": "Dispersive wave generation in anomalous dispersion regime — gnlse-python  documentation",
+      "excerpt_sha256": "8b1493d5b36e456eda003991c0f7d886691560090dfd6eb28ea1af2e6aa3d998",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-audit-join-cardinality",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "polars-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/polars.txt",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 1124,
+      "end_line": 1428,
+      "source_label": "docs/source/user-guide/transformations/joins.md",
+      "excerpt_sha256": "2e739252ab4f93e380697e2a75265a3ffd338fb4d6e794370a415e5b4c9cbd12",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandas.txt",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 10631,
+      "end_line": 11742,
+      "source_label": "doc/source/user_guide/merging.rst",
+      "excerpt_sha256": "97f67a0b41107e945d5eaf60d8e74d89f812a28120a4cb0a0bf6249335193932",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose local or distributed execution"
+  short_description: "Choose local or distributed execution"
+  default_prompt: "Use $sa-de-choose-execution-strategy to select an execution model using workload semantics and measured resource limits."

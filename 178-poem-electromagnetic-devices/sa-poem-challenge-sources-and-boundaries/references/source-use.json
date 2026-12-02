@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-challenge-sources-and-boundaries",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "meep:6",
+      "role": "definition",
+      "use_for": "challenge electromagnetic sources and boundaries",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 46,
+      "end_line": 348,
+      "source_label": "Tutorial/Eigenmode Source - MEEP Documentation",
+      "excerpt_sha256": "175780101e2f21d3c07b37fabc8b77173183e4200d6be5bada54c549aaab8f7f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep:7",
+      "role": "definition",
+      "use_for": "challenge electromagnetic sources and boundaries",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 2079,
+      "end_line": 2716,
+      "source_label": "Tutorial/Custom Source - MEEP Documentation",
+      "excerpt_sha256": "ca7c631c5e4f8f3b4579a67e83c3b5e6c433a95434c72effaaf66e3a9129f98a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidy3d:6",
+      "role": "definition",
+      "use_for": "challenge electromagnetic sources and boundaries",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 1,
+      "end_line": 110,
+      "source_label": "tidy3d.ModeABCBoundary — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "6a85bbf856f0c8b9bbfb98df52ece11e24f204a76377b5e25d80892319d0b59e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep:5",
+      "role": "definition",
+      "use_for": "challenge electromagnetic sources and boundaries",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 349,
+      "end_line": 741,
+      "source_label": "Tutorial/Resonant Modes and Transmission in a Waveguide Cavity - MEEP Documentation",
+      "excerpt_sha256": "19829eca3197907f2b67ea080ffc3e2cb0bbf4442d859531d0fd6b980e377ca9",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

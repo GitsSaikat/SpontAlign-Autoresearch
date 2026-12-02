@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-validate-cv-dsp",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qosst-1122",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19389,
+      "end_line": 19423,
+      "url": "https://github.com/qosst/qosst-bob/blob/ffa3061efcd0d8698c79ac263f2bcf845527fb0c/qosst_bob/dsp/dsp.py",
+      "title": "dsp_bob_params(data: np.ndarray, symbol_rate: float, dac_rate: float, adc_rate: float, num_symbols: int, roll_off: float, frequency_shift: float, num_pilots: int, pilots_frequencies: np.ndarray, zc_length: int, zc_root: int, zc_rate: float, shared_clock: bool=False, shared_lo: bool=False, process_subframes: bool=False, subframe_length: int=0, fir_size: int=500, tone_filtering_cutoff: float=10000000.0, abort_clock_recovery: float=0, excl: Optional[List[Tuple[float, float]]]=None, pilot_phase_filtering_size: int=0, num_samples_fbeat_estimation: int=100000, schema: DetectionSchema=SINGLE_POLARISATION_RF_HETERODYNE, debug: bool=False) -> Tuple[Optional[List[np.ndarray]], Optional[SpecialDSPParams], Optional[DSPDebug]]",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-1125",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19512,
+      "end_line": 19552,
+      "url": "https://github.com/qosst/qosst-bob/blob/ffa3061efcd0d8698c79ac263f2bcf845527fb0c/qosst_bob/dsp/dsp.py",
+      "title": "_dsp_bob_unshared_clock_shared_lo(data: np.ndarray, symbol_rate: float, dac_rate: float, adc_rate: float, num_symbols: int, roll_off: float, frequency_shift: float, num_pilots: int, pilots_frequencies: np.ndarray, zc_length: int, zc_root: int, zc_rate: float, process_subframes: bool=False, subframe_length: int=0, fir_size: int=500, tone_filtering_cutoff: float=10000000.0, pilot_phase_filtering_size: int=0, schema: DetectionSchema=SINGLE_POLARISATION_RF_HETERODYNE, debug: bool=False) -> Tuple[Optional[List[np.ndarray]], Optional[SpecialDSPParams], Optional[DSPDebug]]",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-1123",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19424,
+      "end_line": 19466,
+      "url": "https://github.com/qosst/qosst-bob/blob/ffa3061efcd0d8698c79ac263f2bcf845527fb0c/qosst_bob/dsp/dsp.py",
+      "title": "_dsp_bob_shared_clock_shared_lo(data: np.ndarray, symbol_rate: float, dac_rate: float, adc_rate: float, num_symbols: int, roll_off: float, frequency_shift: float, num_pilots: int, pilots_frequencies: np.ndarray, zc_length: int, zc_root: int, zc_rate: float, process_subframes: bool=False, subframe_length: int=0, fir_size: int=500, tone_filtering_cutoff: float=10000000.0, pilot_phase_filtering_size: int=0, schema: DetectionSchema=SINGLE_POLARISATION_RF_HETERODYNE, debug: bool=False) -> Tuple[Optional[List[np.ndarray]], Optional[SpecialDSPParams], Optional[DSPDebug]]",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qkdnetsim-0042",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1042,
+      "end_line": 1104,
+      "url": "https://github.com/QKDNetSim/qkdnetsim/blob/54d9978d90bc44b6e2e5f2b80932729de311ed09/doc/figures/pdfs/sim-functional.pdf",
+      "title": "doc/figures/pdfs/sim-functional.pdf",
+      "file": "qkdnetsim.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

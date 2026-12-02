@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forecast with sktime"
+  short_description: "Compare time-series explanations through leakage-safe forecas"
+  default_prompt: "Use $sa-forecast-with-sktime to compare time-series explanations through leakage-safe forecasting experiments; select retained definitions, test a tiny case and record the scientific evidence."

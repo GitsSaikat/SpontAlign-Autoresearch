@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-model-hierarchical-social-data",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "lme4-0010",
+      "source_sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "start_line": 2890,
+      "end_line": 5939,
+      "url": "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz#vignettes/lmer.Rnw",
+      "file": "lme4.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lme4-0009",
+      "source_sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "start_line": 1064,
+      "end_line": 2880,
+      "url": "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz#vignettes/glmer.Rnw",
+      "file": "lme4.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "brms-0005",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 964,
+      "end_line": 1647,
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/brmsformula.Rd",
+      "file": "brms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "brms-0010",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 2135,
+      "end_line": 2562,
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/set_prior.Rd",
+      "file": "brms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

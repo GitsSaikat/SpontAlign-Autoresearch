@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "spreg-0008",
+      "file": "spreg.txt",
+      "source_path": "spreg/panel.py",
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/panel.py",
+      "reported_payload_sha256": "142d299128c19faaf250a0ba63ca52084d9d5965e43f9431e85898a6060a399b",
+      "start_line": 2047,
+      "end_line": 3926,
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "excerpt_start_line": 2047,
+      "excerpt_end_line": 2096,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "spreg-0006",
+      "file": "spreg.txt",
+      "source_path": "spreg/diagnostics.py",
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/diagnostics.py",
+      "reported_payload_sha256": "16a828179bf561820f580e74c0690cca2271c747f35f7c03bf8acfeaf72cc5d2",
+      "start_line": 582,
+      "end_line": 1597,
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "excerpt_start_line": 582,
+      "excerpt_end_line": 631,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "libpysal-0006",
+      "file": "libpysal.txt",
+      "source_path": "libpysal/weights/distance.py",
+      "url": "https://github.com/pysal/libpysal/blob/bd918875ada2612f20ee64c6866cabd2adc7184e/libpysal/weights/distance.py",
+      "reported_payload_sha256": "534115187c7d813c43c71328007099d49447101f7bbc6cfa10d0cb0f7ac5df41",
+      "start_line": 436,
+      "end_line": 1066,
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "excerpt_start_line": 436,
+      "excerpt_end_line": 485,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "libpysal-0004",
+      "file": "libpysal.txt",
+      "source_path": "docs/source/user-guide/weights/intro.md",
+      "url": "https://github.com/pysal/libpysal/blob/bd918875ada2612f20ee64c6866cabd2adc7184e/docs/source/user-guide/weights/intro.md",
+      "reported_payload_sha256": "a43c8f8bb3ec0fa33c6319baa25e1bb1052c3486ac2c47e863df3cf53ff2bfa6",
+      "start_line": 279,
+      "end_line": 287,
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "excerpt_start_line": 279,
+      "excerpt_end_line": 287,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0012",
+      "file": "fixest.txt",
+      "source_path": "vignettes/collinearity.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#vignettes/collinearity.Rmd",
+      "reported_payload_sha256": "3cc0a40e033c984330767edb9be34cff38705102bf6ffe1172ce348fdfc6f72f",
+      "start_line": 2809,
+      "end_line": 3658,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 2809,
+      "excerpt_end_line": 2858,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0007",
+      "file": "fixest.txt",
+      "source_path": "man/panel.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/panel.Rd",
+      "reported_payload_sha256": "ae3277482651ce8cee5eb65750d4eb3e7b9535adc19d99f44d349336e7993f6d",
+      "start_line": 1977,
+      "end_line": 2075,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 1977,
+      "excerpt_end_line": 2026,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

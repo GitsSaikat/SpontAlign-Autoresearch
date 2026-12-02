@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-study-rebalancing-and-liquidity",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "skfolio:35",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 12790,
+      "end_line": 13363,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/docs/user_guide/backtesting_and_evaluation.rst",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:78",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 15578,
+      "end_line": 16378,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/examples/factor_models/plot_alpha_factor_neutral_portfolio.py",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "portfolioanalytics:15",
+      "source_sha256": "07476006e9e191ce86c9ac66c3bf963c48a9e4a547ccb21473171ad225637e99",
+      "start_line": 1877,
+      "end_line": 3173,
+      "url": "https://cran.r-project.org/src/contrib/PortfolioAnalytics_2.1.2.tar.gz#R/constraints.R",
+      "file": "portfolioanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "portfolioanalytics:6",
+      "source_sha256": "07476006e9e191ce86c9ac66c3bf963c48a9e4a547ccb21473171ad225637e99",
+      "start_line": 374,
+      "end_line": 956,
+      "url": "https://cran.r-project.org/src/contrib/PortfolioAnalytics_2.1.2.tar.gz#inst/doc/portfolio_vignette.R",
+      "file": "portfolioanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

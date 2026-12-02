@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-scale-deepspeed",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "08.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "0e79ae358712a336b926d4ab77bdeee5ff851760b3295512315533080aadea24"
+    },
+    {
+      "resource": "09.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "144cc71949860fd691c678a80e2455c7f16bc83b224436eb68ad6fcad992e0d4"
+    },
+    {
+      "resource": "2020.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "a509e8bb3de4bc854c36dcd05bbc88bdca5d0f512c6fc357300ff4ab2d812525"
+    },
+    {
+      "resource": "2023.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "0b94dba913d7006872dd9bb895c9063de134c1d7b0cce52b879099b5b06dfb5d"
+    },
+    {
+      "resource": "assets.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "0c39c9f5df3b121049161e3568fa192163fbfdebe0275957c2c4ae711773496a"
+    },
+    {
+      "resource": "index.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "ceffef8615984d24a8aa8da1af4f31cc33afc21389f3ad8d01729afa7134c9c0"
+    },
+    {
+      "resource": "mii.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "24d019aaf6eb067860824f9d3b2034cbc7009c239c41d47aebce01824adcfd58"
+    },
+    {
+      "resource": "other.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "721b90721bc63833ab7707e61e20d2cad4d1f842433bef8f01104bea976b53d5"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "de09950f05650884322db2fc51d4c8547846f21706205dc19c8af69a6928a2de"
+    },
+    {
+      "resource": "tutorials.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "6c445a0cbcb10d0c502916d8fa4e07571bbb84ea413df4015ecbfa79b7e20ee7"
+    }
+  ]
+}

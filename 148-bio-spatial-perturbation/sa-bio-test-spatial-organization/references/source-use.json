@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-spatial-organization",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "squidpy:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/squidpy.txt",
+      "source_sha256": "25c3505cdb3fe55c25d84c4e3f32efd9ee88c701ec364b5b10de4d05306b0ef3",
+      "start_line": 390,
+      "end_line": 421,
+      "source_label": "docs/modules/gr/spatial_neighbors.md",
+      "excerpt_sha256": "8e5a342c6705aad087dd0e2991042b8984326214c0f4518b1cc4bf48e7e9e89a"
+    },
+    {
+      "source_id": "squidpy:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/squidpy.txt",
+      "source_sha256": "25c3505cdb3fe55c25d84c4e3f32efd9ee88c701ec364b5b10de4d05306b0ef3",
+      "start_line": 977,
+      "end_line": 1479,
+      "source_label": "src/squidpy/pl/_spatial.py",
+      "excerpt_sha256": "b982a2e3df5ec0b9f1c1be23581f7c3f213baa62d71e3bf01060f5ca4e5012e7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spatialdata:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/spatialdata.txt",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 489,
+      "end_line": 1562,
+      "source_label": "src/spatialdata/_core/query/spatial_query.py",
+      "excerpt_sha256": "98e452d58e3254980c4195103229e3d567c03d02a38671da59ca9d44fe2b50fa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spatialdata:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/spatialdata.txt",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 1563,
+      "end_line": 1689,
+      "source_label": "src/spatialdata/_io/io_points.py",
+      "excerpt_sha256": "a760c49413929674b0526d5b24e256e3bba7b85c4c502b4e12159786fe0feafb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 2769,
+      "end_line": 2808,
+      "source_label": "doc/source/tutorial/stats/hypothesis_tests.rst",
+      "excerpt_sha256": "c07fba80cfda3ccbd0205f243431613f2d1e3a1f538e9104fb313729304bec9d"
+    },
+    {
+      "source_id": "scipy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "source_label": "doc/source/tutorial/stats/probability_distributions.rst",
+      "excerpt_sha256": "e0ddce80965cb19ffcad9c86a9f0706f4910b0f2447be85df55a6064a448792f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

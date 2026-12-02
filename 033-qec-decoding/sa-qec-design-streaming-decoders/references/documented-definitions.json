@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-design-streaming-decoders",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sinter-api-0007",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 243,
+      "end_line": 285,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/sinter_api.md",
+      "title": "sinter.CompiledDecoder.decode_shots_bit_packed",
+      "file": "sinter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sinter-api-0006",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 226,
+      "end_line": 242,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/sinter_api.md",
+      "title": "sinter.CompiledDecoder",
+      "file": "sinter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "stim-api-0307",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 17456,
+      "end_line": 17480,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/python_api_reference_vDev.md",
+      "title": "stim.FlipSimulator.num_detectors",
+      "file": "stim.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "stim-api-0121",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 10588,
+      "end_line": 10614,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/python_api_reference_vDev.md",
+      "title": "stim.Circuit.num_detectors",
+      "file": "stim.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "stim-api-0284",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 16296,
+      "end_line": 16336,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/python_api_reference_vDev.md",
+      "title": "stim.DetectorErrorModel.num_detectors",
+      "file": "stim.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sinter-api-0028",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 898,
+      "end_line": 939,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/sinter_api.md",
+      "title": "sinter.better_sorted_str_terms",
+      "file": "sinter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymatching-0017",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 766,
+      "end_line": 2017,
+      "url": "https://pymatching.readthedocs.io/en/stable/api.html",
+      "title": "Matching",
+      "file": "pymatching.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

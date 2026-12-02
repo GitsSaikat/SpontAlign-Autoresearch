@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-price-financial-derivatives",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "financepy:45",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 16295,
+      "end_line": 17203,
+      "url": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/equity/example_equity_american_option_crr_tree.py",
+      "file": "financepy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "financepy:51",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 19911,
+      "end_line": 20293,
+      "url": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/notebooks/products/equity/EQUITY_VANILLA_OPTION_ValuationAndGreeks.ipynb",
+      "file": "financepy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rquantlib:6",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 375,
+      "end_line": 494,
+      "url": "https://cran.r-project.org/src/contrib/RQuantLib_0.4.29.tar.gz#R/option.R",
+      "file": "rquantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rquantlib:4",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 210,
+      "end_line": 282,
+      "url": "https://cran.r-project.org/src/contrib/RQuantLib_0.4.29.tar.gz#man/AsianOption.Rd",
+      "file": "rquantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

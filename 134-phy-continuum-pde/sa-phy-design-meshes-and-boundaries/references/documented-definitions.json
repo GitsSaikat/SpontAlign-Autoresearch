@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-meshes-and-boundaries",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "gmsh:9",
+      "source_sha256": "ce6d58f2a9b2db6af381e2250406bddd0260552cf8b76a9971af11647b10b9cd",
+      "start_line": 5048,
+      "end_line": 6331,
+      "url": "https://gitlab.onelab.info/gmsh/gmsh/-/blob/317ef80ee806da794542007df96078da199690f2/doc/texinfo/opt_mesh.texi",
+      "file": "gmsh.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dolfinx:9",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 3559,
+      "end_line": 4370,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/python/demo/demo_scattering-boundary-conditions.py",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dolfinx:8",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 5335,
+      "end_line": 7423,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/python/dolfinx/mesh.py",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

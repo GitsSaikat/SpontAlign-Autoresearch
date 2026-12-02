@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-verify-quantum-gradients",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0056",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1402,
+      "end_line": 1426,
+      "source_label": "CODE EXAMPLE: Adjoint with device_vjp for probs measurement",
+      "excerpt_sha256": "9e29ffa8766cacfad47d3eab579e33ff253a828733fe52122799594605395b8b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0054",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1359,
+      "end_line": 1374,
+      "source_label": "DOCUMENTATION: Interfaces > Differentiability and training > Simulator-only differentiation",
+      "excerpt_sha256": "06cee7fd9abedb53f667d098d8eee2fd3358e9f7afa8785eb4fb1dbf7cfbf3fd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0055",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1375,
+      "end_line": 1401,
+      "source_label": "CODE EXAMPLE: Adjoint with finite shots raises DeviceError",
+      "excerpt_sha256": "ff43f9d50edd4962bee78d481b2a99e66cec8a67de87606cba7f1b04f43f51e8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0057",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1427,
+      "end_line": 1453,
+      "source_label": "CODE EXAMPLE: Adjoint differentiation with expectation value",
+      "excerpt_sha256": "807c81acf1db5bc67be632d25f42aa96ca656f457c2d504334c95024f24798b9",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

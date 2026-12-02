@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-define-disclosure-threat-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "anonymeter-0006",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 732,
+      "end_line": 1012,
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/singling_out_evaluator.py",
+      "file": "anonymeter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anonymeter-0004",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 380,
+      "end_line": 545,
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/inference_evaluator.py",
+      "file": "anonymeter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "presidio-0003",
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "start_line": 345,
+      "end_line": 476,
+      "url": "https://github.com/microsoft/presidio/blob/211afc337241aee8bf495f282e83ef639a5d015f/docs/analyzer/customizing_nlp_models.md",
+      "file": "presidio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "presidio-0002",
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "start_line": 57,
+      "end_line": 335,
+      "url": "https://github.com/microsoft/presidio/blob/211afc337241aee8bf495f282e83ef639a5d015f/docs/analyzer/adding_recognizers.md",
+      "file": "presidio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

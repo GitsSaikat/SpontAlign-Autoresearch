@@ -1,0 +1,93 @@
+{
+  "source_pins": {
+    "rllib": [
+      {
+        "component": "main",
+        "repository": "https://github.com/ray-project/ray.git",
+        "commit": "ab7deff3ea40c1a57e586ad613f61019f3af2e12",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:07.008667+00:00"
+      }
+    ],
+    "torchrl": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pytorch/rl.git",
+        "commit": "8dfa9c98f182564d9ee1978651335cb4799fe6ff",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:03.763526+00:00"
+      },
+      {
+        "component": "tensordict",
+        "repository": "https://github.com/pytorch/tensordict.git",
+        "commit": "331d77f1c0bf84b7ee499bb4cacb902c924857de",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:20.431799+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "rllib": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/ray-project/ray/blob/ab7deff3ea40c1a57e586ad613f61019f3af2e12/LICENSE",
+        "component": "main",
+        "sha256": "cc68f9a408c8edf33c900f645846a7d8388a23e4b92a4a9fce7499c372b2acc0",
+        "git_object_id": "c247a8575b35eea321f584a57a67cfa93db6d654",
+        "retrieved_at": "2026-11-06T02:18:08.280875+00:00",
+        "original": "originals/rllib/main/LICENSE"
+      }
+    ],
+    "torchrl": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/CITATION.cff",
+        "component": "main",
+        "sha256": "2b5622128ff438da6555b7b89309bd31b6791b8d27925133705cec0af544de92",
+        "git_object_id": "a5d98f72e1e901130905e96120e54ff408160019",
+        "retrieved_at": "2026-11-06T02:18:04.648304+00:00",
+        "original": "originals/torchrl/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/LICENSE",
+        "component": "main",
+        "sha256": "c5d8d2e3fc64f88c272ee2050af4d84e5f58f1a5d17a3aa99a47b77466a6fe72",
+        "git_object_id": "426ba7a3fc3dacaa7bed9159c49b5a989654a14a",
+        "retrieved_at": "2026-11-06T02:18:04.651914+00:00",
+        "original": "originals/torchrl/main/LICENSE"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pytorch/tensordict/blob/331d77f1c0bf84b7ee499bb4cacb902c924857de/LICENSE",
+        "component": "tensordict",
+        "sha256": "c5d8d2e3fc64f88c272ee2050af4d84e5f58f1a5d17a3aa99a47b77466a6fe72",
+        "git_object_id": "426ba7a3fc3dacaa7bed9159c49b5a989654a14a",
+        "retrieved_at": "2026-11-06T02:18:21.066388+00:00",
+        "original": "originals/torchrl/tensordict/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

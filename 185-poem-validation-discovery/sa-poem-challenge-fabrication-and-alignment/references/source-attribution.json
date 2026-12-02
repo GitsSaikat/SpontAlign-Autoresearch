@@ -1,0 +1,99 @@
+{
+  "source_pins": {
+    "gdsfactory": {
+      "requested_url": "https://gdsfactory.github.io/gdsfactory/",
+      "resolved_url": "https://gdsfactory.github.io/gdsfactory/",
+      "scope": "https://gdsfactory.github.io/gdsfactory/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.003788+00:00",
+      "reported_versions": []
+    },
+    "phidl": {
+      "requested_url": "https://phidl.readthedocs.io/en/latest/",
+      "resolved_url": "https://phidl.readthedocs.io/en/latest/",
+      "scope": "https://phidl.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:03.024372+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "sax": {
+      "requested_url": "https://gdsfactory.github.io/sax/",
+      "resolved_url": "https://gdsfactory.github.io/sax/",
+      "scope": "https://gdsfactory.github.io/sax/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:33.934968+00:00",
+      "reported_versions": []
+    },
+    "torchoptics": {
+      "requested_url": "https://torchoptics.readthedocs.io/en/latest/",
+      "resolved_url": "https://torchoptics.readthedocs.io/en/latest/",
+      "scope": "https://torchoptics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:24.334125+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "gdsfactory": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gdsfactory"
+    ],
+    "phidl": [],
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "sax": [
+      "https://github.com/gdsfactory/sax/blob/main/LICENSE"
+    ],
+    "torchoptics": [
+      "https://github.com/MatthewFilipovich/torchoptics/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "phidl:6",
+      "url": "https://phidl.readthedocs.io/en/latest/tutorials/routing.html",
+      "original_sha256": "fe1e4148a52eacc4ee671ff8a23880083bc83005a0236c5261bde8b4f47e61cf"
+    },
+    {
+      "id": "gdsfactory:3",
+      "url": "https://gdsfactory.github.io/gdsfactory/api_routing/",
+      "original_sha256": "dfa656a3e5d542f5e63ec38093484e6cd3ccf379f7fdd4146c7154a7e082ef97"
+    },
+    {
+      "id": "sax:2",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/10_wavelength_dependent_neff/",
+      "original_sha256": "86b7d407a2c8846754830831ec7445eb101a57a35bac2e54d1fc271eb326fd75"
+    },
+    {
+      "id": "torchoptics:7",
+      "url": "https://torchoptics.readthedocs.io/en/latest/examples/optical_systems/phase_only_modulators.html",
+      "original_sha256": "92069815358e7bd3cdee4433d1602dd7fbc20454d6eda7b1184a064b1485c156"
+    },
+    {
+      "id": "pyelli:5",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_03_custom_fitting.html",
+      "original_sha256": "0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78"
+    }
+  ]
+}

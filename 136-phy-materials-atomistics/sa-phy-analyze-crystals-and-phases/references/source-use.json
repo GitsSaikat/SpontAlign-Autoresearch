@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-crystals-and-phases",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatgen:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pymatgen.txt",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 5406,
+      "end_line": 5539,
+      "source_label": "src/pymatgen/cli/pmg_structure.py",
+      "excerpt_sha256": "ad688c127d5d850895a1a84469f65a9eb8f4bf6d7e08d44c472ec8c92a12c0ca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pymatgen.txt",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 424,
+      "end_line": 5078,
+      "source_label": "docs/CHANGES.md",
+      "excerpt_sha256": "bf7736adf14d47af80ae322dfdd04a1eabd6a1c77140fd139c5cca8d2bc7cd6c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:28",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 934,
+      "end_line": 999,
+      "source_label": "doc/ase/fix_symmetry_example.py",
+      "excerpt_sha256": "118f2c8b0a0f47f684abeaa98e012014eb483902dbb190166d565a7b23083c2a"
+    },
+    {
+      "source_id": "ase:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1078,
+      "end_line": 1714,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "cb9c0ddeb4311f719af864752b323befc38f43ec0682ee2707478242c6b9b87c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phonopy:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/phonopy.txt",
+      "source_sha256": "f5a621dc1b9d66afc967c96d361ae2de49d4d77d1fc93c65edcc971497ce9668",
+      "start_line": 4949,
+      "end_line": 4997,
+      "source_label": "doc/symmetry.md",
+      "excerpt_sha256": "9daa5bb3ec9a68f9350d1911ac0425d3c8975ceb1a926ce8393a80f454515260"
+    },
+    {
+      "source_id": "phonopy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/phonopy.txt",
+      "source_sha256": "f5a621dc1b9d66afc967c96d361ae2de49d4d77d1fc93c65edcc971497ce9668",
+      "start_line": 4676,
+      "end_line": 4932,
+      "source_label": "doc/random-displacements.md",
+      "excerpt_sha256": "bfae8fd39b2d420f2c034e7606510eb870dc72631598d9ff84733496e0db8d90",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

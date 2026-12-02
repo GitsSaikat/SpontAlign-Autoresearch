@@ -1,0 +1,84 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mitiq-0005",
+      "file": "mitiq.txt",
+      "title": "Users Guide \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/guide.html",
+      "start_line": 450,
+      "end_line": 554,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 451,
+      "excerpt_end_line": 520,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0024",
+      "file": "mitiq.txt",
+      "title": "Resource Requirements \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/resource-requirements.html",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 11008,
+      "excerpt_end_line": 11077,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0071",
+      "file": "mitiq.txt",
+      "title": "Pauli Twirling \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt.html",
+      "start_line": 17274,
+      "end_line": 17305,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 17274,
+      "excerpt_end_line": 17305,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0041",
+      "file": "mitiq.txt",
+      "title": "What happens when I use CDR? \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr-4-low-level.html",
+      "start_line": 14167,
+      "end_line": 14200,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 14167,
+      "excerpt_end_line": 14200,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0127",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Create a QuantumTape and inspect operations and measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/architecture.rst",
+      "start_line": 3256,
+      "end_line": 3276,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 3262,
+      "excerpt_end_line": 3276,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0056",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Adjoint with device_vjp for probs measurement",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1402,
+      "end_line": 1426,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1402,
+      "excerpt_end_line": 1426,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

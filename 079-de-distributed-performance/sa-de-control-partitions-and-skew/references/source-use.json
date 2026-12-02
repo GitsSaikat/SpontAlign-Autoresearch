@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-control-partitions-and-skew",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dask-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dask.txt",
+      "source_sha256": "2f56dddab3f201f22dd1142f79f643c3589c088a17a271d896b7e689576803d2",
+      "start_line": 567,
+      "end_line": 800,
+      "source_label": "docs/source/dataframe-groupby.rst",
+      "excerpt_sha256": "c7afedc49be3b5918cc6290f5207b627ed88195a4ec68e8783a7028896d50278",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyspark-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyspark.txt",
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "start_line": 2423,
+      "end_line": 2699,
+      "source_label": "docs/sql-ref-syntax-qry-select-join.md",
+      "excerpt_sha256": "a8304abbaed152801a384800d0beec70083c2bdc9a32993c46b9b6ef03b1a604",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

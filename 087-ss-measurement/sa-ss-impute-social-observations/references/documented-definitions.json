@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-impute-social-observations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mice-0007",
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "start_line": 670,
+      "end_line": 1173,
+      "url": "https://cran.r-project.org/src/contrib/mice_3.19.0.tar.gz#man/mice.Rd",
+      "file": "mice.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mice-0010",
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "start_line": 1399,
+      "end_line": 1567,
+      "url": "https://cran.r-project.org/src/contrib/mice_3.19.0.tar.gz#man/pool.Rd",
+      "file": "mice.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0004",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 128,
+      "end_line": 487,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/calibrate.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0008",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

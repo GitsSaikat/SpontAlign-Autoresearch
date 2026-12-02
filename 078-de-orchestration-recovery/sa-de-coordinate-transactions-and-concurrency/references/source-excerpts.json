@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "sqlalchemy-0001",
+      "file": "sqlalchemy.txt",
+      "title": "doc/build/core/connections.rst",
+      "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/connections.rst",
+      "reported_payload_sha256": "639fb9ecdd81450b49984efc6963708b14212f1c47f90bc96fffb281e6533a89",
+      "commit": "9a77da02712315f27baa6952be289631e60c65d5",
+      "exported": "2026-11-04T18:11:22.069865+00:00",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "excerpt_start_line": 298,
+      "excerpt_end_line": 333,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyiceberg-0001",
+      "file": "pyiceberg.txt",
+      "title": "mkdocs/docs/api.md",
+      "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/mkdocs/docs/api.md",
+      "reported_payload_sha256": "f2c914eaaae74f1a32a14bffdd29f765ca35259386c3b6a21af4b102923a22ad",
+      "commit": "e3564a54c10960307147377c578680276865ed18",
+      "exported": "2026-11-04T18:11:46.534249+00:00",
+      "start_line": 21,
+      "end_line": 2400,
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "excerpt_start_line": 1393,
+      "excerpt_end_line": 1428,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "delta_rs-0004",
+      "file": "delta_rs.txt",
+      "title": "docs/usage/appending-overwriting-delta-lake-table.md",
+      "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/appending-overwriting-delta-lake-table.md",
+      "reported_payload_sha256": "8320b4cb6d202723f58db5fff418935349be1d149b20edb2f4b8bd24a407c691",
+      "commit": "dc415dc0a0d2467334c6438c6e098b76d54b7b20",
+      "exported": "2026-11-04T18:11:52.128200+00:00",
+      "start_line": 108,
+      "end_line": 239,
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "excerpt_start_line": 157,
+      "excerpt_end_line": 192,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

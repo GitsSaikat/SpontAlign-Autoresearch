@@ -1,0 +1,61 @@
+{
+  "source_pins": {
+    "pyfiberamp": {
+      "requested_url": "https://www.pyfiberamp.com/",
+      "resolved_url": "https://www.pyfiberamp.com/",
+      "scope": "https://www.pyfiberamp.com/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:52.598577+00:00",
+      "reported_versions": [
+        "0.5.0"
+      ]
+    },
+    "pylaserpulse": {
+      "requested_url": "https://pylaserpulse.readthedocs.io/en/latest/",
+      "resolved_url": "https://pylaserpulse.readthedocs.io/en/latest/",
+      "scope": "https://pylaserpulse.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:50.592095+00:00",
+      "reported_versions": [
+        "0.0.0"
+      ]
+    }
+  },
+  "rights_references": {
+    "pyfiberamp": [
+      "https://www.pyfiberamp.com/readme_link.html"
+    ],
+    "pylaserpulse": []
+  },
+  "selected_sources": [
+    {
+      "id": "pyfiberamp:2",
+      "url": "https://www.pyfiberamp.com/auto_source/boundary_conditions.html",
+      "original_sha256": "524a3927564cdf50b9bf68f4f3a245922e83defd36c4084d334cae01b903f7e2"
+    },
+    {
+      "id": "pyfiberamp:4",
+      "url": "https://www.pyfiberamp.com/auto_source/steady_state_simulation.html",
+      "original_sha256": "12af9df0bd0820c9e98e51a50f58704e1deccb20c7934620f2444792daf3d7fd"
+    },
+    {
+      "id": "pyfiberamp:5",
+      "url": "https://www.pyfiberamp.com/auto_source/steady_state_simulation_with_raman.html",
+      "original_sha256": "e2bc35ca3885961b7fd0e1b183844b86b32f91fbf7dc62192267e379f8de588b"
+    },
+    {
+      "id": "pylaserpulse:4",
+      "url": "https://pylaserpulse.readthedocs.io/en/latest/auto_source/pyLaserPulse.catalogue_components.active_fibres.html",
+      "original_sha256": "4dae4b61477461cc02faeab511c35a1d4f0f30914e335eb8e053bed314d66e4c"
+    },
+    {
+      "id": "pylaserpulse:6",
+      "url": "https://pylaserpulse.readthedocs.io/en/latest/modules/pyLaserPulse.base_components.html",
+      "original_sha256": "664ebf5cc551837ee560e70bf1253772ea00d809ca72df20966e0603831eae33"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-analyze-parallel-oracle-costs",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "coq_complexity-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 19,
+      "end_line": 78,
+      "source_label": "README.md",
+      "excerpt_sha256": "adf068a05fbf217a57174061345fb28aabdfbfbac8aff02cab5cbee32273e505",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

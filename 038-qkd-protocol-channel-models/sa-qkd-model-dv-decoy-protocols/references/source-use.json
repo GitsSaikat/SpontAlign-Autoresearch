@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-model-dv-decoy-protocols",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0165",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2180,
+      "end_line": 2189,
+      "source_label": "BB84AsymptoticKeyRateEstimate.__init__(self, detector: Detector, number_of_decoy: int=2, **kwargs: Any) -> None",
+      "excerpt_sha256": "7627f445caaa6026acc2da1662458c9a7b2b9560f35b67a28c3dfaafc168b5b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0169",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2234,
+      "end_line": 2244,
+      "source_label": "BB84FiniteKeyRateEstimate.__init__(self, detector: Detector, number_of_pulses: int=int(1000000000000.0), number_of_decoy: int=2, **kwargs: Any) -> None",
+      "excerpt_sha256": "c88c2edf6b90f71026398b8a245f53ab723fd1c81fb21153d57e4faf5fd7a13b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0153",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2015,
+      "end_line": 2028,
+      "source_label": "compute_gain_and_error_rate(detector: Detector, mu: ArrayLike, attenuation: float) -> tuple[NDArray[np.float64], NDArray[np.float64]]",
+      "excerpt_sha256": "a1645c3ce35a61088bcfb0ed43660dfc88e0ba021d661950760948008cdbe83b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0672",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 11961,
+      "end_line": 11999,
+      "source_label": "class BB84",
+      "excerpt_sha256": "5e09fb3df6ef5f7a2652c59eb4bf9c497258f5dc3e681a1ead0df91b7359a453",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0307",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6302,
+      "end_line": 6307,
+      "source_label": "QSDetectorFockInterference.get_photon_times(self) -> list[list[int]]",
+      "excerpt_sha256": "0161f9e676f788588e04dad3bbb45f29b1459416086f81b6ed6c4b696742bae6"
+    },
+    {
+      "source_id": "qosst-1103",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19192,
+      "end_line": 19197,
+      "source_label": "Bob.save_electronic_shot_noise_data(self, detector: str='', power: Optional[float]=None, comment: str='') -> None",
+      "excerpt_sha256": "c462ef4ce9e4290ba92bd561a182c0fc337ba6c2f0bcd1eb4415f6eff4e3588e"
+    },
+    {
+      "source_id": "sequence-0309",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6325,
+      "end_line": 6332,
+      "source_label": "FockDetector.get(self, photon: Photon=None, **kwargs) -> None",
+      "excerpt_sha256": "0442d74c169840af926f0e862aa11cefec4987c7796842c75c08283b9b2432e9"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-construct-financial-curves",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quantlib:27",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 14793,
+      "end_line": 15309,
+      "url": "https://github.com/lballabio/QuantLib/blob/07f3ea1c1dc0ed294fa1e30a4a64369371f0b38e/Examples/MulticurveBootstrapping/MulticurveBootstrapping.cpp",
+      "file": "quantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rateslib:8",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 1518,
+      "end_line": 4762,
+      "url": "https://github.com/attack68/rateslib/blob/1c4e6f060e1b251f166221a03323336c295ba68a/python/rateslib/curves/curves.py",
+      "file": "rateslib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rateslib:6",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 700,
+      "end_line": 858,
+      "url": "https://github.com/attack68/rateslib/blob/1c4e6f060e1b251f166221a03323336c295ba68a/python/rateslib/curves/rs.py",
+      "file": "rateslib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "financepy:38",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 12329,
+      "end_line": 12927,
+      "url": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/credit/example_cds_curve.py",
+      "file": "financepy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "financepy:37",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 11610,
+      "end_line": 12316,
+      "url": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/rates/example_ois_curve.py",
+      "file": "financepy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

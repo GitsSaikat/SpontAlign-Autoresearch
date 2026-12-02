@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-quantize-awq",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d40f0ff276c3506b9af1f40a9a4d2649cc9804bfe74e65c9a6681a43ccb548bf"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "58abe5c8dc13513ef0bce3ed41e3f0654a35cf41c2e27e2c442bc719ce2bf2bc"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "1c88f86e3abbf61b0a72d36566d5e36200d2c4d358e793006dec7fa15a619d04"
+    }
+  ]
+}

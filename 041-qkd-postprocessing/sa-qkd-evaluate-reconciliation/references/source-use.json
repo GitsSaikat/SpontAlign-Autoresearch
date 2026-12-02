@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-evaluate-reconciliation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0128",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1582,
+      "end_line": 1595,
+      "source_label": "WinnowCorrector.summary(self) -> WinnowCorrectorOutput",
+      "excerpt_sha256": "8d1327843c99a621321684dad7a4fa0c3b3f36f585b094eadd8f3e34f8bcc0fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0100",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1265,
+      "end_line": 1279,
+      "source_label": "CascadeCorrector.summary(self) -> CascadeCorrectorOutput",
+      "excerpt_sha256": "e8d8adf4e5b93f82685056cca8493b034f91232b8e23206e9dd1bebb5e39249e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0107",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1359,
+      "end_line": 1416,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/classical/winnow.py",
+      "excerpt_sha256": "4fe29424f79e74d6ad1f43d78aff76a9074a78c8429951785a516596fe203f32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0695",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12284,
+      "end_line": 12289,
+      "source_label": "Cascade.performance_measure(self) -> None",
+      "excerpt_sha256": "83e6867c9981fd108a586f15f8b351968b43a2e3178160a9157b03ced1b0c2dc"
+    },
+    {
+      "source_id": "sequence-0686",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12186,
+      "end_line": 12192,
+      "source_label": "Cascade.push(self, keylen: int, frame_num=math.inf, run_time=math.inf) -> None",
+      "excerpt_sha256": "fb54da27fc773e90cf93d5909e09e1a180f5d3a5c40cadab726273f6beedae17"
+    },
+    {
+      "source_id": "sequence-0682",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12092,
+      "end_line": 12100,
+      "source_label": "pair_cascade_protocols(sender: 'Cascade', receiver: 'Cascade') -> None",
+      "excerpt_sha256": "c30a130ccc58d06a7b2862abf2379c1212a43311ac3717b100db5c13011be0f9"
+    },
+    {
+      "source_id": "qosst-1302",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 22886,
+      "end_line": 22889,
+      "source_label": "Link between parameters estimation and secret key rate calculations",
+      "excerpt_sha256": "f27c7b961e09bdc73f6bb16f78bc03669bce36c66db73610fe259a040d2c2d57",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

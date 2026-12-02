@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-analyze-drift-selection",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1295",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 22815,
+      "end_line": 22819,
+      "source_label": "Homodyne detection",
+      "excerpt_sha256": "dc9c670dc04af00550465e5048886c8325facd8e12753381c111991fc8769b4e"
+    },
+    {
+      "source_id": "qosst-1040",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 18313,
+      "end_line": 18320,
+      "source_label": "One time calibration",
+      "excerpt_sha256": "720728f7f542af46de290e62a58c5e0847b38cc233a8dccf66b32db5e7c03957"
+    },
+    {
+      "source_id": "qosst-1296",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 22820,
+      "end_line": 22824,
+      "source_label": "Heterodyne detection",
+      "excerpt_sha256": "d5e2f9e76a776aee5cd8fe211960ac17fcd9fba737a3fb83d33df42693812f99"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0171",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2260,
+      "end_line": 2263,
+      "source_label": "BB84FiniteKeyRateEstimate._extract_parameters(self, x: NDArray[np.float64]) -> dict[str, NDArray[np.float64]]",
+      "excerpt_sha256": "0b15894bd04286588f1e955480ba09cfb44831a90637512d3b2051796d8de7e0"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0191",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2706,
+      "end_line": 2709,
+      "source_label": "BBM92FiniteKeyRateEstimate._extract_parameters(self, x: NDArray[np.float64]) -> dict[str, NDArray[np.float64]]",
+      "excerpt_sha256": "e36afcfcec379257672d7bdbe920e1eef202cc6016b83c79270fa4ff9c5b6d85"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0136",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1752,
+      "end_line": 1758,
+      "source_label": "Detector.customise(self, name: str | None=None, jitter_source: float | None=None, jitter_detector: float | None=None, dead_time: float | None=None, detection_window: float | None=None, efficiency_system: float | None=None, polarization_drift: float | None=None, error_detector: float | None=None, dark_count_frequency: float | None=None, dark_count_rate: float | None=None, detection_frequency: float | None=None, interval: float | None=None, efficiency_detector: float | None=None, efficiency_party: float | None=None) -> Detector",
+      "excerpt_sha256": "b9b947253b89715fc38405b3032d68110e727c192d0f60aaafdb3ee15c77f252"
+    },
+    {
+      "source_id": "sequence-0332",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6783,
+      "end_line": 6889,
+      "source_label": "class AbsorptiveMemory",
+      "excerpt_sha256": "d80767edee1736f6264ac8f765ef53548aa245d0e42c5f0830e282a8d2ee3c31",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

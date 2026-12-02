@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-detect-and-transform-personal-data",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "presidio-0002",
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "start_line": 57,
+      "end_line": 335,
+      "url": "https://github.com/microsoft/presidio/blob/211afc337241aee8bf495f282e83ef639a5d015f/docs/analyzer/adding_recognizers.md",
+      "file": "presidio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "presidio-0009",
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "start_line": 885,
+      "end_line": 1099,
+      "url": "https://github.com/microsoft/presidio/blob/211afc337241aee8bf495f282e83ef639a5d015f/docs/samples/python/example_structured.ipynb",
+      "file": "presidio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pydantic-0007",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "file": "pydantic.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pydantic-0008",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 2333,
+      "end_line": 3302,
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/serialization.md",
+      "file": "pydantic.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

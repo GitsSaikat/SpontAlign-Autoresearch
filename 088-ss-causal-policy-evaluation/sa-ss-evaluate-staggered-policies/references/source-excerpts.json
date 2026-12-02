@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "did-0006",
+      "file": "did.txt",
+      "source_path": "vignettes/did-basics.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#vignettes/did-basics.Rmd",
+      "reported_payload_sha256": "2346746ca1dac767d3bfd4f8a61779548e558330d115e2f22c7647f5c20edff2",
+      "start_line": 1061,
+      "end_line": 1732,
+      "source_sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "excerpt_start_line": 1061,
+      "excerpt_end_line": 1110,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "did-0005",
+      "file": "did.txt",
+      "source_path": "man/att_gt.Rd",
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/att_gt.Rd",
+      "reported_payload_sha256": "6011efd8756e80e3594015a6bf3628627d79db3c61580040dd18dfe18e485094",
+      "start_line": 640,
+      "end_line": 1051,
+      "source_sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "excerpt_start_line": 640,
+      "excerpt_end_line": 689,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0006",
+      "file": "fixest.txt",
+      "source_path": "man/feols.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feols.Rd",
+      "reported_payload_sha256": "1f9abce994075a33a0b3c4cbc0462d62c74de1a3f67727f872144fcd2a38da54",
+      "start_line": 1125,
+      "end_line": 1967,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 1125,
+      "excerpt_end_line": 1174,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0010",
+      "file": "fixest.txt",
+      "source_path": "man/sunab.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/sunab.Rd",
+      "reported_payload_sha256": "0f433566c314a34300721672c6d5364f7d80da3165197cc073f81cd2aee528da",
+      "start_line": 2430,
+      "end_line": 2640,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 2430,
+      "excerpt_end_line": 2479,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "HonestDiD-0006",
+      "file": "HonestDiD.txt",
+      "source_path": "man/createSensitivityResults_relativeMagnitudes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults_relativeMagnitudes.Rd",
+      "reported_payload_sha256": "637ac809676f4ebb63111fefe72694c5958e5119f13de4a5955f735238a8983f",
+      "start_line": 321,
+      "end_line": 535,
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "excerpt_start_line": 321,
+      "excerpt_end_line": 370,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "HonestDiD-0005",
+      "file": "HonestDiD.txt",
+      "source_path": "man/createSensitivityResults.Rd",
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults.Rd",
+      "reported_payload_sha256": "0b9f2f606b16378783baf697fb668887e38a7cf2ab2fd430edddfeb434e8aa68",
+      "start_line": 217,
+      "end_line": 311,
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "excerpt_start_line": 217,
+      "excerpt_end_line": 266,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

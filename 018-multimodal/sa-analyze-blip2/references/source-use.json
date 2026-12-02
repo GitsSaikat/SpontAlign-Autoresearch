@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-analyze-blip2",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "9b68715d3c06d4929683c8c150f3ac2c4317a16be8621b9ed0383cb075691222"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "5ac3fca0ed570ba55e838f0c6144c2b10f3c2bca6868fa800beb9171172a6605"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3e157fe8987838940b737bccd6911f1eb3108e110b1f441f0c64f43bc8e8eac1"
+    }
+  ]
+}

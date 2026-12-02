@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-harmonize-units-and-categories",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandera-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 21,
+      "end_line": 335,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "758b517cffba7efdc69cf469cc8b6a3633ed9aa1e6588bd4547e73ecd912d389",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandas.txt",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 3854,
+      "end_line": 10624,
+      "source_label": "doc/source/user_guide/io.rst",
+      "excerpt_sha256": "cc843f33e839529ae0300333e2e37b58a6aecff1540fffe763e43465414c2c36",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

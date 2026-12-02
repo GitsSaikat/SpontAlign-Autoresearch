@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-strategy-research",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "backtesting_py:11",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 2591,
+      "end_line": 2722,
+      "url": "https://github.com/kernc/backtesting.py/blob/ca2e2611621e472542ba90f7243a1fa06a7d7108/doc/examples/Strategies%20Library.ipynb",
+      "file": "backtesting_py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "backtesting_py:12",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 2735,
+      "end_line": 2843,
+      "url": "https://github.com/kernc/backtesting.py/blob/ca2e2611621e472542ba90f7243a1fa06a7d7108/doc/examples/Strategies%20Library.py",
+      "file": "backtesting_py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "vectorbt:8",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 2426,
+      "end_line": 3131,
+      "url": "https://github.com/polakowo/vectorbt/blob/c923f74c9e4d1e07e626ae9002f7382cd8264833/examples/StopSignals.ipynb",
+      "file": "vectorbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "vectorbt:9",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 3144,
+      "end_line": 3417,
+      "url": "https://github.com/polakowo/vectorbt/blob/c923f74c9e4d1e07e626ae9002f7382cd8264833/examples/TelegramSignals.ipynb",
+      "file": "vectorbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:34",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/src/skfolio/model_selection/_validation.py",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:13",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 3261,
+      "end_line": 6526,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/docs/user_guide/factor_models.rst",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

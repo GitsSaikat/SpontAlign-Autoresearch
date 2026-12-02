@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-analyze-semantic-structure",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sentence_transformers-0004",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 645,
+      "end_line": 806,
+      "url": "https://github.com/UKPLab/sentence-transformers/blob/0b6937d55981e3486caf9b64ad2664c9a9edb51d/docs/cross_encoder/pretrained_models.md",
+      "file": "sentence_transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn-0007",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1546,
+      "end_line": 3768,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/clustering.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn-0013",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/model_evaluation.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-compare-community-diversity",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scikit_bio:17",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 854,
+      "end_line": 1086,
+      "url": "https://github.com/scikit-bio/scikit-bio/blob/4b04324e22bd9e8b816ef63ad8d6b82635bb2a2c/skbio/diversity/_phylogenetic.pyx",
+      "file": "scikit_bio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "phyloseq:6",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 1736,
+      "end_line": 2336,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/phyloseq_1.56.0.tar.gz#vignettes/phyloseq-FAQ.Rmd",
+      "file": "phyloseq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "phyloseq:8",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 29,
+      "end_line": 556,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/phyloseq_1.56.0.tar.gz#vignettes/phyloseq-analysis.Rmd",
+      "file": "phyloseq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

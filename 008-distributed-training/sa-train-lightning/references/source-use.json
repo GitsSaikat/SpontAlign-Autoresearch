@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-lightning",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "callbacks.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c8aa51cdf7a8092d6c1cd2e72bc7ded34d5e74a7efb22bf73e202381b0205918"
+    },
+    {
+      "resource": "distributed.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "04a9a46d5b2069f9bb119781252b8e03eadcf6e91d445d70ada76e2748a0ae62"
+    },
+    {
+      "resource": "hyperparameter-tuning.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "629eb34b24dcc8307af50899307ed8f6317e4cc6560ea21f0453db87fd6549eb"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "994fdf296983f3b7349d65616f306f506f747a5b1524da5cb02ae2aa33341d5a"
+    }
+  ]
+}

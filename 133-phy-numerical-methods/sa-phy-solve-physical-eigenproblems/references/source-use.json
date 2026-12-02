@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-physical-eigenproblems",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "slepc_slepc4py:20",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/slepc_slepc4py.txt",
+      "source_sha256": "217f5906cc1c16686b756a89e73ee9965ed941fd29be2a85b303c7638c7d73d0",
+      "start_line": 2581,
+      "end_line": 3539,
+      "source_label": "doc/source/documentation/manual/eps.md",
+      "excerpt_sha256": "363e6af78f966c9be4dc2d4efa03b595c3a383dd360dcb48ca57ebaee049dc62",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "slepc_slepc4py:23",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/slepc_slepc4py.txt",
+      "source_sha256": "217f5906cc1c16686b756a89e73ee9965ed941fd29be2a85b303c7638c7d73d0",
+      "start_line": 3556,
+      "end_line": 3584,
+      "source_label": "doc/source/contact/mail_list.md",
+      "excerpt_sha256": "1096088b84ac51e00d5eb6911477b00b20bd24ea328dcf238114e182c9e2bd6f"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:44",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3694,
+      "end_line": 3796,
+      "source_label": "doc/source/tutorial/examples/newton_krylov_preconditioning.py",
+      "excerpt_sha256": "3ef6950da162f43cdfebf2c2ce85706c6c03477a13a24054550aea41b88a5c9f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

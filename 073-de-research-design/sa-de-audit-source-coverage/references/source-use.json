@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-audit-source-coverage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyarrow-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyarrow.txt",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 587,
+      "end_line": 1583,
+      "source_label": "docs/source/python/data.rst",
+      "excerpt_sha256": "15e43a2c7009ddb3186b01c6df922fee2f21b6169c03af8b5a6464060605882b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqlglot-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlglot.txt",
+      "source_sha256": "b4d4c5213791bc041a84e1d2809ee38f9287129fe7aae50f1a8d1fa417d9738e",
+      "start_line": 1243,
+      "end_line": 1503,
+      "source_label": "sqlglot/schema.py",
+      "excerpt_sha256": "caf830fbc103b2274cc43d1c88c005b28646edf08b43211adf3291dda2120d90",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

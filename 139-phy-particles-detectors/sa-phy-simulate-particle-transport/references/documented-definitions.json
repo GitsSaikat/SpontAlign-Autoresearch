@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-particle-transport",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "geant4:52",
+      "source_sha256": "b7af55cfab22dd770dcbaa3854f0135f4c4074763a9868d2e1a20a6c0ecbffb8",
+      "start_line": 4882,
+      "end_line": 5065,
+      "url": "https://geant4.web.cern.ch/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomLogical.html",
+      "file": "geant4.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "geant4:53",
+      "source_sha256": "b7af55cfab22dd770dcbaa3854f0135f4c4074763a9868d2e1a20a6c0ecbffb8",
+      "start_line": 6233,
+      "end_line": 6702,
+      "url": "https://geant4.web.cern.ch/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomNav.html",
+      "file": "geant4.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

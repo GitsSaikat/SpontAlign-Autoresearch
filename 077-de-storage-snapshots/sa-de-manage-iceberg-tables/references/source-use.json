@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-manage-iceberg-tables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyiceberg-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyiceberg.txt",
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "start_line": 3392,
+      "end_line": 3528,
+      "source_label": "pyiceberg/table/update/schema.py",
+      "excerpt_sha256": "f8699f4692952bc00e02d07ef03d121a9cd9a3c46c34d278a9bd43bc6972d3cd",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

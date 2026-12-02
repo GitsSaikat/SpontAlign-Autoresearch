@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-measure-text-diversity-and-coverage",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sentence_transformers-0004",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 645,
+      "end_line": 806,
+      "url": "https://github.com/UKPLab/sentence-transformers/blob/0b6937d55981e3486caf9b64ad2664c9a9edb51d/docs/cross_encoder/pretrained_models.md",
+      "file": "sentence_transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda.textstats-0004",
+      "source_sha256": "4ea8b1deb4c83a2ea49deffce36e45fc5574ce6b0724a1f895a2ce9d014ab8f3",
+      "start_line": 177,
+      "end_line": 313,
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz#man/textstat_collocations.Rd",
+      "file": "quanteda.textstats.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda.textstats-0006",
+      "source_sha256": "4ea8b1deb4c83a2ea49deffce36e45fc5574ce6b0724a1f895a2ce9d014ab8f3",
+      "start_line": 443,
+      "end_line": 688,
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz#man/textstat_simil.Rd",
+      "file": "quanteda.textstats.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spacy-0006",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 490,
+      "end_line": 2513,
+      "url": "https://github.com/explosion/spaCy/blob/3287d8d27bc0bf8239abcc68c6718fa43e5c5efc/website/docs/usage/linguistic-features.mdx",
+      "file": "spacy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spacy-0011",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "url": "https://github.com/explosion/spaCy/blob/3287d8d27bc0bf8239abcc68c6718fa43e5c5efc/website/docs/usage/training.mdx",
+      "file": "spacy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "backend": "tno",
+    "version": "2.0.4",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "ideal optical gain",
+        "ideal asymptotic single-photon contribution",
+        "actual hashing primitive/bit convention"
+      ],
+      "rate": 0.12159416938059965,
+      "analytic_expected": 0.12159416938059968,
+      "hash_implementation_sha256": "27444494c130445f46c27db562287752f02ff97466922ef5b5383ad1e7d41977",
+      "primitive_observation": "Installed do_hash uses SHAKE-256; no automatic two-universal-extractor or composable secrecy claim.",
+      "scope": "Known analytic/API limits only; not finite-key security, optimization validity, or production cryptography."
+    }
+  },
+  {
+    "backend": "sequence",
+    "version": "1.3.1",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "paired BB84 event flow",
+        "classical/quantum channels",
+        "matching small synthetic output blocks"
+      ],
+      "blocks": 1,
+      "bits_per_requested_block": 8,
+      "stop_time_ps": 1000000000,
+      "source_frequency_Hz": 1000000,
+      "scope": "Small simulated BB84 protocol output with matching bits; no authenticated finite-key secrecy certification."
+    }
+  },
+  {
+    "backend": "openqkdsecurity",
+    "status": "unexecuted",
+    "matlab_available": false,
+    "reason": "MATLAB/CVX/QETLAB/solver stack not validated; source-guided workflows only."
+  },
+  {
+    "backend": "qkdnetsim",
+    "status": "unexecuted",
+    "ns3_on_path": false,
+    "reason": "No QKDNetSim/ns-3 build executed; source-guided workflows only."
+  },
+  {
+    "backend": "qosst",
+    "status": "unexecuted",
+    "installed_skr_version": null,
+    "reason": "This check does not execute CV estimators or hardware. Validate in an independently resolved compatible QOSST environment."
+  }
+]

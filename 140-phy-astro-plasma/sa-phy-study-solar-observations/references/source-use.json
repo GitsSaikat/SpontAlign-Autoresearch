@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-solar-observations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sunpy:42",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/sunpy.txt",
+      "source_sha256": "c0f563491ded66852a5c26d009b16d6445647ea4ff2cc64be47914bedbf82bbc",
+      "start_line": 1335,
+      "end_line": 1407,
+      "source_label": "examples/units_and_coordinates/map_slit_extraction.py",
+      "excerpt_sha256": "77c87f252670c3fcd6c773f624462800e089e220eecb363d4c89c06e9fa38c03"
+    },
+    {
+      "source_id": "sunpy:45",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sunpy.txt",
+      "source_sha256": "c0f563491ded66852a5c26d009b16d6445647ea4ff2cc64be47914bedbf82bbc",
+      "start_line": 5069,
+      "end_line": 5250,
+      "source_label": "examples/units_and_coordinates/radec_to_hpc_map.py",
+      "excerpt_sha256": "e883756288c1c89d9bc738487930033d1354a653100a3389759fa7782f184acb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 1809,
+      "end_line": 1834,
+      "source_label": "docs/coordinates/example_gallery_index.rst",
+      "excerpt_sha256": "52c84d1592ceb9f6ab791fa46bcbb01bb76e4a42d95ebf0c5d2bc81832e4cc64"
+    },
+    {
+      "source_id": "astropy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3544,
+      "end_line": 3906,
+      "source_label": "docs/coordinates/angles.rst",
+      "excerpt_sha256": "dc250f02b43f1e979d7e007392900495f45511cb9536ae72725a523f3bae7c64",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-design-private-generation-training",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "opacus-0006",
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "start_line": 700,
+      "end_line": 967,
+      "url": "https://github.com/pytorch/opacus/blob/ee79782e5478ccf0435154659c08938bdd3ba4ca/opacus/privacy_engine.py",
+      "file": "opacus.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "opacus-0010",
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "start_line": 1275,
+      "end_line": 1616,
+      "url": "https://github.com/pytorch/opacus/blob/ee79782e5478ccf0435154659c08938bdd3ba4ca/tutorials/guide_to_module_validator.ipynb",
+      "file": "opacus.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthcity-0015",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "file": "synthcity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthcity-0006",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 874,
+      "end_line": 1001,
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/src/synthcity/metrics/eval_privacy.py",
+      "file": "synthcity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-diffusion-and-phase-fields",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dolfinx:7",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 928,
+      "end_line": 1302,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/python/demo/demo_cahn-hilliard.py",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dolfinx:11",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/cpp/demo/mixed_poisson/main.cpp",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

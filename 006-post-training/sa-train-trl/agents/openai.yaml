@@ -1,0 +1,4 @@
+interface:
+  display_name: "Train with TRL"
+  short_description: "Train with TRL research workflow"
+  default_prompt: "Use $sa-train-trl to Select and configure TRL supervised, preference, or online-RL trainers."

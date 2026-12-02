@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-estimate-survey-populations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "survey-0008",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0009",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1297,
+      "end_line": 1539,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svyglm.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0009",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 2362,
+      "end_line": 4044,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 260,
+      "end_line": 1045,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

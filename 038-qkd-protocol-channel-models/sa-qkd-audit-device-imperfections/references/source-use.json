@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-audit-device-imperfections",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1103",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19192,
+      "end_line": 19197,
+      "source_label": "Bob.save_electronic_shot_noise_data(self, detector: str='', power: Optional[float]=None, comment: str='') -> None",
+      "excerpt_sha256": "c462ef4ce9e4290ba92bd561a182c0fc337ba6c2f0bcd1eb4415f6eff4e3588e"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0136",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1752,
+      "end_line": 1758,
+      "source_label": "Detector.customise(self, name: str | None=None, jitter_source: float | None=None, jitter_detector: float | None=None, dead_time: float | None=None, detection_window: float | None=None, efficiency_system: float | None=None, polarization_drift: float | None=None, error_detector: float | None=None, dark_count_frequency: float | None=None, dark_count_rate: float | None=None, detection_frequency: float | None=None, interval: float | None=None, efficiency_detector: float | None=None, efficiency_party: float | None=None) -> Detector",
+      "excerpt_sha256": "b9b947253b89715fc38405b3032d68110e727c192d0f60aaafdb3ee15c77f252"
+    },
+    {
+      "source_id": "qosst-1108",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19245,
+      "end_line": 19253,
+      "source_label": "ElectronicNoise.__init__(self, data: List[np.ndarray], detector: Optional[str]=None, comment: Optional[str]=None) -> None",
+      "excerpt_sha256": "d91e1b13c49a72278b67f517c385b13e44cf17a426389d7f91fd91a511f0bdb3"
+    },
+    {
+      "source_id": "qosst-1110",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19260,
+      "end_line": 19268,
+      "source_label": "ElectronicShotNoise.__init__(self, data: List[np.ndarray], detector: Optional[str]=None, power: Optional[float]=None, comment: Optional[str]=None) -> None",
+      "excerpt_sha256": "a27e3b9e89999ed4cd02b61e425c2c036672f369d6b6776c0db2e14073353b09"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0134",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1707,
+      "end_line": 1743,
+      "source_label": "Detector.__init__(self, name: str, jitter_source: float, jitter_detector: float, dead_time: float, detection_window: float, efficiency_system: float, polarization_drift: float=DEFAULT_POLARIZATION_DRIFT, error_detector: float=DEFAULT_ERROR_DETECTOR, dark_count_frequency: float | None=None, dark_count_rate: float | None=None, detection_frequency: float | None=None, interval: float | None=None, efficiency_detector: float | None=None, efficiency_party: float | None=None) -> None",
+      "excerpt_sha256": "0476c1e014643cec81a9b088495f961c0c694c2e0172bb6db4747d5420cc7774",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0307",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6302,
+      "end_line": 6307,
+      "source_label": "QSDetectorFockInterference.get_photon_times(self) -> list[list[int]]",
+      "excerpt_sha256": "0161f9e676f788588e04dad3bbb45f29b1459416086f81b6ed6c4b696742bae6"
+    },
+    {
+      "source_id": "sequence-0309",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6325,
+      "end_line": 6332,
+      "source_label": "FockDetector.get(self, photon: Photon=None, **kwargs) -> None",
+      "excerpt_sha256": "0442d74c169840af926f0e862aa11cefec4987c7796842c75c08283b9b2432e9"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-generate-audiocraft",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "776bede9008e73c5a8c9627a0e0bf4a20eaa81343fde816402c7af713d89e082"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "297ccdf20b21ce2094f50c4bee08c2e991995f0b5b33b5b9b04dc215c16af6fc"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3eb6351716031a5d92b16dc1e2a7435ee54d63ddcb256ecba41c1dac09bf85ad"
+    }
+  ]
+}

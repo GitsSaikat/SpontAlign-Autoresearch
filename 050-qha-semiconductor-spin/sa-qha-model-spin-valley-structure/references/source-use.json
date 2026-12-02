@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-spin-valley-structure",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-0291",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 21389,
+      "end_line": 21424,
+      "source_label": "6. \\(g\\)-tensor solver",
+      "excerpt_sha256": "3f7828a26c004d0a83d2f78940d7774c60cd7a43dad11446cdd3e8f3aa1e35c5"
+    },
+    {
+      "source_id": "qtcad-0070",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 2305,
+      "end_line": 2335,
+      "source_label": "Theory — Atomistics",
+      "excerpt_sha256": "666e077057f69fca51f7c50e8f87fcc18c79677439858d9eb9c34e60f112debb"
+    },
+    {
+      "source_id": "qutip-0500",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 31117,
+      "end_line": 31120,
+      "source_label": "Example: Constructing composite Hamiltonians",
+      "excerpt_sha256": "4891e73d56b51463f075e0ed7f37bb39c602711106ed3358d9353b0907cd2c0e"
+    },
+    {
+      "source_id": "qutip-0501",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 31121,
+      "end_line": 31141,
+      "source_label": "Two coupled qubits",
+      "excerpt_sha256": "d54e686a02df97b63ec195983083b1b4e15950be42908f1b43e9c99f50f36aef"
+    }
+  ]
+}

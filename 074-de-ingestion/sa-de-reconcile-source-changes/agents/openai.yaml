@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconcile source corrections and deletions"
+  short_description: "Reconcile source corrections and deletions"
+  default_prompt: "Use $sa-de-reconcile-source-changes to keep research datasets consistent with source updates while preserving historical reproducibility."

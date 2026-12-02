@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan journal manuscripts"
+  short_description: "Write for a named journal with verified evidence"
+  default_prompt: "Use $sa-plan-journal-manuscripts; ask for the target journal if absent, verify its rules and preserve the existing science."

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-build-chemical-predictors",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 42,
+      "end_line": 58,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+      "excerpt_sha256": "5eaf2f92bcf53ac8e2d20ce50914ec3aae45c0ed167ed0e9e4bbfe540adef709"
+    },
+    {
+      "source_id": "rdkit:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 59,
+      "end_line": 75,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdChemReactions.rst",
+      "excerpt_sha256": "0ce919425e1b6b859ab6c57fe2c563ba78853b0d4fd15e07cb3493cea5aee6eb"
+    },
+    {
+      "source_id": "deepchem:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/deepchem.txt",
+      "source_sha256": "97ee96789f518a753aedd9bed942321d2e0a033b2252e407c9382646a5037a47",
+      "start_line": 2775,
+      "end_line": 2805,
+      "source_label": "examples/splitters/scaffold_split.py",
+      "excerpt_sha256": "6976324fdebd8f9e034c324c7cb1d25aafeec0b15ccfee3f0f31e8e5db8f3be4"
+    },
+    {
+      "source_id": "deepchem:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/deepchem.txt",
+      "source_sha256": "97ee96789f518a753aedd9bed942321d2e0a033b2252e407c9382646a5037a47",
+      "start_line": 3090,
+      "end_line": 3134,
+      "source_label": "deepchem/splits/tests/test_scaffold_splitter.py",
+      "excerpt_sha256": "48bdb8666f20eeb1719097e9b92a00384dbdc80b7f8449ba74ed633e5abfff1e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemprop:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemprop.txt",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 3717,
+      "end_line": 3960,
+      "source_label": "docs/source/tutorial/python/data/splitting.ipynb",
+      "excerpt_sha256": "651e78c848e03046ee7a459fb6faa388c3a95b3244de60f0c7f01955de8c22e1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemprop:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemprop.txt",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 3599,
+      "end_line": 3716,
+      "source_label": "docs/source/tutorial/python/models/message_passing.ipynb",
+      "excerpt_sha256": "a3adb5ca3ab7df2ea43aa1d6fffcbab3c99c16e86721ba7baf338df91dae12eb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:41",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scikit_learn.txt",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 3829,
+      "end_line": 4029,
+      "source_label": "examples/feature_selection/plot_select_from_model_diabetes.py",
+      "excerpt_sha256": "2486bb0872ab0ff61bd50eed84deb5a1be527f591728e73799758f637b7445c5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scikit_learn.txt",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 1420,
+      "end_line": 1779,
+      "source_label": "doc/modules/feature_selection.rst",
+      "excerpt_sha256": "3d9c9aa9eb9a53ae1f682c86385a189e23edbe3f932e2ab70a6d53686a78168f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

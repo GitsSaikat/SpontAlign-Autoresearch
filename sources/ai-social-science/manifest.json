@@ -1,0 +1,1747 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "DeclareDesign.txt",
+      "path": "sources/ai-social-science/DeclareDesign.txt",
+      "bytes": 78299,
+      "lines": 1391,
+      "sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "source_pin": {
+        "kind": "cran",
+        "package": "DeclareDesign",
+        "version": "2.0.0",
+        "source_url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz",
+        "archive_sha256": "e658f4851dc6a56fc31d87067fa5628a1ede84772ad4d4118b4895208a4eb84b"
+      },
+      "supported_topics": [
+        "population",
+        "potential_outcomes",
+        "sampling",
+        "assignment",
+        "estimands",
+        "estimators",
+        "diagnosis",
+        "redesign"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "inst/CITATION",
+        "man/declare_assignment.Rd",
+        "man/declare_estimator.Rd",
+        "man/declare_inquiry.Rd",
+        "man/declare_model.Rd",
+        "man/declare_sampling.Rd",
+        "man/redesign.Rd",
+        "man/tidy.diagnosis.Rd",
+        "vignettes/declaredesign2.0.Rmd"
+      ]
+    },
+    {
+      "file": "HonestDiD.txt",
+      "path": "sources/ai-social-science/HonestDiD.txt",
+      "bytes": 24848,
+      "lines": 535,
+      "sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "source_pin": {
+        "kind": "cran",
+        "package": "HonestDiD",
+        "version": "0.2.8",
+        "source_url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz",
+        "archive_sha256": "05ff569461a487c14637a02936e84dd65698809453d9b630290c31287ff408fe"
+      },
+      "supported_topics": [
+        "relative_magnitude",
+        "smoothness",
+        "robust_intervals",
+        "breakdown"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "man/constructOriginalCS.Rd",
+        "man/createSensitivityPlot.Rd",
+        "man/createSensitivityResults.Rd",
+        "man/createSensitivityResults_relativeMagnitudes.Rd"
+      ]
+    },
+    {
+      "file": "MatchIt.txt",
+      "path": "sources/ai-social-science/MatchIt.txt",
+      "bytes": 231588,
+      "lines": 3391,
+      "sha256": "190c69429589890efc059a120bd0e8a3e82188284c5f23181cd8403e0d2e9ae6",
+      "source_pin": {
+        "kind": "cran",
+        "package": "MatchIt",
+        "version": "4.8.2",
+        "source_url": "https://cran.r-project.org/src/contrib/MatchIt_4.8.2.tar.gz",
+        "archive_sha256": "7e23548ed4c1250a2965b0b44e18d2e2c9885c3884778b0b7b936e8107da6c8a"
+      },
+      "supported_topics": [
+        "methods",
+        "propensity_scores",
+        "exact_coarsened",
+        "calipers_replacement",
+        "estimands_weights",
+        "balance",
+        "post_matching"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/distance.Rd",
+        "man/match_data.Rd",
+        "man/matchit.Rd",
+        "man/method_cem.Rd",
+        "man/method_nearest.Rd",
+        "man/summary.matchit.Rd",
+        "vignettes/MatchIt.Rmd",
+        "vignettes/assessing-balance.Rmd",
+        "vignettes/estimating-effects.Rmd"
+      ]
+    },
+    {
+      "file": "WDI.txt",
+      "path": "sources/ai-social-science/WDI.txt",
+      "bytes": 17601,
+      "lines": 504,
+      "sha256": "a52452618f079633db6f2177f320cdb0f056b833ec7de3b1dd6d0e263a7c7d91",
+      "source_pin": {
+        "kind": "cran",
+        "package": "WDI",
+        "version": "2.8.0",
+        "source_url": "https://cran.r-project.org/src/contrib/WDI_2.8.0.tar.gz",
+        "archive_sha256": "dd6cd05bace1d6f50e5774e0a80da30140da3713a6a09b80635ae60e2212d3fa"
+      },
+      "supported_topics": [
+        "discovery",
+        "country_metadata",
+        "reproducibility"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "man/WDI.Rd",
+        "man/WDIcache.Rd",
+        "man/WDIsearch.Rd"
+      ]
+    },
+    {
+      "file": "WeightIt.txt",
+      "path": "sources/ai-social-science/WeightIt.txt",
+      "bytes": 104015,
+      "lines": 1944,
+      "sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "source_pin": {
+        "kind": "cran",
+        "package": "WeightIt",
+        "version": "2.1.0",
+        "source_url": "https://cran.r-project.org/src/contrib/WeightIt_2.1.0.tar.gz",
+        "archive_sha256": "c8fc198f3292cf4439784462c28965fa031580260439579061c7753d314fb2e7"
+      },
+      "supported_topics": [
+        "weights",
+        "targets",
+        "treatment_types",
+        "longitudinal",
+        "diagnostics",
+        "effect_uncertainty"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "man/glm_weightit.Rd",
+        "man/method_glm.Rd",
+        "man/plot.weightit.Rd",
+        "man/weightit.Rd",
+        "man/weightitMSM.Rd",
+        "vignettes/WeightIt.Rmd"
+      ]
+    },
+    {
+      "file": "brms.txt",
+      "path": "sources/ai-social-science/brms.txt",
+      "bytes": 133523,
+      "lines": 3154,
+      "sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "source_pin": {
+        "kind": "cran",
+        "package": "brms",
+        "version": "2.23.0",
+        "source_url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz",
+        "archive_sha256": "b5f5bb5604ec3f87b3ad99f0da4e6a37d8c5488221e8abe459171340992c37a5"
+      },
+      "supported_topics": [
+        "priors",
+        "multilevel",
+        "ordinal_count",
+        "distributional",
+        "missing_censoring",
+        "prediction",
+        "checks",
+        "cross_validation"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/brmsfamily.Rd",
+        "man/brmsformula.Rd",
+        "man/loo.brmsfit.Rd",
+        "man/mi.Rd",
+        "man/posterior_predict.brmsfit.Rd",
+        "man/pp_check.brmsfit.Rd",
+        "man/set_prior.Rd",
+        "vignettes/brms_families.Rmd"
+      ]
+    },
+    {
+      "file": "cobalt.txt",
+      "path": "sources/ai-social-science/cobalt.txt",
+      "bytes": 90880,
+      "lines": 1268,
+      "sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "source_pin": {
+        "kind": "cran",
+        "package": "cobalt",
+        "version": "5.0.0",
+        "source_url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz",
+        "archive_sha256": "b15f4520db40f2dce693028dc06dc4864d2f81746c2a463d52665fe5fdb56a27"
+      },
+      "supported_topics": [
+        "balance",
+        "plots",
+        "distributional_balance",
+        "overlap",
+        "effective_sample_size",
+        "matching_weighting"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "man/bal.plot.Rd",
+        "man/bal.tab.Rd",
+        "man/bal.tab.matchit.Rd",
+        "man/love.plot.Rd",
+        "vignettes/love.plot.Rmd"
+      ]
+    },
+    {
+      "file": "did.txt",
+      "path": "sources/ai-social-science/did.txt",
+      "bytes": 85598,
+      "lines": 1732,
+      "sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "source_pin": {
+        "kind": "cran",
+        "package": "did",
+        "version": "2.5.1",
+        "source_url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz",
+        "archive_sha256": "d8c09312fff542324640835912cc77de000a705a171288d1738c4a8efc9bbc72"
+      },
+      "supported_topics": [
+        "group_time_att",
+        "staggered_adoption",
+        "controls_assumptions",
+        "anticipation",
+        "aggregation",
+        "event_study",
+        "simultaneous_inference"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/aggte.Rd",
+        "man/att_gt.Rd",
+        "vignettes/did-basics.Rmd"
+      ]
+    },
+    {
+      "file": "dowhy.txt",
+      "path": "sources/ai-social-science/dowhy.txt",
+      "bytes": 103285,
+      "lines": 2770,
+      "sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "source_pin": {
+        "kind": "git",
+        "repository": "py-why/dowhy",
+        "ref": "v0.14",
+        "commit": "178ecc9c690a02f2801c1f70da2695f5744186cc",
+        "version": "v0.14",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "graphs",
+        "identification",
+        "estimands",
+        "adjustment",
+        "estimation",
+        "refutation",
+        "sensitivity",
+        "mediation",
+        "graphical_models"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "docs/source/dowhy.causal_estimators.rst",
+        "docs/source/dowhy.causal_identifier.rst",
+        "docs/source/dowhy.causal_refuters.rst",
+        "docs/source/dowhy.gcm.rst",
+        "docs/source/dowhy.graph_learners.rst",
+        "docs/source/example_notebooks/dowhy_estimation_methods.ipynb",
+        "docs/source/example_notebooks/dowhy_refuter_notebook.ipynb",
+        "docs/source/example_notebooks/gcm_icc.ipynb",
+        "docs/source/example_notebooks/identifying_effects_using_id_algorithm.ipynb",
+        "docs/source/example_notebooks/load_graph_example.ipynb",
+        "docs/source/example_notebooks/sensitivity_analysis_testing.ipynb",
+        "docs/source/getting_started/index.rst",
+        "docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+        "docs/source/user_guide/causal_tasks/quantify_causal_influence/mediation_analysis.rst",
+        "docs/source/user_guide/refuting_causal_estimates/refuting_effect_estimates/sensitivity_analysis/index.rst",
+        "dowhy/causal_identifier/identified_estimand.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "econml.txt",
+      "path": "sources/ai-social-science/econml.txt",
+      "bytes": 171102,
+      "lines": 3903,
+      "sha256": "04b2d2c0a215ffe5c254b7a1fdb57e5a319f8fff3becae56be5b47e6576b6c09",
+      "source_pin": {
+        "kind": "git",
+        "repository": "py-why/EconML",
+        "ref": "v0.17.0",
+        "commit": "f0fc2e7d39d20e1a9d9201233fb7945e88cab0cc",
+        "version": "v0.17.0",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "double_ml",
+        "doubly_robust",
+        "causal_forests",
+        "inference",
+        "sensitivity",
+        "policy"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "doc/spec/estimation/dml.rst",
+        "doc/spec/inference.rst",
+        "econml/dml/causal_forest.py",
+        "econml/dr/_drlearner.py",
+        "econml/policy/_base.py",
+        "econml/validate/sensitivity_analysis.py",
+        "notebooks/OrthoIV and DRIV Examples.ipynb",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "ergm.txt",
+      "path": "sources/ai-social-science/ergm.txt",
+      "bytes": 117748,
+      "lines": 2705,
+      "sha256": "23029e9d591bb3f692a600c1a2713b820c82f0c4ba651cad3283fb0fb8000c03",
+      "source_pin": {
+        "kind": "cran",
+        "package": "ergm",
+        "version": "4.12.0",
+        "source_url": "https://cran.r-project.org/src/contrib/ergm_4.12.0.tar.gz",
+        "archive_sha256": "eb4aef2dd6fc0fe816f4e25962b13c26eaf6c71bc4c96df43fa090a5f9c363b5"
+      },
+      "supported_topics": [
+        "specification",
+        "dependence",
+        "estimation",
+        "simulation",
+        "diagnostics"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "inst/CITATION",
+        "man/ergm.Rd",
+        "man/ergmTerm.Rd",
+        "man/mcmc.diagnostics.Rd",
+        "man/simulate.ergm.Rd",
+        "vignettes/ergm.Rmd"
+      ]
+    },
+    {
+      "file": "esda.txt",
+      "path": "sources/ai-social-science/esda.txt",
+      "bytes": 86977,
+      "lines": 2343,
+      "sha256": "753ede3fec174644cdfbf565bd682d0d5010c7b1195a5b444e2c3483f5d9174a",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pysal/esda",
+        "ref": "v2.10.0",
+        "commit": "6ffd5b66565791cede8703c438c90a819aacd49f",
+        "version": "v2.10.0",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "autocorrelation",
+        "local_clusters",
+        "spatial_statistics"
+      ],
+      "exported_files": [
+        "LICENSE.txt",
+        "docs/source/user-guide/adbscan_berlin_example.ipynb",
+        "docs/source/user-guide/local.md",
+        "esda/geary.py",
+        "esda/moran.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "estimatr.txt",
+      "path": "sources/ai-social-science/estimatr.txt",
+      "bytes": 100511,
+      "lines": 1863,
+      "sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "source_pin": {
+        "kind": "cran",
+        "package": "estimatr",
+        "version": "2.0.1",
+        "source_url": "https://cran.r-project.org/src/contrib/estimatr_2.0.1.tar.gz",
+        "archive_sha256": "fcd5584066480fd472c33fc6048df9d0b7fa24c42d55283111085ab5fe7ac72e"
+      },
+      "supported_topics": [
+        "difference_in_means",
+        "horvitz_thompson",
+        "robust_regression",
+        "covariate_adjustment",
+        "instrumental_variables",
+        "mathematics"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "man/difference_in_means.Rd",
+        "man/horvitz_thompson.Rd",
+        "man/iv_robust.Rd",
+        "man/lm_lin.Rd",
+        "man/lm_robust.Rd",
+        "vignettes/mathematical-notes.Rmd"
+      ]
+    },
+    {
+      "file": "eurostat.txt",
+      "path": "sources/ai-social-science/eurostat.txt",
+      "bytes": 66402,
+      "lines": 1641,
+      "sha256": "24979b8d9de8c49b89058f3ee1e40d21b97e9949ca7af2189f8a941b0e47a809",
+      "source_pin": {
+        "kind": "cran",
+        "package": "eurostat",
+        "version": "4.1.1",
+        "source_url": "https://cran.r-project.org/src/contrib/eurostat_4.1.1.tar.gz",
+        "archive_sha256": "8f5a84c260c30406901d2e9bd8d541eb27ceb82b56f25ad48642e87560f43ca3"
+      },
+      "supported_topics": [
+        "search",
+        "downloads",
+        "labels",
+        "time",
+        "regional_codes",
+        "metadata",
+        "cache"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "inst/CITATION",
+        "man/add_nuts_level.Rd",
+        "man/clean_eurostat_cache.Rd",
+        "man/eurotime2num.Rd",
+        "man/get_eurostat.Rd",
+        "man/get_eurostat_toc.Rd",
+        "man/label_eurostat.Rd",
+        "man/search_eurostat.Rd"
+      ]
+    },
+    {
+      "file": "fabricatr.txt",
+      "path": "sources/ai-social-science/fabricatr.txt",
+      "bytes": 23260,
+      "lines": 567,
+      "sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "source_pin": {
+        "kind": "cran",
+        "package": "fabricatr",
+        "version": "2.0.0",
+        "source_url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz",
+        "archive_sha256": "084512c38d65253bcadeeb9fafdd00c34a11a38ca68e466500153684dbb0f276"
+      },
+      "supported_topics": [
+        "hierarchical",
+        "correlated_variables",
+        "potential_outcomes",
+        "longitudinal",
+        "custom_dgp"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "man/add_level.Rd",
+        "man/correlate.Rd",
+        "man/cross_levels.Rd",
+        "man/fabricate.Rd",
+        "man/potential_outcomes.Rd"
+      ]
+    },
+    {
+      "file": "fixest.txt",
+      "path": "sources/ai-social-science/fixest.txt",
+      "bytes": 175726,
+      "lines": 3658,
+      "sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "source_pin": {
+        "kind": "cran",
+        "package": "fixest",
+        "version": "0.14.2",
+        "source_url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz",
+        "archive_sha256": "17372a789aaf9a3b04e8e0324feaf0f3c3c16f517baeb75e46289340332f0ee9"
+      },
+      "supported_topics": [
+        "fixed_effects",
+        "panel",
+        "iv",
+        "counts",
+        "clustered_covariance",
+        "small_sample",
+        "event_study",
+        "collinearity",
+        "prediction"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/collinearity.Rd",
+        "man/feglm.Rd",
+        "man/feols.Rd",
+        "man/panel.Rd",
+        "man/predict.fixest.Rd",
+        "man/ssc.Rd",
+        "man/sunab.Rd",
+        "man/vcov_hac.Rd",
+        "vignettes/collinearity.Rmd"
+      ]
+    },
+    {
+      "file": "geopandas.txt",
+      "path": "sources/ai-social-science/geopandas.txt",
+      "bytes": 87005,
+      "lines": 2400,
+      "sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "source_pin": {
+        "kind": "git",
+        "repository": "geopandas/geopandas",
+        "ref": "v1.2.0",
+        "commit": "199fc53c8a1b87fe4f11d7a8f69f0d1408d9ef71",
+        "version": "v1.2.0",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "structures",
+        "crs",
+        "joins",
+        "overlays",
+        "distances",
+        "mapping",
+        "io"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE.txt",
+        "doc/source/docs/reference/io.rst",
+        "doc/source/docs/user_guide/data_structures.rst",
+        "doc/source/docs/user_guide/geometric_manipulations.rst",
+        "doc/source/docs/user_guide/mapping.rst",
+        "doc/source/docs/user_guide/mergingdata.rst",
+        "doc/source/docs/user_guide/projections.rst",
+        "doc/source/docs/user_guide/set_operations.rst",
+        "doc/source/getting_started.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "lavaan.txt",
+      "path": "sources/ai-social-science/lavaan.txt",
+      "bytes": 156051,
+      "lines": 2935,
+      "sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "source_pin": {
+        "kind": "cran",
+        "package": "lavaan",
+        "version": "0.7-3",
+        "source_url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz",
+        "archive_sha256": "c1e9ecbd01dde0ada6bda11f0f9e84babfefebf06d1ab5887b4bd8d24ebb6787"
+      },
+      "supported_topics": [
+        "syntax",
+        "confirmatory",
+        "structural_equations",
+        "categorical",
+        "missingness",
+        "multigroup_invariance",
+        "fit",
+        "indirect_effects"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/cfa.Rd",
+        "man/fitMeasures.Rd",
+        "man/lavOptions.Rd",
+        "man/model.syntax.Rd",
+        "man/parameterEstimates.Rd",
+        "man/sem.Rd"
+      ]
+    },
+    {
+      "file": "libpysal.txt",
+      "path": "sources/ai-social-science/libpysal.txt",
+      "bytes": 40292,
+      "lines": 1323,
+      "sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pysal/libpysal",
+        "ref": "v4.15.1",
+        "commit": "bd918875ada2612f20ee64c6866cabd2adc7184e",
+        "version": "v4.15.1",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "weights",
+        "neighbors",
+        "spatial_graph",
+        "examples"
+      ],
+      "exported_files": [
+        "LICENSE.txt",
+        "docs/source/user-guide/data/examples.ipynb",
+        "docs/source/user-guide/graph/intro.md",
+        "docs/source/user-guide/weights/intro.md",
+        "libpysal/examples/base.py",
+        "libpysal/weights/distance.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "lme4.txt",
+      "path": "sources/ai-social-science/lme4.txt",
+      "bytes": 301583,
+      "lines": 6308,
+      "sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "lme4",
+        "version": "2.1-0",
+        "source_url": "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz",
+        "archive_sha256": "361d6eba45826b6ff4972eac57d400c4c7198506430418217af693adedd54b4b"
+      },
+      "supported_topics": [
+        "linear_mixed",
+        "generalized_mixed",
+        "random_effects",
+        "prediction",
+        "convergence",
+        "singularity",
+        "comparison",
+        "computation"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/convergence.Rd",
+        "man/glmer.Rd",
+        "man/isSingular.Rd",
+        "man/lmer.Rd",
+        "man/mkMerMod.Rd",
+        "man/predict.merMod.Rd",
+        "vignettes/glmer.Rnw",
+        "vignettes/lmer.Rnw",
+        "vignettes/lmerperf.Rmd"
+      ]
+    },
+    {
+      "file": "marginaleffects.txt",
+      "path": "sources/ai-social-science/marginaleffects.txt",
+      "bytes": 276612,
+      "lines": 4044,
+      "sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "marginaleffects",
+        "version": "1.0.0",
+        "source_url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz",
+        "archive_sha256": "950c3ca5398d22f2847cca8ec8c00b06c709b57d505eb249382d5addbaa350ff"
+      },
+      "supported_topics": [
+        "predictions",
+        "comparisons",
+        "slopes",
+        "standardization",
+        "weighting",
+        "uncertainty",
+        "hypotheses",
+        "equivalence"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/comparisons.Rd",
+        "man/datagrid.Rd",
+        "man/get_vcov.Rd",
+        "man/hypotheses.Rd",
+        "man/predictions.Rd",
+        "man/slopes.Rd"
+      ]
+    },
+    {
+      "file": "mesa.txt",
+      "path": "sources/ai-social-science/mesa.txt",
+      "bytes": 36190,
+      "lines": 907,
+      "sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "source_pin": {
+        "kind": "git",
+        "repository": "projectmesa/mesa",
+        "ref": "v3.5.2",
+        "commit": "15746252faefbfd80cd4c19dca59c6adb91b37b0",
+        "version": "v3.5.2",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "agents",
+        "activation",
+        "space",
+        "data_collection",
+        "sweeps",
+        "sensitivity",
+        "models"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "docs/apis/agent.md",
+        "docs/apis/agentset.md",
+        "docs/apis/batchrunner.md",
+        "docs/apis/datacollection.md",
+        "docs/apis/space.md",
+        "docs/getting_started.md",
+        "mesa/examples/basic/schelling/app.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "metafor.txt",
+      "path": "sources/ai-social-science/metafor.txt",
+      "bytes": 281685,
+      "lines": 2704,
+      "sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "source_pin": {
+        "kind": "cran",
+        "package": "metafor",
+        "version": "5.2-1",
+        "source_url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz",
+        "archive_sha256": "25c421cf52279294b11ab3166adfeb327dd22034a03a46487f081a19a163339b"
+      },
+      "supported_topics": [
+        "effect_sizes",
+        "random_mixed",
+        "meta_regression",
+        "dependent_effects",
+        "heterogeneity",
+        "influence",
+        "publication_bias",
+        "plots"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/escalc.Rd",
+        "man/funnel.Rd",
+        "man/influence.rma.mv.Rd",
+        "man/regtest.Rd",
+        "man/rma.mv.Rd",
+        "man/rma.uni.Rd"
+      ]
+    },
+    {
+      "file": "mice.txt",
+      "path": "sources/ai-social-science/mice.txt",
+      "bytes": 82747,
+      "lines": 1992,
+      "sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "source_pin": {
+        "kind": "cran",
+        "package": "mice",
+        "version": "3.19.0",
+        "source_url": "https://cran.r-project.org/src/contrib/mice_3.19.0.tar.gz",
+        "archive_sha256": "b87e57d1834043f41afe9e30bba572e4c7227d5bb1973eb477297f298919d221"
+      },
+      "supported_topics": [
+        "missingness",
+        "predictors",
+        "methods",
+        "passive",
+        "multilevel",
+        "convergence",
+        "pooling",
+        "diagnostics"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/bwplot.mids.Rd",
+        "man/make.predictorMatrix.Rd",
+        "man/md.pattern.Rd",
+        "man/mice.Rd",
+        "man/mice.impute.2l.bin.Rd",
+        "man/mice.impute.rf.Rd",
+        "man/pool.Rd",
+        "man/stripplot.mids.Rd"
+      ]
+    },
+    {
+      "file": "mirt.txt",
+      "path": "sources/ai-social-science/mirt.txt",
+      "bytes": 92566,
+      "lines": 2340,
+      "sha256": "d0b4d7adf61c6e0dccb3007b99aff7f91f1e809a120ebf2408b2d39672f3a7dc",
+      "source_pin": {
+        "kind": "cran",
+        "package": "mirt",
+        "version": "1.48",
+        "source_url": "https://cran.r-project.org/src/contrib/mirt_1.48.tar.gz",
+        "archive_sha256": "748dc043825630b302eabc483ec8a718de4552ccf53c21c1d6bad8cf0fcb0d28"
+      },
+      "supported_topics": [
+        "multidimensional",
+        "parameters",
+        "information",
+        "fit",
+        "multigroup",
+        "simulation"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/M2.Rd",
+        "man/fscores.Rd",
+        "man/iteminfo.Rd",
+        "man/mirt.model.Rd",
+        "man/multipleGroup.Rd",
+        "man/simdata.Rd"
+      ]
+    },
+    {
+      "file": "network.txt",
+      "path": "sources/ai-social-science/network.txt",
+      "bytes": 119968,
+      "lines": 1963,
+      "sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "source_pin": {
+        "kind": "cran",
+        "package": "network",
+        "version": "1.20.0",
+        "source_url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz",
+        "archive_sha256": "55d956be5b4e0f56931fdf1f44ca66c7f1aaafd2b859a01901c2ff248cec851f"
+      },
+      "supported_topics": [
+        "representation",
+        "attributes",
+        "descriptive_measures",
+        "conversion"
+      ],
+      "exported_files": [
+        "COPYING",
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/as.network.matrix.Rd",
+        "man/attribute.methods.Rd",
+        "man/network.Rd",
+        "man/network.size.Rd",
+        "vignettes/networkVignette.Rnw"
+      ]
+    },
+    {
+      "file": "openfisca.txt",
+      "path": "sources/ai-social-science/openfisca.txt",
+      "bytes": 77388,
+      "lines": 1777,
+      "sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "source_pin": {
+        "kind": "git",
+        "repository": "openfisca/openfisca-doc",
+        "ref": null,
+        "commit": "35577e3c38b3439695df77dde859ea21a7c99125",
+        "version": "commit:35577e3c38b3439695df77dde859ea21a7c99125",
+        "release_tag_available": false
+      },
+      "supported_topics": [
+        "entities",
+        "variables",
+        "parameters",
+        "periods",
+        "legislation",
+        "country_packages",
+        "reforms",
+        "simulation",
+        "population",
+        "testing",
+        "tracing"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "source/coding-the-legislation/legislation_parameters.md",
+        "source/contribute/tests.md",
+        "source/installation/install-country-package.md",
+        "source/key-concepts/parameters.md",
+        "source/key-concepts/periods_instants.md",
+        "source/key-concepts/reforms.md",
+        "source/key-concepts/simulation.md",
+        "source/key-concepts/variables.md",
+        "source/openfisca-python-api/entities.rst",
+        "source/openfisca-python-api/populations.rst",
+        "source/openfisca-python-api/tracer.rst"
+      ]
+    },
+    {
+      "file": "policyengine_us.txt",
+      "path": "sources/ai-social-science/policyengine_us.txt",
+      "bytes": 41349,
+      "lines": 845,
+      "sha256": "cc4fe05a0c18d58a0c078c3bf64dbea492aa389a40a38769099b6fc769cd23ae",
+      "source_pin": {
+        "kind": "git",
+        "repository": "PolicyEngine/policyengine-us",
+        "ref": "1.44.1",
+        "commit": "cfba583a0b18d4ce97d6a2ffae3a05458b24b745",
+        "version": "1.44.1",
+        "release_tag_available": true
+      },
+      "supported_topics": [],
+      "exported_files": [
+        "LICENSE",
+        "policyengine_us/variables/household/demographic/household/household_size.py",
+        "policyengine_us/variables/household/demographic/identifiers/tax_unit_id.py"
+      ]
+    },
+    {
+      "file": "psych.txt",
+      "path": "sources/ai-social-science/psych.txt",
+      "bytes": 85536,
+      "lines": 991,
+      "sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "psych",
+        "version": "2.6.9",
+        "source_url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz",
+        "archive_sha256": "81cfacc5254b139323275a35cf0238dbefd23783b6deb3f4e01a40b0f2b2147f"
+      },
+      "supported_topics": [
+        "scoring",
+        "reliability",
+        "retention",
+        "rotation"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/VSS.Rd",
+        "man/alpha.Rd",
+        "man/fa.Rd",
+        "man/reverse.code.Rd"
+      ]
+    },
+    {
+      "file": "quanteda.textmodels.txt",
+      "path": "sources/ai-social-science/quanteda.textmodels.txt",
+      "bytes": 25442,
+      "lines": 599,
+      "sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "source_pin": {
+        "kind": "cran",
+        "package": "quanteda.textmodels",
+        "version": "0.9.10",
+        "source_url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz",
+        "archive_sha256": "1182375c7b16285d748c50227c2ade54b91d9364ed8038521a98879205a01979"
+      },
+      "supported_topics": [
+        "classification",
+        "scaling",
+        "diagnostics"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "man/as.summary.textmodel.Rd",
+        "man/textmodel_nb.Rd",
+        "man/textmodel_wordfish.Rd"
+      ]
+    },
+    {
+      "file": "quanteda.textstats.txt",
+      "path": "sources/ai-social-science/quanteda.textstats.txt",
+      "bytes": 27285,
+      "lines": 687,
+      "sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "source_pin": {
+        "kind": "cran",
+        "package": "quanteda.textstats",
+        "version": "0.97.2",
+        "source_url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz",
+        "archive_sha256": "36db8f7a19627983ceeefc726a3d7fe0e9ff5685597dab82e2354b4e255ff42f"
+      },
+      "supported_topics": [
+        "similarity",
+        "collocations",
+        "descriptives"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/textstat_collocations.Rd",
+        "man/textstat_frequency.Rd",
+        "man/textstat_simil.Rd"
+      ]
+    },
+    {
+      "file": "quanteda.txt",
+      "path": "sources/ai-social-science/quanteda.txt",
+      "bytes": 50754,
+      "lines": 1278,
+      "sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "source_pin": {
+        "kind": "cran",
+        "package": "quanteda",
+        "version": "4.5.1",
+        "source_url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz",
+        "archive_sha256": "e12880392e72ee43b9f303114cdbbc86853ca6cc3d41c4bd30fd866812ac9c54"
+      },
+      "supported_topics": [
+        "corpus_metadata",
+        "tokenization",
+        "multilingual",
+        "dictionaries",
+        "weighting",
+        "collocations"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/corpus.Rd",
+        "man/dfm_weight.Rd",
+        "man/dictionary.Rd",
+        "man/is.collocations.Rd",
+        "man/tokens.Rd"
+      ]
+    },
+    {
+      "file": "randomizr.txt",
+      "path": "sources/ai-social-science/randomizr.txt",
+      "bytes": 60665,
+      "lines": 1115,
+      "sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "source_pin": {
+        "kind": "cran",
+        "package": "randomizr",
+        "version": "2.0.1",
+        "source_url": "https://cran.r-project.org/src/contrib/randomizr_2.0.1.tar.gz",
+        "archive_sha256": "c39360413d4a8887d5358b44c42dcda0970e125a7b064ad02cf738702867e0b5"
+      },
+      "supported_topics": [
+        "simple_complete",
+        "blocked",
+        "clustered",
+        "block_clustered",
+        "probabilities",
+        "sampling",
+        "declarations"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "inst/CITATION",
+        "man/block_and_cluster_ra.Rd",
+        "man/block_ra.Rd",
+        "man/block_ra_probabilities.Rd",
+        "man/cluster_ra.Rd",
+        "man/declare_ra.Rd",
+        "man/draw_rs.Rd",
+        "man/simple_ra.Rd"
+      ]
+    },
+    {
+      "file": "rddensity.txt",
+      "path": "sources/ai-social-science/rddensity.txt",
+      "bytes": 32660,
+      "lines": 702,
+      "sha256": "d64556df5741d66ed402660ecd0345929e9f291a3a4f1d8ba37cb892131a2a40",
+      "source_pin": {
+        "kind": "cran",
+        "package": "rddensity",
+        "version": "3.0",
+        "source_url": "https://cran.r-project.org/src/contrib/rddensity_3.0.tar.gz",
+        "archive_sha256": "a9c45ab0f6b86ead4d91084db16513d4156b7f59b0472510b63deb5dee6f305d"
+      },
+      "supported_topics": [
+        "manipulation_test",
+        "plots",
+        "bandwidth"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "man/rdbwdensity.Rd",
+        "man/rddensity.Rd",
+        "man/rdplotdensity.Rd"
+      ]
+    },
+    {
+      "file": "rdhs.txt",
+      "path": "sources/ai-social-science/rdhs.txt",
+      "bytes": 44186,
+      "lines": 1146,
+      "sha256": "59ae2f6a0215cba8dec1b92032af0bd4f080ab357cfbfd5360b84a5ac4b97024",
+      "source_pin": {
+        "kind": "cran",
+        "package": "rdhs",
+        "version": "0.8.1",
+        "source_url": "https://cran.r-project.org/src/contrib/rdhs_0.8.1.tar.gz",
+        "archive_sha256": "679d3bddedb4e12b603e5023b0142243ec5356886b9479e68d338eb8dca24544"
+      },
+      "supported_topics": [
+        "survey_discovery",
+        "indicators",
+        "authorized_microdata",
+        "labels",
+        "recode",
+        "geography"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "inst/CITATION",
+        "man/dhs_data.Rd",
+        "man/dhs_gps_data_format.Rd",
+        "man/dhs_surveys.Rd",
+        "man/extract_dhs.Rd",
+        "man/get_datasets.Rd"
+      ]
+    },
+    {
+      "file": "rdlocrand.txt",
+      "path": "sources/ai-social-science/rdlocrand.txt",
+      "bytes": 35684,
+      "lines": 738,
+      "sha256": "b443a66c4f12e89aea57741714b9ccee1756a75082a1d62cf850db9f7e7635c2",
+      "source_pin": {
+        "kind": "cran",
+        "package": "rdlocrand",
+        "version": "3.0",
+        "source_url": "https://cran.r-project.org/src/contrib/rdlocrand_3.0.tar.gz",
+        "archive_sha256": "31f14db289d4dfbf4cb5712e320148013baeb5e41fbab13cd18b5dd83a6e7496"
+      },
+      "supported_topics": [
+        "window",
+        "inference",
+        "sensitivity",
+        "bounds"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "man/rdrandinf.Rd",
+        "man/rdrbounds.Rd",
+        "man/rdsensitivity.Rd",
+        "man/rdwinselect.Rd"
+      ]
+    },
+    {
+      "file": "rdmulti.txt",
+      "path": "sources/ai-social-science/rdmulti.txt",
+      "bytes": 22458,
+      "lines": 675,
+      "sha256": "f5fadad0ad0c1cec96eb99ea8ad8cf821aacbbff5ee23b822d9b0667a8a33a83",
+      "source_pin": {
+        "kind": "cran",
+        "package": "rdmulti",
+        "version": "2.0.0",
+        "source_url": "https://cran.r-project.org/src/contrib/rdmulti_2.0.0.tar.gz",
+        "archive_sha256": "f83e0196e9ca7e7a4d576e0e9fb25ca49a9397af1502ecffb0a1f679c6adef6d"
+      },
+      "supported_topics": [
+        "multiple_cutoffs",
+        "multiple_scores",
+        "plots"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "man/rdmc.Rd",
+        "man/rdmcplot.Rd",
+        "man/rdms.Rd"
+      ]
+    },
+    {
+      "file": "rdpower.txt",
+      "path": "sources/ai-social-science/rdpower.txt",
+      "bytes": 29806,
+      "lines": 643,
+      "sha256": "a9a1d25c99ca0a6f56c76066ba11ae8a70d0580e76de397f1452478038b88d5a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "rdpower",
+        "version": "3.0",
+        "source_url": "https://cran.r-project.org/src/contrib/rdpower_3.0.tar.gz",
+        "archive_sha256": "99bb59aa5ef01adc1c69eefb25fe7fd3e9e3003c767f497b79b16229bd83e305"
+      },
+      "supported_topics": [
+        "power",
+        "sample_size",
+        "detectable_effect"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "man/rdmde.Rd",
+        "man/rdpower.Rd",
+        "man/rdsampsi.Rd"
+      ]
+    },
+    {
+      "file": "rdrobust.txt",
+      "path": "sources/ai-social-science/rdrobust.txt",
+      "bytes": 52458,
+      "lines": 697,
+      "sha256": "e7329ae8a948452a326090956004b750c6872b1c2e073bdcabf6802107f19776",
+      "source_pin": {
+        "kind": "cran",
+        "package": "rdrobust",
+        "version": "4.1.1",
+        "source_url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz",
+        "archive_sha256": "3d860f2531154b6de816c6d8836e11018bf70b866757057bd753490e12d8ae33"
+      },
+      "supported_topics": [
+        "estimation",
+        "bandwidth",
+        "plots",
+        "bias_correction"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "man/rdbwselect.Rd",
+        "man/rdplot.Rd",
+        "man/rdrobust.Rd"
+      ]
+    },
+    {
+      "file": "renv.txt",
+      "path": "sources/ai-social-science/renv.txt",
+      "bytes": 64151,
+      "lines": 1671,
+      "sha256": "664d85d1100e3138c028842f8ba0ad6e5d20d26af6311ff5b936345e9c76f8ee",
+      "source_pin": {
+        "kind": "cran",
+        "package": "renv",
+        "version": "1.3.1",
+        "source_url": "https://cran.r-project.org/src/contrib/renv_1.3.1.tar.gz",
+        "archive_sha256": "e16281908ddf0ed6f8f6f8ad3f2cc4788af6de04c1ab223517aa1cc9acb30731"
+      },
+      "supported_topics": [
+        "initialization",
+        "snapshots",
+        "lockfile",
+        "restoration",
+        "sources",
+        "system_dependencies",
+        "ci"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "man/dependencies.Rd",
+        "man/init.Rd",
+        "man/lockfile.Rd",
+        "man/restore.Rd",
+        "man/snapshot.Rd",
+        "vignettes/ci.Rmd",
+        "vignettes/package-sources.Rmd"
+      ]
+    },
+    {
+      "file": "sensemakr.txt",
+      "path": "sources/ai-social-science/sensemakr.txt",
+      "bytes": 73100,
+      "lines": 1598,
+      "sha256": "ff500e83a8cde11dad4831c87e8b4c765fff9686289a55fdcfd522e0e8749c90",
+      "source_pin": {
+        "kind": "cran",
+        "package": "sensemakr",
+        "version": "0.1.6",
+        "source_url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz",
+        "archive_sha256": "bf27b92781f4746cdc7b2401d592c674baf0b05286573a936a2b24ccf3ad9be4"
+      },
+      "supported_topics": [
+        "sensitivity",
+        "partial_r2",
+        "robustness",
+        "benchmarking",
+        "adjusted_estimates",
+        "plots"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "man/adjusted_estimate.Rd",
+        "man/ovb_bounds.Rd",
+        "man/ovb_contour_plot.Rd",
+        "man/partial_r2.Rd",
+        "man/robustness_value.Rd",
+        "man/sensemakr.Rd",
+        "vignettes/sensemakr.Rmd"
+      ]
+    },
+    {
+      "file": "sf.txt",
+      "path": "sources/ai-social-science/sf.txt",
+      "bytes": 60619,
+      "lines": 1463,
+      "sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "source_pin": {
+        "kind": "cran",
+        "package": "sf",
+        "version": "1.1-3",
+        "source_url": "https://cran.r-project.org/src/contrib/sf_1.1-3.tar.gz",
+        "archive_sha256": "58b6ac4fc001ca03d358c1c227f86a52a18822e52abb56a25b548b2f8b74cd59"
+      },
+      "supported_topics": [
+        "structures",
+        "crs",
+        "transformation",
+        "validity",
+        "joins",
+        "intersection",
+        "distances",
+        "aggregation",
+        "io"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "inst/CITATION",
+        "man/aggregate.sf.Rd",
+        "man/geos_binary_ops.Rd",
+        "man/geos_measures.Rd",
+        "man/st_cast_sfc_default.Rd",
+        "man/st_crs.Rd",
+        "man/st_join.Rd",
+        "man/st_read.Rd",
+        "man/st_transform.Rd",
+        "man/valid.Rd"
+      ]
+    },
+    {
+      "file": "spreg.txt",
+      "path": "sources/ai-social-science/spreg.txt",
+      "bytes": 138706,
+      "lines": 3926,
+      "sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pysal/spreg",
+        "ref": "v1.9.1",
+        "commit": "b1350d4beeba3eec3c7388d2ffc7a71521736196",
+        "version": "v1.9.1",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "regression",
+        "panel",
+        "diagnostics",
+        "examples"
+      ],
+      "exported_files": [
+        "LICENSE.txt",
+        "docs/tutorials.rst",
+        "notebooks/GM_Lag_example.ipynb",
+        "notebooks/LICENSE",
+        "pyproject.toml",
+        "spreg/diagnostics.py",
+        "spreg/ols.py",
+        "spreg/panel.py"
+      ]
+    },
+    {
+      "file": "stan.txt",
+      "path": "sources/ai-social-science/stan.txt",
+      "bytes": 155221,
+      "lines": 4288,
+      "sha256": "581e9677fd7c2cb9db8a3dd4ab81a3a8267de1440b1cd6354acdbe6e46a1081e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "stan-dev/docs",
+        "ref": "v2.23",
+        "commit": "ea4aec9eac0dcd66d211fab9269c35f7b4ded053",
+        "version": "v2.23",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "probability_models",
+        "reparameterization",
+        "hmc_diagnostics",
+        "posterior_checks",
+        "simulation_calibration"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "src/reference-manual/diagnostics.Rmd",
+        "src/stan-users-guide/posterior-predictive-checks.Rmd",
+        "src/stan-users-guide/regression.Rmd",
+        "src/stan-users-guide/reparameterization.Rmd",
+        "src/stan-users-guide/simulation-based-calibration.Rmd"
+      ]
+    },
+    {
+      "file": "statnet.txt",
+      "path": "sources/ai-social-science/statnet.txt",
+      "bytes": 14894,
+      "lines": 343,
+      "sha256": "82bc91e1e484ca380a2e13c97c983d96583c53467bde1299905e5b63f6cad31b",
+      "source_pin": {
+        "kind": "cran",
+        "package": "statnet",
+        "version": "2019.6",
+        "source_url": "https://cran.r-project.org/src/contrib/statnet_2019.6.tar.gz",
+        "archive_sha256": "0903e1a81ed1b6289359cefd12da1424c92456d19e062c3f74197b69e536b29d"
+      },
+      "supported_topics": [
+        "overview",
+        "workflow"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "inst/CITATION",
+        "man/update_statnet.Rd"
+      ]
+    },
+    {
+      "file": "statsmodels.txt",
+      "path": "sources/ai-social-science/statsmodels.txt",
+      "bytes": 115086,
+      "lines": 3652,
+      "sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statsmodels/statsmodels",
+        "ref": "v0.15.0",
+        "commit": "278ff9950636cdd4939b4055e339a8e681d79cab",
+        "version": "v0.15.0",
+        "release_tag_available": true
+      },
+      "supported_topics": [
+        "ols",
+        "glm",
+        "discrete",
+        "counts",
+        "repeated_observations",
+        "time_series",
+        "covariance",
+        "tests",
+        "diagnostics"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE.txt",
+        "docs/source/contrasts.rst",
+        "docs/source/diagnostic.rst",
+        "docs/source/discretemod.rst",
+        "docs/source/gee.rst",
+        "docs/source/glm.rst",
+        "docs/source/tools.rst",
+        "docs/source/tsa.rst",
+        "examples/python/count_hurdle.py",
+        "examples/python/ols.py",
+        "examples/python/regression_diagnostics.py",
+        "examples/python/robust_models_0.py",
+        "examples/python/tsa_dates.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "stm.txt",
+      "path": "sources/ai-social-science/stm.txt",
+      "bytes": 149982,
+      "lines": 2167,
+      "sha256": "4bcb45797aed43a04c8a3f3e2d13e800a6b5a1d749e66e610aec991ed4d90396",
+      "source_pin": {
+        "kind": "cran",
+        "package": "stm",
+        "version": "1.3.8",
+        "source_url": "https://cran.r-project.org/src/contrib/stm_1.3.8.tar.gz",
+        "archive_sha256": "4eb67beb587fdafd2a1f87024cdbe5dc3d481e24a7640a14deb9eb9e583c466f"
+      },
+      "supported_topics": [
+        "preparation",
+        "topic_number",
+        "covariates",
+        "effects",
+        "coherence",
+        "exclusivity",
+        "heldout",
+        "interpretation"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "inst/CITATION",
+        "man/estimateEffect.Rd",
+        "man/exclusivity.Rd",
+        "man/labelTopics.Rd",
+        "man/make.heldout.Rd",
+        "man/prepDocuments.Rd",
+        "man/searchK.Rd",
+        "man/semanticCoherence.Rd",
+        "man/stm.Rd",
+        "vignettes/stmVignette.Rnw"
+      ]
+    },
+    {
+      "file": "survey.txt",
+      "path": "sources/ai-social-science/survey.txt",
+      "bytes": 75512,
+      "lines": 1766,
+      "sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "source_pin": {
+        "kind": "cran",
+        "package": "survey",
+        "version": "4.5",
+        "source_url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz",
+        "archive_sha256": "8a2ab01759f9acf6000274255edf00e342dfbf320a39fb76d42594e4d262b519"
+      },
+      "supported_topics": [
+        "design",
+        "replicate_weights",
+        "calibration",
+        "raking",
+        "domains",
+        "weighted_regression",
+        "weights_fpc"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "inst/COPYING",
+        "man/calibrate.Rd",
+        "man/rake.Rd",
+        "man/svrepdesign.Rd",
+        "man/svyby.Rd",
+        "man/svydesign.Rd",
+        "man/svyglm.Rd",
+        "vignettes/precalibrated.Rnw"
+      ]
+    },
+    {
+      "file": "survival.txt",
+      "path": "sources/ai-social-science/survival.txt",
+      "bytes": 162099,
+      "lines": 4019,
+      "sha256": "d15c385089e9a7048b79001d71ce8309f5d720487dca78120232de436ad96630",
+      "source_pin": {
+        "kind": "cran",
+        "package": "survival",
+        "version": "3.8-12",
+        "source_url": "https://cran.r-project.org/src/contrib/survival_3.8-12.tar.gz",
+        "archive_sha256": "ebb70d9a4e7e8ad7f886a563184d6f079e64c0591a0bce219ae90967f0bdf994"
+      },
+      "supported_topics": [
+        "curves",
+        "cox",
+        "ph_diagnostics",
+        "time_dependent",
+        "recurrent_events",
+        "multistate",
+        "competing_events"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/cox.zph.Rd",
+        "man/coxph.Rd",
+        "man/finegray.Rd",
+        "man/survfit.Rd",
+        "man/tmerge.Rd",
+        "noweb/coxph.Rnw",
+        "noweb/finegray.Rnw",
+        "noweb/survfit.Rnw",
+        "noweb/tmerge.Rnw"
+      ]
+    },
+    {
+      "file": "synthdid.txt",
+      "path": "sources/ai-social-science/synthdid.txt",
+      "bytes": 38598,
+      "lines": 939,
+      "sha256": "a5ede139c2fb24a2ca533a3f8523aaebf4a1ffaea06414a31950096eb5d0b82e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "synth-inference/synthdid",
+        "ref": null,
+        "commit": "70c1ce3eac58e28c30b67435ca377bb48baa9b8a",
+        "version": "commit:70c1ce3eac58e28c30b67435ca377bb48baa9b8a",
+        "release_tag_available": false
+      },
+      "supported_topics": [
+        "panel_setup",
+        "estimation",
+        "weights",
+        "inference",
+        "plots",
+        "replication"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "man/panel.matrices.Rd",
+        "man/synthdid_controls.Rd",
+        "man/synthdid_estimate.Rd",
+        "man/synthdid_plot.Rd",
+        "man/synthdid_se.Rd",
+        "vignettes/synthdid.Rmd"
+      ]
+    },
+    {
+      "file": "targets.txt",
+      "path": "sources/ai-social-science/targets.txt",
+      "bytes": 102135,
+      "lines": 2269,
+      "sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "source_pin": {
+        "kind": "cran",
+        "package": "targets",
+        "version": "1.12.0",
+        "source_url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz",
+        "archive_sha256": "9ae2e0edd25bf5f34eb97f566e74073fdbe8bd968b43475a964882875fa3a06e"
+      },
+      "supported_topics": [
+        "graphs",
+        "branching",
+        "cache",
+        "seeds",
+        "files",
+        "parallel",
+        "debugging"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "inst/CITATION",
+        "man/tar_group.Rd",
+        "man/tar_make.Rd",
+        "man/tar_meta.Rd",
+        "man/tar_option_set.Rd",
+        "man/tar_target.Rd",
+        "man/tar_visnetwork.Rd"
+      ]
+    },
+    {
+      "file": "tergm.txt",
+      "path": "sources/ai-social-science/tergm.txt",
+      "bytes": 63354,
+      "lines": 1511,
+      "sha256": "8514ea38fbff888c93a8362d6b28638a42dd357ae3a53b7b17d04047a5ee45db",
+      "source_pin": {
+        "kind": "cran",
+        "package": "tergm",
+        "version": "4.2.2",
+        "source_url": "https://cran.r-project.org/src/contrib/tergm_4.2.2.tar.gz",
+        "archive_sha256": "6cd5f8ea0e1c5b08e2eec245342be5b652d9991d98af8df07dffac18a9d45f4f"
+      },
+      "supported_topics": [
+        "temporal_models",
+        "separable_models",
+        "simulation"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "inst/CITATION",
+        "man/simulate.tergm.Rd",
+        "man/stergm.Rd",
+        "man/tergm.Rd",
+        "vignettes/tergm4_conversion.Rmd"
+      ]
+    },
+    {
+      "file": "tidycensus.txt",
+      "path": "sources/ai-social-science/tidycensus.txt",
+      "bytes": 25775,
+      "lines": 603,
+      "sha256": "d148b520b35a4e610fa2fd7f2b39aa8cf5b3ef42d0782aa98b7e5827a98be8e9",
+      "source_pin": {
+        "kind": "cran",
+        "package": "tidycensus",
+        "version": "2.0.0",
+        "source_url": "https://cran.r-project.org/src/contrib/tidycensus_2.0.0.tar.gz",
+        "archive_sha256": "c8b06fb6448541ea4a9b9479e019b44c2c1f67924a4560a3bdb110d47fa05fbf"
+      },
+      "supported_topics": [
+        "retrieval",
+        "variables",
+        "geography",
+        "uncertainty",
+        "microdata",
+        "spatial"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "LICENSE",
+        "README.md",
+        "man/get_acs.Rd",
+        "man/get_pums.Rd",
+        "man/load_variables.Rd",
+        "man/moe_sum.Rd"
+      ]
+    }
+  ],
+  "original_archive": {
+    "path": "sources/ai-social-science/social_science_selected_documentation.zip",
+    "sha256": "db35d911d7abbe90993317e899ffb797f98c4541aa5d384d9860b9dc0d77d7b6",
+    "library_file_id": "libfile_4372fe07a3e481919bd1483d127d246c"
+  },
+  "original_provenance": {
+    "path": "sources/ai-social-science/coverage_and_provenance.json",
+    "sha256": "b9396b859d36ef92ca9d4b7ceb0e6c1e67c73623dc19a011b098e904470b5bdf"
+  },
+  "source_pins": {
+    "path": "sources/ai-social-science/source_pins.json",
+    "sha256": "17744291565095a3241f93e43b92a45931cb37f57cd0e80581516abd86d66ca3"
+  },
+  "authored_skill_compendium": "sources/ai-social-science/SpontAlign-Autoresearch-AI-for-Social-Science-Skills.txt",
+  "methodological_anchors": "sources/ai-social-science/questionnaire-methods.md"
+}

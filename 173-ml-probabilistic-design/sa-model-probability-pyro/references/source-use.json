@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-model-probability-pyro",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "pyro:12",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/pyro.txt",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 20147,
+      "end_line": 20245,
+      "source_label": "pyro/poutine/plate_messenger.py",
+      "excerpt_sha256": "8f9ba437f5ebad3e4cf3614fdcdd0b89678efb1bf2306ce26c74bcff0b51d982",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyro:15",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/pyro.txt",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 13087,
+      "end_line": 13257,
+      "source_label": "pyro/infer/svi.py",
+      "excerpt_sha256": "1877c36789af29f1ff3c170bdde9c3280f59c21a1b0e132f0f88095eb89de7ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyro:16",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/pyro.txt",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 7253,
+      "end_line": 7500,
+      "source_label": "pyro/infer/elbo.py",
+      "excerpt_sha256": "5e98a8971880afb68f486b7178609d9084de9be50026cb552670fe11b2caa62c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyro:21",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/pyro.txt",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 2825,
+      "end_line": 3285,
+      "source_label": "pyro/infer/mcmc/hmc.py",
+      "excerpt_sha256": "2b6afa0c5176e9a23ea30e9712491a6e9e13866d24fec34c88f9452ad4b80629",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyro:22",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/pyro.txt",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 5432,
+      "end_line": 5962,
+      "source_label": "pyro/infer/mcmc/nuts.py",
+      "excerpt_sha256": "4bfef8a4c6f1cf3d95e1c55186dba9a1e43b7cc33277e654202460534ef9f7cd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyro:23",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/pyro.txt",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 5963,
+      "end_line": 6613,
+      "source_label": "pyro/infer/predictive.py",
+      "excerpt_sha256": "45c44b821bab675eee3559d62c07cef08782bab11a89461f62518832ca752767",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

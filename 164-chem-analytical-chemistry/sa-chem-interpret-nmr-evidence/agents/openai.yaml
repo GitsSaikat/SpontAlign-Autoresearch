@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interpret NMR evidence"
+  short_description: "Interpret NMR evidence for research"
+  default_prompt: "Use $sa-chem-interpret-nmr-evidence to investigate this chemical question. Recover state and conventions, derive rival predictions, execute a bounded informative study, challenge findings and preserve evidence."

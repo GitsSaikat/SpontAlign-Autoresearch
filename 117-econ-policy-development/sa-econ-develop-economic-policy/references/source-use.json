@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-develop-economic-policy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfisca-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1015,
+      "end_line": 1037,
+      "source_label": "reforms.md",
+      "excerpt_sha256": "ed2a3ff1b994df99d57bad7d71915735cba9f1ab2c58df7e5e0c3aa8062b9129"
+    },
+    {
+      "source_id": "openfisca-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1187,
+      "end_line": 1422,
+      "source_label": "tracer.rst",
+      "excerpt_sha256": "e5d11878e2506fcac81cabb945abc0739997a11131c9635546b1d0800c688978",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "9bf96f3c4a2226c2b92a6e4b6f049c34c5aaec61c6b8644f2c68907efd815a28",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 987,
+      "end_line": 1091,
+      "source_label": "policy.md",
+      "excerpt_sha256": "c5b78b9c3e42be18a91d6de9209cdc6f32b4d23088e0770438571500d62a4643",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 661,
+      "end_line": 1494,
+      "source_label": "government.md",
+      "excerpt_sha256": "3a7c4a3640d4c8a048386331b7c66e08ca432a64c395873023833c877c5ab0dc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 158,
+      "end_line": 272,
+      "source_label": "README.md",
+      "excerpt_sha256": "735d2d8252b3f5206c194987705f5f28387da9b4f97538cb8aaef6bde62e0b75",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

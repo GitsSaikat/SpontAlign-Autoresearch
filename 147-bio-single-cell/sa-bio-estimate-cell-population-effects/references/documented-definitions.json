@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-estimate-cell-population-effects",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scvi_tools:9",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 158,
+      "end_line": 228,
+      "url": "https://github.com/scverse/scvi-tools/blob/a83b4d09c20c6e1ab32633138014e9b9755cc488/docs/user_guide/background/differential_abundance.md",
+      "file": "scvi_tools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scvi_tools:10",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 318,
+      "end_line": 549,
+      "url": "https://github.com/scverse/scvi-tools/blob/a83b4d09c20c6e1ab32633138014e9b9755cc488/docs/user_guide/background/differential_expression.md",
+      "file": "scvi_tools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgeR:6",
+      "source_sha256": "319cd40eb8d049bd7372272f54e0cc1614897b82dc04ed0ba05b6f77dd22f296",
+      "start_line": 32,
+      "end_line": 5738,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/edgeR_4.10.7.tar.gz#vignettes/pdf/edgeRUsersGuide.pdf",
+      "file": "edgeR.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgeR:13",
+      "source_sha256": "319cd40eb8d049bd7372272f54e0cc1614897b82dc04ed0ba05b6f77dd22f296",
+      "start_line": 6375,
+      "end_line": 6572,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/edgeR_4.10.7.tar.gz#man/glmQLFit.Rd",
+      "file": "edgeR.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "DESeq2:4",
+      "source_sha256": "2da2a22ed475dc4bcce2bb531f4a02d8a071b6c604e2919273594898e1d810f2",
+      "start_line": 31,
+      "end_line": 3013,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/DESeq2_1.52.0.tar.gz#vignettes/DESeq2.Rmd",
+      "file": "DESeq2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "DESeq2:8",
+      "source_sha256": "2da2a22ed475dc4bcce2bb531f4a02d8a071b6c604e2919273594898e1d810f2",
+      "start_line": 3042,
+      "end_line": 3082,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/DESeq2_1.52.0.tar.gz#man/design.Rd",
+      "file": "DESeq2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

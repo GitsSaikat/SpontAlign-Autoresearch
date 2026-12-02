@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-orthogonal-validation",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scipy:11",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/optimize.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:24",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas:21",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "url": "https://github.com/pandas-dev/pandas/blob/63557341ca757fe15cd6a372913d9f35785450e5/doc/source/user_guide/groupby.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas:17",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "url": "https://github.com/pandas-dev/pandas/blob/63557341ca757fe15cd6a372913d9f35785450e5/doc/source/user_guide/missing_data.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

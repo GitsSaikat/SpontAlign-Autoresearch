@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-process-chemical-spectra",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "nmrglue:5",
+      "source_sha256": "05979da7aa745746bd8f2732d58a1a532d5dc4ab4832d114a401dab9fb8e7e50",
+      "start_line": 228,
+      "end_line": 269,
+      "url": "https://github.com/jjhelmus/nmrglue/blob/cd0c2c9d1cac4f1125a89dbe6ecdcd8ca194b59d/doc/source/examples/peakpick.rst",
+      "file": "nmrglue.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nmrglue:11",
+      "source_sha256": "05979da7aa745746bd8f2732d58a1a532d5dc4ab4832d114a401dab9fb8e7e50",
+      "start_line": 51,
+      "end_line": 124,
+      "url": "https://github.com/jjhelmus/nmrglue/blob/cd0c2c9d1cac4f1125a89dbe6ecdcd8ca194b59d/doc/source/examples/fitting_t1_data.rst",
+      "file": "nmrglue.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyopenms:3",
+      "source_sha256": "c3ce77f4c31458e1d0c74115e5c65bc091ba2b009403df652bc891f132195386",
+      "start_line": 390,
+      "end_line": 622,
+      "url": "https://github.com/OpenMS/pyopenms-docs/blob/b04069b7b8e6715cf82365af70478f0e69445f7e/docs/source/user_guide/mzml_files.rst",
+      "file": "pyopenms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyopenms:2",
+      "source_sha256": "c3ce77f4c31458e1d0c74115e5c65bc091ba2b009403df652bc891f132195386",
+      "start_line": 623,
+      "end_line": 733,
+      "url": "https://github.com/OpenMS/pyopenms-docs/blob/b04069b7b8e6715cf82365af70478f0e69445f7e/docs/source/user_guide/scoring_spectra_hyperscore.rst",
+      "file": "pyopenms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:12",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 296,
+      "end_line": 2534,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/signal.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

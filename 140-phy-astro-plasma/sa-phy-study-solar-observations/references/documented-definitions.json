@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-solar-observations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sunpy:45",
+      "source_sha256": "c0f563491ded66852a5c26d009b16d6445647ea4ff2cc64be47914bedbf82bbc",
+      "start_line": 5069,
+      "end_line": 5250,
+      "url": "https://github.com/sunpy/sunpy/blob/1d8dde1c9de259bb7afce46b703eaeb8fc54a0d5/examples/units_and_coordinates/radec_to_hpc_map.py",
+      "file": "sunpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "astropy:12",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3544,
+      "end_line": 3906,
+      "url": "https://github.com/astropy/astropy/blob/d9643fbb5686a3f509a3486aaefdcd56b9382ecc/docs/coordinates/angles.rst",
+      "file": "astropy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

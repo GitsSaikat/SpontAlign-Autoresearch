@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-battery-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pybamm:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pybamm.txt",
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "start_line": 594,
+      "end_line": 606,
+      "source_label": "docs/source/api/parameters/thermal_parameters.rst",
+      "excerpt_sha256": "03bdabda9f9b68bf264ba57bf75e87bf1956bf337f0b63a81f1d6b132e1f8432",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pybamm:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pybamm.txt",
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "start_line": 607,
+      "end_line": 621,
+      "source_label": "docs/source/model_zoo/models/multilayer_3d_thermal.md",
+      "excerpt_sha256": "3ce88ec1d229197e55e067d2fae00e34e2033ff7b392cd965fec6aa4b2f5befd"
+    }
+  ]
+}

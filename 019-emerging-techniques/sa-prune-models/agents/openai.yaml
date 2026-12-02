@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prune models and verify efficiency"
+  short_description: "Prune models and verify efficiency"
+  default_prompt: "Use $sa-prune-models to Apply and evaluate structured or unstructured model pruning."

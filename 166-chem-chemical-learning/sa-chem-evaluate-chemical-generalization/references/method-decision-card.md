@@ -1,0 +1,3 @@
+# Scientific decision card: Prediction and selection
+
+Define chemistry, assay endpoint, conditions and applicability domain. Split linked compounds/scaffolds/batches/time before learned processing and compare simple baselines. Random-row performance can exploit chemical/source leakage. Report uncertainty, domain failures and calibration. Attribution scores describe model behavior, not causal chemical groups. Bayesian optimization proposes under surrogate/constraint assumptions; retain failures, finite candidate budgets and prospective confirmation. Evaluate candidate value through actual performance, resource demands and human/environmental effects with explicit tradeoffs rather than yield or a predicted score alone.

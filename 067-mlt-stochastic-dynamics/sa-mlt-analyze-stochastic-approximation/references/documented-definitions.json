@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-analyze-stochastic-approximation",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "formalml-0003",
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "start_line": 80,
+      "end_line": 94,
+      "url": "https://github.com/IBM/FormalML/blob/8ee433dc802fca35f6bceb6dacb69d3c1315e886/rocq/CertRL/refs.md",
+      "title": "rocq/CertRL/refs.md",
+      "file": "formalml.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mathlib-0024",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 17093,
+      "end_line": 17964,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Probability/StrongLaw.lean",
+      "title": "Mathlib/Probability/StrongLaw.lean",
+      "file": "mathlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

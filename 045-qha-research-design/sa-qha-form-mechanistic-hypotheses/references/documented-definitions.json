@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-form-mechanistic-hypotheses",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qtcad-0810",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 45045,
+      "end_line": 45109,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/device/holes_soc_B/",
+      "title": "10.6.2. Effect of spin\u2013orbit coupling on the spectrum",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0206",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19336,
+      "end_line": 19380,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/noise/depolarization.html",
+      "title": "Charge-coupled impedance noise",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0341",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 11232,
+      "end_line": 11235,
+      "url": "https://meep.readthedocs.io/en/master/Python_Tutorials/Mode_Decomposition/",
+      "title": "Diffraction Spectrum of a Binary Grating",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

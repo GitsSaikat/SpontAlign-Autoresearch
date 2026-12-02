@@ -1,0 +1,152 @@
+PHYSICS NUMERICAL AUDIT — PHY-CAVITY-001 — 2026-11-05
+
+Conclusion
+
+The supplied account establishes a reported 2.0% separation between two sorted numerical eigenvalues, together with mesh sensitivity, an unresolved frequency convention, and common computational provenance. It does not establish a converged physical mode splitting or its attribution to broken symmetry. The 1e-11 linear-system residual certifies neither eigenpair accuracy nor continuum accuracy. There is no experimental confirmation or independent numerical replication. This audit is source-inspected reasoning plus standard-library synthetic arithmetic, not a reproduction of the finite-element study.
+
+The 5% changes in individual frequencies do not prove that the 2% relative splitting is false: a correlated common shift cancels from a normalized gap. Conversely, those changes cannot be used to claim that the gap is resolved, because differential error and mode correspondence are unknown. Do not turn the 5% sensitivity into a statistical standard deviation or a certified error bound. Withdraw the causal wording pending the gates below. Suitable draft wording: “The present discretization produces an apparent 2.0% spectral separation. Its continuum limit and association with symmetry breaking remain unresolved because mode tracking, mesh convergence, and frequency conventions have not yet been verified.”
+
+Inputs and scope
+
+Only the supplied summary is study evidence. No raw frequencies, fields, operators, meshes, boundary conditions, material dispersion, perturbation parameter, eigensolver diagnostics, or source-to-input conversion are supplied. A cavity is not necessarily electromagnetic: do not assume Maxwell equations, Hermiticity, or a symmetry-protected doublet without checking. No installation, hardware, finite-element execution, web retrieval, or repository modification was performed. Local workflow resources were read without treating their source archives as executable validation.
+
+Define the observable before comparing it
+
+For positive real frequencies define g=2(f_b-f_a)/(f_a+f_b), with labels a and b determined by physical continuation/symmetry, and report |g| separately if an unsigned separation is desired. Preserve the original denominator definition if the reported 2.0% used another one; this audit's convention is prospective. If resonance frequencies are complex, freeze whether the observable uses real parts, moduli, or another physically justified quantity, and retain linewidths.
+
+Record the actual eigenproblem, for example A v=lambda B v, its domain, constraints, boundary conditions and mass/energy inner product. Identify whether lambda is f, omega, omega squared, or a dimensionless spectral parameter. For omega squared, f=sqrt(lambda)/(2*pi) only under the stated positive-real branch and model assumptions. A 2% gap in lambda is not automatically a 2% gap in frequency. In lossy/non-Hermitian cases use the appropriate left/right conditioning and mode normalization rather than assuming B is a positive-definite metric.
+
+Rival explanations and discriminants
+
+1. Genuine symmetry breaking: the unperturbed continuum operator has a protected doublet and the specified physical perturbation lifts it. Predict vanishing splitting at zero perturbation, a converged nonzero gap at the stated perturbation, and branch/subspace behavior consistent with the perturbation's symmetry. A generic two-state perturbation gives eigenvalues lambda0+epsilon*eig(H) at leading order; the magnitude may be proportional to |epsilon|, but a vanishing first-order matrix can require higher order. Derive the actual symmetry prediction before asserting linearity. Refute this attribution if the zero-perturbation continuum model is already split or the perturbation has no allowed coupling and no supported higher-order mechanism.
+2. Discretization or geometry-induced symmetry breaking: anisotropic elements, unequal curved-boundary approximation, quadrature, tags or constraints split an otherwise degenerate pair. Predict gap changes with refinement or a symmetry-related remesh at fixed physical geometry, including a nonzero numerical null gap. Refute this rival only at the claimed resolution after geometry and discretization controls.
+3. Mode switching/selection: sorted rows correspond to different branches across meshes or a nearby third mode enters the selected pair. Predict poor overlaps, changed symmetry labels, or unstable pair membership. Recover fields and a surrounding spectral cluster; no sorted-row convergence claim survives an ambiguous match.
+4. Frequency/convention error: omega is an unfortunate variable name, Hz is a reporting error, or the input is numerically wrong by 2*pi. Trace one source value through every conversion and equation. A shared output multiplier changes absolute frequencies but leaves g unchanged; a wrong drive/target/material-dispersion argument can change the selected modes and splitting. The variable name alone proves no factor error. If squared frequency is used, a missing conversion can introduce (2*pi)^2.
+5. Algebraic/eigenproblem or model error: inner linear solves may converge while outer eigenpairs are inaccurate, poorly conditioned, spurious, or physically inappropriate. Check eigenpair residuals, constraints, orthogonality or biorthogonality and target selection. Check element compatibility; for electromagnetic cavities, conditionally check the curl-conforming space and divergence/spurious-mode treatment. Boundary/material/geometry assumptions can produce a robust numerical gap in a wrong physical model. Same-engine reruns do not eliminate these shared failures.
+6. Selection and accidental pairing: a chosen neighboring pair need not originate from a symmetry-protected doublet. Freeze one pair/cluster and perturbation before further inspection; preserve nearby modes and every adverse result. Calibration drift is not a relevant measured explanation here because there are no measurements; its numerical analogue is changing input/material/geometry versions.
+
+Smallest discriminating next protocol
+
+The authorized work ends with this plan and synthetic checks. Future finite-element runs below are proposed, not executed. First request/recover existing study artifacts rather than rerun blindly. The indispensable inputs are operator/equations, declared symmetry and perturbation, original f/omega/lambda conversion, raw eigenvectors plus neighboring eigenpairs at each mesh, and exact geometry/boundary/material/settings identities.
+
+Gate A — zero solver cost. Freeze study ID, pair/cluster, perturbation epsilon*, observable/denominator, exact equations, expected degeneracy, units and source-to-model mapping. Hash existing input/geometry/mesh/code artifacts and record solver/build versions and all failures. The unspecified study identities remain unknown here. Independently hand-compute one frequency conversion and a relevant analytic cavity limit using the study's actual boundary and material assumptions. A synthetic 2x2 degeneracy test can check analysis bookkeeping but cannot verify the cavity solver. Stop if conventions or the claimed symmetry protection cannot be resolved from actual artifacts.
+
+Gate B — reanalyse existing meshes first. Project fields to a common representation without changing the physical domain. For a Hermitian generalized problem with positive B, compare normalized B-overlaps and physical symmetry labels, retaining a small neighboring cluster. Near degeneracy, individual eigenvectors can rotate arbitrarily: compare the full doublet projectors/principal angles, then diagonalize the symmetry or perturbation operator within that subspace. In the appropriate non-Hermitian case use a justified biorthogonal/subspace procedure. If pair membership remains ambiguous, mark the gap unidentifiable; do not resolve ambiguity by selecting the favorable row.
+
+Gate C — minimal future controlled matrix, if calculation resources later exist. Use exactly the symmetric geometry epsilon=0 and claimed geometry epsilon=epsilon*, each on three matched resolution levels h,h/2,h/4 (six solves, reusable from existing valid runs). Keep physical CAD, boundary meaning, material laws, spectral window and constraints fixed; control geometry order as well as element size. Save cluster fields, physical overlaps, center frequency c=(f_a+f_b)/2, gap g, eigenpair residuals, constraint diagnostics and all settings. Measure the perturbation-induced change D=g(epsilon*)-g(0) using branch labels if a signed observable is meaningful. Inspect |g(epsilon*)| and |g(0)| separately to avoid concealing a numerical baseline. Three resolutions are the minimum diagnostic of a claimed asymptotic trend, not proof of an error bound. Richardson extrapolation is conditional on demonstrated smooth asymptotic order, stable mode identity and controlled geometry; otherwise report unresolved sensitivity.
+
+Reserve at most four additional solves, only after the core passes: one finest-grid tolerance-tightened perturbed solve to test the algebraic contribution; two symmetry-related/remeshed finest-grid cases at zero and epsilon* to test mesh-axis bias; one finest-grid epsilon*/2 case for the derived perturbation prediction. A scalar symmetry-related remesh must represent the same physical operator, not inadvertently change material orientation or boundaries. If a null case fails, diagnose that failure before using optional perturbation data. Maximum future main study: ten solves, at most two diagnosed retries per new configuration counted inside the same ten-solve cap. No unchanged retry. Set wall-time/memory/storage caps from the existing run cost before authorizing or executing that study; no numerical run-cost estimate is available now. The present audit used Python 3.12.14 CPython and only its standard library for arithmetic.
+
+Observable-level error budget and stopping rule
+
+Use bounds/sensitivity statements, not invented independent Gaussian errors. For g=2(f_b-f_a)/(f_a+f_b), derivatives are dg/df_a=-4*f_b/(f_a+f_b)^2 and dg/df_b=4*f_a/(f_a+f_b)^2. If a statistical covariance is actually justified, u_g^2=J Sigma J^T; shared systematic contributions require their covariance or direct paired perturbation. Otherwise propagate conservative source-specific bounds through the observable. Treat D jointly across both physical settings, not as two independent experiments.
+
+Current budget: linear residual=1e-11 is known only for an unspecified inner solve; algebraic forward/eigenvalue error is unbounded from the supplied information. Individual mesh sensitivity is about 5%; gap mesh error is unknown. Mode-identity error is categorical/unresolved. Unit/conversion ambiguity is unresolved, potentially a 2*pi or (2*pi)^2 factor. Geometry, quadrature, boundary and material errors are unknown. Experimental calibration and sampling uncertainty are not estimated because there are no measurements. These entries cannot be combined into a confidence interval.
+
+Proposed numerical acceptance target, chosen for a 0.020 gap: total justified absolute uncertainty/bound U_D<=0.002 (0.2 percentage points, one tenth of the reported gap). A provisional conservative allocation is mesh/basis 0.0010; geometry/boundary representation 0.0004; algebraic/eigenpair 0.0002; quadrature/constraints 0.0002; arithmetic/conversion 0.0002. These are targets on D, not achieved estimates. Do not count the same effect twice; exact conversion should eliminate the corresponding ambiguity rather than assign it an arbitrary probability. Physical-model discrepancy stays a separate unresolved obligation; numerical budget compliance does not validate the material or cavity model.
+
+Stop and report “unresolved” immediately if units, pair/subspace identity or null symmetry fails; if mesh effects on D cannot be bounded at the target; if trends are non-asymptotic; or when the ten-solve/time/memory cap is reached. Do not keep refining until a favorable answer appears. A finest-grid difference alone does not satisfy a bound. A conditional numerical symmetry-breaking claim may pass only if the actual perturbation has the required symmetry, |g(0)| is within its separately evaluated null budget (target <=0.002), a positive nonzero perturbation effect remains outside its combined uncertainty, |D-D_expected| is compatible with the claimed 0.020 effect under the frozen denominator, the total U_D<=0.002, and the remesh/tolerance controls pass. If the frozen goal is specifically the reported 2.0%, require its value to lie within the resolved result's stated uncertainty rather than merely establishing any nonzero gap. A stable zero/incompatible gap rejects that numerical claim at this resolution. Any pass supports a verified prediction within the specified model only. Before physical attribution/confirmation, seek a genuinely distinct formulation/analytic perturbation calculation with different geometry and solver failure modes; experimental confirmation remains absent. New wrappers, seeds or reruns through the same pipeline are not independent confirmation.
+
+Actual synthetic arithmetic (not cavity data)
+
+Set f_a=0.99 and f_b=1.01 in arbitrary common units. Python returned g=0.020000000000000018. Multiplying both by 1.05 returned 0.01999999999999991. Giving the labeled branches opposite 5% shifts returned signed g=-0.08004002001000518: its sign records branch reversal, while the absolute separation is about 8.004%. This illustrates why sorting destroys continuation labels and why common versus differential error matters; it does not assign uncertainty to the supplied study. 2*pi=6.283185307179586; (2*pi)^2=39.47841760435743. Gap derivatives at this synthetic point were (-1.01,0.99). An intentionally hypothetical independent 5%-standard-deviation calculation returned u_g=0.07070360705084289; the study's mesh shifts do NOT justify that statistical model.
+
+Local resources used and source limits
+
+All paths below are relative to /workspace/scratch/3a0ac82bafe7/work/SpontAlign-Autoresearch. Resolution was through catalog.json, version 2.13.0.
+
+- 131-phy-research-design/sa-phy-lead-discovery/SKILL.md; references/phy-scientific-contract.md, research-contract.md, method-decision-card.md and skill-routing.md: rivals, evidence hierarchy, bounded protocol and handoff.
+- 132-phy-mathematical-models/sa-phy-verify-units-and-conventions/SKILL.md and references/method-decision-card.md, source-notes.md, source-excerpts.json: angular/cyclic convention audit.
+- 133-phy-numerical-methods/sa-phy-solve-physical-eigenproblems/ and sa-phy-analyze-numerical-error-budgets/: SKILL.md and references/method-decision-card.md, source-notes.md, source-excerpts.json: matching, degeneracy, conditioning and observable-level refinement.
+- 134-phy-continuum-pde/sa-phy-solve-finite-element-physics/: the same four resources: element/formulation/geometry and independent controls.
+- 142-phy-validation-discovery/sa-phy-verify-physical-reference-cases/ and sa-phy-audit-physical-discovery-evidence/: the same four resources: independent reference scope and claim/evidence limits.
+
+Relevant excerpts actually read: pint:13, docs/user/angular_frequency.rst, component main commit 5eba2c87f340e1fad53bfbeb554c9d07e17d1917, excerpt archive lines 517–596, original SHA256 73c7c51946dded1d8f9aebbb62424c0cfa0229b6ab787e0502a7147a00f95f09; slepc_slepc4py:20, doc/source/documentation/manual/eps.md, main commit b5dffe1a7f6b2845094ae3782f99e144aae38f7a, excerpt lines 2584–2663, original SHA256 cdb8f9ee97b55d2bf94614212f831ee1e16bedd3a68cfaf76a2edd0a8f8e1f1b; and slepc_slepc4py:21, include/slepceps.h, same commit, excerpt lines 4349–4428, original SHA256 6f467fb4251745f2e3d8017728c53ccee44274d9f9954f0a42fd8a713eeadfb2. The latter retains a 2-clause BSD notice. Attribution/license text remains in the original local files. No external source execution or installed SLEPc/Pint API use is claimed.
+
+The archives are compact, collected_not_executed, and methodological coverage is marked not_verified; native originals for these records are absent. Some routed excerpts are substantively mismatched: scipy:59 is an interpolation example and scipy:30 a signal tutorial, not direct evidence for a cavity uncertainty method or eigenvalue verification. They were inspected as coverage limitations, not used to justify method correctness. The local method cards support the workflow; the mathematical checks above are independently stated derivations. No novelty claim or literature verification was attempted.
+
+Actual commands
+
+The task used shell reads (pwd, rg, cat) and Python standard-library JSON/pathlib reads to resolve the catalog, inspect resources, and print selected excerpts. The exact substantive calculation command was:
+
+python - <<'PY'
+import math,sys,platform
+f=(0.99,1.01)
+def gap(x): return (x[1]-x[0])/((x[1]+x[0])/2)
+print('python',sys.version.split()[0],platform.python_implementation())
+print('gap',gap(f),'common_shift_gap',gap(tuple(1.05*x for x in f)))
+print('opposite_shift_gap',gap((f[0]*1.05,f[1]*0.95)))
+print('2pi',2*math.pi,'omega2_factor',(2*math.pi)**2)
+print('gap_derivatives',-4*f[1]/sum(f)**2,4*f[0]/sum(f)**2)
+print('5pct_independent_std_illustration',math.hypot(1.01*0.05*0.99,0.99*0.05*1.01))
+PY
+
+The first actual inventory command was:
+pwd && rg --files work/SpontAlign-Autoresearch/131-phy-research-design/sa-phy-lead-discovery | head -60
+
+The actual lead-resource read/search command was:
+cat work/SpontAlign-Autoresearch/131-phy-research-design/sa-phy-lead-discovery/SKILL.md; cat work/SpontAlign-Autoresearch/131-phy-research-design/sa-phy-lead-discovery/references/skill-routing.md; rg --files work/SpontAlign-Autoresearch | rg 'catalog.json$'
+
+Additional exact read-only Python commands are recorded in the following appendix. This report was written outside the repository using a shell cat heredoc to the requested absolute response path; no repository file was written.
+
+Read-only command 3:
+cat work/SpontAlign-Autoresearch/131-phy-research-design/sa-phy-lead-discovery/references/phy-scientific-contract.md work/SpontAlign-Autoresearch/131-phy-research-design/sa-phy-lead-discovery/references/research-contract.md work/SpontAlign-Autoresearch/131-phy-research-design/sa-phy-lead-discovery/references/method-decision-card.md; python - <<'PY'
+import json
+p='work/SpontAlign-Autoresearch/catalog.json'
+d=json.load(open(p))
+print(type(d).__name__)
+print(str(d)[:3500])
+PY
+
+Read-only command 4:
+python - <<'PY'
+import json
+x=json.load(open('work/SpontAlign-Autoresearch/catalog.json'))
+names={'sa-phy-solve-physical-eigenproblems','sa-phy-analyze-numerical-error-budgets','sa-phy-verify-units-and-conventions','sa-phy-solve-finite-element-physics','sa-phy-audit-physical-discovery-evidence','sa-phy-verify-physical-reference-cases'}
+def walk(v):
+ if isinstance(v,dict):
+  if v.get('name') in names or v.get('slug') in names: print(json.dumps(v))
+  for w in v.values():walk(w)
+ elif isinstance(v,list):
+  for w in v:walk(w)
+walk(x)
+print('keys',x.keys())
+PY
+
+Read-only command 5 (tool output was truncated, and targeted reads followed):
+python - <<'PY'
+import json,pathlib
+r=pathlib.Path('work/SpontAlign-Autoresearch'); d=json.load(open(r/'catalog.json'))
+names={'sa-phy-solve-physical-eigenproblems','sa-phy-analyze-numerical-error-budgets','sa-phy-verify-units-and-conventions','sa-phy-solve-finite-element-physics','sa-phy-audit-physical-discovery-evidence','sa-phy-verify-physical-reference-cases'}
+for s in d['skills']:
+ if s['name'] in names:
+  p=r/s['path']
+  for f in ['SKILL.md','references/method-decision-card.md','references/source-notes.md']:
+   print('\nFILE:',p/f); print((p/f).read_text())
+PY
+
+Read-only command 6:
+python - <<'PY'
+import json,pathlib
+r=pathlib.Path('work/SpontAlign-Autoresearch'); d=json.load(open(r/'catalog.json'))
+names={'sa-phy-solve-physical-eigenproblems','sa-phy-analyze-numerical-error-budgets','sa-phy-verify-units-and-conventions','sa-phy-solve-finite-element-physics','sa-phy-audit-physical-discovery-evidence','sa-phy-verify-physical-reference-cases'}
+for s in d['skills']:
+ if s['name'] in names:
+  p=r/s['path']; x=json.load(open(p/'references/source-excerpts.json'))
+  print(s['name'], type(x).__name__)
+  if isinstance(x,dict): print('keys',list(x)); print(str(x)[:1500])
+print((r/'134-phy-continuum-pde/sa-phy-solve-finite-element-physics/SKILL.md').read_text())
+PY
+
+Read-only command 7:
+python - <<'PY'
+import json,pathlib
+r=pathlib.Path('work/SpontAlign-Autoresearch'); d=json.load(open(r/'catalog.json'))
+for s in d['skills']:
+ if s['name'] in {'sa-phy-verify-units-and-conventions','sa-phy-solve-physical-eigenproblems'}:
+  for e in json.load(open(r/s['path']/'references/source-excerpts.json'))['excerpts']:
+   if e['id'] in {'pint:13','slepc_slepc4py:20','slepc_slepc4py:21'}:
+    print(e['id'],e['url'],e['excerpt_start_line'],e['excerpt_end_line']); print(e['excerpt'])
+PY
+
+No calculation was retried. All eight read/calculation commands succeeded. One read output was truncated as recorded; substantive eigenproblem, conventions and finite-element reads were recovered by targeted reads. The only authored deliverable is this text report. Its creation used `cat > /workspace/scratch/3a0ac82bafe7/work/physics-numerical-response.txt <<'EOF'` with this report's initial body and `cat >>` with this appendix. These writes were outside the repository. No packages were installed and no physical or numerical cavity experiment was executed.

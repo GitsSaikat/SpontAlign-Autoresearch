@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-verify-backtest-accounting",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "backtesting_py:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtesting_py.txt",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 1539,
+      "end_line": 1772,
+      "source_label": "doc/examples/Quick Start User Guide.py",
+      "excerpt_sha256": "e856e112730842e464e994574058cf98529a3b47f40acfccd9ae9c749cb0de54",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "backtesting_py:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtesting_py.txt",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 1785,
+      "end_line": 2184,
+      "source_label": "doc/examples/Quick Start User Guide.ipynb",
+      "excerpt_sha256": "875b2810a11c303b012b93bff78c438b1121e289728073e3709af2f03db2d9af",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "backtrader:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtrader.txt",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 4535,
+      "end_line": 4649,
+      "source_label": "docs/commission-schemes/strategy-with-commission.py",
+      "excerpt_sha256": "0549c20b5f5c016840be40a480a84636e8ee47a73025842d76bb8929405bc36d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "backtrader:16",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtrader.txt",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 3794,
+      "end_line": 4075,
+      "source_label": "docs/order_target/order_target.rst",
+      "excerpt_sha256": "b719cfc290170fdc3027e672ded1da8ff148ea37ca49c3f31b6f6446be8b79bb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "vectorbt:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/vectorbt.txt",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 4761,
+      "end_line": 5178,
+      "source_label": "vectorbt/portfolio/orders.py",
+      "excerpt_sha256": "1e186b764cda5bd4f62d2867a5232f0a4d9f09d6af7d107a41642a73158cc7ca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "vectorbt:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/vectorbt.txt",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 249,
+      "end_line": 657,
+      "source_label": "README.md",
+      "excerpt_sha256": "6d27061c903bda906f56687a4ada4e96e2d573c2623a2ac4daf326878c68f9ca",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

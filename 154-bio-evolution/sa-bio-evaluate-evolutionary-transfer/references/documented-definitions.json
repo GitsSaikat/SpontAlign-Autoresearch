@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-evaluate-evolutionary-transfer",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "biopython:6",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 8803,
+      "end_line": 9730,
+      "url": "https://github.com/biopython/biopython/blob/49fefbc675e08f3ab6741896d08397952ce4dd9c/Doc/Tutorial/chapter_phylo.rst",
+      "file": "biopython.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas:21",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "url": "https://github.com/pandas-dev/pandas/blob/63557341ca757fe15cd6a372913d9f35785450e5/doc/source/user_guide/groupby.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas:17",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "url": "https://github.com/pandas-dev/pandas/blob/63557341ca757fe15cd6a372913d9f35785450e5/doc/source/user_guide/missing_data.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_bio:24",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 1505,
+      "end_line": 1890,
+      "url": "https://github.com/scikit-bio/scikit-bio/blob/4b04324e22bd9e8b816ef63ad8d6b82635bb2a2c/skbio/sequence/_nucleotide_mixin.py",
+      "file": "scikit_bio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

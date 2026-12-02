@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-audit-quantum-advantage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0082",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2166,
+      "end_line": 2177,
+      "source_label": "DOCUMENTATION: qp.kernels > Overview",
+      "excerpt_sha256": "c599484a2f4aa1be71cb74f8c2460168db62517646c56db947f2d5d5080c3dd8"
+    },
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0027",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 675,
+      "end_line": 712,
+      "source_label": "CODE EXAMPLE: Sparse StatePrep and QubitUnitary Example",
+      "excerpt_sha256": "a4d5514a97f23a251480fe586a7e1e376d1855bdd3b32f5ccd89a5a9902f5438",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0103",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2569,
+      "end_line": 2580,
+      "source_label": "DOCUMENTATION: PennyLane Documentation > Key Features",
+      "excerpt_sha256": "2a680ce0da8fde901382b018904a7d77f792ed8bafe83329f8210f5f3ea22502",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0084",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2190,
+      "end_line": 2200,
+      "source_label": "DOCUMENTATION: Release 0.16.0 > First class support for quantum kernels",
+      "excerpt_sha256": "8b4aae559f124766d7e0ff5b625067b54b1b58803516a19756a85b82087776bb"
+    },
+    {
+      "source_id": "mitiq-0018",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 9801,
+      "end_line": 9815,
+      "source_label": "Core Concepts — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "6450cfa117b0250c554c85092c358d3dd70c09923641ca32bde415c6ee8e4b26"
+    }
+  ]
+}

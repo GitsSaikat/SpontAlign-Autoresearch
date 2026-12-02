@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulate editorial desk checks"
+  short_description: "Simulate review with independent evidence checks"
+  default_prompt: "Use $sa-simulate-editorial-desk-check for an evidence-grounded, clearly labeled peer-review rehearsal that preserves the research record."

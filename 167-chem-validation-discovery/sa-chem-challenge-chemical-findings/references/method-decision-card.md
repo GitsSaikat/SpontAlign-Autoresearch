@@ -1,0 +1,3 @@
+# Scientific decision card: Discovery evidence
+
+Name the claim: representation/code, numerical result, identity, measured property, prediction, causal effect, mechanism, novelty or impact. Freeze selected states, data/code, processing, complete search history, thresholds and stopping before confirmation. Fresh seeds/refits are not fresh chemical preparations. Choose orthogonal evidence with different calibration, sample or model failure modes. Preserve decisive refutations even when many other checks look favorable. Rank one next study by expected discrimination and consequence under declared uncertainty; never turn a coherent explanation into a validated discovery by wording alone.

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-tree-sequence-records",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tskit:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 973,
+      "end_line": 1198,
+      "source_label": "python/tskit/metadata_schema.schema.json",
+      "excerpt_sha256": "eaa98b9575fd82cf185e492b3e654571715fbafc864fa87fc89eb0530653c5d8"
+    },
+    {
+      "source_id": "tskit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 37,
+      "end_line": 972,
+      "source_label": "docs/metadata.md",
+      "excerpt_sha256": "1826e12449c630a2ed929f8e93147c4465a2f87ecd2c1e155be29e3431584968",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "msprime:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/msprime.txt",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 5283,
+      "end_line": 7384,
+      "source_label": "docs/demography.md",
+      "excerpt_sha256": "8da4a04c042fcb3950da68e2ec5689c95533975ed658d3cfb3549512b48ea9ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "msprime:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/msprime.txt",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 801,
+      "end_line": 3968,
+      "source_label": "docs/ancestry.md",
+      "excerpt_sha256": "b2acb0907a2f1ed4aface5b11ce8a379f78f18d2c69d26c248d695e571507f97",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

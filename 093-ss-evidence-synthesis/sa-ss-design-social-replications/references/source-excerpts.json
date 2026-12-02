@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "DeclareDesign-0012",
+      "file": "DeclareDesign.txt",
+      "source_path": "vignettes/declaredesign2.0.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "reported_payload_sha256": "ee8cc6a1dfd9bec4c4dce1e50f7a993372f066ee730178bed130aaf91ad159c3",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 770,
+      "excerpt_end_line": 819,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0009",
+      "file": "DeclareDesign.txt",
+      "source_path": "man/declare_sampling.Rd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/declare_sampling.Rd",
+      "reported_payload_sha256": "84d36e0f252927a43e23663b00560f1365f6e9977a22463b8faa3d6e70d43ae6",
+      "start_line": 556,
+      "end_line": 610,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 556,
+      "excerpt_end_line": 605,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0006",
+      "file": "survey.txt",
+      "source_path": "man/svrepdesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svrepdesign.Rd",
+      "reported_payload_sha256": "62b16fe774e1ad866ed01a7ff1f8428391522b217d05916b051ea7de0cf36c0d",
+      "start_line": 620,
+      "end_line": 828,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 620,
+      "excerpt_end_line": 669,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0008",
+      "file": "survey.txt",
+      "source_path": "man/svydesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "reported_payload_sha256": "a757abb0179218ab0353cf4678502dd5de744e0b4915867a6a76116bc4c6156d",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "metafor-0004",
+      "file": "metafor.txt",
+      "source_path": "man/escalc.Rd",
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/escalc.Rd",
+      "reported_payload_sha256": "258f8028ce5d6f2f7d90b6256443e9f748fa46f6550d683f31561363a20a409c",
+      "start_line": 346,
+      "end_line": 1147,
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "excerpt_start_line": 346,
+      "excerpt_end_line": 395,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "metafor-0009",
+      "file": "metafor.txt",
+      "source_path": "man/rma.uni.Rd",
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/rma.uni.Rd",
+      "reported_payload_sha256": "9b56463e23a4f7ee5a2079ce1f0e37b11b4bab4c4e8304490453e4c0d459e33a",
+      "start_line": 1971,
+      "end_line": 2704,
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "excerpt_start_line": 1971,
+      "excerpt_end_line": 2020,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

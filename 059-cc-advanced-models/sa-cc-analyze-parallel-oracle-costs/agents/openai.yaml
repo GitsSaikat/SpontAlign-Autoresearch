@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze parallel and oracle complexity"
+  short_description: "Analyze parallel and oracle complexity"
+  default_prompt: "Use $sa-cc-analyze-parallel-oracle-costs to expose work, depth, communication, and oracle costs hidden by a sequential operation count."

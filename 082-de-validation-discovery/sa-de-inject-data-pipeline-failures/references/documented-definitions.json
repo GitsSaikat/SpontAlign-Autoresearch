@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-inject-data-pipeline-failures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "airflow-0003",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 1173,
+      "end_line": 1728,
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/tasks.rst",
+      "title": "airflow-core/docs/core-concepts/tasks.rst",
+      "file": "airflow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "beam-0001",
+      "source_sha256": "b9cc4367b49248a7d717d7c9c5bf8d4a8d81a92dbd006ee6ffac572b7724bc1a",
+      "start_line": 21,
+      "end_line": 8959,
+      "url": "https://github.com/apache/beam/blob/673cf71f830be049871b3e010778e82890f1ce6b/website/www/site/content/en/documentation/programming-guide.md",
+      "title": "website/www/site/content/en/documentation/programming-guide.md",
+      "file": "beam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sqlalchemy-0004",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 3664,
+      "end_line": 4449,
+      "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/pooling.rst",
+      "title": "doc/build/core/pooling.rst",
+      "file": "sqlalchemy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

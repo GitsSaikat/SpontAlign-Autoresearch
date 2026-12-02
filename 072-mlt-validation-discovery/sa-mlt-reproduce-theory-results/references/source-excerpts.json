@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "formalml-0004",
+      "file": "formalml.txt",
+      "title": "rocq/CertRL/README.md",
+      "url": "https://github.com/IBM/FormalML/blob/8ee433dc802fca35f6bceb6dacb69d3c1315e886/rocq/CertRL/README.md",
+      "fetched": "2026-11-04T17:14:58.473488+00:00",
+      "version_or_commit": "8ee433dc802fca35f6bceb6dacb69d3c1315e886",
+      "reported_payload_sha256": "933ccc12225430d4293dba6c389b834933e716fed70f3246fe00ee16f79e452a",
+      "start_line": 102,
+      "end_line": 128,
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "excerpt_start_line": 102,
+      "excerpt_end_line": 128,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pepit-0005",
+      "file": "pepit.txt",
+      "title": "README.md",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/5a061a1b2dbe450b6bac42e2442942748f3b1f32/README.md",
+      "fetched": "2026-11-04T17:14:53.418952+00:00",
+      "version_or_commit": "5a061a1b2dbe450b6bac42e2442942748f3b1f32",
+      "reported_payload_sha256": "a5ef559fe37e3434b3682d0bd094478a428e84d6494c8977333f572cc758da43",
+      "start_line": 2452,
+      "end_line": 3085,
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "excerpt_start_line": 2540,
+      "excerpt_end_line": 2575,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lean-0001",
+      "file": "lean.txt",
+      "title": "https://lean-lang.org/theorem_proving_in_lean4/Dependent-Type-Theory/",
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Dependent-Type-Theory/",
+      "fetched": "2026-11-04T17:13:16.761685+00:00",
+      "version_or_commit": "Unpinned web documentation",
+      "reported_payload_sha256": "57b509f8155d54a20bcbfe14eaca78cc0a6b6835df45b2ded9e490d5eff4ef6d",
+      "start_line": 27,
+      "end_line": 1690,
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "excerpt_start_line": 27,
+      "excerpt_end_line": 62,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "version": "2.18.0",
+  "snapshot": "sources/agent-security/guidance-before-v2.18.0.zip",
+  "snapshot_sha256": "677272c2772e13467e6292878464bf994d70e2831cda6e789cec419e449949ec",
+  "files": {
+    ".claude-plugin/marketplace.json": {
+      "before_sha256": "c0bb6598fe3540cf5f4f6639868d9ddcc84ac17355dd56e373eb128463dae035",
+      "after_sha256": "19270e357738a2c575d4d89a98ddd23aba7300ebc373423cd8a69c5a40e591e7"
+    },
+    ".gitattributes": {
+      "before_sha256": "0ab474ccf6215735e8d2642c8a95596b8cd78c32ade3a20cf4fb42a0032e6b70",
+      "after_sha256": "7f146c7385d662a30ddb883aada521b4ec9ee644b9e2344d2aa9d2dda2757c11"
+    },
+    ".github/workflows/validate.yml": {
+      "before_sha256": "0c3be81c92c1df058d43c5e66f265fe37dd1759ffa57deea6250d4a983bd1a70",
+      "after_sha256": "d6e93475fc37a0fe0cebb21ca8e759a1ae7b244d7a48005417127037ec6bfc91"
+    },
+    "0-autoresearch-skill/sa-lead-research/SKILL.md": {
+      "before_sha256": "b8257ce652df27cce5f8f607dd7d52077378f9adc684fa906f4f2511f6a99721",
+      "after_sha256": "e42e45eb48b39bb6607116243a34a04dfcbb0c492be5b92f729495d51401c555"
+    },
+    "0-autoresearch-skill/sa-resume-bounded-research/SKILL.md": {
+      "before_sha256": "3675731c7b977b3df3517b92a502a485f8d783eff242bc189ef07be242f1e253",
+      "after_sha256": "f61476934a805c24ebafcebf92a52f020ef42a9024413fc88273e0649542e5b0"
+    },
+    "03-fine-tuning/sa-evaluate-tuning-regressions/SKILL.md": {
+      "before_sha256": "fe4dd12ee487d11055562028766ec7481071eda22aea6ba2dbb82c02320aeb79",
+      "after_sha256": "14a0c934d13187f1e1d0c2536d44ba8513a5b71539947850b651cbaa5df8953d"
+    },
+    "05-data-processing/sa-audit-splits-leakage/SKILL.md": {
+      "before_sha256": "6d6cccc801a031b440f544326ce58c934584c4fb1a2cb6ba20a86571ee648253",
+      "after_sha256": "fd76664745a8f75cb17751f0a20a4dc5adcb813531feef3c1b5964f121b130b3"
+    },
+    "07-safety-alignment/sa-detect-prompt-injection/SKILL.md": {
+      "before_sha256": "135abbbe97c9ba4f27f88872d5ddab5310d1ef469fcc04029130db0e0ccb3aa7",
+      "after_sha256": "c65c11ee5c26aa1071b82bd5f9ac371deecb8b5df5a45839882167b266d7ebca"
+    },
+    "07-safety-alignment/sa-red-team-research-tools/SKILL.md": {
+      "before_sha256": "8b2145af3337c42cffa2527526321c8960d34f173930c58cba8ad3c3d527badb",
+      "after_sha256": "f8736a0bbad6b0b45caabc942bdb8cfcb3bf1dc5d2072ae67242b88b8ee67df9"
+    },
+    "09-infrastructure/sa-plan-compute-budgets/SKILL.md": {
+      "before_sha256": "6dd6554a544fd831abdc344dbdd8d89ce21f186b9ae2e44009fcf5d90a008746",
+      "after_sha256": "06389a2c556f8ec57bcc2ff02c615babcb81d53ab124f997649f3e7c8b90bb14"
+    },
+    "10-optimization/sa-profile-research-workloads/SKILL.md": {
+      "before_sha256": "b1de19340e7ba753ae5823e3abf8931dd8ffe1e4d3bbd3bc1693753001bb38f0",
+      "after_sha256": "33fd52c6a2e087a06873f94458f2fd6f1ef4d158c7ee859be69395d6611ae86e"
+    },
+    "104-dgv-privacy/sa-dgv-detect-and-transform-personal-data/SKILL.md": {
+      "before_sha256": "25c6d50512a630a6c333190a798b04c85e24f8e04569c88ec92b648c07e22381",
+      "after_sha256": "0aeec0c0131258cc01e873b8523ce9345a54054b07905a4af7b8c95ec67baef3"
+    },
+    "11-evaluation/sa-assess-uncertainty-robustness/SKILL.md": {
+      "before_sha256": "a2167024c55cd8affaeb8dbfbf42e7fa71a2180db4ee93586dbe1589cfb63f94",
+      "after_sha256": "c3fb92fc4d2e7b7952f8bf0a776e76b445c89af46577c50a2fade83911310246"
+    },
+    "11-evaluation/sa-design-evaluation-protocols/SKILL.md": {
+      "before_sha256": "47224af569bce59c3c73ea3219bcbd87697468ec3fa06629537a955609ff141e",
+      "after_sha256": "67fb954388290693ff9aed5f50b9d64dc2e4b17775ae3f9e226c20b1b5ea9533"
+    },
+    "13-mlops/sa-export-portable-results/SKILL.md": {
+      "before_sha256": "9e212d8dbf1db6a2a273b5c274abab6def41c4d44be398dc58619e46dca95bb8",
+      "after_sha256": "e72e6ffd6691510f6513473d8c825012ce9ebd81257be8170c8cace084bc90a5"
+    },
+    "14-agents/sa-build-langchain-agents/SKILL.md": {
+      "before_sha256": "0fd7b82d8a0a4e17b42da124697d5a951e7c26f1266a14497c4c93b6a02b1d40",
+      "after_sha256": "08fd2d4dfc57d44f910a14e9a341dc39fc94c9eb0e638a76234097e153d5d600"
+    },
+    "14-agents/sa-evaluate-research-agents/SKILL.md": {
+      "before_sha256": "4b2b5a9f9a18add01d1ed96aefa72f6414197e60aba8071b4da786e33d1974c1",
+      "after_sha256": "abcba24131a890452f31b258db0187a552bb032019a93dd126cf2514179f3974"
+    },
+    "14-agents/sa-specify-tool-contracts/SKILL.md": {
+      "before_sha256": "d1930e622b62ceaa182b8063cfc06a2dfe589d95475f8648644d1fa6077560ae",
+      "after_sha256": "c02af2398375d4e9637e97f602c3cb4e75dda33efb41e0aabbf7579a1dbc5115"
+    },
+    "16-prompt-engineering/sa-version-research-prompts/SKILL.md": {
+      "before_sha256": "0b3f0aa79de18a3f4dfa6420ba31794225011caf2ea32548db2116c2ab9224c2",
+      "after_sha256": "874f1a265d046fccb95753197657c9da14f30a1a8e30ef1d4925d531566291e7"
+    },
+    "169-ml-tabular-time-series/sa-model-tabular-data-catboost/SKILL.md": {
+      "before_sha256": "9bd6177c76e9ef05c14c5bcc440a87aa6177c11bbfe141933fb452939e8f6717",
+      "after_sha256": "456484dceda769f95a50ad03a50a1aae74c443a3e27479de6640c6e9bff98e44"
+    },
+    "CITATION.cff": {
+      "before_sha256": "b3329493193efe48819c9ac8044bc12de6333e3443e87ecdee70947e432e8faf",
+      "after_sha256": "5c0ddbc3f43b9613d15e2ac4de5cbee429aa2b23498977a67db54a54279e5f3a"
+    },
+    "CLAUDE.md": {
+      "before_sha256": "61f77efac03bf6b4249fbce21d37af9ec0347e255e03b4985f23624d6273a26a",
+      "after_sha256": "9366eaa2ddb56f4e7b8d306e644d6a76a7de63e5fc6a1f94ff1d43134a3f9824"
+    },
+    "NOTICE": {
+      "before_sha256": "8300b0ba3f8984a68e91792e0ee63888e6bc535e2844d31c989cc2cae5347f0f",
+      "after_sha256": "32c443ba440e5c14a65e912070d7ecebd623ab9375549ab8938e937e5f23dc1a"
+    },
+    "README.md": {
+      "before_sha256": "8784a875d402ec94704d4dd21c7b4e6762103ef9f35996b3b5b97aaa27fff767",
+      "after_sha256": "72fa4bd70de94caa3815e479a0544bd29e70fce00d73781e09b8067b8eef0061"
+    },
+    "catalog.json": {
+      "before_sha256": "6d5646b31813b5cb2a6f256f9159d22262ad79164a96e2a2e0d045d5c2220e2d",
+      "after_sha256": "a60c7f484f8794e1820a9ed35ecd4fd9439d690370b177ddbec5f22dcf650a2c"
+    },
+    "docs/SKILL_INDEX.md": {
+      "before_sha256": "a74e66b7ccc5832ed3d1fa7563c6b7994a3706e38c87404e5a8a62e93dd016f8",
+      "after_sha256": "9f4e5cb61b6b8f7ceb5788288d0cfd770b9172e273e1a4281aab7561576cbbfc"
+    },
+    "docs/VALIDATION.md": {
+      "before_sha256": "a618d2961bb4204fa1226f53096d8f78e5a7c932700b9823ef18f65aeea55cb5",
+      "after_sha256": "34a003a4b55015b0ecf4ad3380659f04c2d4207bc3cb6938282fb51ccfd2e5d1"
+    },
+    "docs/build-summary.json": {
+      "before_sha256": "de5a897ac6d89d22603f1f069520a84c77a0c765f26427caffb1024e6b3dc7bd",
+      "after_sha256": "a1f64b465243f99194fc884d49f45ca79c53f0602f7cd952908afaef8bcc8d0f"
+    },
+    "docs/installer-test-results.txt": {
+      "before_sha256": "ac78ca4ff6b11b3434a6a8bb2aae50083a1e3379979acac80c096c1fbf41cf57",
+      "after_sha256": "c01339d42bb2df2107507ea0dc13c830ef7e0f1813921db2fb745fbee295ece1"
+    },
+    "docs/release-validation.json": {
+      "before_sha256": "1ea4274adb8bdc6fc7db4420bdf555863cd37a951a8f02b6dfa26cb73755a623",
+      "after_sha256": "7b656a1aa27b3c7c1d4dbd026dcd8dc9cb53cc20a638702a1c6431a3bf9fbd59"
+    },
+    "domains/release-counts.json": {
+      "before_sha256": "f80744c339f3f261ab62f713af92ebc432d5691a6558cc2ac29e45f1acdc7a5c",
+      "after_sha256": "3241c83dc9b4cd374ffb03d6b577ca572797b914c7efbf39070e6492555a94f9"
+    },
+    "domains/release-review.json": {
+      "before_sha256": "1ea4274adb8bdc6fc7db4420bdf555863cd37a951a8f02b6dfa26cb73755a623",
+      "after_sha256": "7b656a1aa27b3c7c1d4dbd026dcd8dc9cb53cc20a638702a1c6431a3bf9fbd59"
+    },
+    "migration.json": {
+      "before_sha256": "78c7a036d6cc5df36eec089377a8a6c79bbdd1b39aab2ccc7962b894e4dea591",
+      "after_sha256": "82ad8a1441d67023235d6c5fa38ade9fb850792efbe9d9f3f7bed59e60f53b88"
+    },
+    "package.json": {
+      "before_sha256": "ccb1947187bf4578bde750ac19d660f36bfbb94d17fcce6e99d428a61aef6ab1",
+      "after_sha256": "53fd022b65225d1f993c85521d17c9437c4edb06df8b554025d1fee05ab307b5"
+    },
+    "packages/spontalign-autoresearch/package.json": {
+      "before_sha256": "03eb65ad4bed58bf44a3346e178a2ba6256bcf37f2cda296c51d92f5ae961b12",
+      "after_sha256": "cead14d8463cebea05e023d53279ede10e5ff4297f4824e2e366c07a6d22641d"
+    },
+    "scripts/revision_records.py": {
+      "before_sha256": "3ac55cf4007be795e5e7e91183b1580924b3a5c477abdaacb667727ea42e251a",
+      "after_sha256": "0d069a701e14ef7021875c1e813914d761f8814d798e20b4362c7b45609657d5"
+    },
+    "scripts/validate_library.py": {
+      "before_sha256": "c87b6efe785d1285e03887f5fcf21f803ebbd70ca9edbfbb5d5cd45f77db3202",
+      "after_sha256": "7b6c610644b2bae43ac109100ec2b440390acf3b3d4e4d33da81c7865031c020"
+    },
+    "scripts/validate_ml_gpu_module.py": {
+      "before_sha256": "83d9254734abaacb5e8808cb186d3c6d35fbc9cec11ac902f48b3833780f37e9",
+      "after_sha256": "ec527311f40a95a9ff2cb38953fcbd5bc7d4ba73ef0a54f2ff2b9ed0dd16b1fa"
+    },
+    "sources/SpontAlign-Autoresearch-Skills.txt": {
+      "before_sha256": "060df572f76f959747165702307c9a756d0a4cdc1d3a0a2ce925cf1af5ff9b9f",
+      "after_sha256": "2497ec14abc3d556c56a1557efec0a0c1014e1b206d30a5393be48785ecf7103"
+    },
+    "sources/data-generation-verification-analysis/SpontAlign-Autoresearch-Data-Generation-Verification-Analysis-Skills.txt": {
+      "before_sha256": "7ac2752411f45981cacb2466d498bed34072b2663e9f7c3c9d4c7a3d4ba4ccc7",
+      "after_sha256": "8b56b09dde94c65f5d6284f45ffd58a1aabc7a33babfd224c271c5d88749ca04"
+    },
+    "sources/ml-gpu/SpontAlign-Autoresearch-ML-GPU-Skills.txt": {
+      "before_sha256": "153275061d0a11faf8c2ab924c3913258dc7429e43f078d437701641e35d7580",
+      "after_sha256": "273c04aa08f3c2ede56b83cb253d1f4365780841131c2f9d11e5ddd89828b458"
+    },
+    "tests/installer.test.js": {
+      "before_sha256": "ab2e39d665b4083617caa238f542f8bfc804ecfb2d472947d5c5d0091e998ae2",
+      "after_sha256": "7eaec6524a406e63edaad1c541b6c7c27c15297b83515d744baf8d58057de9c6"
+    }
+  }
+}

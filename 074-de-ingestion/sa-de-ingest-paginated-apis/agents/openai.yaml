@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ingest paginated research APIs"
+  short_description: "Ingest paginated research APIs"
+  default_prompt: "Use $sa-de-ingest-paginated-apis to extract API records without silent omissions duplication or unbounded retries."

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-record-and-split-identities",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "duckdb-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 2247,
+      "end_line": 2823,
+      "source_label": "docs/stable/sql/query_syntax/from.md",
+      "excerpt_sha256": "1e8fc9862f30e1829a441222aa7f0b4325c407c7b3fc63b722df915bc344213c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 1825,
+      "end_line": 2237,
+      "source_label": "docs/stable/sql/introduction.md",
+      "excerpt_sha256": "1c7590c3d65e391d28c8ae0f7f0c259f917b0ba5eecaacc573a32f22b5d7dcee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 1739,
+      "end_line": 2052,
+      "source_label": "src/datasets/splits.py",
+      "excerpt_sha256": "597af0b8ba385d5c301c5665a68fa43dcf1bf714d16e494b5380925311f5ab8a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_label": "src/datasets/features/features.py",
+      "excerpt_sha256": "55fe9526c37356cca867c7f1fdcc4213c3625dfdf80c9bbb6aa39127be6a2997",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 449,
+      "end_line": 677,
+      "source_label": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "excerpt_sha256": "532504e43d62efc100450eb242a0b30e18caafac6c3e7102459567e91018c738",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

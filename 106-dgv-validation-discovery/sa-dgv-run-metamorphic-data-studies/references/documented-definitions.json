@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-run-metamorphic-data-studies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hypothesis-0007",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 1251,
+      "end_line": 1600,
+      "url": "https://github.com/HypothesisWorks/hypothesis/blob/255a880b2f626852a139934e7893479039db7d1e/hypothesis/src/hypothesis/database.py",
+      "file": "hypothesis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hypothesis-0009",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 1868,
+      "end_line": 2062,
+      "url": "https://github.com/HypothesisWorks/hypothesis/blob/255a880b2f626852a139934e7893479039db7d1e/hypothesis/src/hypothesis/stateful.py",
+      "file": "hypothesis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "polars-0003",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "file": "polars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "polars-0004",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 449,
+      "end_line": 677,
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "file": "polars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spacy-0006",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 490,
+      "end_line": 2513,
+      "url": "https://github.com/explosion/spaCy/blob/3287d8d27bc0bf8239abcc68c6718fa43e5c5efc/website/docs/usage/linguistic-features.mdx",
+      "file": "spacy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spacy-0011",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "url": "https://github.com/explosion/spaCy/blob/3287d8d27bc0bf8239abcc68c6718fa43e5c5efc/website/docs/usage/training.mdx",
+      "file": "spacy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

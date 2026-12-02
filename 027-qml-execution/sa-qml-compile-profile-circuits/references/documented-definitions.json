@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-compile-profile-circuits",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0038",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 940,
+      "end_line": 956,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "title": "CODE EXAMPLE: QNode with BasicEntanglerLayers",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0134",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3429,
+      "end_line": 3454,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.43.0.md",
+      "title": "CODE EXAMPLE: Estimate resources for TrotterCDF Hamiltonian",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0151",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3900,
+      "end_line": 3922,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/plugins.rst",
+      "title": "CODE EXAMPLE: Override Device.execute for a custom PennyLane device",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0121",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3101,
+      "end_line": 3124,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "title": "CODE EXAMPLE: Stack compilation transforms on a QNode",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qiskit_aer-0044",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 1017,
+      "end_line": 1031,
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/howtos/running_gpu.md",
+      "title": "Enable GPU Simulation with Blocking",
+      "file": "qiskit_aer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

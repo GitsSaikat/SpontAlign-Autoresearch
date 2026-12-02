@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-interpret-photon-timing-records",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "picoquant_snapi:4",
+      "role": "definition",
+      "use_for": "interpret photon timing records",
+      "source_file": "sources/photonics/picoquant_snapi.txt",
+      "source_sha256": "b2a47a789c980cc3e1767663ef1680710d0438364f548432fbe09460dbead5bc",
+      "start_line": 16,
+      "end_line": 166,
+      "source_label": "TTTR Record Format — snAPI  documentation",
+      "excerpt_sha256": "be41cd4947f8f429fe92c43463fe65aab1954fea973da4cad58d5201d2d23588",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "picoquant_snapi:2",
+      "role": "definition",
+      "use_for": "interpret photon timing records",
+      "source_file": "sources/photonics/picoquant_snapi.txt",
+      "source_sha256": "b2a47a789c980cc3e1767663ef1680710d0438364f548432fbe09460dbead5bc",
+      "start_line": 167,
+      "end_line": 378,
+      "source_label": "Configuration — snAPI  documentation",
+      "excerpt_sha256": "c5110404e0e2402384968caee1a37214cad26ab4ae9eb63bf0630f4cea84e585",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "swabian_time_tagger_api:7",
+      "role": "definition",
+      "use_for": "interpret photon timing records",
+      "source_file": "sources/photonics/swabian_time_tagger_api.txt",
+      "source_sha256": "c3da9c8c7855e6317a78addd9f7f02b335a6e43a08853be907c04e93203dbefd",
+      "start_line": 494,
+      "end_line": 921,
+      "source_label": "Virtual Channels — Time Tagger User Manual 2.22.6.0 documentation",
+      "excerpt_sha256": "3ae147f5d05aed82f0ccd520b413cd4cfc0d5289576d218ad9ba3626f0585d5c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tttrlib:7",
+      "role": "definition",
+      "use_for": "interpret photon timing records",
+      "source_file": "sources/photonics/tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "start_line": 407,
+      "end_line": 554,
+      "source_label": "10.6.5. TTTR file conversion between formats — tttrlib v0.27.0",
+      "excerpt_sha256": "999357246504a3eba442f8f6e7eb014e15cda9ea181cd51d6827d29085fd2e99",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

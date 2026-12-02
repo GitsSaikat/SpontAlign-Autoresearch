@@ -1,0 +1,99 @@
+{
+  "source_pins": {
+    "albumentationsx": [
+      {
+        "component": "main",
+        "repository": "https://github.com/albumentations-team/AlbumentationsX.git",
+        "commit": "f20c81a01cdf5c6360a68a2851d2fa605badcdcd",
+        "requested_ref": "HEAD",
+        "exact_tags": [
+          "2.6.0"
+        ],
+        "snapshot_class": "tagged",
+        "package_version": "2.6.0",
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": "2.6.0"
+        },
+        "pinned_at": "2026-11-06T02:17:18.367436+00:00"
+      }
+    ],
+    "kornia": [
+      {
+        "component": "main",
+        "repository": "https://github.com/kornia/kornia.git",
+        "commit": "b914d37a39263988b7904314e2f8349a2c80ec7a",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:25.930879+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "albumentationsx": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/albumentations-team/AlbumentationsX/blob/f20c81a01cdf5c6360a68a2851d2fa605badcdcd/LICENSE",
+        "component": "main",
+        "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+        "git_object_id": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+        "retrieved_at": "2026-11-06T02:17:19.630239+00:00",
+        "original": "originals/albumentationsx/main/LICENSE"
+      },
+      {
+        "path": "LICENSE_POLICY.md",
+        "url": "https://github.com/albumentations-team/AlbumentationsX/blob/f20c81a01cdf5c6360a68a2851d2fa605badcdcd/LICENSE_POLICY.md",
+        "component": "main",
+        "sha256": "76dd5f3859523aa53beb60d28ece036b36d8b392fd8ecd82de5de9f41eb36daa",
+        "git_object_id": "1db975a9607d6505571354881a84fd7e124ff549",
+        "retrieved_at": "2026-11-06T02:17:19.635294+00:00",
+        "original": "originals/albumentationsx/main/LICENSE_POLICY.md"
+      },
+      {
+        "path": "LICENSING.md",
+        "url": "https://github.com/albumentations-team/AlbumentationsX/blob/f20c81a01cdf5c6360a68a2851d2fa605badcdcd/LICENSING.md",
+        "component": "main",
+        "sha256": "3d0611cdd08065e1eccd49e9f902b7f6bdec03cdbc67b131cda9f93982b73eab",
+        "git_object_id": "b81fdea976c568a812d6e90c832a0e81b9eabe97",
+        "retrieved_at": "2026-11-06T02:17:19.639902+00:00",
+        "original": "originals/albumentationsx/main/LICENSING.md"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/albumentations-team/AlbumentationsX/blob/f20c81a01cdf5c6360a68a2851d2fa605badcdcd/THIRD_PARTY_NOTICES.md",
+        "component": "main",
+        "sha256": "2b625cd4b967bf83b6b2ab6519c556ff02175a936b75c693c74b5dcba3bffe9d",
+        "git_object_id": "3d904aa63761bdf6a484c1afed3cecc4b2b319cd",
+        "retrieved_at": "2026-11-06T02:17:19.643347+00:00",
+        "original": "originals/albumentationsx/main/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "kornia": [
+      {
+        "path": "CITATION.md",
+        "url": "https://github.com/kornia/kornia/blob/b914d37a39263988b7904314e2f8349a2c80ec7a/CITATION.md",
+        "component": "main",
+        "sha256": "7b7346710a1e5082794f350cfb87f3b4dd47507ae13a7c4c1fbf1c46f64f39a7",
+        "git_object_id": "66a72d587f0fae8c8291f6462f5a06225b261c5e",
+        "retrieved_at": "2026-11-06T02:17:26.744218+00:00",
+        "original": "originals/kornia/main/CITATION.md"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/kornia/kornia/blob/b914d37a39263988b7904314e2f8349a2c80ec7a/LICENSE",
+        "component": "main",
+        "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+        "git_object_id": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+        "retrieved_at": "2026-11-06T02:17:26.763239+00:00",
+        "original": "originals/kornia/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

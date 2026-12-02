@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-analyze-drift-selection",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sequence-0332",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6783,
+      "end_line": 6889,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/sequence/components/memory.py",
+      "title": "class AbsorptiveMemory",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

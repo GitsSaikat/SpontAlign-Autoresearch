@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "libpysal-0006",
+      "file": "libpysal.txt",
+      "source_path": "libpysal/weights/distance.py",
+      "url": "https://github.com/pysal/libpysal/blob/bd918875ada2612f20ee64c6866cabd2adc7184e/libpysal/weights/distance.py",
+      "reported_payload_sha256": "534115187c7d813c43c71328007099d49447101f7bbc6cfa10d0cb0f7ac5df41",
+      "start_line": 436,
+      "end_line": 1066,
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "excerpt_start_line": 436,
+      "excerpt_end_line": 485,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "libpysal-0004",
+      "file": "libpysal.txt",
+      "source_path": "docs/source/user-guide/weights/intro.md",
+      "url": "https://github.com/pysal/libpysal/blob/bd918875ada2612f20ee64c6866cabd2adc7184e/docs/source/user-guide/weights/intro.md",
+      "reported_payload_sha256": "a43c8f8bb3ec0fa33c6319baa25e1bb1052c3486ac2c47e863df3cf53ff2bfa6",
+      "start_line": 279,
+      "end_line": 287,
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "excerpt_start_line": 279,
+      "excerpt_end_line": 287,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "esda-0003",
+      "file": "esda.txt",
+      "source_path": "docs/source/user-guide/local.md",
+      "url": "https://github.com/pysal/esda/blob/6ffd5b66565791cede8703c438c90a819aacd49f/docs/source/user-guide/local.md",
+      "reported_payload_sha256": "11e429b62b24fd5ee06ca08b99d2ad52eb383733d88e20f1217e882539ba8d7e",
+      "start_line": 277,
+      "end_line": 303,
+      "source_sha256": "753ede3fec174644cdfbf565bd682d0d5010c7b1195a5b444e2c3483f5d9174a",
+      "excerpt_start_line": 277,
+      "excerpt_end_line": 303,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "esda-0005",
+      "file": "esda.txt",
+      "source_path": "esda/moran.py",
+      "url": "https://github.com/pysal/esda/blob/6ffd5b66565791cede8703c438c90a819aacd49f/esda/moran.py",
+      "reported_payload_sha256": "9d029343099e2c092273271215d603e9ae12816fcea935a0b09f7bb025e28f7b",
+      "start_line": 416,
+      "end_line": 2104,
+      "source_sha256": "753ede3fec174644cdfbf565bd682d0d5010c7b1195a5b444e2c3483f5d9174a",
+      "excerpt_start_line": 416,
+      "excerpt_end_line": 465,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "spreg-0007",
+      "file": "spreg.txt",
+      "source_path": "spreg/ols.py",
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/ols.py",
+      "reported_payload_sha256": "8ded0f20d6ead1518555d28ea4da0bca978e7604925a3094652238cf7f054c4e",
+      "start_line": 1608,
+      "end_line": 2037,
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "excerpt_start_line": 1608,
+      "excerpt_end_line": 1657,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "spreg-0006",
+      "file": "spreg.txt",
+      "source_path": "spreg/diagnostics.py",
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/diagnostics.py",
+      "reported_payload_sha256": "16a828179bf561820f580e74c0690cca2271c747f35f7c03bf8acfeaf72cc5d2",
+      "start_line": 582,
+      "end_line": 1597,
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "excerpt_start_line": 582,
+      "excerpt_end_line": 631,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

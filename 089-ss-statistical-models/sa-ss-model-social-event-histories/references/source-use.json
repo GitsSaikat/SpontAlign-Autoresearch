@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-model-social-event-histories",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "survival-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survival.txt",
+      "source_sha256": "d15c385089e9a7048b79001d71ce8309f5d720487dca78120232de436ad96630",
+      "start_line": 2343,
+      "end_line": 2621,
+      "source_label": "noweb/finegray.Rnw",
+      "excerpt_sha256": "6727d570e0e6c7b918c14f47aaa0d1c8a0138799b48841c441f00d0b5037105e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survival-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survival.txt",
+      "source_sha256": "d15c385089e9a7048b79001d71ce8309f5d720487dca78120232de436ad96630",
+      "start_line": 3105,
+      "end_line": 4019,
+      "source_label": "noweb/tmerge.Rnw",
+      "excerpt_sha256": "ef038082c50adbd17ad842ed08eb0377cf254c6feec13e36be6a2e942bd5c0fa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/statsmodels.txt",
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "start_line": 2657,
+      "end_line": 2808,
+      "source_label": "examples/python/robust_models_0.py",
+      "excerpt_sha256": "40ddf379d4efd34ca35fbd9014b39b2bbe979e785163ca877645dc8b902ec6c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/statsmodels.txt",
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "start_line": 1854,
+      "end_line": 2178,
+      "source_label": "examples/python/count_hurdle.py",
+      "excerpt_sha256": "1ba68a0719dabd1f0352c32bf50cd89a8570ed4ae429ef7e1b4dd048a46702f2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

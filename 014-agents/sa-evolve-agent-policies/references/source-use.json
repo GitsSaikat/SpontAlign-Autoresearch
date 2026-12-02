@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evolve-agent-policies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "README.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "dcd366777b407d641da3dcbd59f78a64431026f51e2b104962d7affe8b6a6d7d"
+    },
+    {
+      "resource": "api.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e6729a8c03ba6da1e631958033197185a12d5cead409cf7284be5268582c04e2"
+    },
+    {
+      "resource": "architecture.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "60a42d9440053b8889637ca158cf50546678fdded5237bd454d7b0eb4562fbd5"
+    },
+    {
+      "resource": "design-patterns.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c2b03e812624cd7f96264edf58f2f368051e04c0c42b068cf5942cb822019453"
+    },
+    {
+      "resource": "examples.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "f954c36574e4a7eaca757e921aae0cecdf958ef2594779c974dd667e1e6c1bed"
+    },
+    {
+      "resource": "issues.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "6533ea6c702cb78bc6f4224ad34a5d247901dc2b172fb48472ebb39d44f88165"
+    },
+    {
+      "resource": "releases.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "9f2731061ddb6efbf65c8cf482f223c2c05a9f526a0d106b904c0d102f250b33"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "22309af031e61c413221a3fb8e6c5a8ee052157c425edf631d6873bd65e6966b"
+    },
+    {
+      "resource": "tutorials.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "574a17506d758ef2f4811d17078a6a6f9fc604c48316947deebf9d9f19996422"
+    }
+  ]
+}

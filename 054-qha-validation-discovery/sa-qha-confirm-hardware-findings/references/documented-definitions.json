@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-confirm-hardware-findings",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qtcad-1307",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 73103,
+      "end_line": 73148,
+      "url": "https://docs.nanoacademic.com/qtcad/practical_application/Tunnel_Falls_DAPS/2-energy_vs_detuning/",
+      "title": "4.3.3. Simulation parameters",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-1014",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 55527,
+      "end_line": 55622,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/transport/fdsoi_negf/",
+      "title": "4.6. NEGF-specific simulation parameters",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "palace-0178",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5208,
+      "end_line": 5218,
+      "url": "https://awslabs.github.io/palace/stable/features/adaptive_driven_solver/",
+      "title": "[Tuning parameters](#Tuning-parameters)",
+      "file": "palace.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0382",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16449,
+      "end_line": 16720,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.simulations.export.elmer.elmer_solution.html",
+      "title": "kqcircuits.simulations.export.elmer.elmer\\_solution",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0374",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 15383,
+      "end_line": 15656,
+      "url": "https://meep.readthedocs.io/en/master/Python_User_Interface/",
+      "title": "Simulation",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0377",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15950,
+      "end_line": 16168,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.simulations.export.ansys.ansys_solution.html",
+      "title": "kqcircuits.simulations.export.ansys.ansys\\_solution",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

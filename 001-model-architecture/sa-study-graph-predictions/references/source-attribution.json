@@ -1,0 +1,63 @@
+{
+  "source_pins": {
+    "pytorch_geometric": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pyg-team/pytorch_geometric.git",
+        "commit": "d1f2f8642387b6e0563d6aee227c39130746c738",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "2.9.0",
+        "declared_versions": {
+          "pyproject.toml": "2.9.0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:30.473705+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/pyg-team/pytorch_geometric/blob/d1f2f8642387b6e0563d6aee227c39130746c738/pyproject.toml",
+            "component": "main",
+            "sha256": "61e83d1f1ddfaa364ac5403dcd6e7e72779aaa7ed0f1c7f8538b086ee8cd7e2e",
+            "git_object_id": "7e1d84a2014ab15f2b09596c9c424532cee5a234",
+            "retrieved_at": "2026-11-06T20:27:30.890822+00:00",
+            "original": "originals/pytorch_geometric/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "pytorch_geometric": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/pyg-team/pytorch_geometric/blob/d1f2f8642387b6e0563d6aee227c39130746c738/CITATION.cff",
+        "component": "main",
+        "sha256": "5b2587fc634c61ee6ab6dd57a79ff7684ba428a27dd36cee3385720ea948e0de",
+        "git_object_id": "1e0b091de99afe681d2fb5fe82ddf5a5227ecee0",
+        "retrieved_at": "2026-11-06T20:27:30.875643+00:00",
+        "original": "originals/pytorch_geometric/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pyg-team/pytorch_geometric/blob/d1f2f8642387b6e0563d6aee227c39130746c738/LICENSE",
+        "component": "main",
+        "sha256": "89cfb6edc309735916a0c1189dccf761add4af6062ddb34b5a26f60d3efadfea",
+        "git_object_id": "1f622cff1ea1df457a7a99aff1e2b875e112604d",
+        "retrieved_at": "2026-11-06T20:27:30.883926+00:00",
+        "original": "originals/pytorch_geometric/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "pytorch_geometric:5",
+    "pytorch_geometric:13",
+    "pytorch_geometric:14",
+    "pytorch_geometric:28",
+    "pytorch_geometric:33",
+    "pytorch_geometric:43"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

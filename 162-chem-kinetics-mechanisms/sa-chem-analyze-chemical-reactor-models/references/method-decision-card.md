@@ -1,0 +1,3 @@
+# Scientific decision card: Kinetics and mechanisms
+
+For species amounts/concentrations x, write dx/dt=S*v with explicit volumes/phases and source terms. Verify elemental/charge conservation and reversible thermodynamic consistency. Rate-constant units depend on reaction order and concentration convention. Compare reaction and transport scales before calling an apparent rate intrinsic. Arrhenius trends can reflect speciation, transport or multiple steps. Fit identifiable combinations and derive untargeted transient/condition/selectivity predictions. Mechanism generation and sensitivity rankings are conditional model reasoning, not experiments or identification of a unique rate-determining step.

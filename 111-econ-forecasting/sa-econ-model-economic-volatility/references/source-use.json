@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-model-economic-volatility",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "arch-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/arch.txt",
+      "source_sha256": "f204f27fd423686e4246a3f80e838f64f50d924ff3df38553c2824b49c4f2fb2",
+      "start_line": 645,
+      "end_line": 902,
+      "source_label": "forecasting.rst",
+      "excerpt_sha256": "1dcd7e01d07c0d04e316e6b3899b82be4d5506173591a16a1de3107f8930eb22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch-0016",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/arch.txt",
+      "source_sha256": "f204f27fd423686e4246a3f80e838f64f50d924ff3df38553c2824b49c4f2fb2",
+      "start_line": 1835,
+      "end_line": 2163,
+      "source_label": "univariate_volatility_modeling.ipynb",
+      "excerpt_sha256": "dc265524cbbeb0c24ac838f47b9cca112edb7a00e56f00e2437624d8f44f0f81",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 3163,
+      "end_line": 3652,
+      "source_label": "statespace_forecasting.py",
+      "excerpt_sha256": "0b66a82d3c2d1c061d28cb5d96d2522ec10b7a05ae921ede2ba484224a75478e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 1051,
+      "end_line": 1960,
+      "source_label": "statespace.rst",
+      "excerpt_sha256": "f7a61e385f842c7f1b53d5dd0ceed59438477b3b5a2b60fcd4d474d2175c8538",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

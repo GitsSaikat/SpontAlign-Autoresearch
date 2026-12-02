@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-build-quantum-generators",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0056",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1402,
+      "end_line": 1426,
+      "source_label": "CODE EXAMPLE: Adjoint with device_vjp for probs measurement",
+      "excerpt_sha256": "9e29ffa8766cacfad47d3eab579e33ff253a828733fe52122799594605395b8b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0022",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 627,
+      "end_line": 655,
+      "source_label": "Simulate a GHZ state circuit with SamplerV2",
+      "excerpt_sha256": "17ffff53f65b4931e78baec6289f032d616f2dd136497fde5dd5e3c3d879758d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0055",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1375,
+      "end_line": 1401,
+      "source_label": "CODE EXAMPLE: Adjoint with finite shots raises DeviceError",
+      "excerpt_sha256": "ff43f9d50edd4962bee78d481b2a99e66cec8a67de87606cba7f1b04f43f51e8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0053",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1288,
+      "end_line": 1358,
+      "source_label": "DOCUMENTATION: Unsupported gradient configurations > Adjoint differentiation",
+      "excerpt_sha256": "faaeae971ab40a7fe098d78a94e8707b6faa9b37ec579194a210d70b5bfd373d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0069",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1801,
+      "end_line": 1824,
+      "source_label": "DOCUMENTATION: NumPy interface > Quantum gradients > Differentiable and non-differentiable arguments",
+      "excerpt_sha256": "5683f452e751f5b4b18a0794159c4e62414cd1a6c28141465f12ba5e06a57a43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0096",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 20923,
+      "end_line": 21094,
+      "source_label": "Error mitigation with Pennylane on IBMQ backends — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "70d625bb4e3c5fab481c8e0be30e4f69b6363e5dfb60b5bd766e270d5c42b969",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

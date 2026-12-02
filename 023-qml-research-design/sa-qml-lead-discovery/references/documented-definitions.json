@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-lead-discovery",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0033",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 800,
+      "end_line": 831,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.16.0.md",
+      "title": "CODE EXAMPLE: Quantum kernel circuit and kernel matrices using qml.kernels",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0017",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 378,
+      "end_line": 391,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "title": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0129",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3319,
+      "end_line": 3333,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "title": "CODE EXAMPLE: Parameter Broadcasting: Run QNode on Array of Parameters (Python REPL)",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mitiq-0024",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/resource-requirements.html",
+      "title": "Resource Requirements \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

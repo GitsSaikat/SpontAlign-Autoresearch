@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-benchmark-inference",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "openvino:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 469,
+      "end_line": 664,
+      "source_label": "docs/articles_en/about-openvino/performance-benchmarks.rst",
+      "excerpt_sha256": "578bca37b732429787f4c7d37fa2c914a75dcf88b17c66b28f04e6a1d00eb2a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:3",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 829,
+      "end_line": 1070,
+      "source_label": "docs/articles_en/assets/snippets/ov_preprocessing.py",
+      "excerpt_sha256": "ca66334db395ef5c91f789e61928b718357c91db34e0aa8aa26e5958927dd740",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:17",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 665,
+      "end_line": 828,
+      "source_label": "docs/articles_en/openvino-workflow/running-inference/optimize-inference/precision-control.rst",
+      "excerpt_sha256": "035dd0b045f84579053c508a892d86c4ce0ff728ede6569fbf5551c5f4572c79",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

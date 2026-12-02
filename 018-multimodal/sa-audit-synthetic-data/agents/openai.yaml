@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit synthetic research data"
+  short_description: "Audit synthetic research data"
+  default_prompt: "Use $sa-audit-synthetic-data to Evaluate generated data before using it as research evidence or training input."

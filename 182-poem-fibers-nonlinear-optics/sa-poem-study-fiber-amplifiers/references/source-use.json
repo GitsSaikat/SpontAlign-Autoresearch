@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-fiber-amplifiers",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "pyfiberamp:2",
+      "role": "definition",
+      "use_for": "study fiber amplification and gain dynamics",
+      "source_file": "sources/photonics/pyfiberamp.txt",
+      "source_sha256": "d4e32c5147ce4a0bbc4862f86cd7cabb323a6de9045d7ec67034ebf28d1f498e",
+      "start_line": 1,
+      "end_line": 14,
+      "source_label": "Steady state boundary conditions — pyfiberamp 0.5.0 documentation",
+      "excerpt_sha256": "df3839b1291460c0bd8e4d45e07176b2868150c43609966337eedbe6c4e16757",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyfiberamp:4",
+      "role": "definition",
+      "use_for": "study fiber amplification and gain dynamics",
+      "source_file": "sources/photonics/pyfiberamp.txt",
+      "source_sha256": "d4e32c5147ce4a0bbc4862f86cd7cabb323a6de9045d7ec67034ebf28d1f498e",
+      "start_line": 30,
+      "end_line": 148,
+      "source_label": "Steady state simulation — pyfiberamp 0.5.0 documentation",
+      "excerpt_sha256": "271a1f0fc40b697f00f8591e958b20fded1f52a0738a60090fdcbc76a36b0954",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyfiberamp:5",
+      "role": "definition",
+      "use_for": "study fiber amplification and gain dynamics",
+      "source_file": "sources/photonics/pyfiberamp.txt",
+      "source_sha256": "d4e32c5147ce4a0bbc4862f86cd7cabb323a6de9045d7ec67034ebf28d1f498e",
+      "start_line": 149,
+      "end_line": 293,
+      "source_label": "Steady state simulation with Raman scattering — pyfiberamp 0.5.0 documentation",
+      "excerpt_sha256": "4fb1ff60c521dc17a217345bb7115e09124b22577101a98ca033d8e08c968798",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pylaserpulse:4",
+      "role": "definition",
+      "use_for": "study fiber amplification and gain dynamics",
+      "source_file": "sources/photonics/pylaserpulse.txt",
+      "source_sha256": "9d84ca1dcc31caae0a151dbc3a8a3a2d400fcbcae6bd8d4e984867a6bf587796",
+      "start_line": 1617,
+      "end_line": 3870,
+      "source_label": "pyLaserPulse.catalogue_components.active_fibres — pyLaserPulse 0.0.0 documentation",
+      "excerpt_sha256": "bdeafe648540eecdb72824d787445e39f3307ca5afe12883c065cac4955cd80e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pylaserpulse:6",
+      "role": "definition",
+      "use_for": "study fiber amplification and gain dynamics",
+      "source_file": "sources/photonics/pylaserpulse.txt",
+      "source_sha256": "9d84ca1dcc31caae0a151dbc3a8a3a2d400fcbcae6bd8d4e984867a6bf587796",
+      "start_line": 6128,
+      "end_line": 6967,
+      "source_label": "pyLaserPulse.base_components — pyLaserPulse 0.0.0 documentation",
+      "excerpt_sha256": "e1614cb9bc094c3bb8e22600eda9ff518b834556041cb890b35af210e94da7d2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

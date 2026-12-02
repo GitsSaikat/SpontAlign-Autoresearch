@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-generate-research-ideas",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "linearmodels:10",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2122,
+      "end_line": 2198,
+      "url": "https://github.com/bashtage/linearmodels/blob/5b85e0d7dc8695cb7761aecfd3e90ef2fd3ddc38/doc/source/asset-pricing/introduction.rst",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "highfrequency:13",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5464,
+      "end_line": 5703,
+      "url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz#man/getLiquidityMeasures.Rd",
+      "file": "highfrequency.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "highfrequency:14",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5716,
+      "end_line": 6139,
+      "url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz#R/liquidityMeasures.R",
+      "file": "highfrequency.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:35",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:40",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 16882,
+      "end_line": 17121,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/SequenceSpaceJacobians/SSJ_explanation.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

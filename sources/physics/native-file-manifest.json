@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "files": {
+    "originals/ase/main/README.rst": {
+      "bytes": 2775,
+      "sha256": "448ec1d12b6b97e51170d84307a7cfa537e38ffa2f288abd89d89a60910f078c"
+    },
+    "originals/ase/main/ase/gui/constraints.py": {
+      "bytes": 1042,
+      "sha256": "d264a1b483999f5677e49be466381e6ba631714d6c7f4828a88544191dc79d32"
+    },
+    "originals/ase/main/ase/io/trajectory.py": {
+      "bytes": 17694,
+      "sha256": "0df96bf89beccf4225cbb8ff123da638a293232e122eb3df9b182cda5866b0d8"
+    },
+    "originals/ase/main/ase/mep/neb.py": {
+      "bytes": 47459,
+      "sha256": "508848020cb71d2b90323c4b23f48a592a6573511ea14af6fbf40f0f1c204597"
+    },
+    "originals/ase/main/ase/optimize/ode.py": {
+      "bytes": 7409,
+      "sha256": "136fac7e315cd210134c7a88f9a107a6d401dba2e97d68fdfc79b0085b2a8cc4"
+    },
+    "originals/ase/main/ase/optimize/test/neb.py": {
+      "bytes": 1255,
+      "sha256": "82954b31b37823e413cf0f7440b25091e0bf2b791421955553015422a9c79b2d"
+    },
+    "originals/ase/main/ase/test/atoms/test_h2.py": {
+      "bytes": 318,
+      "sha256": "f9d5cd03900584396d727f12157c81398f29986136d501b7d85a6f428798002c"
+    },
+    "originals/ase/main/ase/test/constraints/test_fixcom.py": {
+      "bytes": 1601,
+      "sha256": "a907acd273f5bff3291290ddcc8916c2e9b19128b5ec9197debafcb4b55ab667"
+    },
+    "originals/ase/main/ase/test/fio/test_trajectory.py": {
+      "bytes": 3058,
+      "sha256": "0b7eb19ad1e3ee3f2f864668ff4a9f1b694833107272c8179998b4ef6018007f"
+    },
+    "originals/ase/main/ase/test/test_units.py": {
+      "bytes": 765,
+      "sha256": "8fd63c094d594cf112e8a62781054bfb5950f66b12abc622c28ef6750e39f06f"
+    },
+    "originals/ase/main/ase/test/vibrations/test_vibrations_example.py": {
+      "bytes": 822,
+      "sha256": "43c5ffddbf38bab3a23080f18dae03a1153c82e386b23b9ed93b7f420393ca11"
+    },
+    "originals/ase/main/ase/units.py": {
+      "bytes": 8851,
+      "sha256": "5161e52b592f6d118fa0d1044e137fa60ac07a4641c380d8fc8e37358548b4c2"
+    },
+    "originals/ase/main/doc/ase/atoms.py": {
+      "bytes": 375,
+      "sha256": "c1b8bf20622edcee6463dfee3a7e60281157afb251cb8f0a0514606e98e99f08"
+    },
+    "originals/ase/main/doc/ase/calculators/NaCl.py": {
+      "bytes": 310,
+      "sha256": "cfeb2a184696bee0eca4150ebcf0a213a922723302fc059268351870cd4c2391"
+    },
+    "originals/ase/main/doc/ase/calculators/fd.rst": {
+      "bytes": 153,
+      "sha256": "27d7965f6d31373e474a0402024a293227cc425b408a6159e13a3c6c727bbe58"
+    },
+    "originals/ase/main/doc/ase/calculators/gulp_example.py": {
+      "bytes": 2407,
+      "sha256": "a590becc10eaf5517b3ee7d7109ada29f780a0f1000386f4acd16f65a1533cdb"
+    },
+    "originals/ase/main/doc/ase/calculators/test.rst": {
+      "bytes": 172,
+      "sha256": "c97cb6afad0667e30ec795c24566be8d0500ef4f340a4c8e6b5894fbf0b37086"
+    },
+    "originals/ase/main/doc/ase/constraints.rst": {
+      "bytes": 13329,
+      "sha256": "1ffb131b719c30d343745386f81c404fc436f748d8a7d1765c43677cd7a1dbc6"
+    },
+    "originals/ase/main/doc/ase/fix_symmetry_example.py": {
+      "bytes": 2058,
+      "sha256": "8d667db373856b30a8b60e2eb5e7a01e888df66bc29d1641582de4e0592e3602"
+    },
+    "originals/ase/main/doc/ase/io/trajectory.rst": {
+      "bytes": 4613,
+      "sha256": "0f2f1da32291b8c412fa52dfdbd1395e9a7008ef103a3729c10c68c14a4406ff"
+    },
+    "originals/ase/main/doc/ase/neb.rst": {
+      "bytes": 9188,
+      "sha256": "bebdf921d4e91a0d876f57bdbad33a78315e9525fbce4b13d61e6ef2639c510c"
+    },
+    "originals/ase/main/doc/ase/optimize.rst": {
+      "bytes": 24910,
+      "sha256": "57cb0c347f4d51b80ac66a8383acd45801828ae624c04d79cd72026368c2dd89"
+    },
+    "originals/ase/main/doc/ase/units.rst": {
+      "bytes": 2599,
+      "sha256": "77ab6423dd2582f511a066f5bb2a530150dcba2ed2fd04d47bb015626ed48f3f"
+    },
+    "originals/ase/main/doc/ase/vibrations/H2_ir.py": {
+      "bytes": 522,
+      "sha256": "aee761d4efc1bfaddfb474c0abf913a6d61611b50bd436a4b393bc096126c06e"
+    },
+    "originals/ase/main/pyproject.toml": {
+      "bytes": 7609,
+      "sha256": "fe4acb58e9c5564f672a23f9bcd8ddb1a5a14fd26e6775354a9c763fba92c374"
+    },
+    "originals/astropy/main/LICENSE.rst": {
+      "bytes": 1496,
+      "sha256": "97d28d33c40cadc630cddfca53969fdd9dc44ede20faa2d892ba730933e9a20e"
+    },
+    "originals/astropy/main/astropy/constants/config.py": {
+      "bytes": 549,
+      "sha256": "ae822c367fefacd141930704b928111ec9ea38448ee9cff0d89fd9d898e63160"
+    },
+    "originals/astropy/main/astropy/constants/si.py": {
+      "bytes": 473,
+      "sha256": "31fdbf9780a0935898fad93fbc1a95a35901887c1775ae5d0ae0ebbf7f3d96a9"
+    },
+    "originals/astropy/main/astropy/constants/tests/test_pickle.py": {
+      "bytes": 507,
+      "sha256": "0c680475adf40509ead694d191b200fa02460433e838ac39327e964fee5595f0"
+    },
+    "originals/astropy/main/astropy/coordinates/errors.py": {
+      "bytes": 2881,
+      "sha256": "bcc95ccf45ccc86d7f90b6116c9ec3a53c40d8edcd8366bd8ee5737795f700ed"
+    },
+    "originals/astropy/main/astropy/coordinates/representation/geodetic.py": {
+      "bytes": 6893,
+      "sha256": "025218a6a852d471b6a5607e6d822ad514c6965e1043d8f868da4a1b730d82ca"
+    },
+    "originals/astropy/main/astropy/coordinates/tests/helper.py": {
+      "bytes": 546,
+      "sha256": "d901fc4ffab54ec29370dd13d38f2de61cd974f348c88e6152ee36f51bebb8de"
+    },
+    "originals/astropy/main/astropy/cosmology/_src/tests/helper.py": {
+      "bytes": 3482,
+      "sha256": "f9e1c4d8e3c961ae76212297841024cd3336175f156664828184ec63c3d308b3"
+    },
+    "originals/astropy/main/astropy/cosmology/io.py": {
+      "bytes": 985,
+      "sha256": "18a6f208f1589c1b261110f3c8791af44b23e209ece3e0e7723c0c6f445d30ab"
+    },
+    "originals/astropy/main/astropy/io/fits/tests/conftest.py": {
+      "bytes": 6139,
+      "sha256": "934ce0b85c3f1b2100f7468cb6d2f177fe937c3e69794eca02c853d06ee1c5cd"
+    },
+    "originals/astropy/main/astropy/io/fits/verify.py": {
+      "bytes": 5506,
+      "sha256": "b66379f552ccb34417b23af81a6abd62b5bb1976f690a45710a17ac4760af65d"
+    },
+    "originals/astropy/main/astropy/modeling/tests/example_models.py": {
+      "bytes": 13552,
+      "sha256": "1996f1c37ca8bc0bbdd3737efd24c87e3fe54f7a68ae579ecae83a1d513e4859"
+    },
+    "originals/astropy/main/astropy/table/tests/conftest.py": {
+      "bytes": 7719,
+      "sha256": "bd1107eb9383f4fcb8ce20ef8126778cc8d203dcdd05952621d994e468132815"
+    },
+    "originals/astropy/main/astropy/time/tests/test_ut1.py": {
+      "bytes": 5219,
+      "sha256": "c36f61beeb5d0b1d0b2625a8ab249c648da68d19eea95da268a7b0ee406c47d2"
+    },
+    "originals/astropy/main/astropy/time/time_helper/function_helpers.py": {
+      "bytes": 1069,
+      "sha256": "fe0bb36b0872c7b2a9f778c2765fe745e0e843b488e98e262847fb0d3265a2dd"
+    },
+    "originals/astropy/main/astropy/uncertainty/function_helpers.py": {
+      "bytes": 5444,
+      "sha256": "006dfc1691415f3343dc8059b51c51c2c3fc410663aa3e75d314acf4d633eca9"
+    },
+    "originals/astropy/main/astropy/units/docgen.py": {
+      "bytes": 3979,
+      "sha256": "692b724d6310f9e2df3bce9fae69bb8b8e2638a68457be28ed8683dd68bfc33b"
+    },
+    "originals/astropy/main/astropy/units/errors.py": {
+      "bytes": 1199,
+      "sha256": "d597d5781017d32217ef0c5b2bfa2d6f44225aad4658fce7d524db532b9c5e1f"
+    },
+    "originals/astropy/main/astropy/units/typing.py": {
+      "bytes": 2599,
+      "sha256": "17c045c636e76143a673921ce04a30c7da6c1dcd9fedcb10b05a61d2d45685bc"
+    },
+    "originals/astropy/main/astropy/units/utils.py": {
+      "bytes": 5012,
+      "sha256": "55daf0581264407935b6bfd932b9a705d31aa9c5becc082d6fffb7211d46f80d"
+    },
+    "originals/astropy/main/astropy/wcs/tests/helper.py": {
+      "bytes": 3812,
+      "sha256": "2ab6adcc94e2771208a9b0e860850460f5dc8d2a73ebd942de2016ca08eb2cc4"
+    },
+    "originals/astropy/main/astropy/wcs/wcsapi/utils.py": {
+      "bytes": 5224,
+      "sha256": "c74d3c441b196abb96cdc81f8227128db68dec892247b35e32ede21fd4ba7f0b"
+    },
+    "originals/astropy/main/docs/coordinates/angles.rst": {
+      "bytes": 12955,
+      "sha256": "9923c5afdb40251382fae9a78bf57311b05b0d0eb4122fefd913242629bc8028"
+    },
+    "originals/astropy/main/docs/coordinates/example_gallery_index.rst": {
+      "bytes": 462,
+      "sha256": "4f681b7ea1953d8a42369978fd532ab5a42361e876588f7b53b615eb516953f5"
+    },
+    "originals/astropy/main/docs/cosmology/dev.rst": {
+      "bytes": 11960,
+      "sha256": "5982a5a9c0c6bfff21ecb80d3f849459e77078d9d776171a67a799d441ac8cec"
+    },
+    "originals/astropy/main/docs/io/fits/api/diff.rst": {
+      "bytes": 845,
+      "sha256": "e91ad5b46589c6d689208b9170b8aa07bd36b1e532e52fbb6d62f9083ded8bcc"
+    },
+    "originals/astropy/main/docs/modeling/example-fitting-line.rst": {
+      "bytes": 4458,
+      "sha256": "c54b5b32f1da7d6eb61f92d78552715c878946bbc8f680a1706efbda4ced7fb0"
+    },
+    "originals/astropy/main/docs/modeling/units.rst": {
+      "bytes": 8008,
+      "sha256": "2c224d32bc51d2549a1938ed8f514533735ea89af8bb95063ac28cc192f9b0e9"
+    },
+    "originals/astropy/main/docs/nddata/examples/cutout2d_tofits.py": {
+      "bytes": 1092,
+      "sha256": "76debdbd5d99ed0e007b9f5ba884d5b74f2cf99b41f84a485dab166493b1504f"
+    },
+    "originals/astropy/main/docs/samp/example_table_image.rst": {
+      "bytes": 10373,
+      "sha256": "9b9d51667f2065681e3ffdf9557f24b6add9dfc50e86ca334de83c8403384238"
+    },
+    "originals/astropy/main/docs/table/pandas.rst": {
+      "bytes": 313,
+      "sha256": "a8b78cb54b7c17d0c2f54eaa94683cf7a624bd1551113ec526be6f87c6f9c32f"
+    },
+    "originals/astropy/main/docs/time/ref_api.rst": {
+      "bytes": 81,
+      "sha256": "bf3a1b507a78d63c925fd901b4ead200cda3a35fa164e301adb7a107e4125015"
+    },
+    "originals/astropy/main/docs/uncertainty/performance.inc.rst": {
+      "bytes": 492,
+      "sha256": "c99e5fecc6ab155763511233b12e95798380b43f51391d3d7ac50e9c2c953164"
+    },
+    "originals/astropy/main/docs/units/constants_versions.rst": {
+      "bytes": 1361,
+      "sha256": "aea5fb957f74be06926d4ea9c3ccf0d0bd765a7b92a463669c8b6405d764f27b"
+    },
+    "originals/astropy/main/docs/units/format.rst": {
+      "bytes": 15786,
+      "sha256": "6000f61b773d4b23be4760584d039912a5431644dfac246517e2cf48390cdcf4"
+    },
+    "originals/astropy/main/docs/wcs/example_cube_wcs.rst": {
+      "bytes": 360,
+      "sha256": "8bd0b06ef9de4c3f504db6c5a5a02db06983b18cc26b962102cfed19276bf60c"
+    },
+    "originals/astropy/main/docs/wcs/examples/cube_wcs.py": {
+      "bytes": 504,
+      "sha256": "3f355b6b6024a23d4c2a6c2bb2a1ccf42822024bbe491597cdf535d0845b9ad0"
+    },
+    "originals/astropy/main/docs/wcs/examples/from_file.py": {
+      "bytes": 1875,
+      "sha256": "571acc82a20cf112d554319a61abd35c19273981f4936f465729c5c3c68597a9"
+    },
+    "originals/astropy/main/docs/wcs/examples/planetary_wcs.py": {
+      "bytes": 682,
+      "sha256": "fa52e8ea6670f47cf1d233cb5eefacb893bdfaaae55b6d578d8452889158d063"
+    },
+    "originals/astropy/main/docs/wcs/examples/programmatic.py": {
+      "bytes": 1862,
+      "sha256": "e769bf9bef35651c9e47afabf29ee4b948fdcbd2bc641ef0e8a8ee9dd26bb14a"
+    },
+    "originals/astropy/main/docs/wcs/relax.rst": {
+      "bytes": 18019,
+      "sha256": "3bd8b6e541e5bc70c8c7a6005ffba00f9f1399aa2021dd7e3dd69b38cbbd0fc7"
+    },
+    "originals/astropy/main/pyproject.toml": {
+      "bytes": 35571,
+      "sha256": "46a185ab4323b0e3d1bc3c3fb601dd22465414e88ff1d63cc9531bc41db9bd6f"
+    },
+    "originals/awkward/main/README.md": {
+      "bytes": 36652,
+      "sha256": "eadb27a40ab15dc5b091dce62b34ea1b950ebcf0c76353173845fa001187be0e"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-create-arraybuilder.md": {
+      "bytes": 11973,
+      "sha256": "dafb956de889e4d712bf563fc1d49ef9cff12748ddc62663ba21d919786079d5"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-create-missing.md": {
+      "bytes": 7450,
+      "sha256": "9ad01f52e8d9feba5100c14fd36464d2dd5797e8bf8cb60c847f18fdcf79e759"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-create-records.md": {
+      "bytes": 11587,
+      "sha256": "0627b8deb7e327ee6383f88c23e846e0bae23358b48e28b3111638df5e3ffc12"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-filter-masked.md": {
+      "bytes": 3982,
+      "sha256": "ea19b14401ac16de73f3d694cf1897d7c4089d7938368a18b67be519dc867d59"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-filter-ragged.md": {
+      "bytes": 8045,
+      "sha256": "40cad53c5e0a34e98b59c3fe7781e04361d2eb72929466729c2853f55cdddcd9"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-math-broadcasting.md": {
+      "bytes": 8816,
+      "sha256": "7f976fe67fd7af4be81e620bd502b74eaf16cd86bd70b196b714bb67d468d94c"
+    },
+    "originals/awkward/main/docs/user-guide/how-to-math-reducing.md": {
+      "bytes": 8786,
+      "sha256": "bb7837463e1e168ddb0e13547d71292f7a6046ea7e62500afee53bf5179e9875"
+    },
+    "originals/awkward/main/pyproject.toml": {
+      "bytes": 10378,
+      "sha256": "2272929db40697aeed2f45d11c5899be93626cbc3ea2d627ca0e09dd01af0e06"
+    },
+    "originals/awkward/main/requirements-test-basic.txt": {
+      "bytes": 76,
+      "sha256": "335d6f9c1e31e9c8b0a548019505b392f23b8f2396ec452c4d1253ca6cdfb011"
+    },
+    "originals/awkward/main/requirements-test-full.txt": {
+      "bytes": 362,
+      "sha256": "53a697a1ad94aee020ba8ca2a4ddd1ba9d115cd31339b23e246a51292af44ad3"
+    },
+    "originals/awkward/main/requirements-test-gpu.txt": {
+      "bytes": 1020,
+      "sha256": "54d46ee5e320ea096eb1695022d20f8d59b97b5ce770a8626f0a24ae02d2d53d"
+    },
+    "originals/awkward/main/requirements-test-minimal.txt": {
+      "bytes": 120,
+      "sha256": "c22025bdc6a4d6130661eed112f9e61bc713ef1c61b8f022364dda48be85ccc5"
+    },
+    "originals/awkward/main/requirements-test-ml.txt": {
+      "bytes": 134,
+      "sha256": "edcc981e2efee91e726687e91183456de003c380dcd348b3b1fbe813eda0ed4e"
+    },
+    "originals/awkward/main/requirements-test-nogil.txt": {
+      "bytes": 209,
+      "sha256": "036f971248be60306db44596e8a50851844ea3e6e87f166fa169d507f4c63c44"
+    },
+    "originals/awkward/main/requirements-test-numpy1.txt": {
+      "bytes": 46,
+      "sha256": "ad07bbcfad9dfd8849f1d2b3c05e43c5fbb6f1d3ce62ad3f01797d3344063b99"
+    },
+    "originals/awkward/main/src/awkward/_broadcasting.py": {
+      "bytes": 47398,
+      "sha256": "e575f104c689f50b4e59deac0a9b6d177a04517fd4cb24ea59d9ebd3331dc686"
+    },
+    "originals/awkward/main/src/awkward/_meta/unmaskedmeta.py": {
+      "bytes": 1423,
+      "sha256": "60edf889c4856faa8a00f14ffae9d17b039b2d3111afb5ef1238ad4e5198ccfa"
+    },
+    "originals/awkward/main/src/awkward/_reducers.py": {
+      "bytes": 40262,
+      "sha256": "6442c2367c16cfca14d4e15cad10fd5c252f3391d4a1f596a722b2e5b4815e90"
+    },
+    "originals/awkward/main/src/awkward/forms/form.py": {
+      "bytes": 28560,
+      "sha256": "a6110644c0b2c408ddb8ff9499d979755424a4965c57c0683ae93eb968f2523d"
+    },
+    "originals/awkward/main/src/awkward/operations/ak_to_raggedtensor.py": {
+      "bytes": 4119,
+      "sha256": "867c06658c683e17816a42af2fba0d7f710635ec827bcc2fe8a3dc7804ce196c"
+    },
+    "originals/awkward/main/src/awkward/record.py": {
+      "bytes": 8713,
+      "sha256": "844bcc852d21965bdd93db1b95deb2b3469f81f55d6f48cc52aa89964e7547f1"
+    },
+    "originals/clawpack/main/README.md": {
+      "bytes": 946,
+      "sha256": "ea6953e887e5ee23fe8feb919f863cfaf0ed207aa4d5b8f0925f933beee3f4bf"
+    },
+    "originals/clawpack/main/src/pyclaw/cfl.py": {
+      "bytes": 848,
+      "sha256": "e2f197efb9f993e880799eb183ac95535c1cc51d30325dac7000ad6afeb21944"
+    },
+    "originals/clawpack/main/src/pyclaw/limiters/tvd.py": {
+      "bytes": 13648,
+      "sha256": "58d51bc57363921884265d071a75683bda0a9c32e44dc14a41fd15cd7409cb87"
+    },
+    "originals/clawpack/manual_source/README.md": {
+      "bytes": 551,
+      "sha256": "7f4e0fd725bab6977f6cfa24a76dd5cae72f52a46ad2958a8bc7ca8b0c889278"
+    },
+    "originals/clawpack/manual_source/doc/amrclaw.rst": {
+      "bytes": 1494,
+      "sha256": "ed59e66eb78b638673cbcbacde38ebb1e6779c5c4706ef38b9dece68ce5abb28"
+    },
+    "originals/clawpack/manual_source/doc/doxygen/amrclaw/2d/sample.f90": {
+      "bytes": 1192,
+      "sha256": "cfd6f6b7d4fb0562d8f0b7e718dffff40290b584ce99b929991ccf50d5d7577f"
+    },
+    "originals/clawpack/manual_source/doc/ext/clawpack_source.py": {
+      "bytes": 4297,
+      "sha256": "dd2e36a21e5475ab9821f0569e515798d944d0db0720aeaf959b08a710b11d99"
+    },
+    "originals/clawpack/manual_source/doc/pyclaw/evolve/limiters.rst": {
+      "bytes": 289,
+      "sha256": "97db943b017464289e462ad76850554aec492a8caf5388664fcf06dc331ed50e"
+    },
+    "originals/clawpack/manual_source/doc/riemann.rst": {
+      "bytes": 10953,
+      "sha256": "30a7344d3e1197902a1a2f8bd9dbbd7681022dfb2db9b9a0cbe6bfe52553ce7e"
+    },
+    "originals/clawpack/manual_source/doc/sphere_source.rst": {
+      "bytes": 1499,
+      "sha256": "235354701d114730beff44874b878447859be9afdc10357e5df8d58c19a01192"
+    },
+    "originals/dask/distributed_execution/LICENSE.txt": {
+      "bytes": 1533,
+      "sha256": "e21ada0b40ad5a41480ed1829a84bb030f2ce74381c2e45ddda1dff2c316fb27"
+    },
+    "originals/dask/distributed_execution/README.rst": {
+      "bytes": 1836,
+      "sha256": "499c048e1fc75ef95b7052ceba7def6ab814d4720827e59494422c69a63ffe0d"
+    },
+    "originals/dask/distributed_execution/distributed/diagnostics/graph_layout.py": {
+      "bytes": 5201,
+      "sha256": "1631c2dbdacb5e63c7630627b5823e5562f613f8e4913138ad24713c25084d84"
+    },
+    "originals/dask/distributed_execution/distributed/diagnostics/rmm.py": {
+      "bytes": 1124,
+      "sha256": "891ceced35e92e45edad30268a68f9907256bbec66fa99d0b83e145b62effa1e"
+    },
+    "originals/dask/distributed_execution/distributed/diagnostics/tests/test_nvml.py": {
+      "bytes": 6172,
+      "sha256": "e6907ed9dad71dd019ccd07358fa4f209c02c5a4e0935f9f650587b135ddd403"
+    },
+    "originals/dask/distributed_execution/distributed/gc.py": {
+      "bytes": 9207,
+      "sha256": "6815f14336a688bfb3d8ebc7112e02e31e47bd189bd1af5f993ae52a8e5937aa"
+    },
+    "originals/dask/distributed_execution/distributed/shuffle/tests/test_graph.py": {
+      "bytes": 3855,
+      "sha256": "2d976e759143d8cbad295dc19402185b98493454bf7126d792ed924596526147"
+    },
+    "originals/dask/distributed_execution/distributed/spill.py": {
+      "bytes": 13799,
+      "sha256": "916082c0be65599ed3ef8aeb7ff801c4f1dc99ee84b4f6cf7c5e9608ce9d31f1"
+    },
+    "originals/dask/distributed_execution/distributed/tests/test_spill.py": {
+      "bytes": 14701,
+      "sha256": "493dfd2ec91c0efd937304a874d5f2a4ec197ab18292cbe8c002481e1be4f54f"
+    },
+    "originals/dask/distributed_execution/distributed/worker_memory.py": {
+      "bytes": 19337,
+      "sha256": "5567f4a8084033fefbf8725bbba5f6d788267b3ac13f80d542da49f0b5431a19"
+    },
+    "originals/dask/distributed_execution/docs/source/diagnosing-performance.rst": {
+      "bytes": 6825,
+      "sha256": "ec0a311a03c96d36a0bc1bfb23b1b63a4b6b3f8883e9115b9bf1d7d627d661cf"
+    },
+    "originals/dask/distributed_execution/docs/source/memory.rst": {
+      "bytes": 8550,
+      "sha256": "bad3c6c3d6f4d2cb294786a1193caec15a5c55f04d7e30fe240ed38b720a1771"
+    },
+    "originals/dask/distributed_execution/docs/source/scheduling-state.rst": {
+      "bytes": 16893,
+      "sha256": "a04d9156256def62f13f936344a969dc52a2fe98c30020a19c2da1b46b8169ad"
+    },
+    "originals/dask/distributed_execution/pyproject.toml": {
+      "bytes": 11303,
+      "sha256": "30768a3e88eccb6abfefc2da35010467446c771173581b3f298070d70d325e6c"
+    },
+    "originals/dask/main/LICENSE.txt": {
+      "bytes": 1531,
+      "sha256": "121b79f2afb8b6a68f30067f98a035ab083780bd343205a072d76924383b63cf"
+    },
+    "originals/dask/main/README.rst": {
+      "bytes": 1291,
+      "sha256": "3f78e7b7da7417a2f880927f157951f187fb88154baedfaa1cde52ecded10f44"
+    },
+    "originals/dask/main/dask/array/ma.py": {
+      "bytes": 6348,
+      "sha256": "d3957c138984bc6f2833ee78981bafc84e5cea281b5075f989bdebf746f9ec74"
+    },
+    "originals/dask/main/dask/array/tests/test_api.py": {
+      "bytes": 890,
+      "sha256": "ff3d8d428559b4ca6bf0a4ce48facab91e4f8cf43240a1becabdbc9efc471827"
+    },
+    "originals/dask/main/dask/diagnostics/profile.py": {
+      "bytes": 12126,
+      "sha256": "4b96f25c997becd3568f11894edd98e27d0b71bdd9cf581d4fab0bc3402baa83"
+    },
+    "originals/dask/main/dask/diagnostics/tests/test_profiler.py": {
+      "bytes": 10818,
+      "sha256": "3541fcd62e709d45154ad2fdc97892873954c2f4d3ae62f667ee97ebfc0ff38a"
+    },
+    "originals/dask/main/dask/distributed.py": {
+      "bytes": 705,
+      "sha256": "3db4e1a826243d866eee4efd74c445d54a5ec7fb6b11fae062cbe6b1ef2a192a"
+    },
+    "originals/dask/main/dask/highlevelgraph.py": {
+      "bytes": 36007,
+      "sha256": "50b3f7b85c690c3b80045ef3b290b12cca414dbf12e331b6363e2ed0b055ffe9"
+    },
+    "originals/dask/main/dask/tests/test_distributed.py": {
+      "bytes": 34775,
+      "sha256": "35d63b9f01b4cdd7cb7812a5ad8fe3b711dc1c7ca5dee9a11caed89aafb78262"
+    },
+    "originals/dask/main/dask/tests/test_highgraph.py": {
+      "bytes": 11318,
+      "sha256": "ff376d9ed8864843825f44b866a3d440b6934860bbb30fc9464f5367574794f8"
+    },
+    "originals/dask/main/docs/source/array.rst": {
+      "bytes": 4778,
+      "sha256": "be50b10cc8aa650e583c0c8a0b366ceecbc7076782716866017d75d7c663db0c"
+    },
+    "originals/dask/main/docs/source/debugging-performance.rst": {
+      "bytes": 363,
+      "sha256": "9a65ff528e1ccdae3d84711f52bfd9230d48a5a515f749cd94aa987cd954f18b"
+    },
+    "originals/dask/main/docs/source/diagnostics-distributed.rst": {
+      "bytes": 4442,
+      "sha256": "ffae1b1207c5c3488f6f911c618b034152ace15c56b8bdec8bb96935ef3efd4b"
+    },
+    "originals/dask/main/docs/source/diagnostics-local.rst": {
+      "bytes": 10407,
+      "sha256": "7f69c6b45fc077f4fb72b45d7a73467f6fc8628bfd3b57765095e9c188e34cd6"
+    },
+    "originals/dask/main/docs/source/graphs.rst": {
+      "bytes": 5223,
+      "sha256": "5b52f39d4b5c9edcf5bd26e8c07e9deec8dec67f28c97178b6bad2ea7356d421"
+    },
+    "originals/dask/main/docs/source/scheduling.rst": {
+      "bytes": 11015,
+      "sha256": "122b86ce0c17598b539a4dd80c873ea7f8bc61e868798ac60cd04b4db7b03d37"
+    },
+    "originals/dask/main/docs/source/scripts/scheduling.py": {
+      "bytes": 3262,
+      "sha256": "e921e24d89234ea5c8c47d7d86be319099f75862a2923b217fd33c55655c347c"
+    },
+    "originals/dask/main/pyproject.toml": {
+      "bytes": 8811,
+      "sha256": "10482f93d68a9a8910e375013e8f18d06d9c61936c0e34e09443e37668204090"
+    },
+    "originals/dealii/main/LICENSE.md": {
+      "bytes": 43950,
+      "sha256": "22d0e00092b8c61ce01779912a3fbb8513566fba85577a0062899c4fd72e5470"
+    },
+    "originals/dealii/main/README.md": {
+      "bytes": 4569,
+      "sha256": "827bb062fd0dfeba0035e407ce59f912183e4fabd515ff51bec48a5105563d95"
+    },
+    "originals/dealii/main/doc/doxygen/headers/parallel.h": {
+      "bytes": 1107,
+      "sha256": "835017d35795eda5364eb84d6db27aa29bed7e0245da00212871d346b2192ff8"
+    },
+    "originals/dealii/main/examples/step-20/CMakeLists.txt": {
+      "bytes": 1869,
+      "sha256": "fb97871c5ba1c05f02b38c5ab073a4aa05cea7d3945c7111c7a52106a7a49e3a"
+    },
+    "originals/dealii/main/examples/step-3/CMakeLists.txt": {
+      "bytes": 1873,
+      "sha256": "35cafc9b917966be4a4f6125d3d821ed8cf0a916a5a8be14fe013ce8b19e2c72"
+    },
+    "originals/dealii/main/examples/step-37/CMakeLists.txt": {
+      "bytes": 2276,
+      "sha256": "829a09f81999031b63c430fd84a42152014668ac1d13d8934545119355d710bf"
+    },
+    "originals/dealii/main/examples/step-40/CMakeLists.txt": {
+      "bytes": 2893,
+      "sha256": "0970d42523cdc55508bf330ddf9b531f64149813fb3ccc388ec9b705cd5ffc8c"
+    },
+    "originals/dealii/main/examples/step-6/CMakeLists.txt": {
+      "bytes": 1873,
+      "sha256": "200f5bb5080e83ad3e592170271834fe2bec091713c25e5a90ddf3b0dfb0c9ea"
+    },
+    "originals/dedalus/main/docs/pages/examples/evp_1d_mathieu.rst": {
+      "bytes": 234,
+      "sha256": "b069d144fef90083413d9aee964f7568dce2a25f44f24a90c523384c27aa8994"
+    },
+    "originals/dedalus/main/docs/pages/examples/evp_1d_waves_on_a_string.rst": {
+      "bytes": 248,
+      "sha256": "361efed6eb1798545b63cb25effd5448f6bb349b52a4f8fa419ead663e17ddfa"
+    },
+    "originals/dedalus/main/docs/pages/examples/evp_disk_pipe_flow.rst": {
+      "bytes": 214,
+      "sha256": "f2f8b8b93e8b2474ea1ab5682400281120dd5c6caf0af890d066dc4c9a6a779e"
+    },
+    "originals/dedalus/main/docs/pages/examples/ivp_1d_kdv_burgers.rst": {
+      "bytes": 236,
+      "sha256": "8ccec1ecb307c2a85bdaba111da21ac8975e2c032a7229d75f7e59f3f2dff5a4"
+    },
+    "originals/dedalus/main/docs/pages/examples/lbvp_2d_poisson.rst": {
+      "bytes": 219,
+      "sha256": "a27fe0ac7d21bed9286cac60d40084cc97a67b73373fe6282b951addbe30e3f2"
+    },
+    "originals/dedalus/main/docs/pages/examples/nlbvp_ball_lane_emden.rst": {
+      "bytes": 243,
+      "sha256": "9ce9864c5121056c022124559219177a832b2d4bab4f519e9f7daaac4506568f"
+    },
+    "originals/dedalus/main/examples/ivp_ball_internally_heated_convection/internally_heated_convection.py": {
+      "bytes": 5121,
+      "sha256": "7801a0121597a8e5ccb1dcfa8c40c0db08d84df07ccba468387eef504c85718d"
+    },
+    "originals/dedalus/main/pyproject.toml": {
+      "bytes": 155,
+      "sha256": "14a77bb2329ef90f919da8d48112b1b1f1f1a9082683b6aff57f6c6c796b3020"
+    },
+    "originals/fipy/main/examples/convection/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/convection/advection/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/convection/exponential1D/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/convection/exponential1DBack/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/convection/exponential1DSource/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/convection/exponential2D/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/convection/powerLaw1D/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/meshing/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/phase/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/phase/impingement/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/fipy/main/examples/phase/missOrientation/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/numba/main/requirements.txt": {
+      "bytes": 5,
+      "sha256": "0cac0e472eba3359aa79e9674ff11a5fd0484b9c465fc1cb774c30938edcc5d7"
+    }
+  }
+}

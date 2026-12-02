@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-reconstruct-financial-networks",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "networkx:24",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/networkx.txt",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 8259,
+      "end_line": 8287,
+      "source_label": "examples/graphviz_drawing/plot_attributes.py",
+      "excerpt_sha256": "8beb0fb402642312bb4f4de70ca597cf14e748abc067e4754e00e51be176e83b"
+    },
+    {
+      "source_id": "networkx:25",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/networkx.txt",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 8300,
+      "end_line": 8340,
+      "source_label": "doc/reference/readwrite/sparsegraph6.rst",
+      "excerpt_sha256": "c74a66951a76280b59407ff126bb8a26ed9bdf5d4a6a27bd98c48df315ab2eb7"
+    },
+    {
+      "source_id": "igraph:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/igraph.txt",
+      "source_sha256": "47d206d49de3e1ec15d8d2c498f11c2140a2e29d34aed94db66d87a9f6417b31",
+      "start_line": 810,
+      "end_line": 1447,
+      "source_label": "src/igraph/community.py",
+      "excerpt_sha256": "337d3ef7c5f92494eef0dd78912159fc659678d7941411a1fdea959d413f818b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "igraph:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/igraph.txt",
+      "source_sha256": "47d206d49de3e1ec15d8d2c498f11c2140a2e29d34aed94db66d87a9f6417b31",
+      "start_line": 439,
+      "end_line": 767,
+      "source_label": "README.md",
+      "excerpt_sha256": "af219640d4426207e8bf10f1391fbf659bf0c8c12ac17d07825fd66e814c2853",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 38887,
+      "end_line": 42688,
+      "source_label": "Examples/Exposure/Input/scenario.csv",
+      "excerpt_sha256": "4d26480caab5a555bc5586b711269b82badb12fad3add9e6260a61fa4c2a8e93",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "17420fbff44650105446cb356499eb56cadc3f385f315c399d3b8ff98baf47a7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

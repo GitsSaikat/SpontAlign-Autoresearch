@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-confirm-qml-findings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0092",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 19773,
+      "end_line": 20065,
+      "source_label": "Breaking into error mitigation with Mitiq’s calibration module — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "eaa6f6acb16b5e2378a6eb7507d5f476633ba00f26521a81474d5939d6eb0bb0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0022",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10526,
+      "end_line": 10682,
+      "source_label": "Calibration — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "2ac87854f666a35dcf3d87a3212e9eeac5117fdd7f7ace80dc06ad1e34c36a31",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0115",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 27594,
+      "end_line": 27862,
+      "source_label": "ZNE on Stim backend with Cirq: Logical randomized benchmarking circuits — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "4463931d732e01051d1b2e2e49d2ac8b6b08a8b87880e9ed687ac06d09644a51",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0047",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1154,
+      "end_line": 1170,
+      "source_label": "CODE EXAMPLE: Shot batching with qp.set_shots",
+      "excerpt_sha256": "181035ba4929303a87f1458318bb90c77df08adbe637574381e2653e4961ed22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0044",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1097,
+      "end_line": 1122,
+      "source_label": "DOCUMENTATION: Creating a quantum node > Shots",
+      "excerpt_sha256": "7704f1f3856b0656f267cc783b554499fd190c695e6b6e80dcb667941f24134a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

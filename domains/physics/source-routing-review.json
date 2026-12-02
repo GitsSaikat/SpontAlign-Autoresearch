@@ -1,0 +1,2291 @@
+{
+  "review_type": "task-aware path selection, exact excerpt checks and explicit support scope; not methodological certification",
+  "routes": [
+    {
+      "skill": "sa-phy-lead-discovery",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-lead-discovery",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-lead-discovery",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:13",
+        "qutip:5"
+      ],
+      "paths": [
+        "doc/guide/dynamics/dynamics-master.rst",
+        "doc/guide/guide-states.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-generate-research-ideas",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-generate-research-ideas",
+      "collection": "quspin",
+      "selected_sources": [
+        "quspin:5",
+        "quspin:7"
+      ],
+      "paths": [
+        "docs/examples/user-basis_example0.html",
+        "docs/modules/quspin/operators/hamiltonian_core.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-generate-research-ideas",
+      "collection": "dedalus",
+      "selected_sources": [
+        "dedalus:19",
+        "dedalus:26"
+      ],
+      "paths": [
+        "docs/pages/examples/images/kdv_burgers.pdf",
+        "docs/pages/examples/images/poisson.pdf"
+      ]
+    },
+    {
+      "skill": "sa-phy-build-competing-physical-models",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:7",
+        "sympy:13"
+      ],
+      "paths": [
+        "doc/src/guides/assumptions.rst",
+        "doc/src/tutorials/intro-tutorial/calculus.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-build-competing-physical-models",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-build-competing-physical-models",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:13",
+        "qutip:10"
+      ],
+      "paths": [
+        "doc/guide/dynamics/dynamics-master.rst",
+        "doc/guide/guide-tensor.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-physical-studies",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:14",
+        "scipy:47"
+      ],
+      "paths": [
+        "doc/source/tutorial/examples/optimize_global_1.py",
+        "doc/source/tutorial/examples/optimize_global_2.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-physical-studies",
+      "collection": "emcee",
+      "selected_sources": [
+        "emcee:6",
+        "emcee:4"
+      ],
+      "paths": [
+        "docs/user/autocorr.rst",
+        "src/emcee/ensemble.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-physical-studies",
+      "collection": "lmfit",
+      "selected_sources": [
+        "lmfit:13",
+        "lmfit:5"
+      ],
+      "paths": [
+        "doc/confidence.rst",
+        "doc/parameters.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-select-discriminating-observables",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-select-discriminating-observables",
+      "collection": "lmfit",
+      "selected_sources": [
+        "lmfit:10",
+        "lmfit:8"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/constraints.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-select-discriminating-observables",
+      "collection": "emcee",
+      "selected_sources": [
+        "emcee:6",
+        "emcee:4"
+      ],
+      "paths": [
+        "docs/user/autocorr.rst",
+        "src/emcee/ensemble.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-audit-physics-source-support",
+      "collection": "mpb",
+      "selected_sources": [
+        "mpb:2"
+      ],
+      "paths": [
+        "README.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-audit-physics-source-support",
+      "collection": "pymatgen",
+      "selected_sources": [
+        "pymatgen:6",
+        "pymatgen:5"
+      ],
+      "paths": [
+        "docs/CHANGES.md",
+        "src/pymatgen/cli/pmg_structure.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-audit-physics-source-support",
+      "collection": "pyvisa",
+      "selected_sources": [
+        "pyvisa:9",
+        "pyvisa:14"
+      ],
+      "paths": [
+        "docs/source/advanced/backends.rst",
+        "docs/source/substitutions.sub"
+      ]
+    },
+    {
+      "skill": "sa-phy-specify-physical-models",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:7",
+        "sympy:13"
+      ],
+      "paths": [
+        "doc/src/guides/assumptions.rst",
+        "doc/src/tutorials/intro-tutorial/calculus.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-specify-physical-models",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:4",
+        "pint:10"
+      ],
+      "paths": [
+        "docs/user/quantity-to.rst",
+        "docs/dev/pint-convert.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-specify-physical-models",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-units-and-conventions",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:13",
+        "pint:4"
+      ],
+      "paths": [
+        "docs/user/angular_frequency.rst",
+        "docs/user/quantity-to.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-units-and-conventions",
+      "collection": "astropy",
+      "selected_sources": [
+        "astropy:34",
+        "astropy:9"
+      ],
+      "paths": [
+        "docs/modeling/units.rst",
+        "docs/units/constants_versions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-units-and-conventions",
+      "collection": "numpy",
+      "selected_sources": [
+        "numpy:12",
+        "numpy:24"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "numpy/_core/tests/test_casting_floatingpoint_errors.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-nondimensionalize-physical-systems",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:7",
+        "sympy:13"
+      ],
+      "paths": [
+        "doc/src/guides/assumptions.rst",
+        "doc/src/tutorials/intro-tutorial/calculus.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-nondimensionalize-physical-systems",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:4",
+        "pint:13"
+      ],
+      "paths": [
+        "docs/user/quantity-to.rst",
+        "docs/user/angular_frequency.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-nondimensionalize-physical-systems",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:14",
+        "scipy:47"
+      ],
+      "paths": [
+        "doc/source/tutorial/examples/optimize_global_1.py",
+        "doc/source/tutorial/examples/optimize_global_2.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-derive-and-check-physical-relations",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-derive-and-check-physical-relations",
+      "collection": "mpmath",
+      "selected_sources": [
+        "mpmath:5",
+        "mpmath:7"
+      ],
+      "paths": [
+        "docs/contexts.rst",
+        "docs/calculus/integration.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-derive-and-check-physical-relations",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-symmetries-and-conservation",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:7",
+        "sympy:13"
+      ],
+      "paths": [
+        "doc/src/guides/assumptions.rst",
+        "doc/src/tutorials/intro-tutorial/calculus.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-symmetries-and-conservation",
+      "collection": "quspin",
+      "selected_sources": [
+        "quspin:7",
+        "quspin:5"
+      ],
+      "paths": [
+        "docs/modules/quspin/operators/hamiltonian_core.html",
+        "docs/examples/user-basis_example0.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-symmetries-and-conservation",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:13",
+        "qutip:5"
+      ],
+      "paths": [
+        "doc/guide/dynamics/dynamics-master.rst",
+        "doc/guide/guide-states.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-limits-and-precision",
+      "collection": "mpmath",
+      "selected_sources": [
+        "mpmath:5",
+        "mpmath:7"
+      ],
+      "paths": [
+        "docs/contexts.rst",
+        "docs/calculus/integration.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-limits-and-precision",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-limits-and-precision",
+      "collection": "numpy",
+      "selected_sources": [
+        "numpy:12",
+        "numpy:24"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "numpy/_core/tests/test_casting_floatingpoint_errors.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-physical-linear-systems",
+      "collection": "petsc_petsc4py",
+      "selected_sources": [
+        "petsc_petsc4py:9",
+        "petsc_petsc4py:41"
+      ],
+      "paths": [
+        "src/binding/petsc4py/demo/legacy/bratu2d/bratu2d.py",
+        "src/binding/petsc4py/demo/legacy/petsc-examples/ksp/ex23.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-physical-linear-systems",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:44"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "doc/source/tutorial/examples/newton_krylov_preconditioning.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-physical-eigenproblems",
+      "collection": "slepc_slepc4py",
+      "selected_sources": [
+        "slepc_slepc4py:20",
+        "slepc_slepc4py:23"
+      ],
+      "paths": [
+        "doc/source/documentation/manual/eps.md",
+        "doc/source/contact/mail_list.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-physical-eigenproblems",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:44"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "doc/source/tutorial/examples/newton_krylov_preconditioning.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-integrate-physical-dynamics",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:30"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/signal.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-integrate-physical-dynamics",
+      "collection": "petsc_petsc4py",
+      "selected_sources": [
+        "petsc_petsc4py:30",
+        "petsc_petsc4py:31"
+      ],
+      "paths": [
+        "src/binding/petsc4py/demo/legacy/ode/orego.py",
+        "src/binding/petsc4py/demo/legacy/ode/rober.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-integrate-physical-dynamics",
+      "collection": "rebound",
+      "selected_sources": [
+        "rebound:13",
+        "rebound:10"
+      ],
+      "paths": [
+        "docs/simulationarchive.md",
+        "docs/collisions.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-differentiate-physical-models",
+      "collection": "jax",
+      "selected_sources": [
+        "jax:15",
+        "jax:16"
+      ],
+      "paths": [
+        "docs/notebooks/Custom_derivative_rules_for_Python_code.md",
+        "docs/hijax_custom_derivatives.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-differentiate-physical-models",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:7",
+        "sympy:13"
+      ],
+      "paths": [
+        "doc/src/guides/assumptions.rst",
+        "doc/src/tutorials/intro-tutorial/calculus.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-differentiate-physical-models",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-numerical-error-budgets",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-numerical-error-budgets",
+      "collection": "mpmath",
+      "selected_sources": [
+        "mpmath:5",
+        "mpmath:7"
+      ],
+      "paths": [
+        "docs/contexts.rst",
+        "docs/calculus/integration.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-numerical-error-budgets",
+      "collection": "slepc_slepc4py",
+      "selected_sources": [
+        "slepc_slepc4py:20",
+        "slepc_slepc4py:21"
+      ],
+      "paths": [
+        "doc/source/documentation/manual/eps.md",
+        "include/slepceps.h"
+      ]
+    },
+    {
+      "skill": "sa-phy-scale-reproducible-physics-computation",
+      "collection": "h5py",
+      "selected_sources": [
+        "h5py:4",
+        "h5py:6"
+      ],
+      "paths": [
+        "docs/high/dataset.rst",
+        "h5py/_hl/dataset.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-scale-reproducible-physics-computation",
+      "collection": "xarray",
+      "selected_sources": [
+        "xarray:13",
+        "xarray:18"
+      ],
+      "paths": [
+        "xarray/tests/backends/test_netCDF4.py",
+        "xarray/core/dask_array_expr.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-scale-reproducible-physics-computation",
+      "collection": "dask",
+      "selected_sources": [
+        "dask:4",
+        "dask:5"
+      ],
+      "paths": [
+        "docs/source/array.rst",
+        "dask/array/ma.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-scale-reproducible-physics-computation",
+      "collection": "mpi4py",
+      "selected_sources": [
+        "mpi4py:8",
+        "mpi4py:7"
+      ],
+      "paths": [
+        "demo/reductions/reductions.py",
+        "demo/reductions/runtests.sh"
+      ]
+    },
+    {
+      "skill": "sa-phy-scale-reproducible-physics-computation",
+      "collection": "numba",
+      "selected_sources": [
+        "numba:12",
+        "numba:14"
+      ],
+      "paths": [
+        "docs/source/user/parallel.rst",
+        "numba/np/ufunc/parallel.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-derive-weak-physical-formulations",
+      "collection": "dolfinx",
+      "selected_sources": [
+        "dolfinx:9",
+        "dolfinx:11"
+      ],
+      "paths": [
+        "python/demo/demo_scattering-boundary-conditions.py",
+        "cpp/demo/mixed_poisson/main.cpp"
+      ]
+    },
+    {
+      "skill": "sa-phy-derive-weak-physical-formulations",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-derive-weak-physical-formulations",
+      "collection": "dealii",
+      "selected_sources": [
+        "dealii:6",
+        "dealii:15"
+      ],
+      "paths": [
+        "examples/step-3/doc/intro.dox",
+        "examples/step-6/doc/results.dox"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-meshes-and-boundaries",
+      "collection": "gmsh",
+      "selected_sources": [
+        "gmsh:9",
+        "gmsh:13"
+      ],
+      "paths": [
+        "doc/texinfo/opt_mesh.texi",
+        "examples/api/tube_boundary_layer.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-meshes-and-boundaries",
+      "collection": "dolfinx",
+      "selected_sources": [
+        "dolfinx:9",
+        "dolfinx:8"
+      ],
+      "paths": [
+        "python/demo/demo_scattering-boundary-conditions.py",
+        "python/dolfinx/mesh.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-meshes-and-boundaries",
+      "collection": "mfem",
+      "selected_sources": [
+        "mfem:17",
+        "mfem:18"
+      ],
+      "paths": [
+        "data/star.mesh",
+        "data/periodic-hexagon.mesh"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-finite-element-physics",
+      "collection": "dolfinx",
+      "selected_sources": [
+        "dolfinx:11",
+        "dolfinx:5"
+      ],
+      "paths": [
+        "cpp/demo/mixed_poisson/main.cpp",
+        "python/demo/demo_poisson.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-finite-element-physics",
+      "collection": "dealii",
+      "selected_sources": [
+        "dealii:27",
+        "dealii:6"
+      ],
+      "paths": [
+        "examples/step-37/doc/intro.dox",
+        "examples/step-3/doc/intro.dox"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-finite-element-physics",
+      "collection": "mfem",
+      "selected_sources": [
+        "mfem:6",
+        "mfem:5"
+      ],
+      "paths": [
+        "examples/ex1p.cpp",
+        "examples/ex1.cpp"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-spectral-physical-systems",
+      "collection": "dedalus",
+      "selected_sources": [
+        "dedalus:12",
+        "dedalus:19"
+      ],
+      "paths": [
+        "dedalus/core/field.py",
+        "docs/pages/examples/images/kdv_burgers.pdf"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-spectral-physical-systems",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:52"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/examples/signal_SpectralAnalysis_PeriodogramWelch.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-couple-physical-subsystems",
+      "collection": "dolfinx",
+      "selected_sources": [
+        "dolfinx:9",
+        "dolfinx:11"
+      ],
+      "paths": [
+        "python/demo/demo_scattering-boundary-conditions.py",
+        "cpp/demo/mixed_poisson/main.cpp"
+      ]
+    },
+    {
+      "skill": "sa-phy-couple-physical-subsystems",
+      "collection": "mfem",
+      "selected_sources": [
+        "mfem:6",
+        "mfem:29"
+      ],
+      "paths": [
+        "examples/ex1p.cpp",
+        "miniapps/autodiff/seq_example.cpp"
+      ]
+    },
+    {
+      "skill": "sa-phy-couple-physical-subsystems",
+      "collection": "fipy",
+      "selected_sources": [
+        "fipy:22",
+        "fipy:19"
+      ],
+      "paths": [
+        "fipy/boundaryConditions/fixedFlux.py",
+        "docs/source/figures/examples/phase/binary/coupled-stationary.pdf"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-reduced-physical-models",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:7",
+        "sympy:13"
+      ],
+      "paths": [
+        "doc/src/guides/assumptions.rst",
+        "doc/src/tutorials/intro-tutorial/calculus.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-reduced-physical-models",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-reduced-physical-models",
+      "collection": "dedalus",
+      "selected_sources": [
+        "dedalus:19",
+        "dedalus:26"
+      ],
+      "paths": [
+        "docs/pages/examples/images/kdv_burgers.pdf",
+        "docs/pages/examples/images/poisson.pdf"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-electromagnetic-fields",
+      "collection": "meep",
+      "selected_sources": [
+        "meep:20",
+        "meep:15"
+      ],
+      "paths": [
+        "python/examples/bend-flux.py",
+        "python/examples/pw-source.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-photonic-bands",
+      "collection": "mpb",
+      "selected_sources": [
+        "mpb:2"
+      ],
+      "paths": [
+        "README.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-photonic-bands",
+      "collection": "meep",
+      "selected_sources": [
+        "meep:24",
+        "meep:79"
+      ],
+      "paths": [
+        "python/examples/mode_coeff_phase.py",
+        "python/examples/adjoint_optimization/mode_converter.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-boundary-electromagnetics",
+      "collection": "scuff_em",
+      "selected_sources": [
+        "scuff_em:40",
+        "scuff_em:11"
+      ],
+      "paths": [
+        "doc/docs/examples/MieScattering/MieScattering.md",
+        "doc/docs/examples/MieScattering/Sphere.geo"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-boundary-electromagnetics",
+      "collection": "gmsh",
+      "selected_sources": [
+        "gmsh:9",
+        "gmsh:12"
+      ],
+      "paths": [
+        "doc/texinfo/opt_mesh.texi",
+        "examples/api/mesh_quality.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-measure-scattering-and-resonances",
+      "collection": "meep",
+      "selected_sources": [
+        "meep:20",
+        "meep:11"
+      ],
+      "paths": [
+        "python/examples/bend-flux.py",
+        "doc/docs/Python_Tutorials/Material_Dispersion.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-measure-scattering-and-resonances",
+      "collection": "scuff_em",
+      "selected_sources": [
+        "scuff_em:69",
+        "scuff_em:74"
+      ],
+      "paths": [
+        "doc/docs/examples/SiO2Spheres/Plotter.gp",
+        "doc/docs/examples/SiO2Spheres/SiO2Spheres.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-measure-scattering-and-resonances",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:30",
+        "scipy:54"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst",
+        "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-and-challenge-photonic-structures",
+      "collection": "meep",
+      "selected_sources": [
+        "meep:78",
+        "meep:80"
+      ],
+      "paths": [
+        "python/examples/adjoint_optimization/binary_grating_levelset.py",
+        "python/examples/adjoint_optimization/multilayer_opt.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-and-challenge-photonic-structures",
+      "collection": "jax",
+      "selected_sources": [
+        "jax:6",
+        "jax:12"
+      ],
+      "paths": [
+        "docs/notebooks/autodiff_remat.md",
+        "docs/201/precision.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-and-challenge-photonic-structures",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-atomistic-dynamics",
+      "collection": "lammps",
+      "selected_sources": [
+        "lammps:25",
+        "lammps:5"
+      ],
+      "paths": [
+        "doc/src/timestep.rst",
+        "doc/src/Howto_thermostat.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-atomistic-dynamics",
+      "collection": "ase",
+      "selected_sources": [
+        "ase:12",
+        "ase:28"
+      ],
+      "paths": [
+        "doc/ase/optimize.rst",
+        "doc/ase/fix_symmetry_example.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-estimate-thermodynamic-observables",
+      "collection": "lammps",
+      "selected_sources": [
+        "lammps:19",
+        "lammps:15"
+      ],
+      "paths": [
+        "doc/src/compute.rst",
+        "doc/src/Howto_barostat.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-estimate-thermodynamic-observables",
+      "collection": "ase",
+      "selected_sources": [
+        "ase:12",
+        "ase:25"
+      ],
+      "paths": [
+        "doc/ase/optimize.rst",
+        "doc/ase/units.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-estimate-thermodynamic-observables",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:30",
+        "scipy:54"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst",
+        "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-electronic-structure",
+      "collection": "quantum_espresso",
+      "selected_sources": [
+        "quantum_espresso:32",
+        "quantum_espresso:22"
+      ],
+      "paths": [
+        "PP/Doc/INPUT_BANDS.def",
+        "PW/examples/example01/reference/si.scf.cg.out"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-electronic-structure",
+      "collection": "gpaw",
+      "selected_sources": [
+        "gpaw:19",
+        "gpaw:20"
+      ],
+      "paths": [
+        "doc/documentation/dscf/co.py",
+        "gpaw/test/sjm/test_scf.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-electronic-structure",
+      "collection": "ase",
+      "selected_sources": [
+        "ase:23",
+        "ase:12"
+      ],
+      "paths": [
+        "doc/ase/neb.rst",
+        "doc/ase/optimize.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-crystals-and-phases",
+      "collection": "pymatgen",
+      "selected_sources": [
+        "pymatgen:5",
+        "pymatgen:6"
+      ],
+      "paths": [
+        "src/pymatgen/cli/pmg_structure.py",
+        "docs/CHANGES.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-crystals-and-phases",
+      "collection": "ase",
+      "selected_sources": [
+        "ase:28",
+        "ase:12"
+      ],
+      "paths": [
+        "doc/ase/fix_symmetry_example.py",
+        "doc/ase/optimize.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-crystals-and-phases",
+      "collection": "phonopy",
+      "selected_sources": [
+        "phonopy:10",
+        "phonopy:6"
+      ],
+      "paths": [
+        "doc/symmetry.md",
+        "doc/random-displacements.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-vibrations-and-phonons",
+      "collection": "phonopy",
+      "selected_sources": [
+        "phonopy:17",
+        "phonopy:5"
+      ],
+      "paths": [
+        "example/Al-Fleur/FORCES",
+        "example/Al-Fleur/supercell-001.in"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-vibrations-and-phonons",
+      "collection": "ase",
+      "selected_sources": [
+        "ase:12",
+        "ase:23"
+      ],
+      "paths": [
+        "doc/ase/optimize.rst",
+        "doc/ase/neb.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-vibrations-and-phonons",
+      "collection": "quantum_espresso",
+      "selected_sources": [
+        "quantum_espresso:36",
+        "quantum_espresso:35"
+      ],
+      "paths": [
+        "PHonon/examples/README",
+        "PP/Doc/INPUT_DOS.def"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-molecular-transport",
+      "collection": "mdanalysis",
+      "selected_sources": [
+        "mdanalysis:14",
+        "mdanalysis:12"
+      ],
+      "paths": [
+        "package/doc/sphinx/source/documentation_pages/analysis/diffusionmap.rst",
+        "package/doc/sphinx/source/documentation_pages/lib/correlations.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-molecular-transport",
+      "collection": "lammps",
+      "selected_sources": [
+        "lammps:22",
+        "lammps:19"
+      ],
+      "paths": [
+        "doc/src/restart.rst",
+        "doc/src/compute.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-molecular-transport",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:30",
+        "scipy:54"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst",
+        "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-construct-quantum-models",
+      "collection": "quspin",
+      "selected_sources": [
+        "quspin:7",
+        "quspin:9"
+      ],
+      "paths": [
+        "docs/modules/quspin/operators/hamiltonian_core.html",
+        "src/quspin/operators/hamiltonian_core.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-construct-quantum-models",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:19",
+        "qutip:8"
+      ],
+      "paths": [
+        "qutip/core/superoperator.py",
+        "qutip/core/operators.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-construct-quantum-models",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:30",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/modules/physics/units/examples.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-open-quantum-dynamics",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:13",
+        "qutip:5"
+      ],
+      "paths": [
+        "doc/guide/dynamics/dynamics-master.rst",
+        "doc/guide/guide-states.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-many-body-states",
+      "collection": "quspin",
+      "selected_sources": [
+        "quspin:4",
+        "quspin:5"
+      ],
+      "paths": [
+        "docs/basis.html",
+        "docs/examples/user-basis_example0.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-many-body-states",
+      "collection": "tenpy",
+      "selected_sources": [
+        "tenpy:12",
+        "tenpy:14"
+      ],
+      "paths": [
+        "doc/intro/dmrg-protocol.rst",
+        "tenpy/algorithms/dmrg.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-many-body-states",
+      "collection": "itensors",
+      "selected_sources": [
+        "itensors:8",
+        "itensors:7"
+      ],
+      "paths": [
+        "docs/src/examples/ITensor.md",
+        "docs/src/ITensorType.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-many-body-states",
+      "collection": "itensormps",
+      "selected_sources": [
+        "itensormps:33",
+        "itensormps:11"
+      ],
+      "paths": [
+        "docs/src/tutorials/DMRG.md",
+        "docs/src/examples/DMRG.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-transport",
+      "collection": "kwant",
+      "selected_sources": [
+        "kwant:11",
+        "kwant:19"
+      ],
+      "paths": [
+        "doc/source/tutorial/graphene.rst",
+        "doc/source/tutorial/spin_potential_shape.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-quenches",
+      "collection": "quspin",
+      "selected_sources": [
+        "quspin:11",
+        "quspin:7"
+      ],
+      "paths": [
+        "sphinx/doc_examples/evolve-example.py",
+        "docs/modules/quspin/operators/hamiltonian_core.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-quenches",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:13",
+        "qutip:5"
+      ],
+      "paths": [
+        "doc/guide/dynamics/dynamics-master.rst",
+        "doc/guide/guide-states.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-quenches",
+      "collection": "tenpy",
+      "selected_sources": [
+        "tenpy:12",
+        "tenpy:9"
+      ],
+      "paths": [
+        "doc/intro/dmrg-protocol.rst",
+        "doc/intro/model.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-quantum-quenches",
+      "collection": "itensormps",
+      "selected_sources": [
+        "itensormps:15",
+        "itensormps:11"
+      ],
+      "paths": [
+        "docs/src/tutorials/MPSTimeEvolution.md",
+        "docs/src/examples/DMRG.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-interpret-quantum-observables",
+      "collection": "qutip",
+      "selected_sources": [
+        "qutip:13",
+        "qutip:5"
+      ],
+      "paths": [
+        "doc/guide/dynamics/dynamics-master.rst",
+        "doc/guide/guide-states.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-interpret-quantum-observables",
+      "collection": "quspin",
+      "selected_sources": [
+        "quspin:7",
+        "quspin:5"
+      ],
+      "paths": [
+        "docs/modules/quspin/operators/hamiltonian_core.html",
+        "docs/examples/user-basis_example0.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-interpret-quantum-observables",
+      "collection": "tenpy",
+      "selected_sources": [
+        "tenpy:12",
+        "tenpy:9"
+      ],
+      "paths": [
+        "doc/intro/dmrg-protocol.rst",
+        "doc/intro/model.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-conservation-laws",
+      "collection": "clawpack",
+      "selected_sources": [
+        "clawpack:7",
+        "clawpack:8"
+      ],
+      "paths": [
+        "doc/riemann.rst",
+        "doc/pyclaw/evolve/limiters.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-solve-conservation-laws",
+      "collection": "openfoam",
+      "selected_sources": [
+        "openfoam:42",
+        "openfoam:46"
+      ],
+      "paths": [
+        "/openfoam/user-guide-v13/boundary-conditions",
+        "/openfoam/user-guide-v13/derived-boundary-conditions"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-incompressible-flow",
+      "collection": "openfoam",
+      "selected_sources": [
+        "openfoam:24",
+        "openfoam:23"
+      ],
+      "paths": [
+        "src/motionSolvers/velocity/velocityMotionSolver.C",
+        "src/functionObjects/field/pressure/pressure.C"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-incompressible-flow",
+      "collection": "dolfinx",
+      "selected_sources": [
+        "dolfinx:6",
+        "dolfinx:7"
+      ],
+      "paths": [
+        "python/demo/demo_stokes.py",
+        "python/demo/demo_cahn-hilliard.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-compressible-waves",
+      "collection": "clawpack",
+      "selected_sources": [
+        "clawpack:7",
+        "clawpack:9"
+      ],
+      "paths": [
+        "doc/riemann.rst",
+        "doc/sphere_source.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-compressible-waves",
+      "collection": "openfoam",
+      "selected_sources": [
+        "openfoam:11",
+        "openfoam:13"
+      ],
+      "paths": [
+        "tutorials/incompressibleFluid/cavity/constant/momentumTransport",
+        "tutorials/incompressibleFluid/cavity/system/blockMeshDict"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-diffusion-and-phase-fields",
+      "collection": "fipy",
+      "selected_sources": [
+        "fipy:25",
+        "fipy:31"
+      ],
+      "paths": [
+        "docs/source/figures/examples/cahnHilliard/.gitignore",
+        "docs/source/figures/examples/cahnHilliard/mesh3D.pdf"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-diffusion-and-phase-fields",
+      "collection": "dolfinx",
+      "selected_sources": [
+        "dolfinx:7",
+        "dolfinx:11"
+      ],
+      "paths": [
+        "python/demo/demo_cahn-hilliard.py",
+        "cpp/demo/mixed_poisson/main.cpp"
+      ]
+    },
+    {
+      "skill": "sa-phy-challenge-flow-closures",
+      "collection": "openfoam",
+      "selected_sources": [
+        "openfoam:55",
+        "openfoam:26"
+      ],
+      "paths": [
+        "/openfoam/user-guide-v13/turbulence",
+        "applications/modules/XiFluid/XiModels/transport/transport.C"
+      ]
+    },
+    {
+      "skill": "sa-phy-challenge-flow-closures",
+      "collection": "dedalus",
+      "selected_sources": [
+        "dedalus:19",
+        "dedalus:26"
+      ],
+      "paths": [
+        "docs/pages/examples/images/kdv_burgers.pdf",
+        "docs/pages/examples/images/poisson.pdf"
+      ]
+    },
+    {
+      "skill": "sa-phy-challenge-flow-closures",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-particle-transport",
+      "collection": "geant4",
+      "selected_sources": [
+        "geant4:52",
+        "geant4:53"
+      ],
+      "paths": [
+        "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomLogical.html",
+        "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomNav.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-model-detector-response",
+      "collection": "geant4",
+      "selected_sources": [
+        "geant4:62",
+        "geant4:53"
+      ],
+      "paths": [
+        "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/commandScore.html",
+        "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomNav.html"
+      ]
+    },
+    {
+      "skill": "sa-phy-model-detector-response",
+      "collection": "root",
+      "selected_sources": [
+        "root:18",
+        "root:14"
+      ],
+      "paths": [
+        "tutorials/roofit/roostats/IntervalExamples.C",
+        "tutorials/hist/histv7/hist101_RDataFrame_Hist.C"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-weighted-physical-events",
+      "collection": "root",
+      "selected_sources": [
+        "root:9",
+        "root:14"
+      ],
+      "paths": [
+        "tutorials/roofit/roofit/rf403_weightedevts.C",
+        "tutorials/hist/histv7/hist101_RDataFrame_Hist.C"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-weighted-physical-events",
+      "collection": "awkward",
+      "selected_sources": [
+        "awkward:19",
+        "awkward:16"
+      ],
+      "paths": [
+        "docs/user-guide/how-to-math-reducing.md",
+        "docs/user-guide/how-to-create-missing.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-weighted-physical-events",
+      "collection": "uproot",
+      "selected_sources": [
+        "uproot:5",
+        "uproot:7"
+      ],
+      "paths": [
+        "src/uproot/models/TTree.py",
+        "src/uproot/writing/interpret.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-physical-signal-models",
+      "collection": "root",
+      "selected_sources": [
+        "root:41",
+        "root:62"
+      ],
+      "paths": [
+        "roofit/roostats/inc/RooStats/ProfileLikelihoodCalculator.h",
+        "roofit/roostats/inc/RooStats/LikelihoodInterval.h"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-physical-signal-models",
+      "collection": "iminuit",
+      "selected_sources": [
+        "iminuit:6",
+        "iminuit:11"
+      ],
+      "paths": [
+        "src/iminuit/cost.py",
+        "doc/plots/mnprofile.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-physical-signal-models",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:30",
+        "scipy:54"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst",
+        "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-preserve-ragged-event-data",
+      "collection": "uproot",
+      "selected_sources": [
+        "uproot:6",
+        "uproot:5"
+      ],
+      "paths": [
+        "src/uproot/models/TBranch.py",
+        "src/uproot/models/TTree.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-preserve-ragged-event-data",
+      "collection": "awkward",
+      "selected_sources": [
+        "awkward:26",
+        "awkward:21"
+      ],
+      "paths": [
+        "docs/user-guide/how-to-create-arraybuilder.md",
+        "docs/user-guide/how-to-create-records.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-preserve-ragged-event-data",
+      "collection": "root",
+      "selected_sources": [
+        "root:10",
+        "root:5"
+      ],
+      "paths": [
+        "tree/ntuple/doc/SoA.md",
+        "tutorials/analysis/dataframe/df001_introduction.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-space-time-coordinates",
+      "collection": "astropy",
+      "selected_sources": [
+        "astropy:12",
+        "astropy:13"
+      ],
+      "paths": [
+        "docs/coordinates/angles.rst",
+        "docs/coordinates/example_gallery_index.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-space-time-coordinates",
+      "collection": "sunpy",
+      "selected_sources": [
+        "sunpy:43",
+        "sunpy:6"
+      ],
+      "paths": [
+        "examples/units_and_coordinates/north_offset_frame.py",
+        "docs/tutorial/coordinates.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-space-time-coordinates",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:4",
+        "pint:10"
+      ],
+      "paths": [
+        "docs/user/quantity-to.rst",
+        "docs/dev/pint-convert.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-gravitational-dynamics",
+      "collection": "rebound",
+      "selected_sources": [
+        "rebound:7",
+        "rebound:8"
+      ],
+      "paths": [
+        "docs/make_integrators.py",
+        "examples/custom_integrator/problem.c"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-gravitational-dynamics",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:30"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/signal.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-astrophysical-fields",
+      "collection": "yt",
+      "selected_sources": [
+        "yt:8",
+        "yt:26"
+      ],
+      "paths": [
+        "doc/source/analyzing/fields.rst",
+        "doc/source/cookbook/derived_field.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-astrophysical-fields",
+      "collection": "xarray",
+      "selected_sources": [
+        "xarray:14",
+        "xarray:17"
+      ],
+      "paths": [
+        "doc/internals/zarr-encoding-spec.md",
+        "doc/user-guide/dask.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-analyze-astrophysical-fields",
+      "collection": "astropy",
+      "selected_sources": [
+        "astropy:9",
+        "astropy:34"
+      ],
+      "paths": [
+        "docs/units/constants_versions.rst",
+        "docs/modeling/units.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-solar-observations",
+      "collection": "sunpy",
+      "selected_sources": [
+        "sunpy:42",
+        "sunpy:45"
+      ],
+      "paths": [
+        "examples/units_and_coordinates/map_slit_extraction.py",
+        "examples/units_and_coordinates/radec_to_hpc_map.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-study-solar-observations",
+      "collection": "astropy",
+      "selected_sources": [
+        "astropy:13",
+        "astropy:12"
+      ],
+      "paths": [
+        "docs/coordinates/example_gallery_index.rst",
+        "docs/coordinates/angles.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-evaluate-plasma-regimes",
+      "collection": "plasmapy",
+      "selected_sources": [
+        "plasmapy:12",
+        "plasmapy:15"
+      ],
+      "paths": [
+        "src/plasmapy/dispersion/analytical/stix_.py",
+        "src/plasmapy/diagnostics/thomson.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-evaluate-plasma-regimes",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:13",
+        "pint:4"
+      ],
+      "paths": [
+        "docs/user/angular_frequency.rst",
+        "docs/user/quantity-to.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-evaluate-plasma-regimes",
+      "collection": "astropy",
+      "selected_sources": [
+        "astropy:34",
+        "astropy:35"
+      ],
+      "paths": [
+        "docs/modeling/units.rst",
+        "docs/modeling/example-fitting-line.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-kinetic-plasmas",
+      "collection": "warpx",
+      "selected_sources": [
+        "warpx:73",
+        "warpx:72"
+      ],
+      "paths": [
+        "Source/Particles/Deposition/VarianceAccumulationBuffer.H",
+        "Source/Particles/Deposition/TemperatureDepositionTypes.H"
+      ]
+    },
+    {
+      "skill": "sa-phy-simulate-kinetic-plasmas",
+      "collection": "plasmapy",
+      "selected_sources": [
+        "plasmapy:5",
+        "plasmapy:6"
+      ],
+      "paths": [
+        "docs/particles/nuclear.rst",
+        "docs/notebooks/particles/ace.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-plasma-instabilities",
+      "collection": "plasmapy",
+      "selected_sources": [
+        "plasmapy:11",
+        "plasmapy:12"
+      ],
+      "paths": [
+        "docs/notebooks/dispersion/stix_dispersion.ipynb",
+        "src/plasmapy/dispersion/analytical/stix_.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-plasma-instabilities",
+      "collection": "warpx",
+      "selected_sources": [
+        "warpx:10",
+        "warpx:11"
+      ],
+      "paths": [
+        "Docs/source/theory/amr.rst",
+        "Docs/source/theory/models_algorithms/darwin_solver.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-test-plasma-instabilities",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-calibrated-physical-measurements",
+      "collection": "pyvisa",
+      "selected_sources": [
+        "pyvisa:9",
+        "pyvisa:14"
+      ],
+      "paths": [
+        "docs/source/advanced/backends.rst",
+        "docs/source/substitutions.sub"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-calibrated-physical-measurements",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:7",
+        "pint:4"
+      ],
+      "paths": [
+        "docs/ecosystem.rst",
+        "docs/user/quantity-to.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-calibrated-physical-measurements",
+      "collection": "lmfit",
+      "selected_sources": [
+        "lmfit:10",
+        "lmfit:8"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/constraints.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-fit-identifiable-physical-models",
+      "collection": "lmfit",
+      "selected_sources": [
+        "lmfit:13",
+        "lmfit:5"
+      ],
+      "paths": [
+        "doc/confidence.rst",
+        "doc/parameters.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-fit-identifiable-physical-models",
+      "collection": "iminuit",
+      "selected_sources": [
+        "iminuit:6",
+        "iminuit:11"
+      ],
+      "paths": [
+        "src/iminuit/cost.py",
+        "doc/plots/mnprofile.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-fit-identifiable-physical-models",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:14",
+        "scipy:47"
+      ],
+      "paths": [
+        "doc/source/tutorial/examples/optimize_global_1.py",
+        "doc/source/tutorial/examples/optimize_global_2.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-quantify-physical-uncertainty",
+      "collection": "uncertainties",
+      "selected_sources": [
+        "uncertainties:2"
+      ],
+      "paths": [
+        "README.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-quantify-physical-uncertainty",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:21",
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/sparse.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-quantify-physical-uncertainty",
+      "collection": "pint",
+      "selected_sources": [
+        "pint:10",
+        "pint:4"
+      ],
+      "paths": [
+        "docs/dev/pint-convert.rst",
+        "docs/user/quantity-to.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-perform-bayesian-physical-inference",
+      "collection": "pymc",
+      "selected_sources": [
+        "pymc:9",
+        "pymc:54"
+      ],
+      "paths": [
+        "docs/source/api/samplers.rst",
+        "examples/samplers/SMC-ABC_Lotka-Volterra_example.myst.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-perform-bayesian-physical-inference",
+      "collection": "emcee",
+      "selected_sources": [
+        "emcee:6",
+        "emcee:4"
+      ],
+      "paths": [
+        "docs/user/autocorr.rst",
+        "src/emcee/ensemble.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-physical-inverse-studies",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:14",
+        "scipy:47"
+      ],
+      "paths": [
+        "doc/source/tutorial/examples/optimize_global_1.py",
+        "doc/source/tutorial/examples/optimize_global_2.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-physical-inverse-studies",
+      "collection": "jax",
+      "selected_sources": [
+        "jax:7",
+        "jax:9"
+      ],
+      "paths": [
+        "docs/201/jit.md",
+        "docs/notebooks/vmapped_log_probs.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-physical-inverse-studies",
+      "collection": "pymc",
+      "selected_sources": [
+        "pymc:6",
+        "pymc:9"
+      ],
+      "paths": [
+        "docs/source/api/model.rst",
+        "docs/source/api/samplers.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-next-physical-experiments",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:14",
+        "scipy:47"
+      ],
+      "paths": [
+        "doc/source/tutorial/examples/optimize_global_1.py",
+        "doc/source/tutorial/examples/optimize_global_2.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-next-physical-experiments",
+      "collection": "emcee",
+      "selected_sources": [
+        "emcee:6",
+        "emcee:4"
+      ],
+      "paths": [
+        "docs/user/autocorr.rst",
+        "src/emcee/ensemble.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-design-next-physical-experiments",
+      "collection": "jax",
+      "selected_sources": [
+        "jax:10",
+        "jax:14"
+      ],
+      "paths": [
+        "docs/101/random.md",
+        "docs/301/custom-jvp-vjp.md"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-physical-reference-cases",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-physical-reference-cases",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-verify-physical-reference-cases",
+      "collection": "mpmath",
+      "selected_sources": [
+        "mpmath:5",
+        "mpmath:7"
+      ],
+      "paths": [
+        "docs/contexts.rst",
+        "docs/calculus/integration.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-challenge-physical-findings",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-challenge-physical-findings",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-challenge-physical-findings",
+      "collection": "lmfit",
+      "selected_sources": [
+        "lmfit:10",
+        "lmfit:8"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/constraints.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-confirm-physical-discoveries",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-confirm-physical-discoveries",
+      "collection": "emcee",
+      "selected_sources": [
+        "emcee:6",
+        "emcee:4"
+      ],
+      "paths": [
+        "docs/user/autocorr.rst",
+        "src/emcee/ensemble.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-confirm-physical-discoveries",
+      "collection": "root",
+      "selected_sources": [
+        "root:67",
+        "root:9"
+      ],
+      "paths": [
+        "roofit/roostats/inc/RooStats/TestStatSampler.h",
+        "tutorials/roofit/roofit/rf403_weightedevts.C"
+      ]
+    },
+    {
+      "skill": "sa-phy-replicate-physics-studies",
+      "collection": "numpy",
+      "selected_sources": [
+        "numpy:12",
+        "numpy:24"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "numpy/_core/tests/test_casting_floatingpoint_errors.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-replicate-physics-studies",
+      "collection": "h5py",
+      "selected_sources": [
+        "h5py:4",
+        "h5py:5"
+      ],
+      "paths": [
+        "docs/high/dataset.rst",
+        "examples/dataset_concatenation.py"
+      ]
+    },
+    {
+      "skill": "sa-phy-replicate-physics-studies",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-audit-physical-discovery-evidence",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-audit-physical-discovery-evidence",
+      "collection": "iminuit",
+      "selected_sources": [
+        "iminuit:12",
+        "iminuit:5"
+      ],
+      "paths": [
+        "doc/notebooks/correlated_data.ipynb",
+        "doc/notebooks/cost_functions.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-phy-audit-physical-discovery-evidence",
+      "collection": "root",
+      "selected_sources": [
+        "root:69",
+        "root:18"
+      ],
+      "paths": [
+        "roofit/roostats/inc/RooStats/ModelConfig.h",
+        "tutorials/roofit/roostats/IntervalExamples.C"
+      ]
+    },
+    {
+      "skill": "sa-phy-prioritize-physics-learning",
+      "collection": "scipy",
+      "selected_sources": [
+        "scipy:12",
+        "scipy:21"
+      ],
+      "paths": [
+        "scipy/integrate/_ivp/tests/test_rk.py",
+        "doc/source/tutorial/sparse.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-prioritize-physics-learning",
+      "collection": "sympy",
+      "selected_sources": [
+        "sympy:13",
+        "sympy:7"
+      ],
+      "paths": [
+        "doc/src/tutorials/intro-tutorial/calculus.rst",
+        "doc/src/guides/assumptions.rst"
+      ]
+    },
+    {
+      "skill": "sa-phy-prioritize-physics-learning",
+      "collection": "emcee",
+      "selected_sources": [
+        "emcee:6",
+        "emcee:4"
+      ],
+      "paths": [
+        "docs/user/autocorr.rst",
+        "src/emcee/ensemble.py"
+      ]
+    }
+  ]
+}

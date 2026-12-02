@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-vibrations-and-phonons",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "phonopy:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/phonopy.txt",
+      "source_sha256": "f5a621dc1b9d66afc967c96d361ae2de49d4d77d1fc93c65edcc971497ce9668",
+      "start_line": 4182,
+      "end_line": 4209,
+      "source_label": "example/Al-Fleur/FORCES",
+      "excerpt_sha256": "2adea28e1fd53cf167839dd68edd776bf1c07ebd817c18d0e6b4bed9d3d0259c"
+    },
+    {
+      "source_id": "phonopy:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/phonopy.txt",
+      "source_sha256": "f5a621dc1b9d66afc967c96d361ae2de49d4d77d1fc93c65edcc971497ce9668",
+      "start_line": 4242,
+      "end_line": 4277,
+      "source_label": "example/Al-Fleur/supercell-001.in",
+      "excerpt_sha256": "ba903a670179a18bf15451ed239361deda290679a80fce1ede26395347ed37b8"
+    },
+    {
+      "source_id": "ase:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1078,
+      "end_line": 1714,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "4426ae013fd0c73968211abb638135902f6a70fd69d7400bdb8f11710d974b25",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 2269,
+      "end_line": 2574,
+      "source_label": "doc/ase/neb.rst",
+      "excerpt_sha256": "154e1bdef1078fb6bfaab6497e40cf565c0fc3f3a0964693aa0917643d1bd1cc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantum_espresso:36",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/quantum_espresso.txt",
+      "source_sha256": "a05f9de04df045d1b640147d567ac713251ead64b50bc0ba275657ff4848569b",
+      "start_line": 828,
+      "end_line": 940,
+      "source_label": "PHonon/examples/README",
+      "excerpt_sha256": "4a0039e5ca69e65a7feb68e16cbb8c931c5907c7245fb33939914de6f88646cb"
+    },
+    {
+      "source_id": "quantum_espresso:35",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/quantum_espresso.txt",
+      "source_sha256": "a05f9de04df045d1b640147d567ac713251ead64b50bc0ba275657ff4848569b",
+      "start_line": 7386,
+      "end_line": 7565,
+      "source_label": "PP/Doc/INPUT_DOS.def",
+      "excerpt_sha256": "20022d50d15a24049a6c7038dffd83a74669df5b2f2d9aa62632c15a7766339e"
+    }
+  ]
+}

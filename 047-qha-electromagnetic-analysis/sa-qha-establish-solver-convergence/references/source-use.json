@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-establish-solver-convergence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "palace-0154",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4490,
+      "end_line": 4503,
+      "source_label": "[Mesh convergence](#Mesh-convergence)",
+      "excerpt_sha256": "d3a213bee5d184a0ff1f952d89884d04dbef7f83353f731b4baa58d158c0d432"
+    },
+    {
+      "source_id": "scqubits-0150",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17357,
+      "end_line": 17378,
+      "source_label": "Truncation, cutoffs and convergence",
+      "excerpt_sha256": "fc07ce267c7eec9838a318be48871497dda6248d4f8aab2445255635342e9f24"
+    },
+    {
+      "source_id": "scqubits-0148",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17321,
+      "end_line": 17343,
+      "source_label": "Bases, truncation, and convergence",
+      "excerpt_sha256": "79503ab4253d45db20fa7201dded3b385557e4c272cbd7905e12802890d8e1c4"
+    },
+    {
+      "source_id": "qtcad-0923",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 50946,
+      "end_line": 50988,
+      "source_label": "17.7. Mesh asymmetry and convergence",
+      "excerpt_sha256": "e717a188140c4e73197f9e6951aced7fedb95bd5b1b2abf49be49952d9bf6cbe"
+    },
+    {
+      "source_id": "qtcad-0687",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 38864,
+      "end_line": 38890,
+      "source_label": "3.4.4. Setting up the adaptive-mesh Poisson solver",
+      "excerpt_sha256": "1842dbcc530b5709e8b8fec91c6d1abbca759153c5cb9c2eb37fa9483a6827c1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0147",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2239,
+      "end_line": 2246,
+      "source_label": "Checking convergence",
+      "excerpt_sha256": "df0e9c3c0c9a7ce21c00c178f35903f6d33394202f1c3b694a4806c4d5d24b68"
+    },
+    {
+      "source_id": "pyepr-0069",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 8649,
+      "end_line": 8656,
+      "source_label": "[Step 5 — Mesh refinement](#id6)",
+      "excerpt_sha256": "2a4b88d4b4feb5a567cb8cf1f1c846cb1b16cb73b6adcba3dac94a7889e908db"
+    }
+  ]
+}

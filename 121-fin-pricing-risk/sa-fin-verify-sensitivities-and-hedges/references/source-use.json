@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-verify-sensitivities-and-hedges",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:41",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 19932,
+      "end_line": 20046,
+      "source_label": "ql/option.hpp",
+      "excerpt_sha256": "0e3c4a465649f9c5aaab0697d32c71cc47ce5741f6ce9cc189fcac1e708e59ac",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantlib:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 13972,
+      "end_line": 14432,
+      "source_label": "test-suite/fxforward.cpp",
+      "excerpt_sha256": "1892ba2b4397cb6909f15c9d49efafbad42b61f15311f0e6282427b4f2bb54a5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 4775,
+      "end_line": 7331,
+      "source_label": "python/rateslib/solver.py",
+      "excerpt_sha256": "8c271982746c7d5b20998973b6c41c521d537d0d0db1aea491bc2f1df5255cb7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:27",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 16524,
+      "end_line": 16854,
+      "source_label": "python/rateslib/instruments/protocols/sensitivities.py",
+      "excerpt_sha256": "d3445ef0a38ab06d80a993804a5c33bd3ee6e13d8e19413b6470339125c3092c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "09bb8ab3fb5abe0b6c71029a4edea66971b0d555af9759880ea47a1ad2e976eb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:53",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 46707,
+      "end_line": 47077,
+      "source_label": "OREAnalytics/orea/engine/xvaenginecg.hpp",
+      "excerpt_sha256": "0b12724c9ed972eea695e551dd7ea219a950c07788b9d7773b7bfb37a010c264",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

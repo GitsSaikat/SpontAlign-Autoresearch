@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-evaluate-zne",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0118",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 28739,
+      "end_line": 28951,
+      "source_label": "Comparing LRE and ZNE — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "1d10078a70e883e6b6737a22608e6f81bb432cf5ba335e5054d5786db0dac458",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0027",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 11395,
+      "end_line": 11426,
+      "source_label": "When should I use ZNE? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "56aafb93f2544930049d06c6c39a72cea94ce0ff2345b3e5485c0d8adf9a5418"
+    },
+    {
+      "source_id": "mitiq-0026",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 11143,
+      "end_line": 11394,
+      "source_label": "How do I use ZNE? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "7f4e54f624ac27911c10d4d3acb858c6a28c68a94277fff353aeb781cb4d4077",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0029",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 12039,
+      "end_line": 12330,
+      "source_label": "What happens when I use ZNE? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "1d24c3b1d8b59c4cd9b38818d3432d823f50a59336cf80b573a0d4d1fdf2cab5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0111",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2822,
+      "end_line": 2847,
+      "source_label": "CODE EXAMPLE: Applying zero-noise extrapolation with Mitiq",
+      "excerpt_sha256": "d5ff10371c631a2829b44a7a113d4c0afba20dc542c352c1764bf2ebdd66247b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0110",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2779,
+      "end_line": 2821,
+      "source_label": "DOCUMENTATION: Release 0.19.0 > New features since last release > Integration with Mitiq",
+      "excerpt_sha256": "52c9a2550a97aec6077213a93a14789624105bae31be073315f17881362458d4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

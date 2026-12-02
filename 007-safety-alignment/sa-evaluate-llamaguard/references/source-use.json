@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evaluate-llamaguard",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "293c58e045787e30cbc107460ab8631a8d3ef8558397f713ca3a054e746660e0"
+    }
+  ]
+}

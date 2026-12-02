@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate reduced hardware models"
+  short_description: "Validate reduced hardware models"
+  default_prompt: "Use $sa-qha-validate-model-reductions to check effective Hamiltonian, mode truncation and surrogate reductions against retained physics."

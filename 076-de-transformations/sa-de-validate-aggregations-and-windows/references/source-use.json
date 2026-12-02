@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-validate-aggregations-and-windows",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "polars-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/polars.txt",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 621,
+      "end_line": 772,
+      "source_label": "docs/source/user-guide/expressions/aggregation.md",
+      "excerpt_sha256": "d69e786e72226ec692936b76bc26b0b9845ca8de18b98375cd99c97b26f55f7c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandas.txt",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 140,
+      "end_line": 1889,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "f1fe7fcee6b39297afd5b020d7277f3424ed425519045da50c9e0faad3da4ccf",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

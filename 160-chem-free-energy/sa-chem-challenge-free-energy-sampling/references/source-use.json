@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-challenge-free-energy-sampling",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "alchemlyb:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/alchemlyb.txt",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 301,
+      "end_line": 424,
+      "source_label": "docs/convergence.rst",
+      "excerpt_sha256": "0f36ce469ccd1b48de7092e55c0a26ad2a3e2f965e09d91ec9ed5797585d6c57"
+    },
+    {
+      "source_id": "alchemlyb:12",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/alchemlyb.txt",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 425,
+      "end_line": 450,
+      "source_label": "docs/visualisation/alchemlyb.visualisation.plot_mbar_overlap_matrix.rst",
+      "excerpt_sha256": "45ee8f1667f28e4f945e87425f6db6880425d5286465aea3289a9dc7acf27bd8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymbar:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 57,
+      "end_line": 244,
+      "source_label": "examples/umbrella-sampling-fes/umbrella-sampling.py",
+      "excerpt_sha256": "eb4a47eef0a8aa7acf0760575d6e0b5a4bd4c477e46010d7c25fb5ea98d63874",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymbar:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 245,
+      "end_line": 764,
+      "source_label": "examples/umbrella-sampling-fes/umbrella-sampling-advanced-fes.py",
+      "excerpt_sha256": "8b70d126e3d666d73d2eb2b384637ca68515a6a77d30797e853be53aecddba8b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfe:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openfe.txt",
+      "source_sha256": "f590e9d5317f18285661b54e299d884bd1202279870254ed9242fbdbc27139e7",
+      "start_line": 91,
+      "end_line": 604,
+      "source_label": "docs/guide/results/simulation_health.rst",
+      "excerpt_sha256": "119396639277493852750314bc52244b1bf024f146ddd964b31cac828bfcb4cf"
+    },
+    {
+      "source_id": "openfe:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openfe.txt",
+      "source_sha256": "f590e9d5317f18285661b54e299d884bd1202279870254ed9242fbdbc27139e7",
+      "start_line": 605,
+      "end_line": 877,
+      "source_label": "docs/guide/protocols/index.rst",
+      "excerpt_sha256": "a930707de83b0d4b068024b77db07c89ef7d3d47ba41db653e8f92a4c4e6d24c"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-institutional-resilience",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ecb_stress:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 216,
+      "end_line": 351,
+      "source_label": "/ecb/pub/pdf/ssm.macrofinancialscenariosclimateriskstresstest2022~bcac934986.en.pdf",
+      "excerpt_sha256": "a287a2e5fafd53a634ff0b8e3ff47aab6e2b91ce26f11b35dab92dd42dec59ea"
+    },
+    {
+      "source_id": "ecb_stress:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 4659,
+      "end_line": 4730,
+      "source_label": "/press/letterstobanks/shared/pdf/2021/ssm.2021_letter_on_participation_in_the_2022_ECB_climate_risk_stress_test~48b409406e.en.pdf",
+      "excerpt_sha256": "98a830ea60149b0bc5601a8530cbed1958d5424926c27b9a74ce99e562b871c2"
+    },
+    {
+      "source_id": "hark:42",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "source_label": "examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "excerpt_sha256": "d5fc9ce8825a2bb88ae2ec3f45563d96a5bfca656924a05fb6c54766be98a251",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "source_label": "examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "excerpt_sha256": "deabe487ba264c92a5b37a8681f6538d6c88d0bd92298f012c7ba4e71b10cae6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:25",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 2547,
+      "end_line": 2611,
+      "source_label": "man/table.DownsideRisk.Rd",
+      "excerpt_sha256": "328e6131f02a4b5d1ff7eedd56689a02d13a49ebf5e39eae6b8c3e11333d8859",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 244,
+      "end_line": 302,
+      "source_label": "man/Return.clean.Rd",
+      "excerpt_sha256": "a68595d77fafa74a0ef8eef71a9e824cb1eef83c5eff3e808b0b29f96d459718",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

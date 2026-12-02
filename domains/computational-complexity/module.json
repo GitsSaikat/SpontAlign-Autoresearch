@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "name": "computational-complexity",
+  "version": "1.0.0",
+  "entry_skill": "sa-cc-lead-discovery",
+  "skills": 40,
+  "categories": [
+    {
+      "path": "055-cc-research-design",
+      "title": "Questions, conjectures, and research design",
+      "skills": [
+        "sa-cc-lead-discovery",
+        "sa-cc-form-falsifiable-conjectures",
+        "sa-cc-audit-theorem-literature",
+        "sa-cc-lock-research-protocol",
+        "sa-cc-prioritize-proof-obligations"
+      ]
+    },
+    {
+      "path": "056-cc-cost-models",
+      "title": "Representations, computation models, and costs",
+      "skills": [
+        "sa-cc-specify-computation-model",
+        "sa-cc-audit-encoding-size",
+        "sa-cc-define-resource-semantics",
+        "sa-cc-formalize-asymptotic-statements",
+        "sa-cc-transfer-model-bounds"
+      ]
+    },
+    {
+      "path": "057-cc-algorithm-bounds",
+      "title": "Algorithmic upper bounds and amortized analysis",
+      "skills": [
+        "sa-cc-derive-loop-bounds",
+        "sa-cc-solve-cost-recurrences",
+        "sa-cc-design-amortized-potentials",
+        "sa-cc-analyze-space-bit-costs",
+        "sa-cc-refine-verified-algorithms"
+      ]
+    },
+    {
+      "path": "058-cc-reductions-hardness",
+      "title": "Reductions, completeness, and lower bounds",
+      "skills": [
+        "sa-cc-construct-efficient-reductions",
+        "sa-cc-prove-membership-completeness",
+        "sa-cc-derive-lower-bound-families",
+        "sa-cc-audit-conditional-hardness",
+        "sa-cc-compose-reduction-chains"
+      ]
+    },
+    {
+      "path": "059-cc-advanced-models",
+      "title": "Parameterized, randomized, and specialized complexity",
+      "skills": [
+        "sa-cc-analyze-parameterized-complexity",
+        "sa-cc-analyze-randomized-costs",
+        "sa-cc-analyze-approximation-costs",
+        "sa-cc-analyze-parallel-oracle-costs",
+        "sa-cc-map-specialized-complexity"
+      ]
+    },
+    {
+      "path": "060-cc-formal-verification",
+      "title": "Formalization, proof checking, and trusted assumptions",
+      "skills": [
+        "sa-cc-select-proof-environment",
+        "sa-cc-prove-lean-cost-bounds",
+        "sa-cc-prove-coq-complexity-theorems",
+        "sa-cc-prove-isabelle-resource-bounds",
+        "sa-cc-audit-proof-trust"
+      ]
+    },
+    {
+      "path": "061-cc-automated-analysis",
+      "title": "Program abstraction and automated resource analysis",
+      "skills": [
+        "sa-cc-abstract-integer-programs",
+        "sa-cc-run-koat-analysis",
+        "sa-cc-run-aprove-analysis",
+        "sa-cc-diagnose-analysis-failures",
+        "sa-cc-crosscheck-analysis-results"
+      ]
+    },
+    {
+      "path": "062-cc-validation-discovery",
+      "title": "Counterexamples, empirical evidence, and discovery",
+      "skills": [
+        "sa-cc-search-counterexample-families",
+        "sa-cc-design-scaling-experiments",
+        "sa-cc-reproduce-complexity-results",
+        "sa-cc-confirm-complexity-findings",
+        "sa-cc-synthesize-next-discovery"
+      ]
+    }
+  ],
+  "source_manifest": "sources/computational-complexity/manifest.json",
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

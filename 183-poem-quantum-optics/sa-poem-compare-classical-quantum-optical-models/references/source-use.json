@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-compare-classical-quantum-optical-models",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "simphony:2",
+      "role": "definition",
+      "use_for": "compare classical and quantum optical models",
+      "source_file": "sources/photonics/simphony.txt",
+      "source_sha256": "1cdeda743bc2ce8953f9ef048abb9d6adef7e6a39437694fb8544441e2aae682",
+      "start_line": 66,
+      "end_line": 287,
+      "source_label": "Add-drop filters — simphony",
+      "excerpt_sha256": "e56a6639ac436cf865233db247d327a33e5bae2ac03b534228ba0586a47a2421",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simphony:3",
+      "role": "definition",
+      "use_for": "compare classical and quantum optical models",
+      "source_file": "sources/photonics/simphony.txt",
+      "source_sha256": "1cdeda743bc2ce8953f9ef048abb9d6adef7e6a39437694fb8544441e2aae682",
+      "start_line": 288,
+      "end_line": 701,
+      "source_label": "Quantum simulation — simphony",
+      "excerpt_sha256": "c5b3f81cd66ff27ad94676c4ceb87736cb8d07e08b903d93f1b1faa208786635",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simphony:4",
+      "role": "definition",
+      "use_for": "compare classical and quantum optical models",
+      "source_file": "sources/photonics/simphony.txt",
+      "source_sha256": "1cdeda743bc2ce8953f9ef048abb9d6adef7e6a39437694fb8544441e2aae682",
+      "start_line": 33,
+      "end_line": 65,
+      "source_label": "ClassicalResult — simphony",
+      "excerpt_sha256": "153be1ca105ec623e09b05adf2b8fc9742fd19ee9d041e7d714026f7dfb51f26",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simphony:6",
+      "role": "definition",
+      "use_for": "compare classical and quantum optical models",
+      "source_file": "sources/photonics/simphony.txt",
+      "source_sha256": "1cdeda743bc2ce8953f9ef048abb9d6adef7e6a39437694fb8544441e2aae682",
+      "start_line": 1,
+      "end_line": 14,
+      "source_label": "QuantumResult — simphony",
+      "excerpt_sha256": "197816100ed128b2ec7e895b0394ed94acda870245585eb251c31090f086757e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pypolar:2",
+      "role": "definition",
+      "use_for": "compare classical and quantum optical models",
+      "source_file": "sources/photonics/pypolar.txt",
+      "source_sha256": "91aa54afc8e4a0260acefaf79bf78bea5b4248de89da49bdf91409a9ad6db216",
+      "start_line": 56,
+      "end_line": 76,
+      "source_label": "Overview of Mueller and Jones Calculi — pypolar 1.2.0 documentation",
+      "excerpt_sha256": "1c9ef6528396670185a38fe790bbcf5f72a82bed710d539fa44b2aa0dd4712c2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "prediction_at": "2026-01-10T00:00:00Z",
+  "protected_fit_splits": [
+    "validation",
+    "test"
+  ],
+  "sources": [
+    {
+      "name": "age",
+      "role": "input",
+      "available_at": "2026-01-01T00:00:00Z"
+    },
+    {
+      "name": "past_events",
+      "role": "input",
+      "available_at": "2026-01-09T18:00:00Z"
+    }
+  ],
+  "features": [
+    {
+      "name": "scaled_age",
+      "inputs": [
+        "age"
+      ],
+      "fit_splits": [
+        "train"
+      ]
+    },
+    {
+      "name": "history_count",
+      "inputs": [
+        "past_events"
+      ],
+      "fit_splits": []
+    }
+  ]
+}

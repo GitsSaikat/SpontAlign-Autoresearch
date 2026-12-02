@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-model-spatial-social-processes",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "spreg-0008",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 2047,
+      "end_line": 3926,
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/panel.py",
+      "file": "spreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spreg-0006",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 582,
+      "end_line": 1597,
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/diagnostics.py",
+      "file": "spreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "libpysal-0006",
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "start_line": 436,
+      "end_line": 1066,
+      "url": "https://github.com/pysal/libpysal/blob/bd918875ada2612f20ee64c6866cabd2adc7184e/libpysal/weights/distance.py",
+      "file": "libpysal.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0012",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 2809,
+      "end_line": 3658,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#vignettes/collinearity.Rmd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0007",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 1977,
+      "end_line": 2075,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/panel.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

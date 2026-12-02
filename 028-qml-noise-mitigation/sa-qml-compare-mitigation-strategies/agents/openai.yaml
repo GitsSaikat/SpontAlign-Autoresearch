@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compare calibrated mitigation strategies"
+  short_description: "Compare calibrated mitigation strategies"
+  default_prompt: "Use $sa-qml-compare-mitigation-strategies to Select and evaluate readout mitigation, CDR, twirling, or combined mitigation without selection leakage."

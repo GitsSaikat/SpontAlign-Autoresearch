@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze market power and incidence"
+  short_description: "Analyze market power and incidence"
+  default_prompt: "Use $sa-econ-analyze-market-power to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-generate-quantum-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0107",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 24746,
+      "end_line": 25295,
+      "source_label": "Solving MaxCut with Mitiq-improved QAOA — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "91fe23d5866c95c16340ecf692ccda75d87cc0eb4e51317e30d036ada4a6f092",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0077",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 17827,
+      "end_line": 18155,
+      "source_label": "About Error Mitigation — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "ef7b80b3ad41d3ba9ba56dc63644cd1db6363e9c0420d44e4f3be3a352d230f6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0108",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 25296,
+      "end_line": 25502,
+      "source_label": "Defining Hamiltonians as Linear Combinations of Pauli Strings — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "a7f8de44d78345ae7292dab597fb290c714ca176275cdb1a5d7736fc0448f01c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0099",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2481,
+      "end_line": 2498,
+      "source_label": "CODE EXAMPLE: Build molecular Hamiltonian with qp.qchem.molecular_hamiltonian",
+      "excerpt_sha256": "374fb3df1bcb7694df5414b63524527f907633cf8802a1139518d838fe8e67bb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 172,
+      "end_line": 190,
+      "source_label": "Density Matrix and Matrix Product State Simulation",
+      "excerpt_sha256": "2afbd0b2369ec98e336edea2676f0af90ed2d0e3a158b2bc2e545f1e560858ff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0097",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2442,
+      "end_line": 2466,
+      "source_label": "DOCUMENTATION: Quantum Chemistry > Building the electronic Hamiltonian",
+      "excerpt_sha256": "123b76ae884d45455462ec22150782ce406317fe240f599c762d4b941f2ce630"
+    }
+  ]
+}

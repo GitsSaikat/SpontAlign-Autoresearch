@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-simulate-dependence-and-clusters",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "simstudy-0010",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 607,
+      "end_line": 1125,
+      "url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz#vignettes/simstudy.Rmd",
+      "file": "simstudy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "simstudy-0006",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 315,
+      "end_line": 406,
+      "url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz#man/genCorGen.Rd",
+      "file": "simstudy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "copulas-0004",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 474,
+      "end_line": 632,
+      "url": "https://github.com/sdv-dev/Copulas/blob/3b155bfcecf61d0d42b07f533746d3395b59327f/copulas/multivariate/vine.py",
+      "file": "copulas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "copulas-0008",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 1220,
+      "end_line": 1378,
+      "url": "https://github.com/sdv-dev/Copulas/blob/3b155bfcecf61d0d42b07f533746d3395b59327f/copulas/visualization.py",
+      "file": "copulas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

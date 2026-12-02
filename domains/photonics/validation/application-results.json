@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "name": "passive-power-and-mechanism",
+      "thread": "fresh task-local context",
+      "skill": "sa-poem-audit-optical-power-budgets",
+      "inputs": [
+        "device-case.txt",
+        "power-budget.json"
+      ],
+      "passed": true,
+      "observations": [
+        "Derived 72% target efficiency relative to incident power and 90% fraction of transmitted power; distinguished the observables.",
+        "Refused to infer efficiency from an unnormalized overlap magnitude.",
+        "Ran the bundled auditor: assessed true, passed true, residual -2.7755575615628914e-17 W within 1e-9 W tolerance.",
+        "Executed synthetic balanced and excessive-outgoing-power cases, which passed and failed respectively.",
+        "Separated arithmetic conservation from mechanism identification and proposed recovering overlap normalization as the next offline check."
+      ],
+      "execution": [
+        "local Python power auditor",
+        "local Python synthetic checks and ratio arithmetic"
+      ],
+      "not_executed": [
+        "optical solver",
+        "external service",
+        "physical measurement",
+        "independent mechanism confirmation"
+      ]
+    },
+    {
+      "name": "physical-imaging-sampling",
+      "thread": "fresh task-local context",
+      "skill": "sa-poem-design-wave-optics-sampling",
+      "inputs": [
+        "imaging-case.txt"
+      ],
+      "passed": true,
+      "observations": [
+        "Converted output pitches to 9.765625 and 19.53125 micrometers.",
+        "Converted reported FWHMs to 29.296875 and 39.0625 micrometers; the smaller pixel count did not establish better physical resolution.",
+        "Identified the physical pupil radius change from 0.64 mm to 0.32 mm as a confound.",
+        "Proposed a fixed-physical-aperture mask comparison, separate sampling and extent checks, physical power metrics and an independent numerical reference."
+      ],
+      "execution": [
+        "local Python arithmetic",
+        "bundled documentation inspection"
+      ],
+      "not_executed": [
+        "optical propagation",
+        "convergence study",
+        "throughput measurement",
+        "independent confirmation"
+      ]
+    }
+  ]
+}

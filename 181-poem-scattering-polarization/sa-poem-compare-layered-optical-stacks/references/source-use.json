@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-compare-layered-optical-stacks",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "tmm:3",
+      "role": "definition",
+      "use_for": "compare layered optical stacks",
+      "source_file": "sources/photonics/tmm.txt",
+      "source_sha256": "2af8b8b4b86b6db98e4a952f0f0089b72865726d20c7d2f56ea60cb32a408f61",
+      "start_line": 1,
+      "end_line": 266,
+      "source_label": "examples.py",
+      "excerpt_sha256": "f4969f11fc1989cb850173cc0e9341abc4ec9c0af64e0cf3ef8d221ed3e521bf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tmm:2",
+      "role": "definition",
+      "use_for": "compare layered optical stacks",
+      "source_file": "sources/photonics/tmm.txt",
+      "source_sha256": "2af8b8b4b86b6db98e4a952f0f0089b72865726d20c7d2f56ea60cb32a408f61",
+      "start_line": 625,
+      "end_line": 716,
+      "source_label": "PDF",
+      "excerpt_sha256": "11686fd1f545d5598767b5b6fe381d0a5fbf5f3baae0b871938fb220706c5e52",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "treams:7",
+      "role": "definition",
+      "use_for": "compare layered optical stacks",
+      "source_file": "sources/photonics/treams.txt",
+      "source_sha256": "d14a3ec7d8b022ea6f34fe5072a2f1c0b5ed032da506b5b53b85764318e384e3",
+      "start_line": 209,
+      "end_line": 261,
+      "source_label": "Slab via SMatrices — Treams",
+      "excerpt_sha256": "3734f1c3bd8a07e50ddbd5afb3fcbd954d6674be62ed7f40cbe03297dbbb313b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rayflare:4",
+      "role": "definition",
+      "use_for": "compare layered optical stacks",
+      "source_file": "sources/photonics/rayflare.txt",
+      "source_sha256": "6cf65707b280342543259ce90923aa08545becc3afece3e32f361fcd9a9fc21e",
+      "start_line": 1,
+      "end_line": 149,
+      "source_label": "RayFlare :: Comparison of TMM and RCWA methods",
+      "excerpt_sha256": "15bbd083c3daf70ae3db5033c7cd26f2796ee7cae3f8f35b3b30f996730e0203",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

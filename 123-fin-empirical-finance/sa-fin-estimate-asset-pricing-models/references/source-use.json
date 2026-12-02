@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-estimate-asset-pricing-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "linearmodels:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2211,
+      "end_line": 2493,
+      "source_label": "doc/source/asset-pricing/mathematical-detail.txt",
+      "excerpt_sha256": "3f0e6ea36204d0c66ecaeacc0689a50f1fdff5bb4590100e06a9a8ba855c2c42",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2506,
+      "end_line": 2751,
+      "source_label": "examples/asset-pricing_examples.ipynb",
+      "excerpt_sha256": "e8d27b6be041bf8329b651da0c8de7880e03d552416e28ae7554d6f005defc12",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "french_data_library:21",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/french_data_library.txt",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 424,
+      "end_line": 431,
+      "source_label": "/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html",
+      "excerpt_sha256": "453dd207b26fadc7396148ac0bf7451ab45affebd4aecceb4f5985fc698a25f3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "french_data_library:22",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/french_data_library.txt",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 444,
+      "end_line": 451,
+      "source_label": "/pages/faculty/ken.french/Data_Library/f-f_factors.html",
+      "excerpt_sha256": "08a59306c0f19312bcbee07e2a811287e13c3d0b4424a781e1bed171f87af019",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 3166,
+      "end_line": 4073,
+      "source_label": "docs/source/statespace.rst",
+      "excerpt_sha256": "55e64d30869836ce433bf92c119ec57f028482d65cd1180747636f8fc2acce09",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:33",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 7553,
+      "end_line": 10086,
+      "source_label": "statsmodels/stats/diagnostic.py",
+      "excerpt_sha256": "f7b9f5db345bd27eba66014cd03b334a3ebaa3e0c28dc75f0bfb15c91191ddf5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

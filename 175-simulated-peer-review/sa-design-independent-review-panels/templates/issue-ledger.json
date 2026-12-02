@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "manuscript_version": "",
+  "manuscript_sha256": "",
+  "comments": [],
+  "required_comment_fields": [
+    "id",
+    "category",
+    "necessity",
+    "severity",
+    "claim_id",
+    "exact_anchor",
+    "quoted_passage",
+    "problem",
+    "consequence",
+    "minimum_fix",
+    "source_reviewer",
+    "confidence",
+    "evidence_state",
+    "resolution_status"
+  ],
+  "allowed_categories": [
+    "a",
+    "b"
+  ],
+  "allowed_resolution_statuses": [
+    "resolved",
+    "partly_resolved",
+    "unresolved",
+    "withdrawn",
+    "superseded"
+  ],
+  "new_work_requests": [],
+  "unassessed_material": [],
+  "checks": [],
+  "status": "unassessed"
+}

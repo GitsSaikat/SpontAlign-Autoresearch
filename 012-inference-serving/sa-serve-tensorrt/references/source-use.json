@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-serve-tensorrt",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "multi-gpu.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "5f985963ed70a707aa4c45c56dcca617516ff8df9f6b91149fae5ffdb45c24ed"
+    },
+    {
+      "resource": "optimization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e09791821d62e606d70dc882af4cba05d3d74cc090db33c5ec7ad0b878b57226"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "05b6ad22d6dcbd15f09a8dcb17f7621530d75576d783868bbf7249581a17ce49"
+    },
+    {
+      "resource": "serving.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0ce17345c06cf801e368bf72617efe5d7fa3a395560454aa9e59b1f32ee2aac8"
+    }
+  ]
+}

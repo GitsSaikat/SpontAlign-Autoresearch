@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-estimate-insurance-reserves",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "chainladder_python:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/chainladder_python.txt",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 7968,
+      "end_line": 8485,
+      "source_label": "chainladder/methods/mack.py",
+      "excerpt_sha256": "f9cfdde4a2ac60b74924e8bf379be2a5a9fd605c50c484bc3e8f7939dada0b05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chainladder_python:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/chainladder_python.txt",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 2153,
+      "end_line": 4734,
+      "source_label": "chainladder/core/triangle.py",
+      "excerpt_sha256": "dd2ed726bbe1cba09cb1ad93c074e171ed941160af64fec5e326de2bbb44bc8f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

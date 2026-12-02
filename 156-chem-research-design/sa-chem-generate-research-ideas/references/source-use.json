@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-generate-research-ideas",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyscf:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 607,
+      "end_line": 1076,
+      "source_label": "source/user/scf.rst",
+      "excerpt_sha256": "b9f0cbf82a30ebd944e0ecc3f6f31ac600e4d5d96784a9e5f2724346ab62dab1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscf:49",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1737,
+      "end_line": 2453,
+      "source_label": "source/user/gto.rst",
+      "excerpt_sha256": "8f1d6c0d51109eae43880bfc90a261bbcec840a334c50f714c632c48d20d1c02",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cantera:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2553,
+      "end_line": 2671,
+      "source_label": "samples/python/kinetics/extract_submechanism.py",
+      "excerpt_sha256": "2bff9675bba9f1566a4dcd030513838f8e24a03421ad332a08088870efb92e6c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cantera:27",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2672,
+      "end_line": 2805,
+      "source_label": "samples/python/kinetics/mechanism_reduction.py",
+      "excerpt_sha256": "e2d9b3c474fad3c5d4b88d5692f37273cd6bb37e77399db33d6df993b892b832",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "botorch:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/botorch.txt",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 3526,
+      "end_line": 4251,
+      "source_label": "tutorials/custom_model/custom_model.ipynb",
+      "excerpt_sha256": "28179bb7dd5cde2fe2819582921167ca8354d7e1a777236559db6ccf9988b0c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "botorch:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/botorch.txt",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 487,
+      "end_line": 682,
+      "source_label": "docs/models.md",
+      "excerpt_sha256": "0a3d76a984ae79fddecaaa6c469bcbbbf925c00bf3511184ddd4ddc714843354",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

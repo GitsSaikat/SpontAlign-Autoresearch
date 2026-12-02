@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-compare-computed-chemical-affinities",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfe:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openfe.txt",
+      "source_sha256": "f590e9d5317f18285661b54e299d884bd1202279870254ed9242fbdbc27139e7",
+      "start_line": 91,
+      "end_line": 604,
+      "source_label": "docs/guide/results/simulation_health.rst",
+      "excerpt_sha256": "704e687656cf14b5b352f7637a2c9b273e0be0e9e0e55aa016facb605429c513"
+    },
+    {
+      "source_id": "openfe:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openfe.txt",
+      "source_sha256": "f590e9d5317f18285661b54e299d884bd1202279870254ed9242fbdbc27139e7",
+      "start_line": 605,
+      "end_line": 877,
+      "source_label": "docs/guide/protocols/index.rst",
+      "excerpt_sha256": "d40785ce17332ec46ba4029489926c80a60971a138fbcf531bb6f6eedf7ae8a2"
+    },
+    {
+      "source_id": "pymbar:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 245,
+      "end_line": 764,
+      "source_label": "examples/umbrella-sampling-fes/umbrella-sampling-advanced-fes.py",
+      "excerpt_sha256": "d9bfe62391b56be4a09c8c4d30694c241141275ff12dd436492b0514cf078998",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymbar:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 1223,
+      "end_line": 3708,
+      "source_label": "pymbar/fes.py",
+      "excerpt_sha256": "b85cdfb65d3904d2da93f24c3a8a2351706f8482834007818bebea8385244033",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 1548,
+      "end_line": 1973,
+      "source_label": "doc/confidence.rst",
+      "excerpt_sha256": "72db5736c2950cc62af986dac11585f93b783121e64a63a48098e556b6a6b041",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 130,
+      "end_line": 1547,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "505c06375570429a7cdf2966322ca6f2398754fb2c045ff7998ccced9d2d6c3a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-audit-physics-source-support",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pymatgen:6",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 424,
+      "end_line": 5078,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/docs/CHANGES.md",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymatgen:5",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 5406,
+      "end_line": 5539,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/src/pymatgen/cli/pmg_structure.py",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyvisa:9",
+      "source_sha256": "2c84522d74d62d0aabc281aafc59a260d95a2e75dd6cbf19e6bc939704f72943",
+      "start_line": 128,
+      "end_line": 339,
+      "url": "https://github.com/pyvisa/pyvisa/blob/a5b56ab857115e44e59f240f99207b305f77c459/docs/source/advanced/backends.rst",
+      "file": "pyvisa.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

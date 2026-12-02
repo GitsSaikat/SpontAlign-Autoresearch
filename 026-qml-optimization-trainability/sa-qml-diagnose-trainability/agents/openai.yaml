@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose quantum trainability"
+  short_description: "Diagnose quantum trainability"
+  default_prompt: "Use $sa-qml-diagnose-trainability to Investigate vanishing gradients, barren-plateau hypotheses, and optimization failure."

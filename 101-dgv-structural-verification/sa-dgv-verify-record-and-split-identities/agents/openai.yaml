@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify record identities and dataset partitions"
+  short_description: "Verify record identities and dataset partitions"
+  default_prompt: "Use $sa-dgv-verify-record-and-split-identities to detect duplicate identities and protected-partition overlap."

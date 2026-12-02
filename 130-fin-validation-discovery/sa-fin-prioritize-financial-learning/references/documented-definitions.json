@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-prioritize-financial-learning",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hark:42",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:7",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 1114,
+      "end_line": 1755,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/ConsHabitModel/HabitConsumerType.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "arch:9",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 1879,
+      "end_line": 7409,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/arch/univariate/volatility.py",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "arch:13",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 9489,
+      "end_line": 9848,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/examples/univariate_volatility_forecasting.ipynb",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

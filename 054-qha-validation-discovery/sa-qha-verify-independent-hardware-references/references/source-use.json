@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-verify-independent-hardware-references",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyepr-0201",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11376,
+      "end_line": 11410,
+      "source_label": "Part 4 — Convergence comparison: transmon vs. fluxonium",
+      "excerpt_sha256": "1dea0538ecd0e7524914e110164ab39a773ca740a69412911234e1bb2326bba9"
+    },
+    {
+      "source_id": "qutip-0035",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 11851,
+      "end_line": 12962,
+      "source_label": "Stochastic Schrödinger Equation and Master Equation",
+      "excerpt_sha256": "8b784628ca71ce1781efe7b2dd2ac71089a224fcbfe3ee477dc7d6b4440bb377",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0254",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 20873,
+      "end_line": 20904,
+      "source_label": "Transmon",
+      "excerpt_sha256": "a1db92fa1ae4ccfcc3606866858ddc7aecba9aa5ff5491f37b1464092b9575ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0676",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 38369,
+      "end_line": 38513,
+      "source_label": "4.5. Solving the Poisson and Schrödinger equations",
+      "excerpt_sha256": "8608de1d902abd9456baccf8e54d64d47153b6731d858580ddc92bc959bd6cc8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0051",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 1163,
+      "end_line": 1166,
+      "source_label": "Example 2: two transmons coupled to a resonator",
+      "excerpt_sha256": "b24231958d1a6e5a352f215c7c11321ba14774bfb4db2ebaacfcb55bd9bf3b1e"
+    },
+    {
+      "source_id": "pyepr-0106",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 9316,
+      "end_line": 9321,
+      "source_label": "[Convergence plot raises `ValueError: Data has no positive values`](#id19)",
+      "excerpt_sha256": "d1db8c617973e24248680f17d401ac55fd43240f5056ea2fc88b2fb205d9c020"
+    },
+    {
+      "source_id": "meep-0502",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 22467,
+      "end_line": 22473,
+      "source_label": "Improving Temporal Convergence",
+      "excerpt_sha256": "27cd2de6b6468c820043a8049a8cc8816491fc4ce07565252d18c05dc280a694"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-standardize-molecular-representations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/rdkit.txt",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 4301,
+      "end_line": 8508,
+      "source_label": "Docs/Book/GettingStartedInPython.rst",
+      "excerpt_sha256": "7bc0c72e5e0459debd8c5edabfb8b9c447dcfa9306677a01f44932da9d68aab0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdkit:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/rdkit.txt",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 45,
+      "end_line": 3166,
+      "source_label": "Docs/Book/RDKit_Book.rst",
+      "excerpt_sha256": "423da526ea4b01ec328991ee51d970aea26bd86a3cc50c21b01b182bd8f2afac",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "deepchem:37",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/deepchem.txt",
+      "source_sha256": "d63b481c66ae5be458a79c26036ea28b21616388573fcc1926eeb4b290099839",
+      "start_line": 976,
+      "end_line": 1029,
+      "source_label": "docs/source/api_reference/model_cheatsheet.rst",
+      "excerpt_sha256": "6d4453b5f9531190a18f33a42af2c7b5639a11c6504ee661fc15b69312491631"
+    },
+    {
+      "source_id": "deepchem:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/deepchem.txt",
+      "source_sha256": "d63b481c66ae5be458a79c26036ea28b21616388573fcc1926eeb4b290099839",
+      "start_line": 1391,
+      "end_line": 2092,
+      "source_label": "docs/source/api_reference/featurizers.rst",
+      "excerpt_sha256": "86ec272c71aad463616d5ebe1798dc17238b91a439e90a4524bf2f5f68713b42",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

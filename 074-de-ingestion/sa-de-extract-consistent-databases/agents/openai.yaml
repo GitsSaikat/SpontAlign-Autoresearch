@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract consistent database snapshots"
+  short_description: "Extract consistent database snapshots"
+  default_prompt: "Use $sa-de-extract-consistent-databases to obtain a research extract whose cross-table consistency is justified."

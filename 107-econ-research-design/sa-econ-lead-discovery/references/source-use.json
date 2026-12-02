@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-lead-discovery",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dowhy-0016",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 2144,
+      "end_line": 2175,
+      "source_label": "identified_estimand.py",
+      "excerpt_sha256": "aa00b11f870923c3f9cb2ee0ae0108bef5fa0fdc436b0bbf4281cac720aa45aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 1402,
+      "end_line": 1603,
+      "source_label": "identifying_effects_using_id_algorithm.ipynb",
+      "excerpt_sha256": "618da5bd635586e8cc418e296b88783c5e92be207df7ecff7e1b2fb483b7e45c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 241,
+      "end_line": 268,
+      "source_label": "game_theory.rst",
+      "excerpt_sha256": "0725d0c6272fec83ad7755894dbda9f2a7ccf7d62ee26cc311758607da63a012"
+    },
+    {
+      "source_id": "survey-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 1070,
+      "end_line": 1317,
+      "source_label": "man/svyglm.Rd",
+      "excerpt_sha256": "76fd143283d4008126dfeceafc631159fccc3ee24d7108b39120f9c9e2a64c17",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 836,
+      "end_line": 1064,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "ffaac0ece8740da1f3c2e31bfe19d78b7abcf8883f7a97cda2b76e7eb3cffc5a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

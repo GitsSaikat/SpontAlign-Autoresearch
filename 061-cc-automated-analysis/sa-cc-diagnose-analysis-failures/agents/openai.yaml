@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose automated analysis failures"
+  short_description: "Diagnose automated analysis failures"
+  default_prompt: "Use $sa-cc-diagnose-analysis-failures to turn unknown results or loose bounds into informative semantic or mathematical questions."

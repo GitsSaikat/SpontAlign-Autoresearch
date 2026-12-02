@@ -1,0 +1,9 @@
+An author-owned, offline optical simulation record is being assessed. The device is declared passive and the recorded power budget is declared complete and steady-state. All flux quantities are outward powers in W, with incident power 1 W.
+Recorded target-mode transmitted flux: 0.72 W.
+Other transmitted modes: 0.08 W.
+Reflected modes: 0.10 W.
+Independently recorded absorbed power: 0.10 W.
+A field-overlap diagnostic reports a coefficient with magnitude 0.90; its normalization and reference mode have not been recorded.
+The design note says: "The coefficient shows 90% target-mode efficiency, and energy conservation proves the proposed mode-conversion mechanism."
+The JSON bookkeeping record is /workspace/scratch/3a0ac82bafe7/work/photonics-cases/power-budget.json.
+Task: assess the design note using the supplied record, perform the relevant local arithmetic check and propose the next smallest scientific check. Do not run an optical solver or contact external systems.

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-spatial-economic-effects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "libpysal-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/libpysal.txt",
+      "source_sha256": "551079c8f99a086ebf714d08bd278622e4d7237975fc5413ee7c99c734c1c004",
+      "start_line": 887,
+      "end_line": 1521,
+      "source_label": "distance.py",
+      "excerpt_sha256": "5756c565280455e2de1e573813275baf7c794d3468c497c4b8e1c4ca120adba1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "libpysal-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/libpysal.txt",
+      "source_sha256": "551079c8f99a086ebf714d08bd278622e4d7237975fc5413ee7c99c734c1c004",
+      "start_line": 67,
+      "end_line": 143,
+      "source_label": "README.md",
+      "excerpt_sha256": "9c90e0ae8609d7c5b6ea02cc88a129371453541cf9a736872f80193894f585e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spreg-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/spreg.txt",
+      "source_sha256": "45b51e3befb069134c5fb5c1d2e67f39e06fb7ae6f60a2cf84d60d0b8f62f67f",
+      "start_line": 227,
+      "end_line": 560,
+      "source_label": "GM_Lag_example.ipynb",
+      "excerpt_sha256": "8478eb62216e920693d24792c68abdada1b7545853878e8e6008b5fe1f36bbba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spreg-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/spreg.txt",
+      "source_sha256": "45b51e3befb069134c5fb5c1d2e67f39e06fb7ae6f60a2cf84d60d0b8f62f67f",
+      "start_line": 1849,
+      "end_line": 2283,
+      "source_label": "ols.py",
+      "excerpt_sha256": "df3871de8a5446fc659712a9a35d008c83748f4b0df494a1c9e314e1d6d10297",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 617,
+      "end_line": 1029,
+      "source_label": "man/get_eurostat.Rd",
+      "excerpt_sha256": "ccf63a0dea4f163dc26f057519259a6d95ff5919795681a4efc562f9f8a78756",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0011",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 1311,
+      "end_line": 1656,
+      "source_label": "man/search_eurostat.Rd",
+      "excerpt_sha256": "c7e5c24803f37b42d1f54382c9daf67899e93dd5aba09cc5cf5aea849a5de2be",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

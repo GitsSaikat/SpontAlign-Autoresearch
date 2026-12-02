@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-confirm-data-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_learn-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_label": "doc/modules/model_evaluation.rst",
+      "excerpt_sha256": "64bf054cced7be3330003e59fe9c9f130af244d1eda58752d40a1b8feeed1182",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1546,
+      "end_line": 3768,
+      "source_label": "doc/modules/clustering.rst",
+      "excerpt_sha256": "d391f838bfadfa2e7cdc60203d3039f504932bc28f0cbf47a0d5b42b09cda5c0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 570,
+      "end_line": 658,
+      "source_label": "sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "excerpt_sha256": "17af104992bf246a3a34293fe926e6ea5bcc7fc8fb38d8cc965a97774ddd82fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 946,
+      "end_line": 1203,
+      "source_label": "sdmetrics/timeseries/detection.py",
+      "excerpt_sha256": "08881b691d1e327b98ec1e4859e446866fa34514f7fce4f85eb28167be8635cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 971,
+      "end_line": 1111,
+      "source_label": "docs/concepts/metrics/available_metrics/context_recall.md",
+      "excerpt_sha256": "1123e4cdf48b833175533dcee6543a78ccd8f3dfb71f0fc356086065b29d7cf8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 1120,
+      "end_line": 1268,
+      "source_label": "docs/concepts/metrics/available_metrics/faithfulness.md",
+      "excerpt_sha256": "a24f3938d43e59f7a6b6ab1634438758d13559b12ce44c7a2e7c73e10843a77c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

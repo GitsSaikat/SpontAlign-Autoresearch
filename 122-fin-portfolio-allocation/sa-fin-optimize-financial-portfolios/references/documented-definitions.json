@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-optimize-financial-portfolios",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyportfolioopt:10",
+      "source_sha256": "53313cb2c8a6e79fdec2714073b4d5867727128b1ea7ff2cb75f0c8060426c06",
+      "start_line": 2209,
+      "end_line": 2482,
+      "url": "https://github.com/robertmartin8/PyPortfolioOpt/blob/a6638d2e06dae6f444fd022cfd4b3c528902a85b/pypfopt/efficient_frontier/efficient_cdar.py",
+      "file": "pyportfolioopt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyportfolioopt:11",
+      "source_sha256": "53313cb2c8a6e79fdec2714073b4d5867727128b1ea7ff2cb75f0c8060426c06",
+      "start_line": 2495,
+      "end_line": 2775,
+      "url": "https://github.com/robertmartin8/PyPortfolioOpt/blob/a6638d2e06dae6f444fd022cfd4b3c528902a85b/pypfopt/efficient_frontier/efficient_cvar.py",
+      "file": "pyportfolioopt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "riskfolio_lib:26",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 16067,
+      "end_line": 16392,
+      "url": "https://github.com/dcajasn/Riskfolio-Lib/blob/344b899eb72e5636330647f08e3c5d88a8f71a84/examples/Tutorial%2025%20-%20Constraints%20on%20Maximum%20Number%20of%20Assets.ipynb",
+      "file": "riskfolio_lib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "riskfolio_lib:25",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 15613,
+      "end_line": 16054,
+      "url": "https://github.com/dcajasn/Riskfolio-Lib/blob/344b899eb72e5636330647f08e3c5d88a8f71a84/examples/Tutorial%2020%20-%20Constraints%20on%20Return%20and%20Risk%20Measures.ipynb",
+      "file": "riskfolio_lib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cvxpy:8",
+      "source_sha256": "44a10ca239bcb9acd8039ce729a570401b5657c5bd0b31be80ca5b9e5693972d",
+      "start_line": 894,
+      "end_line": 991,
+      "url": "https://github.com/cvxpy/cvxpy/blob/13a9bcd0127e7092cf658fd96aa632fb9349002c/cvxpy/constraints/cones.py",
+      "file": "cvxpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cvxpy:2",
+      "source_sha256": "44a10ca239bcb9acd8039ce729a570401b5657c5bd0b31be80ca5b9e5693972d",
+      "start_line": 235,
+      "end_line": 393,
+      "url": "https://github.com/cvxpy/cvxpy/blob/13a9bcd0127e7092cf658fd96aa632fb9349002c/README.md",
+      "file": "cvxpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "portfolioanalytics:15",
+      "source_sha256": "07476006e9e191ce86c9ac66c3bf963c48a9e4a547ccb21473171ad225637e99",
+      "start_line": 1877,
+      "end_line": 3173,
+      "url": "https://cran.r-project.org/src/contrib/PortfolioAnalytics_2.1.2.tar.gz#R/constraints.R",
+      "file": "portfolioanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "portfolioanalytics:9",
+      "source_sha256": "07476006e9e191ce86c9ac66c3bf963c48a9e4a547ccb21473171ad225637e99",
+      "start_line": 1053,
+      "end_line": 1164,
+      "url": "https://cran.r-project.org/src/contrib/PortfolioAnalytics_2.1.2.tar.gz#man/add.objective.Rd",
+      "file": "portfolioanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

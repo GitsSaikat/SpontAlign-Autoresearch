@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "name": "economics",
+  "version": "1.0.0",
+  "entry_skill": "sa-econ-lead-discovery",
+  "skills": 66,
+  "categories": [
+    {
+      "path": "107-econ-research-design",
+      "title": "Economic inquiry, ideation and study design",
+      "skills": [
+        "sa-econ-lead-discovery",
+        "sa-econ-generate-research-ideas",
+        "sa-econ-build-economic-mechanisms",
+        "sa-econ-design-identification",
+        "sa-econ-design-economic-studies",
+        "sa-econ-map-economic-evidence"
+      ]
+    },
+    {
+      "path": "108-econ-data-measurement",
+      "title": "Economic data, vintages and measurement",
+      "skills": [
+        "sa-econ-acquire-economic-data",
+        "sa-econ-construct-real-time-vintages",
+        "sa-econ-harmonize-prices-and-units",
+        "sa-econ-build-economic-panels",
+        "sa-econ-analyze-economic-surveys",
+        "sa-econ-engineer-economic-measures"
+      ]
+    },
+    {
+      "path": "109-econ-econometrics",
+      "title": "Econometric estimation and inference",
+      "skills": [
+        "sa-econ-estimate-economic-regressions",
+        "sa-econ-estimate-panel-models",
+        "sa-econ-estimate-instrumental-variables",
+        "sa-econ-design-economic-inference",
+        "sa-econ-interpret-economic-effects",
+        "sa-econ-diagnose-economic-specifications"
+      ]
+    },
+    {
+      "path": "110-econ-causal-policy-evaluation",
+      "title": "Causal inference and policy evaluation",
+      "skills": [
+        "sa-econ-evaluate-staggered-policies",
+        "sa-econ-evaluate-cutoff-policies",
+        "sa-econ-design-cutoff-study-power",
+        "sa-econ-estimate-synthetic-policy-controls",
+        "sa-econ-estimate-heterogeneous-effects",
+        "sa-econ-analyze-causal-sensitivity",
+        "sa-econ-evaluate-randomized-programs"
+      ]
+    },
+    {
+      "path": "111-econ-forecasting",
+      "title": "Economic forecasting and financial dynamics",
+      "skills": [
+        "sa-econ-design-economic-forecasts",
+        "sa-econ-fit-economic-time-series",
+        "sa-econ-analyze-multivariate-dynamics",
+        "sa-econ-model-economic-volatility",
+        "sa-econ-study-forecast-instability"
+      ]
+    },
+    {
+      "path": "112-econ-macro-structural",
+      "title": "Computational macroeconomics and structural models",
+      "skills": [
+        "sa-econ-solve-dynamic-economic-models",
+        "sa-econ-model-household-heterogeneity",
+        "sa-econ-analyze-sequence-space-equilibria",
+        "sa-econ-design-dsge-model-studies",
+        "sa-econ-study-fiscal-transition-paths",
+        "sa-econ-validate-structural-counterfactuals"
+      ]
+    },
+    {
+      "path": "113-econ-industrial-organization",
+      "title": "Industrial organization, choice and market behavior",
+      "skills": [
+        "sa-econ-estimate-product-demand",
+        "sa-econ-estimate-discrete-choice",
+        "sa-econ-evaluate-market-counterfactuals",
+        "sa-econ-analyze-market-power",
+        "sa-econ-analyze-economic-games"
+      ]
+    },
+    {
+      "path": "114-econ-fiscal-distribution",
+      "title": "Tax-benefit systems, inequality and poverty",
+      "skills": [
+        "sa-econ-model-tax-benefit-reforms",
+        "sa-econ-measure-inequality-and-poverty",
+        "sa-econ-analyze-reform-incidence",
+        "sa-econ-study-take-up-and-incentives",
+        "sa-econ-compare-social-welfare"
+      ]
+    },
+    {
+      "path": "115-econ-spatial-environment",
+      "title": "Regional economics, spillovers and environmental accounts",
+      "skills": [
+        "sa-econ-analyze-spatial-economic-effects",
+        "sa-econ-study-policy-spillovers",
+        "sa-econ-analyze-input-output-footprints",
+        "sa-econ-design-just-transition-studies"
+      ]
+    },
+    {
+      "path": "116-econ-optimization-equilibrium",
+      "title": "Economic optimization, equilibrium and planning",
+      "skills": [
+        "sa-econ-formulate-economic-planning",
+        "sa-econ-verify-economic-solvers",
+        "sa-econ-model-economic-equilibrium",
+        "sa-econ-study-economic-robust-decisions"
+      ]
+    },
+    {
+      "path": "117-econ-policy-development",
+      "title": "Welfare-oriented economic policy development",
+      "skills": [
+        "sa-econ-develop-economic-policy",
+        "sa-econ-design-anti-poverty-policy",
+        "sa-econ-design-labor-and-service-policy",
+        "sa-econ-assess-policy-cost-effectiveness",
+        "sa-econ-audit-policy-implementation",
+        "sa-econ-design-policy-pilots",
+        "sa-econ-communicate-policy-evidence"
+      ]
+    },
+    {
+      "path": "118-econ-validation-discovery",
+      "title": "Independent validation, replication and discovery",
+      "skills": [
+        "sa-econ-replicate-economic-research",
+        "sa-econ-challenge-economic-findings",
+        "sa-econ-confirm-economic-discoveries",
+        "sa-econ-verify-economic-accounting",
+        "sa-econ-prioritize-economic-learning"
+      ]
+    }
+  ],
+  "source_manifest": "sources/economics/manifest.json",
+  "purpose": "Autonomous economic inquiry and evidence-led policy development oriented toward reducing deprivation and improving welfare, with open empirical conclusions."
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-numerical-error-budgets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "386e3bf6fc8cb4327ce2d48886429a7dc2ec608e0ab19705d94c1868e9c5ec71",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mpmath:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/mpmath.txt",
+      "source_sha256": "eb966902dad7cea0a05be386bbe030d2b8aa865fe6ceee94daf9bcdb6972fccc",
+      "start_line": 60,
+      "end_line": 439,
+      "source_label": "docs/contexts.rst",
+      "excerpt_sha256": "77668c760a8b0d5cddba08cc44a373b566ddc75e5b2ff7cdfc8887dc17845aad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mpmath:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mpmath.txt",
+      "source_sha256": "eb966902dad7cea0a05be386bbe030d2b8aa865fe6ceee94daf9bcdb6972fccc",
+      "start_line": 457,
+      "end_line": 502,
+      "source_label": "docs/calculus/integration.rst",
+      "excerpt_sha256": "783589bd8f52fe5d9169135a7a4564373ef426afa03ad4ac66a6e0cadc8f92ee"
+    },
+    {
+      "source_id": "slepc_slepc4py:20",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/slepc_slepc4py.txt",
+      "source_sha256": "217f5906cc1c16686b756a89e73ee9965ed941fd29be2a85b303c7638c7d73d0",
+      "start_line": 2581,
+      "end_line": 3539,
+      "source_label": "doc/source/documentation/manual/eps.md",
+      "excerpt_sha256": "c33b799831503f84476f94a21078db608436ecc4f9356425be6ee89894b16a32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "slepc_slepc4py:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/slepc_slepc4py.txt",
+      "source_sha256": "217f5906cc1c16686b756a89e73ee9965ed941fd29be2a85b303c7638c7d73d0",
+      "start_line": 4345,
+      "end_line": 5686,
+      "source_label": "include/slepceps.h",
+      "excerpt_sha256": "4d192de48348d0dbb0806ec61bb432fce4a320bfa9af908a333b330f838ea1bd",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

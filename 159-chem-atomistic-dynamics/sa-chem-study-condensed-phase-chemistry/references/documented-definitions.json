@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-condensed-phase-chemistry",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "lammps:4",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 455,
+      "end_line": 983,
+      "url": "https://github.com/lammps/lammps/blob/80e27a711793e5999b2afbec058656acb822099a/doc/src/atom_style.rst",
+      "file": "lammps.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lammps:9",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 984,
+      "end_line": 1112,
+      "url": "https://github.com/lammps/lammps/blob/80e27a711793e5999b2afbec058656acb822099a/doc/src/Howto_thermostat.rst",
+      "file": "lammps.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gromacs:7",
+      "source_sha256": "a332684f9da2c3622f12d11652493719b9371ee88252968f76c0a4e34c0a7901",
+      "start_line": 683,
+      "end_line": 726,
+      "url": "https://gitlab.com/gromacs/gromacs/-/blob/6d716d07b88f9dbfb7c1df8bedf2cc833b5f41bd/docs/reference-manual/algorithms/expanded-ensemble.rst",
+      "file": "gromacs.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gromacs:4",
+      "source_sha256": "a332684f9da2c3622f12d11652493719b9371ee88252968f76c0a4e34c0a7901",
+      "start_line": 727,
+      "end_line": 869,
+      "url": "https://gitlab.com/gromacs/gromacs/-/blob/6d716d07b88f9dbfb7c1df8bedf2cc833b5f41bd/docs/user-guide/force-fields.rst",
+      "file": "gromacs.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openmm:7",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 109,
+      "end_line": 294,
+      "url": "https://github.com/openmm/openmm/blob/ba0aa236ac4d07241382869604c4d2ea58c4f3f5/wrappers/python/tests/TestExpandedEnsembleSampler.py",
+      "file": "openmm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openmm:3",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 4,
+      "end_line": 108,
+      "url": "https://github.com/openmm/openmm/blob/ba0aa236ac4d07241382869604c4d2ea58c4f3f5/docs-source/api-c%2B%2B/integrators.rst",
+      "file": "openmm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

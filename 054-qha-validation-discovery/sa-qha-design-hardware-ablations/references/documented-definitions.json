@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-design-hardware-ablations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sqcircuit-0006",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 95,
+      "end_line": 497,
+      "url": "https://docs.sqcircuit.org/apidoc/circuit.html",
+      "title": "Circuit",
+      "file": "sqcircuit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0206",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19336,
+      "end_line": 19380,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/noise/depolarization.html",
+      "title": "Charge-coupled impedance noise",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0212",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19547,
+      "end_line": 19664,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/noise/ipynb/visualization.html",
+      "title": "Basic coherence time calculations: noise channels",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

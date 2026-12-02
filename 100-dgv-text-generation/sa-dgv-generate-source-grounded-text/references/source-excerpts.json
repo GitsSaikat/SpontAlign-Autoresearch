@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "distilabel-0014",
+      "file": "distilabel.txt",
+      "source_path": "src/distilabel/steps/formatting/dpo.py",
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/steps/formatting/dpo.py",
+      "reported_payload_sha256": "7ebe10eb87baab85f5b1c825e83b2be00179f5e6a5687918e14ff7501f6ffc5b",
+      "start_line": 1190,
+      "end_line": 1414,
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1190,
+      "excerpt_end_line": 1239,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "distilabel-0017",
+      "file": "distilabel.txt",
+      "source_path": "src/distilabel/utils/template.py",
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/utils/template.py",
+      "reported_payload_sha256": "586fda5917c3515e3b49ca316f8f416566ed1f018088d4c96aae407e763e2059",
+      "start_line": 1631,
+      "end_line": 1994,
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1631,
+      "excerpt_end_line": 1680,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0015",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "reported_payload_sha256": "b5c3c2b4e63972accbec3757d739e9c7c0c82976459092367b890c727f999ecc",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2157,
+      "excerpt_end_line": 2206,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0009",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/math/2_text_preprocess.py",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/math/2_text_preprocess.py",
+      "reported_payload_sha256": "8f3732ef2c249f708a052ec97ce8150c2ab31331789058939182205b6e217782",
+      "start_line": 1443,
+      "end_line": 1599,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1443,
+      "excerpt_end_line": 1492,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0004",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/answer_correctness.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/answer_correctness.md",
+      "reported_payload_sha256": "16b01ff6a0a73258acea66caa930d20e40843c4a56481675a0bc3ec5d4df48f3",
+      "start_line": 587,
+      "end_line": 695,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 587,
+      "excerpt_end_line": 636,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0015",
+      "file": "ragas.txt",
+      "source_path": "src/ragas/metrics/collections/answer_relevancy/util.py",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/src/ragas/metrics/collections/answer_relevancy/util.py",
+      "reported_payload_sha256": "b9c102c8350f7b44b1d3c4dd5057add0519daa14339db51fc493eb522f181976",
+      "start_line": 2511,
+      "end_line": 2523,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2511,
+      "excerpt_end_line": 2523,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

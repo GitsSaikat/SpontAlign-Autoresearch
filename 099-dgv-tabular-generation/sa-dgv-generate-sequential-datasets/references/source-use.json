@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-sequential-datasets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdv-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 2396,
+      "end_line": 2821,
+      "source_label": "sdv/sequential/par.py",
+      "excerpt_sha256": "76e757b2254043e43ed2f50a1d99fe91be3fe02b80c089bb2bcf832cfc331c8c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdv-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 2020,
+      "end_line": 2306,
+      "source_label": "sdv/multi_table/hma.py",
+      "excerpt_sha256": "ead1a3dd50bdda10205c4bfde4e7141a05a21e71d74443880d85f14fafc9720e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 1921,
+      "end_line": 2107,
+      "source_label": "tutorials/tutorial4_time_series.ipynb",
+      "excerpt_sha256": "223a4798d3fbc5dcdbfba8d0fca1b311497c1492b2629f06d7fc75a9bd99a2b9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0016",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2307,
+      "end_line": 2820,
+      "source_label": "tutorials/tutorial8_hyperparameter_optimization.ipynb",
+      "excerpt_sha256": "c351cc9ed77ead9a81ff14c664fb644e761737d04e2a95248a61332805abda4b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandas.txt",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 5348,
+      "end_line": 12092,
+      "source_label": "doc/source/user_guide/io.rst",
+      "excerpt_sha256": "4f6da409fd851028bf0360e8246dabe8078e95a5bacf544e2320008addc141b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandas.txt",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 13208,
+      "end_line": 13961,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "5d40028c17f458a5dfa3a844e118f713abe7c10f8213e401aa1ed0c1df602b0b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

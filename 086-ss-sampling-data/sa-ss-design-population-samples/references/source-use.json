@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-design-population-samples",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "40ddecb5170c62e6bf527f7a574bddc6c33cdb6695d283ed8c0a050ab7404841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_label": "man/calibrate.Rd",
+      "excerpt_sha256": "30a473af9bc05f4fbad593a9d925ba135b17ece7d94f0620b99aedc8ea44126e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "randomizr-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/randomizr.txt",
+      "source_sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "start_line": 123,
+      "end_line": 237,
+      "source_label": "man/block_and_cluster_ra.Rd",
+      "excerpt_sha256": "b152b2252d70ba1a65138920a55cf25db9ba9f736a8fd89788ecb7be5010b136",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "randomizr-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/randomizr.txt",
+      "source_sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "start_line": 388,
+      "end_line": 494,
+      "source_label": "man/block_ra_probabilities.Rd",
+      "excerpt_sha256": "1cc0d123518c5b714fb3af5bd44732aca1f9801f9a49a1be526c687840b60038",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 556,
+      "end_line": 610,
+      "source_label": "man/declare_sampling.Rd",
+      "excerpt_sha256": "822bb9f415a87b82e8e04239ee1720f882ec46e023fc8338de81d33386dc552c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

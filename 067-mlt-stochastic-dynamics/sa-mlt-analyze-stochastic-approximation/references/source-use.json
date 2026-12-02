@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-analyze-stochastic-approximation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "formalml-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/formalml.txt",
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "start_line": 80,
+      "end_line": 94,
+      "source_label": "rocq/CertRL/refs.md",
+      "excerpt_sha256": "cddc259d6f0612bb5e2d61db9b33b2eb7dc7509419418a7fb739fa9c2c9f179c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 17093,
+      "end_line": 17964,
+      "source_label": "Mathlib/Probability/StrongLaw.lean",
+      "excerpt_sha256": "cbaede87b38f51aa087d6494d8cc0064f23a2567d741354107133b00a16afb46",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

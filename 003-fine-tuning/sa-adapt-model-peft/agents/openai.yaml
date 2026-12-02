@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adapt models with PEFT"
+  short_description: "Adapt models with PEFT research workflow"
+  default_prompt: "Use $sa-adapt-model-peft to Configure and validate parameter-efficient adapters including LoRA or QLoRA."

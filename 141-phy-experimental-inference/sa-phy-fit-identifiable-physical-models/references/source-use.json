@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-fit-identifiable-physical-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lmfit:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lmfit.txt",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 400,
+      "end_line": 826,
+      "source_label": "doc/confidence.rst",
+      "excerpt_sha256": "41628df65c23ee5e57fbc245ee38240e3ce412084ba4dbfca966b30df4ff1540",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lmfit.txt",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 980,
+      "end_line": 1123,
+      "source_label": "doc/parameters.rst",
+      "excerpt_sha256": "099b51ad24019a667ca1db5bac01185039fff092518c59940652156f4806a5b2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "iminuit:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/iminuit.txt",
+      "source_sha256": "d63738eda136ee56d241c94923cf87612fba2983220e542140241d72182877dd",
+      "start_line": 3989,
+      "end_line": 6634,
+      "source_label": "src/iminuit/cost.py",
+      "excerpt_sha256": "db210a546e856686922df12a8886e983fb41a4221ab0860632a20030295fbdbe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "iminuit:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/iminuit.txt",
+      "source_sha256": "d63738eda136ee56d241c94923cf87612fba2983220e542140241d72182877dd",
+      "start_line": 1763,
+      "end_line": 1784,
+      "source_label": "doc/plots/mnprofile.py",
+      "excerpt_sha256": "c074192f160cdf340579a69a88d9b585ea05fd0556ea89882d29397f099c2355",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3390,
+      "end_line": 3448,
+      "source_label": "doc/source/tutorial/examples/optimize_global_1.py",
+      "excerpt_sha256": "486bec1231b0a37cd2a70073338dde7c499d7c43f68ccad4f46673ff0db28b00",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:47",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2656,
+      "end_line": 2689,
+      "source_label": "doc/source/tutorial/examples/optimize_global_2.py",
+      "excerpt_sha256": "f4f68b0db07b0015d63c09185f7daadbe64932545c81eeeaf24faa1ce95e960c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-validate-multimodal-alignment",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "albumentationsx:17",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/albumentationsx.txt",
+      "source_sha256": "57b1456a8a3698ab18e8a9fb7c6c4df5890cbd0aa79210cb68023305bc765475",
+      "start_line": 932,
+      "end_line": 1169,
+      "source_label": "docs/design/transform-target-contracts.md",
+      "excerpt_sha256": "789c1009dc83473505a72f1ca004700d9020fdbddb65c4b858e43dca3ef76f3d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "albumentationsx:10",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/albumentationsx.txt",
+      "source_sha256": "57b1456a8a3698ab18e8a9fb7c6c4df5890cbd0aa79210cb68023305bc765475",
+      "start_line": 9065,
+      "end_line": 10600,
+      "source_label": "albumentations/core/bbox_utils.py",
+      "excerpt_sha256": "0bcc1dec33836205ad7716e08a9c629d1ab7f026887195e27c9259f3f2c5d774",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kornia:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/kornia.txt",
+      "source_sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "start_line": 1,
+      "end_line": 1408,
+      "source_label": "docs/source/get-started/conventions.rst",
+      "excerpt_sha256": "1baf4238e582a659edad0f30f731fb626d97f9dd9e0d0114bb70aef79070bb7b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

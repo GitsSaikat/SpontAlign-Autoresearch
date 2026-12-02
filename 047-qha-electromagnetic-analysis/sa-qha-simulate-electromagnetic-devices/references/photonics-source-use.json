@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-simulate-electromagnetic-devices",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "femwell:3",
+      "role": "definition",
+      "use_for": "build and audit electromagnetic calculations for quantum-device observables",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 382,
+      "end_line": 515,
+      "source_label": "Optical waveguide modes — Femwell",
+      "excerpt_sha256": "bd5b38d919d96fac2331d9c1173e000212b1f2fa36cd190ce3c56bad60f22af3",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "meep:8",
+      "role": "definition",
+      "use_for": "build and audit electromagnetic calculations for quantum-device observables",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 742,
+      "end_line": 2078,
+      "source_label": "Tutorial/Mode Decomposition - MEEP Documentation",
+      "excerpt_sha256": "ff698a1bcd16c1de4c3aef463f9f319287418b062c4feedb4ed8ab252d2179d6",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "pylumerical_lumapi_lumopt_family:5",
+      "role": "definition",
+      "use_for": "build and audit electromagnetic calculations for quantum-device observables",
+      "source_file": "sources/photonics/pylumerical_lumapi_lumopt_family.txt",
+      "source_sha256": "e2ae6248722cf9744c6ecea05564f9c0a38e0d10d8de541c41ef05398a44a5d8",
+      "start_line": 1,
+      "end_line": 133,
+      "source_label": "Basic FDTD Simulation - Lumerical style commands — PyLumerical",
+      "excerpt_sha256": "60edbaaf7de6ff6cae41f940f9be8c11422eca0a9f5a591d90216b5802f32674",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

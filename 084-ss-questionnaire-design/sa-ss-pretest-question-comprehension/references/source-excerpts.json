@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "survey-0004",
+      "file": "survey.txt",
+      "source_path": "man/calibrate.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/calibrate.Rd",
+      "reported_payload_sha256": "f4c9e14226c85aeb7d75a146ce392153dc7576152e3c37ee9e6869c59d7c1b6c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 128,
+      "excerpt_end_line": 177,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0007",
+      "file": "survey.txt",
+      "source_path": "man/svyby.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svyby.Rd",
+      "reported_payload_sha256": "ed6ba59be86bd864b2a42ebf7cb672b7f88cfb894d6c19ec8550588845eda0eb",
+      "start_line": 839,
+      "end_line": 1054,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 839,
+      "excerpt_end_line": 888,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "psych-0005",
+      "file": "psych.txt",
+      "source_path": "man/fa.Rd",
+      "url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz#man/fa.Rd",
+      "reported_payload_sha256": "19d5b175e298b455eb8aa3204ad02f7df815fc8f4434eade5e6a3f5a95a9362f",
+      "start_line": 420,
+      "end_line": 831,
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "excerpt_start_line": 420,
+      "excerpt_end_line": 469,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "psych-0004",
+      "file": "psych.txt",
+      "source_path": "man/alpha.Rd",
+      "url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz#man/alpha.Rd",
+      "reported_payload_sha256": "b280617214709b101c9007d8f1602be00ea7cadac6f055f9d82cfbf61406872f",
+      "start_line": 226,
+      "end_line": 410,
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "excerpt_start_line": 226,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

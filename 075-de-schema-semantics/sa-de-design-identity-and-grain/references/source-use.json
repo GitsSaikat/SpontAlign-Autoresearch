@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-identity-and-grain",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "polars-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/polars.txt",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 21,
+      "end_line": 237,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "281ec7b89b1270a1dee44f4914a81231a4af44567217181f8b3570231d8e6b6c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 342,
+      "end_line": 1287,
+      "source_label": "docs/source/dataframe_models.md",
+      "excerpt_sha256": "c5af17ef559d421fac3622d4dcc1264cf115958a5793d2421862423b83bea26e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

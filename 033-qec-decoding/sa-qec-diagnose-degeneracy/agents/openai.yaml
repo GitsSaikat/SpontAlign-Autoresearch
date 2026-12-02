@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose decoder degeneracy and failures"
+  short_description: "Diagnose decoder degeneracy and failures"
+  default_prompt: "Use $sa-qec-diagnose-degeneracy to Explain why syndrome-consistent corrections can produce different logical outcomes."

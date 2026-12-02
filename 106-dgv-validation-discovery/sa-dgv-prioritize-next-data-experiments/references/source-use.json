@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-prioritize-next-data-experiments",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "simstudy-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 607,
+      "end_line": 1125,
+      "source_label": "vignettes/simstudy.Rmd",
+      "excerpt_sha256": "7f81f39cd96f36ebc15564662611656a8ec80122a8cdc9a97372ebe6ab3af2fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simstudy-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 315,
+      "end_line": 406,
+      "source_label": "man/genCorGen.Rd",
+      "excerpt_sha256": "a1f0d58ad149e0eb57ce8fa44ddf75148a66a04bab5eb4470cfdf6d5df0a57f7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_label": "tutorials/tutorial5_differential_privacy.ipynb",
+      "excerpt_sha256": "fb6646e871959c497f6dea385588bde501473eafda2031d68c16bdaddc790fca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 874,
+      "end_line": 1001,
+      "source_label": "src/synthcity/metrics/eval_privacy.py",
+      "excerpt_sha256": "540a49a775cb4b0b749c030dd31577a8a3cb02dcd652090df3a8036d5e44d688",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 946,
+      "end_line": 1203,
+      "source_label": "sdmetrics/timeseries/detection.py",
+      "excerpt_sha256": "08881b691d1e327b98ec1e4859e446866fa34514f7fce4f85eb28167be8635cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 750,
+      "end_line": 936,
+      "source_label": "sdmetrics/single_table/multi_column_pairs.py",
+      "excerpt_sha256": "80c9de4597e29760a81c70c8c84c69c98c05d5db98b6ba53e48079c23d95b2a5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

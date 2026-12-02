@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-audit-units-and-phasors",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "meep:2",
+      "role": "definition",
+      "use_for": "audit electromagnetic units and phasors",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 1,
+      "end_line": 45,
+      "source_label": "Units and Nonlinearity - MEEP Documentation",
+      "excerpt_sha256": "affcfa9a20bc5b0a467af74e32348dfb44d298e505416d04434b7bb2bf0e2cdc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "s4:6",
+      "role": "definition",
+      "use_for": "audit electromagnetic units and phasors",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2403,
+      "end_line": 2436,
+      "source_label": "Units & Coordinates — S4 1.1 documentation",
+      "excerpt_sha256": "cdefe6d7a22f8653c3312e9ec7318e30a0662388f93102a79fa27910668407ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "grcwa:3",
+      "role": "definition",
+      "use_for": "audit electromagnetic units and phasors",
+      "source_file": "sources/photonics/grcwa.txt",
+      "source_sha256": "74b4afd6590ac60ce3bb15f67e8275b54f5e074be081e0128c963e1fc0e520f3",
+      "start_line": 1,
+      "end_line": 12,
+      "source_label": "Convention — grcwa 0.1.2 documentation",
+      "excerpt_sha256": "0c969b80b049f084228912bd9c2d69b2b6a918f7bdaa4568cbab2bdf360da6d9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "raysect:8",
+      "role": "definition",
+      "use_for": "audit electromagnetic units and phasors",
+      "source_file": "sources/photonics/raysect.txt",
+      "source_sha256": "067e178fb48d138ce019e7c4d154b05a992f46a4c7183ab1e779db8f02f23aa6",
+      "start_line": 1307,
+      "end_line": 1414,
+      "source_label": "1.2.6. Unit Conversions — Raysect Documentation",
+      "excerpt_sha256": "3e3053ab8407f81dc3f2af6ab67b5df52943bb5c92d28fb31a38c0de351f6840",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

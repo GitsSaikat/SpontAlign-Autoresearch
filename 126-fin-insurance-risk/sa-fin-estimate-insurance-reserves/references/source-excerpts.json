@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "execution_status": "collected_not_executed",
+  "excerpts": [
+    {
+      "id": "chainladder_python:17",
+      "file": "chainladder_python.txt",
+      "source_path": "chainladder/methods/mack.py",
+      "url": "https://github.com/casact/chainladder-python/blob/7157b3fa158a5346ab0c8aa76c37cc725e1a60d2/chainladder/methods/mack.py",
+      "start_line": 7968,
+      "end_line": 8485,
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "original_file": "originals/chainladder_python/5b44f5a600d3527a4bda541d14167311a5e972c06cc9c18e0bb2bbd592c3535f.py",
+      "original_sha256": "5b44f5a600d3527a4bda541d14167311a5e972c06cc9c18e0bb2bbd592c3535f",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "excerpt_start_line": 7968,
+      "excerpt_end_line": 8047,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "chainladder_python:7",
+      "file": "chainladder_python.txt",
+      "source_path": "chainladder/core/triangle.py",
+      "url": "https://github.com/casact/chainladder-python/blob/7157b3fa158a5346ab0c8aa76c37cc725e1a60d2/chainladder/core/triangle.py",
+      "start_line": 2153,
+      "end_line": 4734,
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "original_file": "originals/chainladder_python/60988635d159b1a1544b0c0d5ca0004761669c12e1883b1d2bb339378b58ff4a.py",
+      "original_sha256": "60988635d159b1a1544b0c0d5ca0004761669c12e1883b1d2bb339378b58ff4a",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "excerpt_start_line": 2157,
+      "excerpt_end_line": 2236,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-financial-identification",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "linearmodels:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 5225,
+      "end_line": 5533,
+      "source_label": "examples/panel_examples.ipynb",
+      "excerpt_sha256": "ebbd44298cad8dfd9dc41d5ee769ed06e78eed7a22bd976ae7023355d873ff5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 4499,
+      "end_line": 4927,
+      "source_label": "doc/source/panel/faq.rst",
+      "excerpt_sha256": "7249e2726fc1956e7b36e52b0a5a83899c0e632c906bfab9676d987894f6b47b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:22",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 4991,
+      "end_line": 5597,
+      "source_label": "examples/python/statespace_sarimax_faq.py",
+      "excerpt_sha256": "b37eba1776468b8f38e3227d321b837651486937d510e531642e86b1e81f3ed0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 119,
+      "end_line": 295,
+      "source_label": "README.md",
+      "excerpt_sha256": "671f5050712c95c87271aa141b13a609c3d943c3936c5b1143305efd51e61b60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:41",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 17134,
+      "end_line": 18940,
+      "source_label": "examples/SequenceSpaceJacobians/Transition_Matrix_Example.ipynb",
+      "excerpt_sha256": "39e65780f5068c66973a67a5fa9154d37ca1abfaa58806a390376df401bcfcdc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:29",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 12572,
+      "end_line": 12958,
+      "source_label": "examples/ConsHabitModel/HabitPortfolio_LifeCycleDemo.ipynb",
+      "excerpt_sha256": "45c80370d0f313b65920952dbfe2d03cc5b5ae872f2df918f68a1fe8d0d66c1a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

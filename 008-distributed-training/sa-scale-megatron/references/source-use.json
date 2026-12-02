@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-scale-megatron",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "benchmarks.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "838716c9076e7aafccc9ddd562cf447ad19ee06b86d5fa99d9166c3da59e6fa2"
+    },
+    {
+      "resource": "parallelism-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "932ab9fc582c1dacb00c744b3ea75b70cf4cda60a1aedf3704c1d33ea8bf789a"
+    },
+    {
+      "resource": "production-examples.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ecd23a2da3de2a97c4fee7eb07c02246040a7f0f3477e38cd164275011301f34"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d606c2b4de8028af912f0730f6dc3f881f1a4f48d46abc09cd46edc302c55263"
+    },
+    {
+      "resource": "training-recipes.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "9be6f59d3ce63c228f044216679577b8025e983914c51a00a79048d66c69e94e"
+    }
+  ]
+}

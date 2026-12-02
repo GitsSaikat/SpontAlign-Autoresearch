@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-chromatin-accessibility",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "snapatac2:5",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/biology/snapatac2.txt",
+      "source_sha256": "d9629b4b75f066fc1adccf9281d4e7bbe4e8e95b7c770f0312a62be6999753c2",
+      "start_line": 131,
+      "end_line": 141,
+      "source_label": "docs/tutorials/integration.ipynb",
+      "excerpt_sha256": "6780bfa329c768316fb32bb62a0c8c0442f0566311f41155dcefd49f2b2f8fb2"
+    },
+    {
+      "source_id": "snapatac2:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/snapatac2.txt",
+      "source_sha256": "d9629b4b75f066fc1adccf9281d4e7bbe4e8e95b7c770f0312a62be6999753c2",
+      "start_line": 638,
+      "end_line": 730,
+      "source_label": "snapatac2/tools/_integration.py",
+      "excerpt_sha256": "fc976c5592742ce0cc309847ac2fee75b378e9e34aec41cd12162069f27239b0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysam:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysam.txt",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 37,
+      "end_line": 278,
+      "source_label": "pysam/libcalignmentfile.pyi",
+      "excerpt_sha256": "627669bd9ae44b00a0e2d1227815b1c9db939d591a1414d64713751d15927a5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysam:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysam.txt",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 279,
+      "end_line": 289,
+      "source_label": "pysam/libcvcf.pyi",
+      "excerpt_sha256": "1002c21ad94beea0d564635ef267855cf224aa985843bf8ed649f42b4cb24541"
+    },
+    {
+      "source_id": "seurat:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 960,
+      "end_line": 1105,
+      "source_label": "man/CCAIntegration.Rd",
+      "excerpt_sha256": "baa814ecb1a1e315f842cfe0df4b2821a2d971df7e76adc3a91c6323bfb885e6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "seurat:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "source_label": "vignettes/integration_rpca.Rmd",
+      "excerpt_sha256": "bbf0643d8ba9b81aad35bb4f1f6f3168cb054191c390c48c601f69bc8242e7b8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-design-cv-experiment",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-0177",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 4083,
+      "end_line": 4106,
+      "source_label": "Parameters in the configuration file",
+      "excerpt_sha256": "3811b93036076fe33fa95b6898d7a21d43f1f83d05f26ee354d6da6694f784a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0469",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 8123,
+      "end_line": 8135,
+      "source_label": "ChannelVOAConfiguration.from_dict(self, config: dict) -> None",
+      "excerpt_sha256": "234c9f1b71569c7448ca0aa2af36bf5d418e9433e1040c27ae67daa9a579a10c"
+    },
+    {
+      "source_id": "qosst-0915",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 15586,
+      "end_line": 15597,
+      "source_label": "dsp_alice(config: Configuration) -> Tuple[np.ndarray, np.ndarray, np.ndarray]",
+      "excerpt_sha256": "87c17b9ddf8e7081bdba13f825ebc150f5a229f3c5486a9030b9eb5848d1af53",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0180",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 3191,
+      "end_line": 3351,
+      "source_label": "Step 1: Create the Network Configuration File",
+      "excerpt_sha256": "657c989fd5f8c2a39fdc05fc5dc193552aae36e4e454dbc8979682dce0de66e9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0808",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 13856,
+      "end_line": 13864,
+      "source_label": "Topology._load(self, config_source: str | dict) -> dict",
+      "excerpt_sha256": "fcebd2b898d2a28bab813dce83655d5a5e89c3a3baeca5d48e9e10b0bbcd2490"
+    },
+    {
+      "source_id": "sequence-0188",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 3632,
+      "end_line": 3644,
+      "source_label": "Step 1: Generate the Two-Node Topology",
+      "excerpt_sha256": "ae508f40ff267e1f4e1bb1fda1a442f1edb53bc159aacefb82026c3ec22c4139",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qkdnetsim-0027",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 641,
+      "end_line": 656,
+      "source_label": "`LIBOQS_CPP_VERSION` was not declared",
+      "excerpt_sha256": "b70edbdebda852f36bee220b7ab3cc6dbd76203ced866cf367a5810806ed9935"
+    }
+  ]
+}

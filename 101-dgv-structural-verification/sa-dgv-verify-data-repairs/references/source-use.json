@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-data-repairs",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pydantic-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_label": "docs/concepts/models.md",
+      "excerpt_sha256": "99b8c33de0937c0ee31684d8d50ef79d2238d93529fd6b579b30bb6d748706ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 5061,
+      "end_line": 7518,
+      "source_label": "docs/errors/validation_errors.md",
+      "excerpt_sha256": "88659c5de313a54701deb19ba85b8dd80d1322ba49e7de320ebf166b688a7452",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 1486,
+      "end_line": 2356,
+      "source_label": "docs/source/dataframe_schemas.md",
+      "excerpt_sha256": "983ec1b18cefcbd53baa3b20848db4d12bad3ce250e1f6695628fb32cb408e2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 213,
+      "end_line": 524,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "35374b457e7154805a67d5a12a0936f0081451c5713332c848790da910963651",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cleanlab-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "start_line": 1213,
+      "end_line": 1506,
+      "source_label": "docs/source/tutorials/datalab/text.ipynb",
+      "excerpt_sha256": "0abcad1ccfee381142929dc29baca96eb1bb84757b7ee09b69dd8b71d3f1bb42",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cleanlab-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "start_line": 1515,
+      "end_line": 1951,
+      "source_label": "docs/source/tutorials/multiannotator.ipynb",
+      "excerpt_sha256": "39c9377eb17862cc186de24029b37a056340f25cc60aa10d12cb2b3fe97fd40b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

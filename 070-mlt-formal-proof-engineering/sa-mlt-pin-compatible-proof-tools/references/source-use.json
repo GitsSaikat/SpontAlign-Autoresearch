@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-pin-compatible-proof-tools",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 38,
+      "end_line": 262,
+      "source_label": "lakefile.lean",
+      "excerpt_sha256": "38d666b520515e78474cf053e67bf1d42a97dd3f189efffe4eac85edcb5f3f17",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pantograph-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/pantograph.txt",
+      "source_sha256": "64558cf223e995e7002df22c916176320f7b4432f6e6540f56e6e59307926484",
+      "start_line": 81,
+      "end_line": 119,
+      "source_label": "lakefile.lean",
+      "excerpt_sha256": "e80e1418ffe737325a6aa9cb9869045e148dff87e687e0c51f848fd7661f10dc"
+    },
+    {
+      "source_id": "aesop-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/aesop.txt",
+      "source_sha256": "5a106ba44e03e13814fbabe676acd96695c7a5507683a873d1fb984d29338a72",
+      "start_line": 1001,
+      "end_line": 1021,
+      "source_label": "lakefile.toml",
+      "excerpt_sha256": "7769a7049557d7ed3948bfeb81a4cb84598d6f85245cf95b4c2eb972fa632231"
+    },
+    {
+      "source_id": "leansearchclient-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/leansearchclient.txt",
+      "source_sha256": "decbb6faa2c5d2cf3e29392855c6e59cadd39c8c451916c9ce7579f2d1a033f7",
+      "start_line": 137,
+      "end_line": 148,
+      "source_label": "lakefile.toml",
+      "excerpt_sha256": "338f52ebf4f725fbfb2e02b469fedeed016cc46d8f790f50357cf121ee37826e"
+    },
+    {
+      "source_id": "scilean-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/scilean.txt",
+      "source_sha256": "03574728e5ad80d7135cc9d2379a21c0c736b980d232ccf2808d6feb9bd3fa45",
+      "start_line": 132,
+      "end_line": 283,
+      "source_label": "lakefile.lean",
+      "excerpt_sha256": "8b02d1012ecc79b228e6f8c72c131fa5ea96d195028d54f331ba2ec416ca1eaa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "leandojo-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/leandojo.txt",
+      "source_sha256": "34e693c08fbe86c10ac0cd29798eb71210cc8f8ca3a042b5631096aa775ed2c8",
+      "start_line": 115,
+      "end_line": 118,
+      "source_label": "lean-toolchain",
+      "excerpt_sha256": "0eeb638e8a80fb70e86bc8bb67d5e2131c7e87883e38bc7ee8028862419c6854"
+    }
+  ]
+}

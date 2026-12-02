@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dask-0001",
+      "file": "dask.txt",
+      "title": "docs/source/best-practices.rst",
+      "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/best-practices.rst",
+      "reported_payload_sha256": "f2f67f8d9fb528f56852045345648312ef9d52153ba621cf67b7a096edd084d6",
+      "commit": "6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30",
+      "exported": "2026-11-04T18:11:50.709273+00:00",
+      "start_line": 21,
+      "end_line": 395,
+      "source_sha256": "2f56dddab3f201f22dd1142f79f643c3589c088a17a271d896b7e689576803d2",
+      "excerpt_start_line": 82,
+      "excerpt_end_line": 117,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyspark-0003",
+      "file": "pyspark.txt",
+      "title": "docs/sql-performance-tuning.md",
+      "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-performance-tuning.md",
+      "reported_payload_sha256": "a9c1cd76a625189d3a7949217c243ff5bc57275328342291ed1ab2e2fad47615",
+      "commit": "668ef05db4b178cfb939d4362b87120429d5b386",
+      "exported": "2026-11-04T18:11:35.324101+00:00",
+      "start_line": 1133,
+      "end_line": 1979,
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "excerpt_start_line": 1149,
+      "excerpt_end_line": 1184,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

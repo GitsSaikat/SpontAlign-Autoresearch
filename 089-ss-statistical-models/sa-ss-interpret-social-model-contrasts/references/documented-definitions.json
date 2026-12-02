@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-interpret-social-model-contrasts",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "marginaleffects-0009",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 2362,
+      "end_line": 4044,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 260,
+      "end_line": 1045,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0005",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 368,
+      "end_line": 1115,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feglm.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0006",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 1125,
+      "end_line": 1967,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feols.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "brms-0005",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 964,
+      "end_line": 1647,
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/brmsformula.Rd",
+      "file": "brms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "brms-0008",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 1872,
+      "end_line": 2011,
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/posterior_predict.brmsfit.Rd",
+      "file": "brms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

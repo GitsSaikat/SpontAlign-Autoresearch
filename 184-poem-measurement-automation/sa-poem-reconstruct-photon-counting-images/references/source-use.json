@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-reconstruct-photon-counting-images",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "tttrlib:3",
+      "role": "definition",
+      "use_for": "reconstruct time-resolved photon images",
+      "source_file": "sources/photonics/tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "start_line": 1,
+      "end_line": 211,
+      "source_label": "Tutorial: Image construction — tttrlib v0.27.0",
+      "excerpt_sha256": "743f25b6af348dc9c0875cc0f7eecec321800e391492c32000f5066188af4807",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tttrlib:6",
+      "role": "definition",
+      "use_for": "reconstruct time-resolved photon images",
+      "source_file": "sources/photonics/tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "start_line": 310,
+      "end_line": 406,
+      "source_label": "10.6.3. Micro time histograms — tttrlib v0.27.0",
+      "excerpt_sha256": "4314f3200af92a03d2051d3544e5aec58a6d5155282a77cea3494cabb74843d9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tttrlib:8",
+      "role": "definition",
+      "use_for": "reconstruct time-resolved photon images",
+      "source_file": "sources/photonics/tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "start_line": 212,
+      "end_line": 309,
+      "source_label": "11.4.2. PDA from a synthetic photon distribution — tttrlib v0.27.0",
+      "excerpt_sha256": "59a0687d6ae1b6899a05dc459cff8901f052a473ae8d43db016836b307d62c3c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "picoquant_snapi:4",
+      "role": "definition",
+      "use_for": "reconstruct time-resolved photon images",
+      "source_file": "sources/photonics/picoquant_snapi.txt",
+      "source_sha256": "b2a47a789c980cc3e1767663ef1680710d0438364f548432fbe09460dbead5bc",
+      "start_line": 16,
+      "end_line": 166,
+      "source_label": "TTTR Record Format — snAPI  documentation",
+      "excerpt_sha256": "be41cd4947f8f429fe92c43463fe65aab1954fea973da4cad58d5201d2d23588",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

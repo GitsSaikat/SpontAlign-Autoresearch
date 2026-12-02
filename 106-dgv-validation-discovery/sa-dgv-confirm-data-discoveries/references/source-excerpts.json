@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "scikit_learn-0013",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/model_evaluation.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/model_evaluation.rst",
+      "reported_payload_sha256": "3079217460fde8562441a4fe89ed86af64fe94dcdc8bdfed00604f2b1cd6a1e9",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 7665,
+      "excerpt_end_line": 7714,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scikit_learn-0007",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/clustering.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/clustering.rst",
+      "reported_payload_sha256": "adf31a738dba85ac6667cd5d57c5c449fdbd3bdd23d08b786b5ee4cbea7ee37d",
+      "start_line": 1546,
+      "end_line": 3768,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1546,
+      "excerpt_end_line": 1595,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdmetrics-0006",
+      "file": "sdmetrics.txt",
+      "source_path": "sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "reported_payload_sha256": "e7ba5a552daa79c156f3be66dee96d9bbfd83c5c9e1a3347039f0b873b95738a",
+      "start_line": 570,
+      "end_line": 658,
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 570,
+      "excerpt_end_line": 619,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdmetrics-0010",
+      "file": "sdmetrics.txt",
+      "source_path": "sdmetrics/timeseries/detection.py",
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/timeseries/detection.py",
+      "reported_payload_sha256": "72529362d7f9d575d50942b68beb926a40db2bb792209baed239cbb35279ec91",
+      "start_line": 946,
+      "end_line": 1203,
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 946,
+      "excerpt_end_line": 995,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0006",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/context_recall.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/context_recall.md",
+      "reported_payload_sha256": "8f8c830d95d0e462c176507b89b4dc944a32f012bb0604e60e70b68364bc5d79",
+      "start_line": 971,
+      "end_line": 1111,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 971,
+      "excerpt_end_line": 1020,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0007",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/faithfulness.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/faithfulness.md",
+      "reported_payload_sha256": "f764e088128237bec5c117a11e0cc76f68f787831d3efaf640495bd1a62ba196",
+      "start_line": 1120,
+      "end_line": 1268,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1120,
+      "excerpt_end_line": 1169,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

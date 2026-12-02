@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-electronic-excitations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "orca:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/orca.txt",
+      "source_sha256": "8eabbef470dacf77d6e38bc657dfd6b6ae7b361a1d8137dc827be2d55d0f7225",
+      "start_line": 4,
+      "end_line": 3396,
+      "source_label": "pages/5973d84184cd30f1987d5edcdc25659977b60557da28b0b948976e1898ae907f.html",
+      "excerpt_sha256": "4e3cbcdb1fc35b7437a56612e674c41974d68a0b9db0b19bfd37d9ddea84d5df"
+    },
+    {
+      "source_id": "orca:12",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/orca.txt",
+      "source_sha256": "8eabbef470dacf77d6e38bc657dfd6b6ae7b361a1d8137dc827be2d55d0f7225",
+      "start_line": 3397,
+      "end_line": 4499,
+      "source_label": "pages/14902ad48a4cd02cf4b8736eecdb86a94a6d0ed0566db1a4115f11da497c0440.html",
+      "excerpt_sha256": "ca48af4f2bf4b70527b6fdcc2735a99cfcb09b94ba92d9d0538b2231dc43e617"
+    },
+    {
+      "source_id": "qchem:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/qchem.txt",
+      "source_sha256": "efe5d80a1b5bae6317f971d65da3280b034211210b15080cb3ab5f24b449e73f",
+      "start_line": 216,
+      "end_line": 432,
+      "source_label": "pages/1d1f33f9ff830d3c21f9dd47638b5d4cf14425d30caa8e873d25bbef84d3960f.html",
+      "excerpt_sha256": "f57cdc980bd350155d3d898bec1679520d0c3e352e151d4d49d1e21ab1d9464b"
+    },
+    {
+      "source_id": "qchem:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/qchem.txt",
+      "source_sha256": "efe5d80a1b5bae6317f971d65da3280b034211210b15080cb3ab5f24b449e73f",
+      "start_line": 4,
+      "end_line": 215,
+      "source_label": "pages/5a2bd53c81e7d71d9ef7260c779b51ff317c69487f7a2d861f6bf2a1f66fd50c.html",
+      "excerpt_sha256": "77cd4d003011be36e77c0e290abe4f2e376d6515dfdd0cedabffc0055c081d8c"
+    },
+    {
+      "source_id": "pyscf:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 2941,
+      "end_line": 2995,
+      "source_label": "examples/geomopt/12-excited_states.py",
+      "excerpt_sha256": "4f42b7e0517f43404cd93f245ab03e006c2e87637470d1fb056a3040eb2ab16e"
+    },
+    {
+      "source_id": "pyscf:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 607,
+      "end_line": 1076,
+      "source_label": "source/user/scf.rst",
+      "excerpt_sha256": "30578681fae775529148b78e4b717d3b04096192796060a2f5aa55ecd587a7a9",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

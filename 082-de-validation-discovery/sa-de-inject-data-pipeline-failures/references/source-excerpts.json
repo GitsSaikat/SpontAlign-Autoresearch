@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "airflow-0003",
+      "file": "airflow.txt",
+      "title": "airflow-core/docs/core-concepts/tasks.rst",
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/tasks.rst",
+      "reported_payload_sha256": "e9f454fbdfd156a7206a8ac76a1740ad0accb585270558cd26d9a4b56f938e96",
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "exported": "2026-11-04T18:11:31.123174+00:00",
+      "start_line": 1173,
+      "end_line": 1728,
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "excerpt_start_line": 1441,
+      "excerpt_end_line": 1476,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "beam-0001",
+      "file": "beam.txt",
+      "title": "website/www/site/content/en/documentation/programming-guide.md",
+      "url": "https://github.com/apache/beam/blob/673cf71f830be049871b3e010778e82890f1ce6b/website/www/site/content/en/documentation/programming-guide.md",
+      "reported_payload_sha256": "aee83c8fab0ad5af5148652f551e45b63a08ad41134a8ad8d026c5e5f1a01d19",
+      "commit": "673cf71f830be049871b3e010778e82890f1ce6b",
+      "exported": "2026-11-04T18:11:39.545600+00:00",
+      "start_line": 21,
+      "end_line": 8959,
+      "source_sha256": "b9cc4367b49248a7d717d7c9c5bf8d4a8d81a92dbd006ee6ffac572b7724bc1a",
+      "excerpt_start_line": 3388,
+      "excerpt_end_line": 3423,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sqlalchemy-0004",
+      "file": "sqlalchemy.txt",
+      "title": "doc/build/core/pooling.rst",
+      "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/pooling.rst",
+      "reported_payload_sha256": "804c416269960c2de351c62e39cf4c6ee3873a8860650b6c29804e375ffe17f0",
+      "commit": "9a77da02712315f27baa6952be289631e60c65d5",
+      "exported": "2026-11-04T18:11:22.069865+00:00",
+      "start_line": 3664,
+      "end_line": 4449,
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "excerpt_start_line": 3982,
+      "excerpt_end_line": 4017,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

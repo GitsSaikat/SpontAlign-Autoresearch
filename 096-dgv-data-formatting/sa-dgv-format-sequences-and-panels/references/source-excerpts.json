@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandas-0009",
+      "file": "pandas.txt",
+      "source_path": "doc/source/user_guide/io.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1/doc/source/user_guide/io.rst",
+      "reported_payload_sha256": "b03dc8322d7e7e9286f1b8ed939e87d7d06de4cb34db1dafdae728da7fe28cf7",
+      "start_line": 5348,
+      "end_line": 12092,
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pandas-dev/pandas",
+        "ref": "v3.1.1",
+        "commit": "3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1",
+        "version_identity": "v3.1.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 5348,
+      "excerpt_end_line": 5397,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandas-0014",
+      "file": "pandas.txt",
+      "source_path": "doc/source/user_guide/timeseries.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1/doc/source/user_guide/timeseries.rst",
+      "reported_payload_sha256": "52a3b522a2ebd04b25a59d46c8e84fd6e4521426d2f1aa5aef42804308d034ee",
+      "start_line": 15566,
+      "end_line": 18388,
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pandas-dev/pandas",
+        "ref": "v3.1.1",
+        "commit": "3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1",
+        "version_identity": "v3.1.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 15566,
+      "excerpt_end_line": 15615,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0003",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "start_line": 226,
+      "end_line": 439,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 226,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0004",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "reported_payload_sha256": "92f79e4bddc0caa779376af8d3efd3f9b3f5e43b16b2f28244d61eac9845f5d5",
+      "start_line": 449,
+      "end_line": 677,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 449,
+      "excerpt_end_line": 498,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdv-0009",
+      "file": "sdv.txt",
+      "source_path": "sdv/sequential/par.py",
+      "url": "https://github.com/sdv-dev/SDV/blob/64cc8a4539e27ca0dc933212b9ed7769bb55671f/sdv/sequential/par.py",
+      "reported_payload_sha256": "ee68ebfaf1bd18abb4461f249c19805a7ecd517715ba286ac7f9b3d8057bde66",
+      "start_line": 2396,
+      "end_line": 2821,
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDV",
+        "ref": "v2.1.0",
+        "commit": "64cc8a4539e27ca0dc933212b9ed7769bb55671f",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2396,
+      "excerpt_end_line": 2445,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdv-0005",
+      "file": "sdv.txt",
+      "source_path": "sdv/metadata/_single_table.py",
+      "url": "https://github.com/sdv-dev/SDV/blob/64cc8a4539e27ca0dc933212b9ed7769bb55671f/sdv/metadata/_single_table.py",
+      "reported_payload_sha256": "acfc00f423fd1302d7e7f3d30ab52c7b64e5889adc8871328adf8e49a0c29814",
+      "start_line": 791,
+      "end_line": 1351,
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDV",
+        "ref": "v2.1.0",
+        "commit": "64cc8a4539e27ca0dc933212b9ed7769bb55671f",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 791,
+      "excerpt_end_line": 840,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

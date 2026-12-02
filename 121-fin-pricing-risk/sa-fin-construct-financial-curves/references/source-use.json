@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-construct-financial-curves",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:26",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 14775,
+      "end_line": 14780,
+      "source_label": "Examples/MulticurveBootstrapping/CMakeLists.txt",
+      "excerpt_sha256": "8851bf5ed1bb8ff8fad2dbcdc8a36b7b4ae54a32790babd56691b2f66672c871"
+    },
+    {
+      "source_id": "quantlib:27",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 14793,
+      "end_line": 15309,
+      "source_label": "Examples/MulticurveBootstrapping/MulticurveBootstrapping.cpp",
+      "excerpt_sha256": "e4f0e8e07fde91a3c6035eda6289ba08a639a12d45a340f9b745d7fe6dc8f7e3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 1518,
+      "end_line": 4762,
+      "source_label": "python/rateslib/curves/curves.py",
+      "excerpt_sha256": "9efea76c7420013fb43811a90aad20a708c0a8cc4fdad53c11ac45a1cd6c79b7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 700,
+      "end_line": 858,
+      "source_label": "python/rateslib/curves/rs.py",
+      "excerpt_sha256": "29c161dc0f3c9c12cded505858f7d7cc186bbce233ab7bb6e1dbffec39b9cc27",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "financepy:38",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 12329,
+      "end_line": 12927,
+      "source_label": "examples/scripts/credit/example_cds_curve.py",
+      "excerpt_sha256": "e34512fc969b79de4303527aaf5513d94662dd0c99c7baa01cca6f7c3cacde69",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "financepy:37",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 11610,
+      "end_line": 12316,
+      "source_label": "examples/scripts/rates/example_ois_curve.py",
+      "excerpt_sha256": "3e1631993d15656fcfbe525fe4217ee2bf816da9e27e121d157385b3355f6947",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

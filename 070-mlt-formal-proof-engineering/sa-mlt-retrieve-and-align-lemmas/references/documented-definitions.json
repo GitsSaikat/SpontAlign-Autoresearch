@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-retrieve-and-align-lemmas",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "leansearchclient-0001",
+      "source_sha256": "decbb6faa2c5d2cf3e29392855c6e59cadd39c8c451916c9ce7579f2d1a033f7",
+      "start_line": 27,
+      "end_line": 129,
+      "url": "https://github.com/leanprover-community/LeanSearchClient/blob/c61286b7b63cbfd563b28e11e81d0a18233a044a/README.md",
+      "title": "README.md",
+      "file": "leansearchclient.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mathlib-0012",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 6636,
+      "end_line": 7444,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Analysis/Normed/Module/Basic.lean",
+      "title": "Mathlib/Analysis/Normed/Module/Basic.lean",
+      "file": "mathlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

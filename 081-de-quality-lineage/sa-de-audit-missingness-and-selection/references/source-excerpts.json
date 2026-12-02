@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandas-0002",
+      "file": "pandas.txt",
+      "title": "doc/source/user_guide/groupby.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/groupby.rst",
+      "reported_payload_sha256": "b801e4b742287c11dd48815b88a55a18f2de32d3e13e5c3fa817dd65a48c420c",
+      "commit": "129921e3220ed0ed0b598ffaae14d2f5a0459e8c",
+      "exported": "2026-11-04T18:11:16.015551+00:00",
+      "start_line": 140,
+      "end_line": 1889,
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "excerpt_start_line": 1102,
+      "excerpt_end_line": 1137,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandera-0001",
+      "file": "pandera.txt",
+      "title": "docs/source/checks.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/checks.md",
+      "reported_payload_sha256": "c7a81654f5854160db9b2cd2b1078bec786932b1a9c576ebfa63904ed44699f3",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported": "2026-11-04T18:11:24.906756+00:00",
+      "start_line": 21,
+      "end_line": 335,
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "excerpt_start_line": 24,
+      "excerpt_end_line": 59,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "great_expectations-0005",
+      "file": "great_expectations.txt",
+      "title": "docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+      "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+      "reported_payload_sha256": "970fafc0a024cda7b4fb0752f790eb8fdd5ccece7b0f78e1798002eb3b941f85",
+      "commit": "e9adc77e24df0feb4ecdbdf80508f33f12eee414",
+      "exported": "2026-11-04T18:11:47.500361+00:00",
+      "start_line": 302,
+      "end_line": 380,
+      "source_sha256": "777096f3370085aefe5de5dd1815b1c80c321b2bdbed0048ee78e13e175473e0",
+      "excerpt_start_line": 302,
+      "excerpt_end_line": 337,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

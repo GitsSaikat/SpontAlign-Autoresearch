@@ -1,0 +1,14 @@
+{
+  "run_id": "forward-check-001",
+  "sources": [
+    {
+      "id": "S01",
+      "path": "source_note.txt",
+      "sha256": "1347cda255a8c6ef2236a3b00fe18ea62d52b2305a99555e53d5f56a9c31be8a",
+      "encoding": "UTF-8",
+      "source_type": "task-supplied note",
+      "independent_verification": false
+    }
+  ],
+  "derived_artifact": "artifact.json"
+}

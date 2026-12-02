@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-validate-cv-key-estimation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1420",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 25659,
+      "end_line": 25691,
+      "source_label": "Simulator.covariance(self) -> Tuple[float, float, float]",
+      "excerpt_sha256": "fbe783f5d25397c0c4d6cc159a730de01b8217b2d60730ce23a80e4bfc3ab4c5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1327",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 23362,
+      "end_line": 23377,
+      "source_label": "GaussianUntrustedHomodyneAsymptotic._holevo_bound(Va: float, T: float, xi: float) -> float",
+      "excerpt_sha256": "158c0f17c87535e11b25a02cb213f502ac67120d3d12e8a1b486a5ed67d442dc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1315",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 23166,
+      "end_line": 23183,
+      "source_label": "GaussianTrustedHeterodyneAsymptotic._holevo_bound(Va: float, T: float, xi: float, eta: float, Vel: float) -> float",
+      "excerpt_sha256": "e1e8fc705de0b914cee1c6aa245867eb148ed2fff1239a19e85b0d7372d2202c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0028",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1794,
+      "end_line": 3244,
+      "source_label": "4.2 Diagnosing Common Problems",
+      "excerpt_sha256": "d513d957d082e88cfbc01733dc57f174e34a6b934f4af3737aaf3d3d55ea42d1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "diffprivlib-0006",
+      "file": "diffprivlib.txt",
+      "source_path": "docs/modules/tools.rst",
+      "url": "https://github.com/IBM/differential-privacy-library/blob/5d9c9d873c99295f14b0cfb61866fafbf3cc4684/docs/modules/tools.rst",
+      "reported_payload_sha256": "73259d2cb4c68ac358fab45b018d21bdab9df89a2907aee18a6874c8432afc1a",
+      "start_line": 456,
+      "end_line": 661,
+      "source_sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "source_pin": {
+        "kind": "git",
+        "repository": "IBM/differential-privacy-library",
+        "ref": "0.6.6",
+        "commit": "5d9c9d873c99295f14b0cfb61866fafbf3cc4684",
+        "version_identity": "0.6.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 456,
+      "excerpt_end_line": 505,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "diffprivlib-0003",
+      "file": "diffprivlib.txt",
+      "source_path": "docs/modules/accountant.rst",
+      "url": "https://github.com/IBM/differential-privacy-library/blob/5d9c9d873c99295f14b0cfb61866fafbf3cc4684/docs/modules/accountant.rst",
+      "reported_payload_sha256": "f7977e8b2589aff7eb48fd41ff828946397e72934db4dd67cacbe1ded4326cbf",
+      "start_line": 208,
+      "end_line": 217,
+      "source_sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "source_pin": {
+        "kind": "git",
+        "repository": "IBM/differential-privacy-library",
+        "ref": "0.6.6",
+        "commit": "5d9c9d873c99295f14b0cfb61866fafbf3cc4684",
+        "version_identity": "0.6.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 208,
+      "excerpt_end_line": 217,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

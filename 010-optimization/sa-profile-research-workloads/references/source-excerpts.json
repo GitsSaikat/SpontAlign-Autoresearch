@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "execution_status": "source_inspected",
+  "excerpts": [
+    {
+      "id": "cuda_python:8",
+      "file": "cuda_python.txt",
+      "source_path": "cuda_core/tests/test_event.py",
+      "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/tests/test_event.py",
+      "start_line": 6299,
+      "end_line": 6720,
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "original_sha256": "8d9e12163a8ce57f93566fa6fd9a49861108f413c39b477a4c602312fa7c8a7b",
+      "original_file": "originals/cuda_python/main/cuda_core/tests/test_event.py",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 6299,
+      "excerpt_end_line": 6720,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cupy:24",
+      "file": "cupy.txt",
+      "source_path": "examples/stream/cupy_event.py",
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/examples/stream/cupy_event.py",
+      "start_line": 779,
+      "end_line": 821,
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "original_sha256": "bfb9baa7111cc1254f35e64c3995489daea4a477670a6b4a51b6290ef14e6bdc",
+      "original_file": "originals/cupy/main/examples/stream/cupy_event.py",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 779,
+      "excerpt_end_line": 821,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "numba:18",
+      "file": "numba.txt",
+      "source_path": "docs/source/user/performance-tips.rst",
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/docs/source/user/performance-tips.rst",
+      "start_line": 1508,
+      "end_line": 1787,
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "original_sha256": "a035c8cf3864d952677d39deb98e37a26c0ee27129ff88837bea6df92ca771e3",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 1508,
+      "excerpt_end_line": 1787,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

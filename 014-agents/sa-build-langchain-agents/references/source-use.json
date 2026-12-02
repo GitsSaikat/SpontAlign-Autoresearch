@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-build-langchain-agents",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "agents.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ea3a5223440ffb3cdc38db17948d135a3582ca733d469aa58ba3dd5768e6e993"
+    },
+    {
+      "resource": "integration.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "005517d23c47cc173fd196aec6749b424bc415ac298d5927c58dc8930b0ae803"
+    },
+    {
+      "resource": "rag.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "98f90446d8e418ba1ec9831c5d45539b0023a64e630f1141915e3b988a4e9a20"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "325dfe29b1a8fdc6af02e0643e1f60a69da58ad326af26cc2d222ea28a7bfdaa"
+    }
+  ]
+}

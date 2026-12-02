@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-measure-decoder-resources",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sinter-api-0006",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 226,
+      "end_line": 242,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/sinter_api.md",
+      "title": "sinter.CompiledDecoder",
+      "file": "sinter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sinter-api-0035",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 1267,
+      "end_line": 1392,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/sinter_api.md",
+      "title": "sinter.iter_collect",
+      "file": "sinter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sinter-api-0007",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 243,
+      "end_line": 285,
+      "url": "https://github.com/quantumlib/Stim/blob/ffe0d043598ed5df0851a3e6b4920359a23fafbd/doc/sinter_api.md",
+      "title": "sinter.CompiledDecoder.decode_shots_bit_packed",
+      "file": "sinter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ldpc-0013",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 198,
+      "end_line": 231,
+      "url": "https://software.roffe.eu/ldpc/classical_coding.html",
+      "title": "Code distance",
+      "file": "ldpc.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ldpc-0046",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 2676,
+      "end_line": 2714,
+      "url": "https://software.roffe.eu/ldpc/ldpc/monte_carlo_simulation.html",
+      "title": "Monte Carlo Simulation (Classical)",
+      "file": "ldpc.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

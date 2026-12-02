@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-model-spatial-social-processes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "spreg-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/spreg.txt",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 2047,
+      "end_line": 3926,
+      "source_label": "spreg/panel.py",
+      "excerpt_sha256": "83f270144e1a90b41ba9be732d5d33f12e67d931479bc0d379a33c16891e4f10",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spreg-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/spreg.txt",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 582,
+      "end_line": 1597,
+      "source_label": "spreg/diagnostics.py",
+      "excerpt_sha256": "0402d4a75f37f02043c1450f49a775d29dfc2b6ca4a623489e1e6188f66b95ea",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "libpysal-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/libpysal.txt",
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "start_line": 436,
+      "end_line": 1066,
+      "source_label": "libpysal/weights/distance.py",
+      "excerpt_sha256": "f1c84031e45aeb993d19c974df10e1ff003333ea26bf1891165a83b891fb5425",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "libpysal-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/libpysal.txt",
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "start_line": 279,
+      "end_line": 287,
+      "source_label": "docs/source/user-guide/weights/intro.md",
+      "excerpt_sha256": "c7a5a8e9ac2581b0c89c89de6e7e8b88e772636c4a1ebbc093da23f94deb3ba0"
+    },
+    {
+      "source_id": "fixest-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 2809,
+      "end_line": 3658,
+      "source_label": "vignettes/collinearity.Rmd",
+      "excerpt_sha256": "16f26fcc7b48af7a6895017f4bf19bbefc9b4771daad424256fb5a80060994d9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 1977,
+      "end_line": 2075,
+      "source_label": "man/panel.Rd",
+      "excerpt_sha256": "bfab0d59798b28acf8b7618ff5314795ed94deb0f28b8dc5261655bfd08df077",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

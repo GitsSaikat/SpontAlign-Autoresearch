@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-model-probability-pyro",
+  "definitions": [
+    {
+      "source_id": "pyro:12",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 20147,
+      "end_line": 20245,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/poutine/plate_messenger.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyro:15",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 13087,
+      "end_line": 13257,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/svi.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyro:16",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 7253,
+      "end_line": 7500,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/elbo.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyro:21",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 2825,
+      "end_line": 3285,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/mcmc/hmc.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyro:22",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 5432,
+      "end_line": 5962,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/mcmc/nuts.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyro:23",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 5963,
+      "end_line": 6613,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/predictive.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

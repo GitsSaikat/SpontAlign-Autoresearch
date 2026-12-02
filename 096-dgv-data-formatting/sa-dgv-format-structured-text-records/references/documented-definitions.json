@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-format-structured-text-records",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pydantic-0007",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "file": "pydantic.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pydantic-0010",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 3502,
+      "end_line": 4123,
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/unions.md",
+      "file": "pydantic.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

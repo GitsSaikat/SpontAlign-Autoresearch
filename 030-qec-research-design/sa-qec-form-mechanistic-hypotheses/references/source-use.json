@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-form-mechanistic-hypotheses",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatching-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 591,
+      "end_line": 683,
+      "source_label": "Noisy syndromes",
+      "excerpt_sha256": "f6f98b0ed65bab733b2facfa93b22ae2487500c1c7728e455cd2ae6a5761edc4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0153",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 5392,
+      "end_line": 5422,
+      "source_label": "The 'ELSE_CORRELATED_ERROR' Instruction",
+      "excerpt_sha256": "a3acad0e8ae76aafd014d824fcbfef6d9307769f92178f9ed82f692761f95b9c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0019",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 421,
+      "end_line": 455,
+      "source_label": "Syndrome decoding",
+      "excerpt_sha256": "0e579ca79cb13b7034108ebe1992bdf65b416177e3e2d3060522e0b108600d83"
+    },
+    {
+      "source_id": "stim-api-0262",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 15472,
+      "end_line": 15539,
+      "source_label": "stim.DetectorErrorModel",
+      "excerpt_sha256": "ad3937b44e9a6f4295568f274ea06ad3ce53affcfd471cceafd44236e978cfe9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0106",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 9506,
+      "end_line": 9607,
+      "source_label": "stim.Circuit.detector_error_model",
+      "excerpt_sha256": "32d194dc54a75a2325cb33db4dca034d20685ad09a9c3a6e2bba0055a620c2d6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 408,
+      "end_line": 460,
+      "source_label": "sinter.Decoder.decode_via_files",
+      "excerpt_sha256": "40ad2ed88d8e11b16bf1d4e8d6ed18091c52e0e638bacd6371da3d096a13f5f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0007",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 164,
+      "end_line": 303,
+      "source_label": "Loading from a parity check matrix",
+      "excerpt_sha256": "6e5fda31f55b0041407b364d36d4a47873166791f5291de66756cf919bc18e28"
+    }
+  ]
+}

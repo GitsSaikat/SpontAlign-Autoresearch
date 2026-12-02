@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study journal writing style"
+  short_description: "Write for a named journal with verified evidence"
+  default_prompt: "Use $sa-study-journal-writing-style; ask for the target journal if absent, verify its rules and preserve the existing science."

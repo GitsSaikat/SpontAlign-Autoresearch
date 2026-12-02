@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-protein-identification",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyopenms:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pyopenms.txt",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1581,
+      "end_line": 1815,
+      "source_label": "docs/source/user_guide/identification_data.rst",
+      "excerpt_sha256": "c1b9681b282ce3b41e8a964eb4ac93eef387b393cf141fe6595ff6ccda15b688",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pyopenms.txt",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 395,
+      "end_line": 810,
+      "source_label": "docs/source/user_guide/identification_accurate_mass.rst",
+      "excerpt_sha256": "bc228072fe67566f2670b74ec5cf96ae275b37090cec1433d5911ba906c5273e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "MSstats:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/MSstats.txt",
+      "source_sha256": "2f6599c718da4b66244b5e27c42298d92eafc336357897fa228153130837a872",
+      "start_line": 1081,
+      "end_line": 1692,
+      "source_label": "vignettes/MSstatsWorkflow.Rmd",
+      "excerpt_sha256": "268f85e5fd8e28e93be0940552bd4d3c9e570b43aabadc5822019e96bd3251e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "MSstats:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/MSstats.txt",
+      "source_sha256": "2f6599c718da4b66244b5e27c42298d92eafc336357897fa228153130837a872",
+      "start_line": 1693,
+      "end_line": 2123,
+      "source_label": "vignettes/MSstats.Rmd",
+      "excerpt_sha256": "ccab7e87e7a2da282a9cb4c580f91696683bf40585d757cfdf8706f21817d803",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

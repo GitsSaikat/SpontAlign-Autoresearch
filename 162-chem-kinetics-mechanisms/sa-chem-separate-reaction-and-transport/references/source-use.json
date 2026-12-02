@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-separate-reaction-and-transport",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cantera:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 1447,
+      "end_line": 1468,
+      "source_label": "doc/sphinx/matlab/transport.rst",
+      "excerpt_sha256": "ff819c94f305b3f5a8f27c758d4614f204793c2a5b2e2d6d868e47f9642f92a0"
+    },
+    {
+      "source_id": "cantera:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 3084,
+      "end_line": 3254,
+      "source_label": "samples/python/reactors/pfr.py",
+      "excerpt_sha256": "d5a6ae591c57d14312a03c6de813fc3497fa6496f849b3b6d5ca22caa355dad4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 4312,
+      "end_line": 5099,
+      "source_label": "doc/source/tutorial/integrate.rst",
+      "excerpt_sha256": "5847decebc4b3bf3e3f621ad8a5a9feee1f676ca29f4ccf52e73430e28f9ca83",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 5158,
+      "end_line": 6330,
+      "source_label": "scipy/integrate/_bvp.py",
+      "excerpt_sha256": "dc701919ac7a7b321908f92a257e12a85baf5382ce644a8506c16fd8591792f3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

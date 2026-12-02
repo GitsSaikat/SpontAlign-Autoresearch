@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compile and profile QML circuits"
+  short_description: "Compile and profile QML circuits"
+  default_prompt: "Use $sa-qml-compile-profile-circuits to Assess how decomposition, transpilation, batching, and approximation affect QML correctness and cost."

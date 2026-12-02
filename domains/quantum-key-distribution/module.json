@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "name": "quantum-key-distribution",
+  "version": "1.0.0",
+  "entry_skill": "sa-qkd-lead-discovery",
+  "skills": 38,
+  "categories": [
+    {
+      "path": "037-qkd-research-design",
+      "title": "Research questions, hypotheses, and protocols",
+      "skills": [
+        "sa-qkd-lead-discovery",
+        "sa-qkd-form-discriminating-hypotheses",
+        "sa-qkd-lock-study-protocol",
+        "sa-qkd-audit-source-environment",
+        "sa-qkd-map-literature-claims"
+      ]
+    },
+    {
+      "path": "038-qkd-protocol-channel-models",
+      "title": "Protocol families, channels, and device assumptions",
+      "skills": [
+        "sa-qkd-specify-security-model",
+        "sa-qkd-model-dv-decoy-protocols",
+        "sa-qkd-model-cv-protocols",
+        "sa-qkd-audit-device-imperfections",
+        "sa-qkd-compare-protocol-trust"
+      ]
+    },
+    {
+      "path": "039-qkd-security-analysis",
+      "title": "Security proofs and numerical certification",
+      "skills": [
+        "sa-qkd-construct-security-proof",
+        "sa-qkd-run-numerical-security",
+        "sa-qkd-validate-quantum-constraints",
+        "sa-qkd-audit-composable-budget",
+        "sa-qkd-bound-security-approximations"
+      ]
+    },
+    {
+      "path": "040-qkd-finite-key-statistics",
+      "title": "Parameter estimation and finite-key inference",
+      "skills": [
+        "sa-qkd-design-parameter-estimation",
+        "sa-qkd-estimate-finite-secret-length",
+        "sa-qkd-infer-decoy-yields",
+        "sa-qkd-optimize-qkd-parameters",
+        "sa-qkd-analyze-drift-selection"
+      ]
+    },
+    {
+      "path": "041-qkd-postprocessing",
+      "title": "Reconciliation, privacy amplification, and authentication",
+      "skills": [
+        "sa-qkd-audit-sifting-transcripts",
+        "sa-qkd-evaluate-reconciliation",
+        "sa-qkd-verify-key-correctness",
+        "sa-qkd-design-privacy-amplification",
+        "sa-qkd-account-authentication-keys"
+      ]
+    },
+    {
+      "path": "042-qkd-experimental-cv",
+      "title": "CV-QKD experiments, calibration, and signal processing",
+      "skills": [
+        "sa-qkd-design-cv-experiment",
+        "sa-qkd-calibrate-shot-noise",
+        "sa-qkd-validate-cv-dsp",
+        "sa-qkd-validate-cv-key-estimation"
+      ]
+    },
+    {
+      "path": "043-qkd-network-systems",
+      "title": "Network simulation, key management, and resources",
+      "skills": [
+        "sa-qkd-simulate-physical-networks",
+        "sa-qkd-simulate-qkd-services",
+        "sa-qkd-model-key-routing",
+        "sa-qkd-measure-qkd-resources"
+      ]
+    },
+    {
+      "path": "044-qkd-validation-discovery",
+      "title": "Validation, explanation, and discovery synthesis",
+      "skills": [
+        "sa-qkd-verify-independent-references",
+        "sa-qkd-design-causal-ablations",
+        "sa-qkd-confirm-qkd-findings",
+        "sa-qkd-reproduce-qkd-results",
+        "sa-qkd-synthesize-qkd-discovery"
+      ]
+    }
+  ],
+  "source_manifest": "sources/quantum-key-distribution/manifest.json",
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

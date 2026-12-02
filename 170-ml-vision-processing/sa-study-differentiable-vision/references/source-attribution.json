@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "kornia": [
+      {
+        "component": "main",
+        "repository": "https://github.com/kornia/kornia.git",
+        "commit": "b914d37a39263988b7904314e2f8349a2c80ec7a",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:25.930879+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "kornia": [
+      {
+        "path": "CITATION.md",
+        "url": "https://github.com/kornia/kornia/blob/b914d37a39263988b7904314e2f8349a2c80ec7a/CITATION.md",
+        "component": "main",
+        "sha256": "7b7346710a1e5082794f350cfb87f3b4dd47507ae13a7c4c1fbf1c46f64f39a7",
+        "git_object_id": "66a72d587f0fae8c8291f6462f5a06225b261c5e",
+        "retrieved_at": "2026-11-06T02:17:26.744218+00:00",
+        "original": "originals/kornia/main/CITATION.md"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/kornia/kornia/blob/b914d37a39263988b7904314e2f8349a2c80ec7a/LICENSE",
+        "component": "main",
+        "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+        "git_object_id": "d9a10c0d8e868ebf8da0b3dc95bb0be634c34bfe",
+        "retrieved_at": "2026-11-06T02:17:26.763239+00:00",
+        "original": "originals/kornia/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

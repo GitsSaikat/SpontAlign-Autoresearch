@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-molecular-interactions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/rdkit.txt",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 4301,
+      "end_line": 8508,
+      "source_label": "Docs/Book/GettingStartedInPython.rst",
+      "excerpt_sha256": "54343a491f2ca9f81ea2824fbc9db214575f483a4cbadf0d24cd1f689b2b7421",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdkit:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/rdkit.txt",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 45,
+      "end_line": 3166,
+      "source_label": "Docs/Book/RDKit_Book.rst",
+      "excerpt_sha256": "972911fa6e55e78a3510519f78aee41a6c013877852ddc6974c0199a142c6495",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:51",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdanalysis.txt",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 4606,
+      "end_line": 4785,
+      "source_label": "doc/source/examples/analysis/distances_and_contacts/contacts_q1q2.ipynb",
+      "excerpt_sha256": "5fc032104afac6e1f69b68f2d785693216e8ebbd9302f06161e3cb2cb5460e61",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:50",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mdanalysis.txt",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 4569,
+      "end_line": 4605,
+      "source_label": "doc/source/examples/analysis/distances_and_contacts/README.rst",
+      "excerpt_sha256": "4282594ef72252526f27098d10e8c70a5062e6d68631b4796c9f06dbc74b2b9d"
+    },
+    {
+      "source_id": "mdtraj:21",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mdtraj.txt",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 952,
+      "end_line": 966,
+      "source_label": "docs/examples/native-contact.rst",
+      "excerpt_sha256": "be2b8b007a989a9814effea53860520f52ed0774859b948aa8a98e578c6dda2e"
+    },
+    {
+      "source_id": "mdtraj:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdtraj.txt",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 3188,
+      "end_line": 3800,
+      "source_label": "mdtraj/geometry/distance.py",
+      "excerpt_sha256": "2e13ef153cb0db15ad35f5b37d65c245b301805f03e4d07e25167ea0f7f8744c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

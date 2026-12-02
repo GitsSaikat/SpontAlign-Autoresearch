@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-interpret-genotype-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cyvcf2:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cyvcf2.txt",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 147,
+      "end_line": 265,
+      "source_label": "cyvcf2/tests/test_writer.py",
+      "excerpt_sha256": "cf247b7c6567addef778f1ac067241e21f5e96dbd9053e4670941446fecb1841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cyvcf2:2",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cyvcf2.txt",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 266,
+      "end_line": 493,
+      "source_label": "README.md",
+      "excerpt_sha256": "85b255e7612bdfba1e61123481e9e0224b2ff6006821ecb85627db02646b6e45",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysam:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysam.txt",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 854,
+      "end_line": 1145,
+      "source_label": "pysam/Pileup.py",
+      "excerpt_sha256": "653eaeca737fc666126a959c698118689b4fdf1b36edfbe8af34c9bcd9223d30",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysam:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysam.txt",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 37,
+      "end_line": 278,
+      "source_label": "pysam/libcalignmentfile.pyi",
+      "excerpt_sha256": "d283efc897840f75677ac845c72abc51676179b20a80d28c2992897c0a17cfcf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/numpy.txt",
+      "source_sha256": "4d10c6ea2bd88814f605a39b3c8706be9f22419338be47fa64d183b41e327af7",
+      "start_line": 76,
+      "end_line": 399,
+      "source_label": "doc/source/user/basics.broadcasting.rst",
+      "excerpt_sha256": "cff7b231dbea1c90f13fb08fb70d57075558a1dfa4df61711d28c0e42ba0b645",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/numpy.txt",
+      "source_sha256": "4d10c6ea2bd88814f605a39b3c8706be9f22419338be47fa64d183b41e327af7",
+      "start_line": 400,
+      "end_line": 601,
+      "source_label": "doc/source/reference/random/legacy.rst",
+      "excerpt_sha256": "a47a3b6aa279a09f0425b984e61931cb7f00ee879ce6b062cd0f5df280a3060e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

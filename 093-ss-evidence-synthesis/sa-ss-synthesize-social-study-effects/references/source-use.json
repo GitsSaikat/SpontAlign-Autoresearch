@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-synthesize-social-study-effects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "metafor-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/metafor.txt",
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "start_line": 346,
+      "end_line": 1147,
+      "source_label": "man/escalc.Rd",
+      "excerpt_sha256": "c082604a56726645ee185a7d1e9fe17d455cb7ffb3e9842cd3cc3f92ffd6b0f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "metafor-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/metafor.txt",
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "start_line": 1660,
+      "end_line": 1961,
+      "source_label": "man/rma.mv.Rd",
+      "excerpt_sha256": "21a346f73d1e820e004b37465400e9ad59ea4affa3e4c4e35d8b648552d36512",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

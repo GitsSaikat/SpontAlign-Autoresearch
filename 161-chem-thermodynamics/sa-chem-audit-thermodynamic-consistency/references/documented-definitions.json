@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-thermodynamic-consistency",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "thermo:4",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 5922,
+      "end_line": 16787,
+      "url": "https://github.com/CalebBell/thermo/blob/2bb466e98439c2395a004e7095d07f9b97a5a0f0/thermo/eos.py",
+      "file": "thermo.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "thermo:6",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 1110,
+      "end_line": 2503,
+      "url": "https://github.com/CalebBell/thermo/blob/2bb466e98439c2395a004e7095d07f9b97a5a0f0/thermo/activity.py",
+      "file": "thermo.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cantera:5",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 4578,
+      "end_line": 7333,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/interfaces/cython/cantera/thermo.py",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cantera:6",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 496,
+      "end_line": 1424,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/doc/sphinx/yaml/reactions.md",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

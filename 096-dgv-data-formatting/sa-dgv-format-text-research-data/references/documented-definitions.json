@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-format-text-research-data",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "spacy-0009",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 4941,
+      "end_line": 6820,
+      "url": "https://github.com/explosion/spaCy/blob/3287d8d27bc0bf8239abcc68c6718fa43e5c5efc/website/docs/usage/rule-based-matching.mdx",
+      "file": "spacy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spacy-0011",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "url": "https://github.com/explosion/spaCy/blob/3287d8d27bc0bf8239abcc68c6718fa43e5c5efc/website/docs/usage/training.mdx",
+      "file": "spacy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "datasets-0005",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/features/features.py",
+      "file": "datasets.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "datasets-0009",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 2097,
+      "end_line": 2360,
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/utils/sharding.py",
+      "file": "datasets.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyarrow-0008",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 5426,
+      "end_line": 5964,
+      "url": "https://github.com/apache/arrow/blob/9e5d6978e9acf372cc989aaaf94e863fe8582c90/docs/source/python/pandas.rst",
+      "file": "pyarrow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyarrow-0005",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 3075,
+      "end_line": 4068,
+      "url": "https://github.com/apache/arrow/blob/9e5d6978e9acf372cc989aaaf94e863fe8582c90/docs/source/python/data.rst",
+      "file": "pyarrow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

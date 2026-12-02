@@ -1,0 +1,49 @@
+{
+  "source_pins": {
+    "strawberry_fields": {
+      "requested_url": "https://strawberryfields.readthedocs.io/en/latest/",
+      "resolved_url": "https://strawberryfields.readthedocs.io/en/latest/",
+      "scope": "https://strawberryfields.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:06.400816+00:00",
+      "reported_versions": [
+        "0.24.0-dev"
+      ]
+    },
+    "the_walrus": {
+      "requested_url": "https://the-walrus.readthedocs.io/en/latest/",
+      "resolved_url": "https://the-walrus.readthedocs.io/en/latest/",
+      "scope": "https://the-walrus.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:07.224875+00:00",
+      "reported_versions": [
+        "0.23.0-dev"
+      ]
+    }
+  },
+  "rights_references": {
+    "strawberry_fields": [],
+    "the_walrus": []
+  },
+  "selected_sources": [
+    {
+      "id": "strawberry_fields:5",
+      "url": "https://strawberryfields.readthedocs.io/en/latest/code/api/strawberryfields.backends.BaseGaussianState.html",
+      "original_sha256": "89c6c16974d20c49c74be85669cc1265e4b9d5884dd171784e0e5dab4c8b5bd0"
+    },
+    {
+      "id": "strawberry_fields:7",
+      "url": "https://strawberryfields.readthedocs.io/en/latest/code/api/strawberryfields.backends.GaussianBackend.html",
+      "original_sha256": "215de6e044a51b17098b2381cee2a9dc27efe930c471f55663e9f0661069ca23"
+    },
+    {
+      "id": "the_walrus:2",
+      "url": "https://the-walrus.readthedocs.io/en/latest/gbs.html",
+      "original_sha256": "815bb31f289b54004a5db2d5c91a4ffbe524218b8651e5046112733ebc9d9d5d"
+    }
+  ]
+}

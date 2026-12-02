@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-single-cell-quality",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scanpy:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 4886,
+      "end_line": 6028,
+      "source_label": "src/scanpy/preprocessing/_simple.py",
+      "excerpt_sha256": "7298f2cbbd5ac9a2d6dcaa79995b209e8f1ca0dee148b7621497d1805b35f03e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scanpy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 3024,
+      "end_line": 3452,
+      "source_label": "src/scanpy/experimental/pp/_highly_variable_genes.py",
+      "excerpt_sha256": "3829acfd265f55293f239f9518df15a8e4f0dc0efa2c4f09edab4a41bd46ccc3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scater:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scater.txt",
+      "source_sha256": "4ca3f90be23c6283624b4ab7a7e2d26461c7164b298646f5a97cb05b895eda4d",
+      "start_line": 32,
+      "end_line": 320,
+      "source_label": "vignettes/overview.Rmd",
+      "excerpt_sha256": "be39cb3d2a9ee30b737f6a550c2f72daa0a9268a3fe1e69fdc215387af055029",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scater:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scater.txt",
+      "source_sha256": "4ca3f90be23c6283624b4ab7a7e2d26461c7164b298646f5a97cb05b895eda4d",
+      "start_line": 390,
+      "end_line": 507,
+      "source_label": "man/plotXY.Rd",
+      "excerpt_sha256": "72c53ee06a24f54b3973f307ad80f6c42110761d00ae3956e0d043fadc5c8357",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anndata:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/anndata.txt",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 1084,
+      "end_line": 1111,
+      "source_label": "docs/tutorials/index.md",
+      "excerpt_sha256": "69383b2bbdab97bcd2c39a5a7f0b7db5bdd073ddd7377952dfa30b37ed1b48e6"
+    },
+    {
+      "source_id": "anndata:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/anndata.txt",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 1544,
+      "end_line": 1689,
+      "source_label": "docs/tutorials/zarr-v3.md",
+      "excerpt_sha256": "5d33d898f86dce19b3ccd4e6b584cf7feafee1c9dc723beeb81ca0854de2de1b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

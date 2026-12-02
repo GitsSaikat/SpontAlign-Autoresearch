@@ -1,0 +1,67 @@
+{
+  "source_pins": {
+    "ceviche": {
+      "repository": "fancompute/ceviche",
+      "commit": "dcb8587c46e8e64b281004c3dee02a8ecd139721",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:07:17.668605+00:00"
+    },
+    "gplugins": {
+      "requested_url": "https://gdsfactory.github.io/gplugins/",
+      "resolved_url": "https://gdsfactory.github.io/gplugins/",
+      "scope": "https://gdsfactory.github.io/gplugins/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.371923+00:00",
+      "reported_versions": []
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "ceviche": [
+      "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/LICENSE"
+    ],
+    "gplugins": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gplugins"
+    ],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "ceviche:4",
+      "url": "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/examples/fdfd_mf_intro.ipynb",
+      "original_sha256": "4048dbb1abada5d8a1f765b0060051d48cce1e038e72fcc2c2785b42ec13b33b"
+    },
+    {
+      "id": "ceviche:5",
+      "url": "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/examples/multifrequency_fdfd.ipynb",
+      "original_sha256": "484f42fbda0b821d8279c5842c70ab74104f3308233fe141319d55c43555db33"
+    },
+    {
+      "id": "meep:5",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Resonant_Modes_and_Transmission_in_a_Waveguide_Cavity/",
+      "original_sha256": "09f317079b8c720b45aca0ecd7b3afe18cc4192bd1b04c3d54b07e82a5538b80"
+    },
+    {
+      "id": "gplugins:7",
+      "url": "https://gdsfactory.github.io/gplugins/notebooks/lumerical_1_fdtd_sparameters/",
+      "original_sha256": "497affe696c56eb1afa94fd49a543f97121d0513b086d8a5061b15bae650d1f9"
+    }
+  ]
+}

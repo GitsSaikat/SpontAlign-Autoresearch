@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-map-climate-financial-exposures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "ecb_stress:5",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 1916,
+      "end_line": 4646,
+      "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.climate_stress_test_report.20220708~2e3cc0999f.en.pdf",
+      "file": "ecb_stress.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "bis_statistics:6",
+      "source_sha256": "8c3b9c2e5bb12f5ec3637c871cbd95ceede065874acc99ffa41ce18833d59465",
+      "start_line": 955,
+      "end_line": 1596,
+      "url": "https://data.bis.org/help/glossary",
+      "file": "bis_statistics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgartools:6",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 1592,
+      "end_line": 2085,
+      "url": "https://github.com/dgunning/edgartools/blob/d1fe07091f05f1c9fc094f99b82b251f0359fc5d/docs/company-subsets.md",
+      "file": "edgartools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgartools:26",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 14277,
+      "end_line": 14729,
+      "url": "https://github.com/dgunning/edgartools/blob/d1fe07091f05f1c9fc094f99b82b251f0359fc5d/edgar/ownership/docs/Form3.md",
+      "file": "edgartools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

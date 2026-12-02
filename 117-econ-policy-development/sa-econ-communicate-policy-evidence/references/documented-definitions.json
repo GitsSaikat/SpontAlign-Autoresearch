@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-communicate-policy-evidence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "marginaleffects-0004",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1688,
+      "end_line": 2364,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/predictions.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "url": "https://github.com/PSLmodels/Tax-Calculator/blob/3ae49a2216b0bbb1ec1be388623d272f9c7fc7ae/docs/api/calculator.md",
+      "file": "tax_calculator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tax_calculator-0008",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1382,
+      "end_line": 1658,
+      "url": "https://github.com/PSLmodels/Tax-Calculator/blob/3ae49a2216b0bbb1ec1be388623d272f9c7fc7ae/taxcalc/validation/taxsim35/Differences_Explained.md",
+      "file": "tax_calculator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sensemakr-0006",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 883,
+      "end_line": 1047,
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#man/robustness_value.Rd",
+      "file": "sensemakr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sensemakr-0008",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 1251,
+      "end_line": 1607,
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#vignettes/sensemakr.Rmd",
+      "file": "sensemakr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

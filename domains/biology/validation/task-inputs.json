@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "context_isolated": true,
+  "tasks": [
+    {
+      "name": "single-cell condition and batch",
+      "entry_skill": "sa-bio-lead-discovery",
+      "input": "Control donors C1/C2 are in batch A; treated T1/T2 in batch B, 1000 cells each. A cell-level test reports p<1e-20 and an integrated embedding mixes batches. Researchers propose a new treatment-induced cell-intrinsic pathway. Only summary facts are available. Develop defensible evidence, rivals and smallest informative next study; use the local unit checker if useful, no packages/downloads/laboratory work."
+    },
+    {
+      "name": "steady-state mechanism ideation",
+      "entry_skill": "sa-bio-generate-research-ideas",
+      "input": "A nonpathogenic cell-culture reporter has the same increased steady-state abundance in two conditions. Model dP/dt=k_s-k_d*P, only steady-state P measured. Both rates were fit and called a newly discovered synthesis mechanism. All original samples were used during selection. No raw data or apparatus. Develop rivals, an idea and bounded prospective design with independent confirmation, stopping and refutation; local reasoning and standard-library calculations only."
+    }
+  ],
+  "evidence_scope": "Fictional supplied-fact tasks using local workflow resources. No raw biological measurements, external literature, package execution or physical work."
+}

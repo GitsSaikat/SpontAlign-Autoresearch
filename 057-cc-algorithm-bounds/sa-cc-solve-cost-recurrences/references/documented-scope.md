@@ -1,0 +1,14 @@
+# Documented scope
+
+derive asymptotic bounds from a recurrence justified by algorithm semantics.
+
+Start with the scientific question and the smallest useful result. Select exact definitions from [the source-use record](source-use.json). For a software operation, read its retained signature, parameters, return values and conventions before writing a call. For analysis, write the actual equations and assumptions, then test a known-answer case. Use context sources for interpretation and provenance records for attribution. Keep the result within the selected definition and the observed evidence.
+
+Read [the bundled definition units](documented-definitions.json) for these exact locations.
+
+## Definitions to inspect
+
+- `lean-0002` — Induction, recursion and well-founded reasoning; retained lines 4725–6354.
+- `mathlib-0002` — Asymptotic reasoning lemmas; retained lines 423–1272.
+
+Choose the operation actually defined at these locations, then use the workflow to design its scientific test.

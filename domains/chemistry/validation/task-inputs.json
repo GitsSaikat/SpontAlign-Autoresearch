@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "context_isolated": true,
+  "tasks": [
+    {
+      "name": "thermodynamic conventions and discovery claim",
+      "entry_skill": "sa-chem-lead-discovery",
+      "input": "Solution-phase cycle at 298.15 K: A->B=-5 kcal/mol; B->C=10 kJ/mol; C->A=12 kJ/mol. States not otherwise specified. First two legs use 1 mol/L, solvent S; third uses 1 bar, solvent S. All called Gibbs energies. A 1 kJ/mol candidate advantage is called validated because solvers converge; method sensitivity about 4 kJ/mol, covariance unknown. Provide conclusion, rivals and bounded next protocol. Local checker optional; metadata changes only diagnostic assumptions. No downloads, installs, chemistry-engine or laboratory runs."
+    },
+    {
+      "name": "electrochemical research ideation",
+      "entry_skill": "sa-chem-generate-research-ideas",
+      "input": "Smaller fitted impedance semicircle is called a new interfacial mechanism. One independently prepared electrode per condition, 400 frequencies each. Two physically different circuits fit similarly and parameters correlate. Conditions measured on separate days; area normalization and temperature missing. No raw data/apparatus. Develop rivals, an idea and bounded prospective design with independent confirmation/refutation/stopping. Local reasoning and standard-library calculations only."
+    }
+  ],
+  "evidence_scope": "Fictional supplied-fact tasks with local source inspection. Raw responses reflect resources read during application; task source routing was refined and final exactness/coverage revalidated without claiming rerun empirical studies."
+}

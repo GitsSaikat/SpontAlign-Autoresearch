@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify cross-field and relational consistency"
+  short_description: "Verify cross-field and relational consistency"
+  default_prompt: "Use $sa-dgv-verify-cross-field-consistency to check that linked values and records obey declared domain relationships."

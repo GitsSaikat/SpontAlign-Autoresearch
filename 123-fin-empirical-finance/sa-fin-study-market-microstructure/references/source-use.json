@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-study-market-microstructure",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "highfrequency:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/highfrequency.txt",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 354,
+      "end_line": 445,
+      "source_label": "man/tradesCleanupUsingQuotes.Rd",
+      "excerpt_sha256": "5c758a1474d15a16340792d330b9a35e1772f63e59a37fb05cd4ac9619291d18",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "highfrequency:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/highfrequency.txt",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 458,
+      "end_line": 519,
+      "source_label": "man/matchTradesQuotes.Rd",
+      "excerpt_sha256": "b8ce9cc92c84e9552f99803eb9c2e12abfc8548237387b762457d222611264f5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hftbacktest:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hftbacktest.txt",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 2171,
+      "end_line": 2921,
+      "source_label": "examples/Queue-Based Market Making in Large Tick Size Assets.ipynb",
+      "excerpt_sha256": "d473dbbe457f80a29111a02f074afab46b1d450c216aab740cbd0980bfaaf9e5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hftbacktest:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hftbacktest.txt",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 1768,
+      "end_line": 2158,
+      "source_label": "examples/Probability Queue Models.ipynb",
+      "excerpt_sha256": "42ff48e2628e713385d4294179a2781ce82ca64733e49577a177f79f779d4b22",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-estimate-discrete-choice",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "biogeme-0019",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/biogeme.txt",
+      "source_sha256": "b6ee8b01cfc8606056df3c68013a7195cf93ab96b8ed7f50252d421683229657",
+      "start_line": 2631,
+      "end_line": 2703,
+      "source_label": "plot01_logit.py",
+      "excerpt_sha256": "3199a33ff8a006f9485a537bb6abfda047ba21411545333bc384522748b6df8c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biogeme-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/biogeme.txt",
+      "source_sha256": "b6ee8b01cfc8606056df3c68013a7195cf93ab96b8ed7f50252d421683229657",
+      "start_line": 121,
+      "end_line": 844,
+      "source_label": "plot_b00_normalization.py",
+      "excerpt_sha256": "1f70985d4956a6767be26f8d2959f7392b32adfbcbb5ebf621e2fa325a9fe028",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "46e06a638b1becc3a883e585aed9cd2abbf1f3039681c1c344d097afe9054f2e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1688,
+      "end_line": 2364,
+      "source_label": "man/predictions.Rd",
+      "excerpt_sha256": "46e06a638b1becc3a883e585aed9cd2abbf1f3039681c1c344d097afe9054f2e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

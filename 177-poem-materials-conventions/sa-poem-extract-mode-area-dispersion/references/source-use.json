@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-extract-mode-area-dispersion",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "femwell:2",
+      "role": "definition",
+      "use_for": "extract mode area and waveguide dispersion",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 1,
+      "end_line": 381,
+      "source_label": "Effective area of a Si-NCs waveguide — Femwell",
+      "excerpt_sha256": "0c651005fa429a0257b5c40d0ecc5e8eb3e53aa3e0dd3e39f9193229212add6e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "femwell:4",
+      "role": "definition",
+      "use_for": "extract mode area and waveguide dispersion",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 516,
+      "end_line": 657,
+      "source_label": "Dispersion — Femwell",
+      "excerpt_sha256": "fd43087019a2f648be6cb57f52d8f82a7958f095d28d0fb54cb51a0937a74a79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "femwell:5",
+      "role": "definition",
+      "use_for": "extract mode area and waveguide dispersion",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 658,
+      "end_line": 837,
+      "source_label": "Calculate GVD of waveguide — Femwell",
+      "excerpt_sha256": "8300a90c1b8dad762d5033a8fcf1660d90f70bd5a6bd65276ab4d0d32f861027",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meow:5",
+      "role": "definition",
+      "use_for": "extract mode area and waveguide dispersion",
+      "source_file": "sources/photonics/meow.txt",
+      "source_sha256": "c41c73664b61488e58c137a7bf8d2db32a564727cb089b477380fbf8789b24e9",
+      "start_line": 368,
+      "end_line": 1124,
+      "source_label": "mode.py",
+      "excerpt_sha256": "7c3b5216a443ee1891f6cc59ac779c9fd3e12754f347ca16f6df8ab80061a4d6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

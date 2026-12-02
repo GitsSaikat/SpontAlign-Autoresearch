@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-evaluate-randomized-programs",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dowhy-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 1402,
+      "end_line": 1603,
+      "source_label": "identifying_effects_using_id_algorithm.ipynb",
+      "excerpt_sha256": "9bdc536ec2486518de071ef921778bad23c7ffdf93ec718ba43b044959b67a9b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 58,
+      "end_line": 361,
+      "source_label": "README.rst",
+      "excerpt_sha256": "7fa6379bb8aea1d5ec1904c5449e18d7bebf97fe4da6c4c3b0add67c9329fb3b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 131,
+      "end_line": 260,
+      "source_label": "man/brrweights.Rd",
+      "excerpt_sha256": "6dcbae597a56057fca08f84ce710b21b78122d73edba07ea8b732e333cfa7e21",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 836,
+      "end_line": 1064,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "af8119d019d21e93b18e52dcfd94dc073ee07f1faf17f0e7e341bfea4515a2d7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 305,
+      "end_line": 546,
+      "source_label": "contrasts.rst",
+      "excerpt_sha256": "8ac565ccf749a156440a81e23318aab3a72e24fcb00dd70d44ac1af6d0d74af1"
+    },
+    {
+      "source_id": "statsmodels-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 2707,
+      "end_line": 2995,
+      "source_label": "ols.py",
+      "excerpt_sha256": "428c9e2d231cb5f39c70da7cd5f1c73dfb02b434b66467c1d90b85d456db45fe",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-design-amortized-potentials",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "isabelle_hol-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/isabelle_hol.txt",
+      "source_sha256": "1170a22ad84c889df1a90689cff4c91e0fc6b1befe615f625c41cdb5cfd3353e",
+      "start_line": 1680,
+      "end_line": 1794,
+      "source_label": "Amortized analysis framework",
+      "excerpt_sha256": "5e9fb73ee194e740758af0ea839edbe9ab5071ddfc34e8d7cdcf472450a777f8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

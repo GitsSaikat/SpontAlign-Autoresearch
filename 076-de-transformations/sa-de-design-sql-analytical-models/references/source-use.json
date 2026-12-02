@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-sql-analytical-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dbt-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dbt.txt",
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "start_line": 21,
+      "end_line": 439,
+      "source_label": "website/docs/docs/build/data-tests.md",
+      "excerpt_sha256": "2676a29f506460420fcad737a034490235f94bc6b7480bacc83176b9c12e9773",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqlalchemy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlalchemy.txt",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_label": "doc/build/core/connections.rst",
+      "excerpt_sha256": "50fd935bcab2b9eaa802ab88af4bc158180fea0aa97cb787b2dc25737258ef0e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

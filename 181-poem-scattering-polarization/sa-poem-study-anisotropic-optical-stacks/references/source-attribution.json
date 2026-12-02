@@ -1,0 +1,62 @@
+{
+  "source_pins": {
+    "dtmm": {
+      "repository": "IJSComplexMatter/dtmm",
+      "commit": "08c66ddf55f9276bc713e921eaadbadbb4a28fe2",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:37.021224+00:00"
+    },
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "dtmm": [
+      "https://github.com/IJSComplexMatter/dtmm/blob/08c66ddf55f9276bc713e921eaadbadbb4a28fe2/LICENSE"
+    ],
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "dtmm:1",
+      "url": "https://github.com/IJSComplexMatter/dtmm/blob/08c66ddf55f9276bc713e921eaadbadbb4a28fe2/doc/tutorial.rst",
+      "original_sha256": "4e78186dd51dfcc226dde331dfe25f086854b13c9fdab84c68b45c5640af139a"
+    },
+    {
+      "id": "dtmm:5",
+      "url": "https://github.com/IJSComplexMatter/dtmm/blob/08c66ddf55f9276bc713e921eaadbadbb4a28fe2/examples/1D/tmm_reflection_reference.py",
+      "original_sha256": "0e267dc60831fc18e1ed2efca16094a371e95b2ab927cff72a7aa75ffce8ed95"
+    },
+    {
+      "id": "dtmm:6",
+      "url": "https://github.com/IJSComplexMatter/dtmm/blob/08c66ddf55f9276bc713e921eaadbadbb4a28fe2/examples/1D/tmm_reflection.py",
+      "original_sha256": "b4a8c624c13137855f14b18b8789b1f9f942c7264bdf7e4ca39ffccf9f5ab6f1"
+    },
+    {
+      "id": "dtmm:7",
+      "url": "https://github.com/IJSComplexMatter/dtmm/blob/08c66ddf55f9276bc713e921eaadbadbb4a28fe2/examples/1D/jones_twisted_nematic.py",
+      "original_sha256": "4b7d8f77017b47fc0af699d35676fb0d99ecefa46a1e4026e8b187f7b0b1d0c3"
+    },
+    {
+      "id": "dtmm:8",
+      "url": "https://github.com/IJSComplexMatter/dtmm/blob/08c66ddf55f9276bc713e921eaadbadbb4a28fe2/examples/1D/tmm_cholesteric.py",
+      "original_sha256": "8266c6e7435716e2b330ec0948471d2b8aa828f8208b25bf06c402fc7c1e6bb7"
+    },
+    {
+      "id": "pyelli:6",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_01_basic_usage.html",
+      "original_sha256": "56bed8e6c1b3048df6641044c6cf733f0c5b31a9e98691fce03b0d791d7cb8e4"
+    }
+  ]
+}

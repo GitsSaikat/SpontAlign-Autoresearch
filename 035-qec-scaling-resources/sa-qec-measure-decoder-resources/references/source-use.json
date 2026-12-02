@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-measure-decoder-resources",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sinter-api-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 226,
+      "end_line": 242,
+      "source_label": "sinter.CompiledDecoder",
+      "excerpt_sha256": "105212379a158a61cf3b70f28f63c8c6563c280485132f0ec7a330ac5fbdbb50",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0035",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 1267,
+      "end_line": 1392,
+      "source_label": "sinter.iter_collect",
+      "excerpt_sha256": "c9b87008191e77487f769ec7c46f5532d623035ee4e2862d150a1472c05237b2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 243,
+      "end_line": 285,
+      "source_label": "sinter.CompiledDecoder.decode_shots_bit_packed",
+      "excerpt_sha256": "c3dd2d5799057a4926de2881700c81fee4e613bf284f6dfa1cb27db63bbe51fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0026",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 2115,
+      "end_line": 2120,
+      "source_label": "D",
+      "excerpt_sha256": "039e9561b3b7fefa1251c3748139ffed8da78e9a69dcd57c7b84c1791ccd33ff"
+    },
+    {
+      "source_id": "ldpc-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 198,
+      "end_line": 231,
+      "source_label": "Code distance",
+      "excerpt_sha256": "1fb7b054c7ae15d2c544f5b0eeb39c068660dd26f379a364124090d88c123f04",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0046",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 2676,
+      "end_line": 2714,
+      "source_label": "Monte Carlo Simulation (Classical)",
+      "excerpt_sha256": "ecff10bf8af909daa3e72be860262b95c16ae615b28f6a734595019ac98bd491",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 101,
+      "end_line": 163,
+      "source_label": "Decoding Stim circuits",
+      "excerpt_sha256": "a13c9c17d88669e55f09c471d25ea016c27e141b8c2fcdcb843a749805cc82ad"
+    }
+  ]
+}

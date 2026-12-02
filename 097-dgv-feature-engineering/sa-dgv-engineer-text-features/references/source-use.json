@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-engineer-text-features",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "spacy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 490,
+      "end_line": 2513,
+      "source_label": "website/docs/usage/linguistic-features.mdx",
+      "excerpt_sha256": "144fbfb2e1ffb1c5458fc12ceea74c7d5cd5c3b9890b9ebd23843a74aaad7eeb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "source_label": "website/docs/usage/training.mdx",
+      "excerpt_sha256": "911147eb424d4525ce40a47f2fbb0b317e875000b86517b8d9934c7a57a40813",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/quanteda.txt",
+      "source_sha256": "194cfddf774d656de5eefdc259da6ca952066fa1c097068305028abcea120c6b",
+      "start_line": 1185,
+      "end_line": 1801,
+      "source_label": "vignettes/quickstart.Rmd",
+      "excerpt_sha256": "fe07b38336cae02335e40a149b8d16bb7db472c50acd13cd8bcea9f0d606c441",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/quanteda.txt",
+      "source_sha256": "194cfddf774d656de5eefdc259da6ca952066fa1c097068305028abcea120c6b",
+      "start_line": 693,
+      "end_line": 825,
+      "source_label": "man/dictionary.Rd",
+      "excerpt_sha256": "9ab9750095a5ba4171f14012f923464c9067bbb8681d312f1bd69b6f43c64a50",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_label": "doc/modules/model_evaluation.rst",
+      "excerpt_sha256": "64bf054cced7be3330003e59fe9c9f130af244d1eda58752d40a1b8feeed1182",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1546,
+      "end_line": 3768,
+      "source_label": "doc/modules/clustering.rst",
+      "excerpt_sha256": "d391f838bfadfa2e7cdc60203d3039f504932bc28f0cbf47a0d5b42b09cda5c0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

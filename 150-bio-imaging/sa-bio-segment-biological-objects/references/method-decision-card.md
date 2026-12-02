@@ -1,0 +1,3 @@
+# Scientific decision card: Quantitative imaging
+
+Define intensity/geometry measurands, specimen identity, channel, bit depth, pixel/voxel units and acquisition response. Preserve raw images and separate display contrast from quantitative transformations. Evaluate segmentation through merges, splits, missed objects and downstream phenotype bias, not only pixel overlap. Split specimens/donors before tuning; patches and frames from one specimen share information. Propagate calibration, segmentation and tracking uncertainty into biological-unit inference. Napari displays annotations/tracks; it does not independently verify them. A measured image phenotype needs controls against illumination, staining, plate and acquisition artifacts.

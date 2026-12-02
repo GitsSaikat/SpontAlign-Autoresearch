@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assess policy cost effectiveness"
+  short_description: "Assess policy cost effectiveness"
+  default_prompt: "Use $sa-econ-assess-policy-cost-effectiveness to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

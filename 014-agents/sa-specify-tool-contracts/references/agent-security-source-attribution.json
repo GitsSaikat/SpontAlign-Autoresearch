@@ -1,0 +1,54 @@
+{
+  "source_pins": {
+    "mcp_python": [
+      {
+        "component": "main",
+        "repository": "https://github.com/modelcontextprotocol/python-sdk.git",
+        "commit": "77001c96f9507be0f4d009b83210a384a5e08bda",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:00.951678+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/modelcontextprotocol/python-sdk/blob/77001c96f9507be0f4d009b83210a384a5e08bda/pyproject.toml",
+            "component": "main",
+            "sha256": "84ff93013491d4a24dd1abf379281b61b740907e119e8eb43e21fca1071d99d0",
+            "git_object_id": "6d7626d79b4a78c66e5dd1837b28530e677a0d34",
+            "retrieved_at": "2026-11-06T20:26:01.599764+00:00",
+            "original": "originals/mcp_python/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "mcp_python": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/blob/77001c96f9507be0f4d009b83210a384a5e08bda/LICENSE",
+        "component": "main",
+        "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d",
+        "git_object_id": "3d48435454b105021b4f777c11b6b07d8d2ffea3",
+        "retrieved_at": "2026-11-06T20:26:01.584545+00:00",
+        "original": "originals/mcp_python/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "mcp_python:7",
+    "mcp_python:15",
+    "mcp_python:21",
+    "mcp_python:22",
+    "mcp_python:27",
+    "mcp_python:37"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-test-quantum-reaction-paths",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ase:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1520,
+      "end_line": 1824,
+      "source_label": "doc/ase/neb.rst",
+      "excerpt_sha256": "493a4b792c388fa08b4e4fbd9cdf7410fd201161fddd15dff3eedde6cecb4ec7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:16",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 2594,
+      "end_line": 3969,
+      "source_label": "ase/mep/neb.py",
+      "excerpt_sha256": "8929a048806bba7a04caa64b0318d80fbf6de3a194099417865a3221ef2577d5"
+    },
+    {
+      "source_id": "orca:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/orca.txt",
+      "source_sha256": "8eabbef470dacf77d6e38bc657dfd6b6ae7b361a1d8137dc827be2d55d0f7225",
+      "start_line": 29170,
+      "end_line": 30876,
+      "source_label": "pages/2da3e27897c185ac2ccc76b8aa53c09cc58d5612e568e530098df8c17aa02ef1.html",
+      "excerpt_sha256": "27347a286e73a75dd7528e753715691147847088e822a676b4b81df9311b07c0"
+    },
+    {
+      "source_id": "orca:1",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/orca.txt",
+      "source_sha256": "8eabbef470dacf77d6e38bc657dfd6b6ae7b361a1d8137dc827be2d55d0f7225",
+      "start_line": 12099,
+      "end_line": 17334,
+      "source_label": "pages/784b58962eecb0993b02d5456e377abb4755363915bcd41e9410312b1c4d5e07.html",
+      "excerpt_sha256": "02c0ada993339b862cb06b19a5d05389a0df497b930a398da5f5765908cd8471"
+    },
+    {
+      "source_id": "gaussian:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 7064,
+      "end_line": 7467,
+      "source_label": "pages/db17ef28c21bc9aad9f5e2ebd5581a201e5811c6fe5efcd238db996c05e4cf9f.html",
+      "excerpt_sha256": "91fd1f3f99054efb2dbb388c9bbbb79111fcb5616b23c7d9c173b1b1485a4aeb"
+    },
+    {
+      "source_id": "gaussian:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 4929,
+      "end_line": 7063,
+      "source_label": "pages/1d0bb19c8024daabb23d2142264e86e2a0da5a37c3df2bf692807c3ac03a4277.html",
+      "excerpt_sha256": "d85eddcc9fc7b883eb277a7acdcb1572a8888a319cb574a5fbcf54866e947ae1"
+    },
+    {
+      "source_id": "psi4:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 2371,
+      "end_line": 3697,
+      "source_label": "doc/sphinxman/source/scf.rst",
+      "excerpt_sha256": "15c4627a26030eb4e12f8124676d273c14eb0562486c877a52ae379fd85ed128",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 1307,
+      "end_line": 2370,
+      "source_label": "doc/sphinxman/source/sapt.rst",
+      "excerpt_sha256": "ecc908cf634bad613a25c37b63b3ab002270baa6f6ee9bafcfeb1f148f7ad861",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

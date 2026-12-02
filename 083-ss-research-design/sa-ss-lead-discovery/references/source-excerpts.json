@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "DeclareDesign-0012",
+      "file": "DeclareDesign.txt",
+      "source_path": "vignettes/declaredesign2.0.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "reported_payload_sha256": "ee8cc6a1dfd9bec4c4dce1e50f7a993372f066ee730178bed130aaf91ad159c3",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 770,
+      "excerpt_end_line": 819,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0010",
+      "file": "DeclareDesign.txt",
+      "source_path": "man/redesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/redesign.Rd",
+      "reported_payload_sha256": "ef06926e28c27efcc6c8371631e82169a184a0b5711548b6456cb84250ba116b",
+      "start_line": 620,
+      "end_line": 709,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 620,
+      "excerpt_end_line": 669,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dowhy-0014",
+      "file": "dowhy.txt",
+      "source_path": "docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "reported_payload_sha256": "b91240a42dfebb3d55d7efd74f36314abd5c1d0c9426ddbe473db079f30facf2",
+      "start_line": 1979,
+      "end_line": 2008,
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "excerpt_start_line": 1979,
+      "excerpt_end_line": 2008,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dowhy-0009",
+      "file": "dowhy.txt",
+      "source_path": "docs/source/example_notebooks/gcm_icc.ipynb",
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/gcm_icc.ipynb",
+      "reported_payload_sha256": "eb1ecc9ef77a54a0f04404c71af41703ac76ef864ff9b516216a5902a3755771",
+      "start_line": 1124,
+      "end_line": 1245,
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "excerpt_start_line": 1124,
+      "excerpt_end_line": 1173,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0008",
+      "file": "targets.txt",
+      "source_path": "man/tar_target.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_target.Rd",
+      "reported_payload_sha256": "6a1fc440f0a7839e7b708655e9a7da9933eefa3edb56e0a6db99ba0bdd1c3d2d",
+      "start_line": 1318,
+      "end_line": 1837,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 1318,
+      "excerpt_end_line": 1367,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0007",
+      "file": "targets.txt",
+      "source_path": "man/tar_option_set.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_option_set.Rd",
+      "reported_payload_sha256": "9a2b6952878cefabb3e018f5a8bdd639f4fe2ff6abf4339af1d89ca4b6e811ac",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 729,
+      "excerpt_end_line": 778,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

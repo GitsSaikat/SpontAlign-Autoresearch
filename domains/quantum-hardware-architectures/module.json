@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "name": "quantum-hardware-architectures",
+  "version": "1.0.0",
+  "entry_skill": "sa-qha-lead-discovery",
+  "skills": 46,
+  "categories": [
+    {
+      "path": "045-qha-research-design",
+      "title": "Research questions, hypotheses, and study design",
+      "skills": [
+        "sa-qha-lead-discovery",
+        "sa-qha-form-mechanistic-hypotheses",
+        "sa-qha-lock-design-study",
+        "sa-qha-map-platform-evidence",
+        "sa-qha-audit-tools-conventions"
+      ]
+    },
+    {
+      "path": "046-qha-superconducting-circuits",
+      "title": "Superconducting circuits and Hamiltonian design",
+      "skills": [
+        "sa-qha-quantize-superconducting-circuits",
+        "sa-qha-infer-circuit-spectra",
+        "sa-qha-engineer-couplers-modes",
+        "sa-qha-analyze-loss-noise",
+        "sa-qha-search-circuit-topologies"
+      ]
+    },
+    {
+      "path": "047-qha-electromagnetic-analysis",
+      "title": "Electromagnetics, quantization, and package modes",
+      "skills": [
+        "sa-qha-simulate-electromagnetic-devices",
+        "sa-qha-establish-solver-convergence",
+        "sa-qha-audit-boundaries-materials",
+        "sa-qha-extract-quantum-hamiltonians",
+        "sa-qha-diagnose-package-crosstalk"
+      ]
+    },
+    {
+      "path": "048-qha-layout-fabrication",
+      "title": "Layout, connectivity, and fabrication interfaces",
+      "skills": [
+        "sa-qha-create-parametric-layouts",
+        "sa-qha-audit-connectivity-design-rules",
+        "sa-qha-model-process-variation",
+        "sa-qha-prepare-fabrication-handoff"
+      ]
+    },
+    {
+      "path": "049-qha-photonic-devices",
+      "title": "Photonic devices and quantum-optical interfaces",
+      "skills": [
+        "sa-qha-simulate-passive-photonics",
+        "sa-qha-design-photonic-circuits",
+        "sa-qha-optimize-photonic-structures",
+        "sa-qha-model-quantum-optical-interfaces",
+        "sa-qha-audit-photonic-metrics"
+      ]
+    },
+    {
+      "path": "050-qha-semiconductor-spin",
+      "title": "Semiconductor devices and spin architectures",
+      "skills": [
+        "sa-qha-solve-semiconductor-confinement",
+        "sa-qha-analyze-charge-transport",
+        "sa-qha-model-spin-valley-structure",
+        "sa-qha-map-spin-control-models"
+      ]
+    },
+    {
+      "path": "051-qha-dynamics-control",
+      "title": "Dynamics, control, leakage, and readout",
+      "skills": [
+        "sa-qha-construct-open-system-models",
+        "sa-qha-evaluate-pulses-leakage",
+        "sa-qha-model-readout-measurement",
+        "sa-qha-validate-model-reductions"
+      ]
+    },
+    {
+      "path": "052-qha-optimization-uncertainty",
+      "title": "Optimization, sensitivity, inference, and yield",
+      "skills": [
+        "sa-qha-optimize-hardware-tradeoffs",
+        "sa-qha-validate-hardware-gradients",
+        "sa-qha-estimate-robust-yield",
+        "sa-qha-infer-calibrated-device-models",
+        "sa-qha-design-multifidelity-studies"
+      ]
+    },
+    {
+      "path": "053-qha-architecture-codesign",
+      "title": "Architecture tradeoffs and system co-design",
+      "skills": [
+        "sa-qha-compare-hardware-architectures",
+        "sa-qha-codesign-connectivity-spectra",
+        "sa-qha-budget-package-control-resources",
+        "sa-qha-map-device-errors-to-systems"
+      ]
+    },
+    {
+      "path": "054-qha-validation-discovery",
+      "title": "Validation, explanation, and discovery synthesis",
+      "skills": [
+        "sa-qha-verify-independent-hardware-references",
+        "sa-qha-design-hardware-ablations",
+        "sa-qha-reproduce-hardware-studies",
+        "sa-qha-confirm-hardware-findings",
+        "sa-qha-synthesize-hardware-discovery"
+      ]
+    }
+  ],
+  "source_manifest": "sources/quantum-hardware-architectures/manifest.json",
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

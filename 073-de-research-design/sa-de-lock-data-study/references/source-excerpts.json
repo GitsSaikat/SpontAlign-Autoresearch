@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dask-0001",
+      "file": "dask.txt",
+      "title": "docs/source/best-practices.rst",
+      "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/best-practices.rst",
+      "reported_payload_sha256": "f2f67f8d9fb528f56852045345648312ef9d52153ba621cf67b7a096edd084d6",
+      "commit": "6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30",
+      "exported": "2026-11-04T18:11:50.709273+00:00",
+      "start_line": 21,
+      "end_line": 395,
+      "source_sha256": "2f56dddab3f201f22dd1142f79f643c3589c088a17a271d896b7e689576803d2",
+      "excerpt_start_line": 214,
+      "excerpt_end_line": 249,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dagster-0004",
+      "file": "dagster.txt",
+      "title": "docs/docs/examples/best-practices/partition-backfill-strategies.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/examples/best-practices/partition-backfill-strategies.md",
+      "reported_payload_sha256": "ccd6038c2766e4ad4481026a396f82307794c146205ff2b96a076ccda4494dc2",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 240,
+      "end_line": 377,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 250,
+      "excerpt_end_line": 285,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandera-0003",
+      "file": "pandera.txt",
+      "title": "docs/source/dataframe_schemas.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/dataframe_schemas.md",
+      "reported_payload_sha256": "67b42fcbf1e66b94a42b15d0b9bfe56b84e5ae668486b992bdbbbe3901bd66d4",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported": "2026-11-04T18:11:24.906756+00:00",
+      "start_line": 1294,
+      "end_line": 2167,
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "excerpt_start_line": 1357,
+      "excerpt_end_line": 1392,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,2504 @@
+{
+  "created_at": "2026-11-04T18:11:14.267809+00:00",
+  "pinning": "One immutable Git commit per documentation repository.",
+  "tools": {
+    "polars": {
+      "repository": "pola-rs/polars",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "expressions": {
+          "guide": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+          "example": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "data_types": {
+          "guide": "docs/source/user-guide/concepts/data-types-and-structures.md",
+          "example": "docs/source/user-guide/concepts/data-types-and-structures.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "missing_values": {
+          "guide": "docs/source/user-guide/expressions/missing-data.md",
+          "example": "docs/source/user-guide/expressions/missing-data.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "joins": {
+          "guide": "docs/source/user-guide/transformations/joins.md",
+          "example": "docs/source/user-guide/transformations/joins.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "aggregations": {
+          "guide": "docs/source/user-guide/expressions/aggregation.md",
+          "example": "docs/source/user-guide/expressions/aggregation.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "lazy_execution": {
+          "guide": "docs/source/user-guide/concepts/lazy-api.md",
+          "example": "docs/source/user-guide/concepts/lazy-api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "query_plans": {
+          "guide": "docs/source/user-guide/lazy/query-plan.md",
+          "example": "docs/source/user-guide/lazy/query-plan.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "streaming": {
+          "guide": "docs/source/user-guide/concepts/streaming.md",
+          "example": "docs/source/user-guide/concepts/streaming.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "file_io": {
+          "guide": "docs/source/user-guide/io/csv.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/source/user-guide/concepts/data-types-and-structures.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/data-types-and-structures.md",
+          "sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778"
+        },
+        {
+          "path": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/expressions-and-contexts.md",
+          "sha256": "92f79e4bddc0caa779376af8d3efd3f9b3f5e43b16b2f28244d61eac9845f5d5"
+        },
+        {
+          "path": "docs/source/user-guide/concepts/lazy-api.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/lazy-api.md",
+          "sha256": "f78b0d274ec249c868350d9a773778182867b17f3ce40c386e94931f85548344"
+        },
+        {
+          "path": "docs/source/user-guide/concepts/streaming.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/streaming.md",
+          "sha256": "f2738a354cdeb7a8779eb1b3bde56fa8195246e5b4a3846bfe3ddefb08d938a9"
+        },
+        {
+          "path": "docs/source/user-guide/expressions/aggregation.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/expressions/aggregation.md",
+          "sha256": "6cfd40c04c07fd565febba55dd7f173626b9c124f8d7d755d0ee651a81e763ef"
+        },
+        {
+          "path": "docs/source/user-guide/expressions/missing-data.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/expressions/missing-data.md",
+          "sha256": "0c3dfd0ccdcbb7542289eae9b739a1e473fd171a9f5014f66901d70637b992f2"
+        },
+        {
+          "path": "docs/source/user-guide/io/csv.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/io/csv.md",
+          "sha256": "cce2420cd712a26d7f1957753203a9b5a6d98252e8d2721815232a3ee9241558"
+        },
+        {
+          "path": "docs/source/user-guide/lazy/query-plan.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/lazy/query-plan.md",
+          "sha256": "ca7331825601597d72b0e993e3cc15501c7bb03f0543e310711b718da4dd160c"
+        },
+        {
+          "path": "docs/source/user-guide/transformations/joins.md",
+          "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/transformations/joins.md",
+          "sha256": "2e2c08fa29f4ac6dfd4e21802ab141bf4ca615d657ce2491bf52376e9d5267f0"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "https://archive.ics.uci.edu/dataset/53/iris",
+        "https://arrow.apache.org/docs/format/Columnar.html",
+        "https://docs.pola.rs/api/python/stable/reference/dataframe/api/polars.DataFrame.glimpse.html",
+        "https://docs.pola.rs/api/python/stable/reference/dataframe/api/polars.DataFrame.join.html",
+        "https://docs.pola.rs/api/python/stable/reference/dataframe/api/polars.DataFrame.join_asof.html",
+        "https://docs.pola.rs/api/python/stable/reference/dataframe/api/polars.DataFrame.join_where.html",
+        "https://docs.pola.rs/api/python/stable/reference/lazyframe/api/polars.LazyFrame.explain.html",
+        "https://docs.pola.rs/api/rust/dev/polars/prelude/trait.AsofJoinBy.html#method.join_asof_by",
+        "https://docs.pola.rs/api/rust/dev/polars/prelude/trait.DataFrameJoinOps.html#method.join",
+        "https://docs.python.org/3/library/decimal.html",
+        "https://docs.rs/polars/latest/polars/prelude/struct.JoinBuilder.html#method.join_where",
+        "https://en.wikipedia.org/wiki/Cartesian_product",
+        "https://github.com/pola-rs/polars/pull/19087/files/92bffabe48c6c33a9ec5bc003d8683e59c97158c#r1788988580",
+        "https://github.com/unitedstates/congress-legislators",
+        "https://graphviz.org/download/"
+      ],
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "source_version": "git:35a2cb73fdf81d89b2117bec152c3530eb3e4146"
+    },
+    "pandas": {
+      "repository": "pandas-dev/pandas",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "indexing": {
+          "guide": "doc/source/user_guide/indexing.rst",
+          "example": "doc/source/user_guide/indexing.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "joins": {
+          "guide": "doc/source/user_guide/merging.rst",
+          "example": "doc/source/user_guide/merging.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "grouping": {
+          "guide": "doc/source/user_guide/groupby.rst",
+          "example": "doc/source/user_guide/groupby.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "reshaping": {
+          "guide": "doc/source/user_guide/reshaping.rst",
+          "example": "doc/source/user_guide/reshaping.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "pandas_nullable_types": {
+          "guide": "doc/source/user_guide/boolean.rst",
+          "example": "doc/source/user_guide/boolean.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "timestamps": {
+          "guide": "doc/source/user_guide/timeseries.rst",
+          "example": "doc/source/user_guide/timeseries.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "time_zones": {
+          "guide": "doc/source/user_guide/timeseries.rst",
+          "example": "doc/source/user_guide/timeseries.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "chunked_io": {
+          "guide": "doc/source/user_guide/io.rst",
+          "example": "doc/source/user_guide/io.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "doc/source/user_guide/boolean.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/boolean.rst",
+          "sha256": "250c8eaf846789b222505a299d2f6396c8a326238d5c49639656673228ac17f0"
+        },
+        {
+          "path": "doc/source/user_guide/groupby.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/groupby.rst",
+          "sha256": "b801e4b742287c11dd48815b88a55a18f2de32d3e13e5c3fa817dd65a48c420c"
+        },
+        {
+          "path": "doc/source/user_guide/indexing.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/indexing.rst",
+          "sha256": "91b8fdb79f1fc48c80ad547371e9ed8bd423507af8e2d23512df79a02976dab9"
+        },
+        {
+          "path": "doc/source/user_guide/io.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/io.rst",
+          "sha256": "f1b1ef59629e4ab8fd7734cc65351c81cdbf39b28671099ce2ae5ba2ba24532b"
+        },
+        {
+          "path": "doc/source/user_guide/merging.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/merging.rst",
+          "sha256": "7478049f34321552ad70468e97afc57d8ee14aa43fa2f2bbbcf06bfa1ab27dd7"
+        },
+        {
+          "path": "doc/source/user_guide/reshaping.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/reshaping.rst",
+          "sha256": "b0a1f1cda5627520ea871d396e3eacaef6c769325fb560cc22fdd8cbaaffdd03"
+        },
+        {
+          "path": "doc/source/user_guide/timeseries.rst",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/timeseries.rst",
+          "sha256": "9c88357a5ff0f7ae4ef97140b2cc067a424922944368e7d922e4288ad794b647"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/pyproject.toml",
+          "sha256": "0f29699531ccaf7539d2d62e9c867d884ff1027bc711aa1ba13d7d43960dff4c"
+        }
+      ],
+      "issues": [
+        "doc/source/user_guide/io.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "dependency_links": [
+        "http://127.0.0.1:5555",
+        "http://127.0.0.1:8181",
+        "http://127.0.0.1:9000",
+        "http://opendocumentformat.org",
+        "http://www.w3.org/1999/XSL/Transform",
+        "https://arrow.apache.org/adbc/current/driver/status.html",
+        "https://arrow.apache.org/adbc/current/index.html",
+        "https://arrow.apache.org/docs/cpp/orc.html#data-types",
+        "https://arrow.apache.org/docs/python/",
+        "https://arrow.apache.org/docs/python/ipc.html",
+        "https://arrow.apache.org/docs/python/pandas.html#handling-pandas-indexes",
+        "https://crates.io/crates/calamine",
+        "https://dateutil.readthedocs.io/en/stable/relativedelta.html",
+        "https://docs.python.org/3/library/codecs.html#standard-encodings",
+        "https://docs.python.org/3/library/datetime.html",
+        "https://docs.python.org/3/library/datetime.html#strftime-and-strptime-behavior",
+        "https://docs.python.org/3/library/pickle.html",
+        "https://docs.python.org/3/library/sqlite3.html",
+        "https://docs.python.org/3/library/xml.etree.elementtree.html",
+        "https://docs.python.org/3/library/xml.etree.elementtree.html#xml.etree.ElementTree.iterparse",
+        "https://docs.python.org/3/reference/lexical_analysis.html#identifiers",
+        "https://docs.sqlalchemy.org/en/latest/core/connections.html#basic-usage",
+        "https://docs.sqlalchemy.org/en/latest/core/dml.html#sqlalchemy.sql.expression.Insert.values.params.*args",
+        "https://docs.sqlalchemy.org/en/latest/core/engines.html",
+        "https://docs.sqlalchemy.org/en/latest/dialects/index.html",
+        "https://download.bls.gov/pub/time.series/cu/cu.item",
+        "https://en.wikipedia.org/wiki/Comma-separated_values",
+        "https://en.wikipedia.org/wiki/HTML",
+        "https://en.wikipedia.org/wiki/LaTeX",
+        "https://en.wikipedia.org/wiki/List_of_types_of_XML_schemas",
+        "https://en.wikipedia.org/wiki/Microsoft_Excel",
+        "https://en.wikipedia.org/wiki/Mobile_country_code?oldid=899173761",
+        "https://en.wikipedia.org/wiki/SAS_(software",
+        "https://en.wikipedia.org/wiki/SPSS",
+        "https://en.wikipedia.org/wiki/SQL",
+        "https://en.wikipedia.org/wiki/Stata",
+        "https://en.wikipedia.org/wiki/Three-valued_logic#Kleene_and_Priest_logics",
+        "https://example.com",
+        "https://example.com``.",
+        "https://facebook.github.io/zstd/",
+        "https://fastcompression.blogspot.com/p/lz4.html",
+        "https://fastparquet.readthedocs.io/en/latest/",
+        "https://fastparquet.readthedocs.io/en/latest/api.html#fastparquet.write",
+        "https://filesystem-spec.readthedocs.io/en/latest/",
+        "https://filesystem-spec.readthedocs.io/en/latest/api.html#built-in-implementations",
+        "https://filesystem-spec.readthedocs.io/en/latest/api.html#other-known-implementations",
+        "https://github.com/PyMySQL/PyMySQL",
+        "https://github.com/html5lib/html5lib-python",
+        "https://github.com/mkleehammer/pyodbc/wiki/Tips-and-Tricks-by-Database-Platform#using-fast_executemany-with-a-temporary-table",
+        "https://github.com/ofajardo/pyreadr",
+        "https://github.com/pandas-dev/pandas",
+        "https://github.com/pandas-dev/pandas/issues",
+        "https://github.com/wesm/feather",
+        "https://google.github.io/snappy/",
+        "https://iceberg.apache.org/",
+        "https://lxml.de",
+        "https://lxml.de/3.2/parsing.html#iterparse-and-iterwalk",
+        "https://numba.pydata.org/",
+        "https://openpyxl.readthedocs.io/",
+        "https://orc.apache.org/",
+        "https://pandas-gbq.readthedocs.io/en/latest/",
+        "https://pandas.pydata.org",
+        "https://pandas.pydata.org/docs/user_guide/style.html#Export-to-Excel",
+        "https://parquet.apache.org/",
+        "https://py.iceberg.apache.org/",
+        "https://pypi.org/project/odfpy/",
+        "https://pypi.org/project/s3fs/",
+        "https://rdata.readthedocs.io/en/stable/",
+        "https://s3fs.readthedocs.io/en/latest/#credentials",
+        "https://s3fs.readthedocs.io/en/latest/index.html?highlight=host#s3-compatible-storage",
+        "https://sourceware.org/bzip2/",
+        "https://specs.frictionlessdata.io/table-schema/",
+        "https://stackoverflow.com/questions/14355151/how-to-make-pandas-hdfstore-put-operation-faster/14370190#14370190",
+        "https://stackoverflow.com/questions/17893370/ptrepack-sortby-needs-full-index",
+        "https://support.hdfgroup.org/documentation/hdf5/latest/_intro_h_d_f5.html",
+        "https://support.sas.com/content/dam/SAS/support/en/technical-papers/record-layout-of-a-sas-version-5-or-6-data-set-in-sas-transport-xport-format.pdf",
+        "https://validator.w3.org/docs/help.html#validation_basics",
+        "https://www.blosc.org/",
+        "https://www.crummy.com/software/BeautifulSoup",
+        "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list",
+        "https://www.ibm.com/docs/en/spss-statistics/22.0.0",
+        "https://www.json.org/",
+        "https://www.oberhumer.com/opensource/lzo/",
+        "https://www.postgresql.org/docs/current/sql-copy.html",
+        "https://www.psycopg.org/psycopg3/docs/",
+        "https://www.pytables.org/",
+        "https://www.python.org/",
+        "https://www.python.org/dev/peps/pep-0249/",
+        "https://www.sqlite.org/index.html",
+        "https://www.w3.org/TR/xml/",
+        "https://www.w3.org/TR/xslt/",
+        "https://www.w3.org/standards/xml/core",
+        "https://www.w3schools.com/xml/books.xml",
+        "https://xarray.pydata.org/en/stable/",
+        "https://xlsxwriter.readthedocs.io",
+        "https://xlsxwriter.readthedocs.io/working_with_pandas.html",
+        "https://zlib.net/"
+      ],
+      "commit": "129921e3220ed0ed0b598ffaae14d2f5a0459e8c",
+      "source_version": "git:129921e3220ed0ed0b598ffaae14d2f5a0459e8c"
+    },
+    "duckdb": {
+      "repository": "duckdb/duckdb-web",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "python_api": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "sql_transformations": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "csv": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "json": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "parquet": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "query_plans": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "memory_limits": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "transactions": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "extensions": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        }
+      },
+      "files": [],
+      "issues": [],
+      "dependency_links": [],
+      "commit": "e0f08cb1ee0fa684a5b733e34a2d233e817ca53b",
+      "source_version": "git:e0f08cb1ee0fa684a5b733e34a2d233e817ca53b"
+    },
+    "pyarrow": {
+      "repository": "apache/arrow",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "schemas": {
+          "guide": "docs/source/python/data.rst",
+          "example": "docs/source/python/data.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "tables": {
+          "guide": "docs/source/python/data.rst",
+          "example": "docs/source/python/data.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "record_batches": {
+          "guide": "docs/source/python/data.rst",
+          "example": "docs/source/python/data.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "compute": {
+          "guide": "docs/source/python/compute.rst",
+          "example": "docs/source/python/compute.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "parquet": {
+          "guide": "docs/source/python/parquet/parquet.rst",
+          "example": "docs/source/python/parquet/parquet.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "partitioning": {
+          "guide": "docs/source/python/dataset.rst",
+          "example": "docs/source/python/dataset.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "dataset_scanning": {
+          "guide": "docs/source/python/dataset.rst",
+          "example": "docs/source/python/dataset.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "filesystems": {
+          "guide": "docs/source/python/filesystems.rst",
+          "example": "docs/source/python/filesystems.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/source/python/compute.rst",
+          "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/compute.rst",
+          "sha256": "747d9edff95f8fd1999c83dd90089a8c85da65fb9efbc5b3e594d9427ffd3876"
+        },
+        {
+          "path": "docs/source/python/data.rst",
+          "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/data.rst",
+          "sha256": "ee4095a2b4d3101e9459f5101d8d9ead887115068850714a86bb964ec5d84597"
+        },
+        {
+          "path": "docs/source/python/dataset.rst",
+          "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/dataset.rst",
+          "sha256": "02e45ee05b5f1d0feafa96031002304fe555505b9afdbb1efb32a02d6fa031f2"
+        },
+        {
+          "path": "docs/source/python/filesystems.rst",
+          "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/filesystems.rst",
+          "sha256": "f0609cd1ac9c9c17de517ed6903da45be34ca7b80371fd5d021ed55c5e6d4ea5"
+        },
+        {
+          "path": "docs/source/python/parquet/parquet.rst",
+          "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/parquet/parquet.rst",
+          "sha256": "63d6b8d73c41fe6bdaaa0275d986847ae90648c659efa7a203393f39de4ff34d"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "https://docs.aws.amazon.com/sdk-for-cpp/v1/developer-guide/credentials.html",
+        "https://filesystem-spec.readthedocs.io/en/latest/",
+        "https://github.com/Azure/azure-sdk-for-cpp",
+        "https://github.com/Azure/azure-sdk-for-cpp/blob/main/sdk/identity/azure-identity/README.md#defaultazurecredential",
+        "https://github.com/apache/parquet-format",
+        "https://github.com/apache/parquet-format#metadata",
+        "https://github.com/dask/adlfs",
+        "https://github.com/minio/minio",
+        "https://github.com/shopify/toxiproxy",
+        "https://google.aip.dev/auth/4110",
+        "https://numpy.org/doc/stable/reference/ufuncs.html"
+      ],
+      "commit": "6bddeb67e992f0c73da27e864bc986955719d7bb",
+      "source_version": "git:6bddeb67e992f0c73da27e864bc986955719d7bb"
+    },
+    "dlt": {
+      "repository": "dlt-hub/dlt",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "sources_resources": {
+          "guide": "docs/website/docs/general-usage/source.md",
+          "example": "docs/website/docs/general-usage/source.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "rest_ingestion": {
+          "guide": "docs/website/docs/tutorial/rest-api.md",
+          "example": "docs/website/docs/tutorial/rest-api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "pagination": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "incremental_loading": {
+          "guide": "docs/website/docs/examples/incremental_loading.md",
+          "example": "docs/website/docs/examples/incremental_loading.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schema_evolution": {
+          "guide": "docs/website/docs/general-usage/schema.md",
+          "example": "docs/website/docs/general-usage/schema.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "merge_strategies": {
+          "guide": "docs/website/docs/general-usage/merge-loading.md",
+          "example": "docs/website/docs/general-usage/merge-loading.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "pipeline_state": {
+          "guide": "docs/website/docs/general-usage/state.md",
+          "example": "docs/website/docs/general-usage/state.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "retries": {
+          "guide": "dlt/extract/exceptions.py",
+          "example": "dlt/extract/exceptions.py",
+          "example_status": "selected example failed to export",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "missing"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/website/docs/examples/incremental_loading.md",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/examples/incremental_loading.md",
+          "sha256": "2c4b059da7bc8715204f09019bf1a958f28dc1bc9553c171d9fe642d2caefb54"
+        },
+        {
+          "path": "docs/website/docs/general-usage/merge-loading.md",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/merge-loading.md",
+          "sha256": "57ddea73d8abff3a7733d631cc926c3aaee05515616453959d496867c6ee3204"
+        },
+        {
+          "path": "docs/website/docs/general-usage/schema.md",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/schema.md",
+          "sha256": "cac29bc22c44fbb41dd2d1000cd1fcca08f418e873f5e2fcb977f3d81521db1c"
+        },
+        {
+          "path": "docs/website/docs/general-usage/source.md",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/source.md",
+          "sha256": "ab6f07d9664749634d73a97f1caeff4061887b08de9db87ba61f8a865c6c25aa"
+        },
+        {
+          "path": "docs/website/docs/general-usage/state.md",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/state.md",
+          "sha256": "a8c3afe25fc2746bce503b1c00d209f43493e67984bface27497d954d6c79585"
+        },
+        {
+          "path": "docs/website/docs/tutorial/rest-api.md",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/tutorial/rest-api.md",
+          "sha256": "80f0199bb9156affdfed8628cb65202a58dca29f81332abe169c8171818d4667"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/pyproject.toml",
+          "sha256": "4efcd345293a44d11a01b704cdb4b2de02b7ad44d94affec655aadde47f24603"
+        }
+      ],
+      "issues": [
+        "No documentation extracted: dlt/extract/exceptions.py"
+      ],
+      "dependency_links": [
+        "https://api.github.com/repos/dlt-hub/dlt/",
+        "https://api.github.com/repos/{repo_name}/issues?state=all&sort=reactions-{reaction}&per_page=100&page={page_no}",
+        "https://colab.research.google.com/drive/1GpG3JKGWveB-kR7eNvlJLr6oO0nM7Fbv?usp=sharing",
+        "https://d3v-dlthub.zendesk.com/api/v2/incremental/ticket_events.json?start_time=946684800",
+        "https://developer.zendesk.com/api-reference/ticketing/ticket-management/incremental_exports/#json-format",
+        "https://docs.github.com/en/",
+        "https://en.wikipedia.org/wiki/Slowly_changing_dimension#Type_2:_add_new_row",
+        "https://github.com/dlt-hub/verified-sources/blob/master/sources/pipedrive/__init__.py#L118",
+        "https://huggingface.co/blog/parquet-cdc",
+        "https://pokeapi.co/",
+        "https://pokeapi.co/api/v2/",
+        "https://pokeapi.co/api/v2/`.",
+        "https://pokeapi.co/api/v2/pokemon`.",
+        "https://{subdomain}.zendesk.com"
+      ],
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "source_version": "git:ad4ec2d752dde7dea80506b4be2d345e3e3667ad"
+    },
+    "sqlalchemy": {
+      "repository": "sqlalchemy/sqlalchemy",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "engines": {
+          "guide": "doc/build/core/engines.rst",
+          "example": "doc/build/core/engines.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "connections": {
+          "guide": "doc/build/core/connections.rst",
+          "example": "doc/build/core/connections.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "sql_expressions": {
+          "guide": "doc/build/core/selectable.rst",
+          "example": "doc/build/core/selectable.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "transactions": {
+          "guide": "doc/build/tutorial/dbapi_transactions.rst",
+          "example": "doc/build/tutorial/dbapi_transactions.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "pooling": {
+          "guide": "doc/build/core/pooling.rst",
+          "example": "doc/build/core/pooling.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "reflection": {
+          "guide": "doc/build/core/reflection.rst",
+          "example": "doc/build/core/reflection.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "bulk_operations": {
+          "guide": "doc/build/core/dml.rst",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "dialects": {
+          "guide": "doc/build/dialects/sqlite.rst",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "doc/build/core/connections.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/connections.rst",
+          "sha256": "639fb9ecdd81450b49984efc6963708b14212f1c47f90bc96fffb281e6533a89"
+        },
+        {
+          "path": "doc/build/core/dml.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/dml.rst",
+          "sha256": "ab53cebac95bc3ec5d8afbf61d082da565602a9d10af3f1e73069f93e9527c58"
+        },
+        {
+          "path": "doc/build/core/engines.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/engines.rst",
+          "sha256": "a50c8368959211151e6de430fc8bf5826a964613195bcf2aeb0c3c81a1e76d61"
+        },
+        {
+          "path": "doc/build/core/pooling.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/pooling.rst",
+          "sha256": "804c416269960c2de351c62e39cf4c6ee3873a8860650b6c29804e375ffe17f0"
+        },
+        {
+          "path": "doc/build/core/reflection.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/reflection.rst",
+          "sha256": "f2533d9e7aa2e3d3667cc51516b7f9e9d2676bb1b4b7b9cf02b83772628cd81c"
+        },
+        {
+          "path": "doc/build/core/selectable.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/selectable.rst",
+          "sha256": "56a48db95eed1fe90b724c91df75560001add02aae9bde9cc42a235ea4bbda6f"
+        },
+        {
+          "path": "doc/build/dialects/sqlite.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/dialects/sqlite.rst",
+          "sha256": "1f33e4dc98eaac4d42937606afef2a757dff4f74ee378e2c3f95c49d474f03b4"
+        },
+        {
+          "path": "doc/build/tutorial/dbapi_transactions.rst",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/tutorial/dbapi_transactions.rst",
+          "sha256": "5ba3846a0d5675ebbddde9b00b57ccee0fb84ae2e54680b46a88fdbd4a19737e"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/pyproject.toml",
+          "sha256": "8dae3c05744a365117dafcb01fd37e62b28827622fd4eaa06175ae7e63ff6473"
+        }
+      ],
+      "issues": [
+        "doc/build/core/connections.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/dml.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/engines.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/pooling.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/reflection.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/selectable.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/dialects/sqlite.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "dependency_links": [
+        "https://dba.stackexchange.com/a/72099",
+        "https://dev.mysql.com/doc/refman/8.0/en/innodb-auto-increment-handling.html",
+        "https://docs.python.org/3/library/collections.html#collections.namedtuple",
+        "https://docs.python.org/3/library/urllib.parse.html",
+        "https://docs.python.org/3/reference/compound_stmts.html#with",
+        "https://docs.python.org/library/logging.html",
+        "https://github.com/sqlalchemy/sqlalchemy/blob/main/README.dialects.rst",
+        "https://learn.microsoft.com/en-us/sql/t-sql/statements/insert-transact-sql?view=sql-server-ver16#limitations-and-restrictions",
+        "https://legacy.python.org/dev/peps/pep-0249/#callproc",
+        "https://legacy.python.org/dev/peps/pep-0249/#nextset",
+        "https://peps.python.org/pep-0249/#executemany",
+        "https://peps.python.org/pep-0249/#lastrowid",
+        "https://www.ietf.org/rfc/rfc1738.txt",
+        "https://www.postgresql.org/docs/current/static/ddl-schemas.html#DDL-SCHEMAS-PATH",
+        "https://www.postgresql.org/message-id/29386.1528813619@sss.pgh.pa.us",
+        "https://www.postgresql.org/message-id/be108555-da2a-4abc-a46b-acbe8b55bd25%40app.fastmail.com",
+        "https://www.psycopg.org/docs/extras.html#fast-execution-helpers"
+      ],
+      "commit": "9a77da02712315f27baa6952be289631e60c65d5",
+      "source_version": "git:9a77da02712315f27baa6952be289631e60c65d5"
+    },
+    "fsspec": {
+      "repository": "fsspec/filesystem_spec",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "filesystem_interface": {
+          "guide": "docs/source/usage.rst",
+          "example": "docs/source/usage.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "remote_access": {
+          "guide": "docs/source/usage.rst",
+          "example": "docs/source/usage.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "authentication": {
+          "guide": "docs/source/usage.rst",
+          "example": "docs/source/usage.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "cache": {
+          "guide": "docs/source/features.rst",
+          "example": "docs/source/features.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "file_operations": {
+          "guide": "docs/source/usage.rst",
+          "example": "docs/source/usage.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "backend_limitations": {
+          "guide": "docs/source/features.rst",
+          "example": "docs/source/features.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/source/features.rst",
+          "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/docs/source/features.rst",
+          "sha256": "e4213a546ddca4b1a869c1c8ca2a7fffc89115207b2c59c7b4bde03e442e3a2e"
+        },
+        {
+          "path": "docs/source/usage.rst",
+          "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/docs/source/usage.rst",
+          "sha256": "36bf4fd9366267dd07ae00f186aa20c13da3d441a8d9b24ca65927ea4876457b"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/pyproject.toml",
+          "sha256": "05d2fe9e79676232bc1b350e3910d87a210d3f0ae124429ad6eea9b7f3e93850"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "https://arrow.apache.org/docs/python/",
+        "https://arrow.apache.org/docs/python/filesystems.html#using-fsspec-compatible-filesystems",
+        "https://fsspec.goatcounter.com/count",
+        "https://panel.holoviz.org/",
+        "https://pypi.org/project/fusepy/",
+        "https://zarr.readthedocs.io/en/stable/"
+      ],
+      "commit": "b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe",
+      "source_version": "git:b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe"
+    },
+    "pandera": {
+      "repository": "unionai-oss/pandera",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "schemas": {
+          "guide": "docs/source/dataframe_models.md",
+          "example": "docs/source/dataframe_models.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "checks": {
+          "guide": "docs/source/checks.md",
+          "example": "docs/source/checks.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "coercion": {
+          "guide": "docs/source/dataframe_models.md",
+          "example": "docs/source/dataframe_models.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "nullable": {
+          "guide": "docs/source/dataframe_schemas.md",
+          "example": "docs/source/dataframe_schemas.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "custom_checks": {
+          "guide": "docs/source/extensions.md",
+          "example": "docs/source/extensions.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "lazy_validation": {
+          "guide": "docs/source/lazy_validation.md",
+          "example": "docs/source/lazy_validation.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "backends": {
+          "guide": "docs/source/polars.md",
+          "example": "docs/source/polars.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/source/checks.md",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/checks.md",
+          "sha256": "c7a81654f5854160db9b2cd2b1078bec786932b1a9c576ebfa63904ed44699f3"
+        },
+        {
+          "path": "docs/source/dataframe_models.md",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/dataframe_models.md",
+          "sha256": "583addcab7f4ce090cb9bb48449d8bd328b11d2ae7437ff88bd3d47a8a0c0e86"
+        },
+        {
+          "path": "docs/source/dataframe_schemas.md",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/dataframe_schemas.md",
+          "sha256": "67b42fcbf1e66b94a42b15d0b9bfe56b84e5ae668486b992bdbbbe3901bd66d4"
+        },
+        {
+          "path": "docs/source/extensions.md",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/extensions.md",
+          "sha256": "2695e10660e2787662ba8084b67ae53e842b4ee0a314aa438df243da691da89c"
+        },
+        {
+          "path": "docs/source/lazy_validation.md",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/lazy_validation.md",
+          "sha256": "8afea9a183ce4014997c4714272a32d92270be1382fa4dec329aecdd98274a90"
+        },
+        {
+          "path": "docs/source/polars.md",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/polars.md",
+          "sha256": "194bae6448e6df5e9425cf829854d0f4dfcf76767e15480cf3b33f7d8c94a8d9"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/pyproject.toml",
+          "sha256": "85c65ca5f8c15e197b883f7a2a8c3e1fea5f0a32852384e2126368ef490d5dfd"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://mypy-lang.org/",
+        "https://docs.pola.rs/",
+        "https://docs.pola.rs/py-polars/html/reference/datatypes.html",
+        "https://docs.pola.rs/py-polars/html/reference/expressions/api/polars.Expr.map_elements.html",
+        "https://docs.pola.rs/py-polars/html/reference/testing.html#parametric-testing",
+        "https://docs.pola.rs/user-guide/lazy/using/",
+        "https://docs.python.org/3/library/re.html",
+        "https://docs.python.org/3/library/typing.html",
+        "https://docs.rs/regex/latest/regex/",
+        "https://github.com/pandera-dev/pandera/issues/253#issuecomment-665338337",
+        "https://numpy.org/doc/stable/user/basics.types.html",
+        "https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.astype.html",
+        "https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html#selection-by-label",
+        "https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html#selection-by-position",
+        "https://pandas.pydata.org/pandas-docs/stable/user_guide/basics.html#dtypes",
+        "https://pydantic-docs.helpmanual.io/",
+        "https://pypi.org/project/typing-extensions/",
+        "https://vita.had.co.nz/papers/tidy-data.pdf"
+      ],
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "source_version": "git:853ce6bbdbc6c623d6515cab2500624fe0939cde"
+    },
+    "dagster": {
+      "repository": "dagster-io/dagster",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "assets": {
+          "guide": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+          "example": "examples/docs_snippets/docs_snippets/guides/build/assets/asset-dependencies/asset-dependencies.py",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "dependencies": {
+          "guide": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+          "example": "examples/docs_snippets/docs_snippets/guides/build/assets/asset-dependencies/asset-dependencies.py",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "partitions": {
+          "guide": "docs/docs/examples/best-practices/partitions-vs-config.md",
+          "example": "examples/project_fully_featured/project_fully_featured/partitions.py",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "schedules": {
+          "guide": "docs/docs/dagster-basics-tutorial/5-schedules.md",
+          "example": "examples/project_multi_tenant/summit_financial/schedules.py",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "sensors": {
+          "guide": "docs/docs/guides/automate/asset-sensors.md",
+          "example": "docs/docs/guides/automate/asset-sensors.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "resources": {
+          "guide": "docs/docs/partials/_HybridResources.md",
+          "example": "examples/project_multi_tenant/shared/resources.py",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "asset_checks": {
+          "guide": "docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+          "example": "examples/docs_snippets/docs_snippets/guides/observe/alerts/generated-config/asset-check-failed-email.yaml",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "backfills": {
+          "guide": "docs/docs/examples/best-practices/partition-backfill-strategies.md",
+          "example": "examples/docs_projects/project_mini/src/project_mini/defs/partition_backfill_strategies/batched_backfill.py",
+          "example_status": "selected operation example; review before use",
+          "guide_status": "selected source exported"
+        },
+        "retries": {
+          "guide": "docs/docs/deployment/execution/run-retries.md",
+          "example": "docs/docs/deployment/execution/run-retries.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "testing": {
+          "guide": "docs/docs/guides/automate/sensors/testing-sensors.md",
+          "example": "docs/docs/guides/automate/sensors/testing-sensors.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+          "sha256": "64bfe0c262333379c9d7975bd84f6e697c373643c58b785bd1f46979d015c0f3"
+        },
+        {
+          "path": "docs/docs/dagster-basics-tutorial/5-schedules.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/dagster-basics-tutorial/5-schedules.md",
+          "sha256": "409bdca0e042f6afc548275fad3c65068a58c87c5c30eb5c257e031eba910470"
+        },
+        {
+          "path": "docs/docs/deployment/execution/run-retries.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/deployment/execution/run-retries.md",
+          "sha256": "30812d7552139063bb441f9b457df4a3400dee89d21ef5fa006ca806585aca79"
+        },
+        {
+          "path": "docs/docs/examples/best-practices/partition-backfill-strategies.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/examples/best-practices/partition-backfill-strategies.md",
+          "sha256": "ccd6038c2766e4ad4481026a396f82307794c146205ff2b96a076ccda4494dc2"
+        },
+        {
+          "path": "docs/docs/examples/best-practices/partitions-vs-config.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/examples/best-practices/partitions-vs-config.md",
+          "sha256": "2e679e7b17892b39857d702c2c210dc8b2f5b7ceed6b6c000e794df1571c49cb"
+        },
+        {
+          "path": "docs/docs/guides/automate/asset-sensors.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/guides/automate/asset-sensors.md",
+          "sha256": "900fd8bfe258dc8a991786701e53ca46361bc22b158a8bab16ed2523c741cfeb"
+        },
+        {
+          "path": "docs/docs/guides/automate/sensors/testing-sensors.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/guides/automate/sensors/testing-sensors.md",
+          "sha256": "5a50a9218928d31aaca8a46603dc82bc879ad2b1e4db5af45d7916b772b36450"
+        },
+        {
+          "path": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+          "sha256": "2e3075bd37fe4d04adc60674bfb15115e6f7eca2dfe682385178e35ba9ba08ac"
+        },
+        {
+          "path": "docs/docs/partials/_HybridResources.md",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/partials/_HybridResources.md",
+          "sha256": "64ebe67cc6cb2643c4dc017a510ea80f37468644f3e162d550695156459d9b79"
+        },
+        {
+          "path": "examples/docs_projects/project_mini/src/project_mini/defs/partition_backfill_strategies/batched_backfill.py",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/examples/docs_projects/project_mini/src/project_mini/defs/partition_backfill_strategies/batched_backfill.py",
+          "sha256": "818605fa1d43d711f627f22fdc5602cf11c5dfa109baed9a1de0abc04aa0e9d9"
+        },
+        {
+          "path": "examples/docs_snippets/docs_snippets/guides/build/assets/asset-dependencies/asset-dependencies.py",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/examples/docs_snippets/docs_snippets/guides/build/assets/asset-dependencies/asset-dependencies.py",
+          "sha256": "690cea5c94fc266c773ccb3cc225690c7eb4f2eaf15c05db9f4fd2562814d7eb"
+        },
+        {
+          "path": "examples/docs_snippets/docs_snippets/guides/observe/alerts/generated-config/asset-check-failed-email.yaml",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/examples/docs_snippets/docs_snippets/guides/observe/alerts/generated-config/asset-check-failed-email.yaml",
+          "sha256": "7e2e88b29edf9ef9788cbb4460d945d83211a7253cdadcb536d673a4cce37d07"
+        },
+        {
+          "path": "examples/project_fully_featured/project_fully_featured/partitions.py",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/examples/project_fully_featured/project_fully_featured/partitions.py",
+          "sha256": "27fda656a5c1415ee52abe64c3a132515418dbd563fdbda34840b501e42fd8b4"
+        },
+        {
+          "path": "examples/project_multi_tenant/shared/resources.py",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/examples/project_multi_tenant/shared/resources.py",
+          "sha256": "11ac2d9780ed9631c00801a7517967dd3cbff625a1fa32b487d213cc99621423"
+        },
+        {
+          "path": "examples/project_multi_tenant/summit_financial/schedules.py",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/examples/project_multi_tenant/summit_financial/schedules.py",
+          "sha256": "0d17826d440e05928000cd752f47b9980b0518476788a34d3923e711b71250c8"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/pyproject.toml",
+          "sha256": "c2be1ef3ea921705b1fd6d9ab1eb23e9980f2b7e1eb1ab57ba49bf1bc4a537e9"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://127.0.0.1:3000",
+        "http://localhost:11434",
+        "https://crontab.guru/"
+      ],
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "source_version": "git:a0120d20a284b4f133cec75b2477a66ce869b6df"
+    },
+    "dbt": {
+      "repository": "dbt-labs/docs.getdbt.com",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "models": {
+          "guide": "website/docs/docs/build/models.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "sources": {
+          "guide": "website/docs/docs/build/sources.md",
+          "example": "website/docs/docs/build/sources.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "references": {
+          "guide": "website/docs/reference/dbt-jinja-functions/ref.md",
+          "example": "website/docs/reference/dbt-jinja-functions/ref.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "incremental_models": {
+          "guide": "website/docs/docs/build/incremental-models-overview.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "snapshots": {
+          "guide": "website/docs/docs/build/snapshots.md",
+          "example": "website/docs/docs/build/snapshots.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "tests": {
+          "guide": "website/docs/docs/build/data-tests.md",
+          "example": "website/docs/docs/build/data-tests.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "contracts": {
+          "guide": "website/docs/docs/mesh/govern/model-contracts.md",
+          "example": "website/docs/docs/mesh/govern/model-contracts.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "macros": {
+          "guide": "website/docs/docs/build/jinja-macros.md",
+          "example": "website/docs/docs/build/jinja-macros.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "artifacts": {
+          "guide": "website/docs/reference/artifacts/sl-manifest.md",
+          "example": "website/docs/reference/artifacts/sl-manifest.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "adapters_versions": {
+          "guide": "website/docs/docs/supported-data-platforms.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "website/docs/docs/build/data-tests.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/data-tests.md",
+          "sha256": "61250a04f8ca85fd94e46cd57d5b25ccf5db2947f81df5ef3ca316f4b27c317f"
+        },
+        {
+          "path": "website/docs/docs/build/incremental-models-overview.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/incremental-models-overview.md",
+          "sha256": "c5059bfdc295224d924a4f9885290ebe0147538214d23297507a819b073f1c64"
+        },
+        {
+          "path": "website/docs/docs/build/jinja-macros.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/jinja-macros.md",
+          "sha256": "265f2ec6e10b65104d26336cb8d20d1cca6b41b6b78c7561b694fca7171a8f49"
+        },
+        {
+          "path": "website/docs/docs/build/models.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/models.md",
+          "sha256": "519e3c7ac604b2088c8ce23fd9d1728a40f3badc44a2c6460fa41473b1284c45"
+        },
+        {
+          "path": "website/docs/docs/build/snapshots.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/snapshots.md",
+          "sha256": "974a0a7cf73cd401d3a94018634353280557bebd09115faa21b584f70ca47d05"
+        },
+        {
+          "path": "website/docs/docs/build/sources.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/sources.md",
+          "sha256": "b98fd6ece52cd66fbfa0552fd6f0390abd328ca043e8d78e77626d7e78f9ec42"
+        },
+        {
+          "path": "website/docs/docs/mesh/govern/model-contracts.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/mesh/govern/model-contracts.md",
+          "sha256": "54c7023584714da88001b17b3dc2392499ca9e346771f56e4c8c1dba53e7633a"
+        },
+        {
+          "path": "website/docs/docs/supported-data-platforms.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/supported-data-platforms.md",
+          "sha256": "e2a488fb1414b9a6ee2960ce8d2064e5906a9202b02f3e0292dd543b354c7b39"
+        },
+        {
+          "path": "website/docs/reference/artifacts/sl-manifest.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/reference/artifacts/sl-manifest.md",
+          "sha256": "23c46f0bf43f3122fd0dd6aec60ab852711a5be3156318ad5b2da15dd1f177c9"
+        },
+        {
+          "path": "website/docs/reference/dbt-jinja-functions/ref.md",
+          "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/reference/dbt-jinja-functions/ref.md",
+          "sha256": "de8abcae562ee98aec0b10e55573ce1343c2d246b6ac4ce4684cf5682eb4f3aa"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "https://discourse.getdbt.com/t/on-the-limits-of-incrementality/303",
+        "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/data-types#struct_type",
+        "https://en.wikipedia.org/wiki/Slowly_changing_dimension#Type_2:_add_new_row",
+        "https://github.com/apache/ossie",
+        "https://github.com/dbt-labs/dbt/issues/11764",
+        "https://github.com/dbt-labs/jaffle_shop/blob/8e7c853c858018180bef1756ec93e193d9958c5b/models/staging/schema.yml#L26",
+        "https://hub.getdbt.com/calogica/dbt_expectations/latest/",
+        "https://hub.getdbt.com/dbt-labs/dbt_utils/latest/",
+        "https://hub.getdbt.com/fivetran/stripe/latest/",
+        "https://jinja.palletsprojects.com",
+        "https://jinja.palletsprojects.com/en/3.1.x/templates/#assignments",
+        "https://jinja.palletsprojects.com/en/3.1.x/templates/#expression-statement",
+        "https://jinja.palletsprojects.com/page/templates/",
+        "https://learn.getdbt.com/courses/incremental-models",
+        "https://learn.getdbt.com/courses/snapshots",
+        "https://learn.getdbt.com/learn/course/dbt-fundamentals/data-tests-30min/building-tests?page=1"
+      ],
+      "commit": "442ed7f60e646ab1243fc7ed6d6dd73300f17668",
+      "source_version": "git:442ed7f60e646ab1243fc7ed6d6dd73300f17668"
+    },
+    "airflow": {
+      "repository": "apache/airflow",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "dags": {
+          "guide": "airflow-core/docs/core-concepts/dags.rst",
+          "example": "airflow-core/docs/core-concepts/dags.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "taskflow": {
+          "guide": "airflow-core/docs/tutorial/taskflow.rst",
+          "example": "airflow-core/docs/tutorial/taskflow.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "dependencies": {
+          "guide": "airflow-core/docs/core-concepts/tasks.rst",
+          "example": "airflow-core/docs/core-concepts/tasks.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "scheduling": {
+          "guide": "airflow-core/docs/howto/timetable.rst",
+          "example": "airflow-core/docs/howto/timetable.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "retries": {
+          "guide": "airflow-core/docs/core-concepts/tasks.rst",
+          "example": "airflow-core/docs/core-concepts/tasks.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "backfills": {
+          "guide": "airflow-core/docs/core-concepts/backfill.rst",
+          "example": "airflow-core/docs/core-concepts/backfill.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "connections": {
+          "guide": "airflow-core/docs/howto/connection.rst",
+          "example": "airflow-core/docs/howto/connection.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "testing": {
+          "guide": "providers/standard/docs/operators/latest_only.rst",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "provider_integrations": {
+          "guide": "providers/postgres/docs/connections/postgres.rst",
+          "example": "providers/postgres/docs/connections/postgres.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "airflow-core/docs/core-concepts/backfill.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/backfill.rst",
+          "sha256": "0eab81e1e9e9cce3d1e569fd6be80ed755a5ee6596eb38c851679b5648095596"
+        },
+        {
+          "path": "airflow-core/docs/core-concepts/dags.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/dags.rst",
+          "sha256": "918f8ca6aa6f4de9698d5116296df03177831f239300500cd07d8e9a471a70a7"
+        },
+        {
+          "path": "airflow-core/docs/core-concepts/tasks.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/tasks.rst",
+          "sha256": "e9f454fbdfd156a7206a8ac76a1740ad0accb585270558cd26d9a4b56f938e96"
+        },
+        {
+          "path": "airflow-core/docs/howto/connection.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/howto/connection.rst",
+          "sha256": "940479aead9368b55e59349507927282a026773fd82ec7687fd4252f364d89ae"
+        },
+        {
+          "path": "airflow-core/docs/howto/timetable.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/howto/timetable.rst",
+          "sha256": "a1d66690cd8ee5230e883004b12ac51df20fd70937bd8c68682b2c18a1c5752f"
+        },
+        {
+          "path": "airflow-core/docs/tutorial/taskflow.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/tutorial/taskflow.rst",
+          "sha256": "8dfdc5caab6c28d9a2ff1b6c68f890ffd046257f4f057b1c6c34b52a278bb0c1"
+        },
+        {
+          "path": "providers/postgres/docs/connections/postgres.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/providers/postgres/docs/connections/postgres.rst",
+          "sha256": "46d2e750275a2d80af34a8f3b66aaa411a63c1943c4d6f4147a92628634b72ff"
+        },
+        {
+          "path": "providers/standard/docs/operators/latest_only.rst",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/providers/standard/docs/operators/latest_only.rst",
+          "sha256": "ae3b946315f9d6319d5c1f0348bdb2805c69db0bbd2b9015d5971f3afb8b1660"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/pyproject.toml",
+          "sha256": "a78479c98ea8dabd8ef608329ce98f3cd8b33b17d9e36a9e4ea4216307b794d7"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/params.html#use-params-to-provide-a-trigger-ui-form",
+        "https://airflow.apache.org/docs/apache-airflow/stable/security/security_model.html#capabilities-of-authenticated-ui-users.",
+        "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/UsingWithRDS.IAMDBAuth.html",
+        "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.html",
+        "https://docs.aws.amazon.com/redshift/latest/mgmt/generating-user-credentials.html",
+        "https://github.com/fernet/spec/",
+        "https://json-schema.org/",
+        "https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/security-entra-concepts",
+        "https://www.postgresql.org/docs/current/ddl-schemas.html#DDL-SCHEMAS-PATH",
+        "https://www.postgresql.org/docs/current/multibyte.html",
+        "https://www.postgresql.org/docs/current/static/libpq-connect.html#LIBPQ-CONNSTRING",
+        "https://www.psycopg.org/docs/extras.html#connection-and-cursor-subclasses",
+        "https://www.psycopg.org/psycopg3/docs/api/connections.html"
+      ],
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "source_version": "git:6920d2c25f47d4e813710e2882c2d0941eb465fc"
+    },
+    "pyspark": {
+      "repository": "apache/spark",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "dataframes": {
+          "guide": "docs/streaming/apis-on-dataframes-and-datasets.md",
+          "example": "docs/streaming/apis-on-dataframes-and-datasets.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "sql": {
+          "guide": "docs/sql-getting-started.md",
+          "example": "docs/sql-getting-started.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schemas": {
+          "guide": "docs/sql-ref-datatypes.md",
+          "example": "docs/sql-ref-datatypes.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "joins": {
+          "guide": "docs/sql-ref-syntax-qry-select-join.md",
+          "example": "docs/sql-ref-syntax-qry-select-join.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "partitioning": {
+          "guide": "docs/sql-performance-tuning.md",
+          "example": "docs/sql-performance-tuning.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "shuffles": {
+          "guide": "docs/sql-performance-tuning.md",
+          "example": "docs/sql-performance-tuning.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "query_plans": {
+          "guide": "docs/sql-performance-tuning.md",
+          "example": "docs/sql-performance-tuning.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "parquet": {
+          "guide": "docs/sql-data-sources-parquet.md",
+          "example": "docs/sql-data-sources-parquet.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "structured_streaming": {
+          "guide": "docs/structured-streaming-programming-guide.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/sql-data-sources-parquet.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-data-sources-parquet.md",
+          "sha256": "32c874bda5979e82b132f1b6a8b6d0c810a1c73ae63e5eae948001d61b25f9f3"
+        },
+        {
+          "path": "docs/sql-getting-started.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-getting-started.md",
+          "sha256": "91366f10d1cfc7e4426875d0752aadc5339661238ec44679d837f576963e3378"
+        },
+        {
+          "path": "docs/sql-performance-tuning.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-performance-tuning.md",
+          "sha256": "a9c1cd76a625189d3a7949217c243ff5bc57275328342291ed1ab2e2fad47615"
+        },
+        {
+          "path": "docs/sql-ref-datatypes.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-ref-datatypes.md",
+          "sha256": "6ed5f83d2d7e6b03d078604328e489db508dde0f9d433d8f2f51e6a6b2b035f0"
+        },
+        {
+          "path": "docs/sql-ref-syntax-qry-select-join.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-ref-syntax-qry-select-join.md",
+          "sha256": "fdb9d6e1ac79be018537279ae42dd499a08b3eaee867f71890b6965b105e4d0c"
+        },
+        {
+          "path": "docs/streaming/apis-on-dataframes-and-datasets.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/streaming/apis-on-dataframes-and-datasets.md",
+          "sha256": "bc5e178294b63cd82391446feda2d3297e2f0cfdeb72cf15d6be4cb208d6f5ba"
+        },
+        {
+          "path": "docs/structured-streaming-programming-guide.md",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/structured-streaming-programming-guide.md",
+          "sha256": "9f2d0fbbc2fe3efe8b52abbc035f77a51f239f29a52f4ad1e9c3a994c90dd946"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/pyproject.toml",
+          "sha256": "1e1f57db8bb4d0183389e571aa257e5aae3a6e44d9ed28726e0c5bdf10a1c64c"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://stackoverflow.com/questions/3295496/what-is-a-javabean-exactly",
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "https://github.com/apache/parquet-java/blob/apache-parquet-1.17.1/parquet-hadoop/src/main/java/org/apache/parquet/crypto/keytools/KmsClient.java",
+        "https://github.com/apache/parquet-java/blob/master/parquet-hadoop/README.md#class-propertiesdrivencryptofactory",
+        "https://github.com/apache/parquet-java/blob/master/parquet-hadoop/src/test/java/org/apache/parquet/crypto/keytools/samples/VaultClient.java",
+        "https://iceberg.apache.org/docs/latest/spark-getting-started/",
+        "https://issues.apache.org/jira/browse/SPARK-28650",
+        "https://issues.apache.org/jira/browse/SPARK-40193",
+        "https://issues.apache.org/jira/browse/SPARK-56677",
+        "https://parquet.apache.org",
+        "https://portal.ogc.org/files/?artifact_id=25355",
+        "https://repo1.maven.org/maven2/org/apache/parquet/parquet-hadoop/1.17.1/",
+        "https://rocksdb.org/",
+        "https://spark.apache.org/docs/latest/sql-data-sources-generic-options.html",
+        "https://www.vaultproject.io/api/secret/transit"
+      ],
+      "commit": "668ef05db4b178cfb939d4362b87120429d5b386",
+      "source_version": "git:668ef05db4b178cfb939d4362b87120429d5b386"
+    },
+    "beam": {
+      "repository": "apache/beam",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "python_sdk": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "transforms": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schemas": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "event_time": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "windows": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "watermarks": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "triggers": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "state_timers": {
+          "guide": "website/www/site/content/en/documentation/programming-guide.md",
+          "example": "website/www/site/content/en/documentation/programming-guide.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "runner_capabilities": {
+          "guide": "website/www/site/content/en/documentation/runners/jet.md",
+          "example": "website/www/site/content/en/documentation/runners/jet.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "website/www/site/content/en/documentation/programming-guide.md",
+          "url": "https://github.com/apache/beam/blob/673cf71f830be049871b3e010778e82890f1ce6b/website/www/site/content/en/documentation/programming-guide.md",
+          "sha256": "aee83c8fab0ad5af5148652f551e45b63a08ad41134a8ad8d026c5e5f1a01d19"
+        },
+        {
+          "path": "website/www/site/content/en/documentation/runners/jet.md",
+          "url": "https://github.com/apache/beam/blob/673cf71f830be049871b3e010778e82890f1ce6b/website/www/site/content/en/documentation/runners/jet.md",
+          "sha256": "7309b00074166ab4bf038f7c6e667c63b2d401aaef31ced876aaaeb08f77d85c"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "https://beam.apache.org/documentation/sdks/python-pipeline-dependencies/#pickling-and-managing-the-main-session",
+        "https://beam.apache.org/documentation/sdks/yaml-combine/",
+        "https://beam.apache.org/documentation/sdks/yaml-errors/",
+        "https://beam.apache.org/documentation/sdks/yaml-udf/",
+        "https://beam.apache.org/documentation/sdks/yaml/#providers",
+        "https://beam.apache.org/releases/javadoc/2.19.0/org/apache/beam/sdk/metrics/MetricsOptions.html",
+        "https://beam.apache.org/releases/javadoc/current/index.html?org/apache/beam/sdk/transforms/DoFn.BoundedPerElement.html",
+        "https://beam.apache.org/releases/javadoc/current/index.html?org/apache/beam/sdk/transforms/DoFn.UnboundedPerElement.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/kafka/KafkaIO.Read.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/io/range/OffsetRange.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/DoFn.ProcessElement.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/ByteKeyRangeTracker.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/GrowableOffsetRangeTracker.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/OffsetRangeTracker.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/RestrictionTracker.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/WatermarkEstimator.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/WatermarkEstimators.Manual.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/WatermarkEstimators.MonotonicallyIncreasing.html",
+        "https://beam.apache.org/releases/javadoc/current/org/apache/beam/sdk/transforms/splittabledofn/WatermarkEstimators.WallTime.html",
+        "https://beam.apache.org/releases/javadoc/{{",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.iobase.html#apache_beam.io.iobase.RestrictionTracker",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.iobase.html#apache_beam.io.iobase.WatermarkEstimator",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.restriction_trackers.html#apache_beam.io.restriction_trackers.OffsetRange",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.restriction_trackers.html#apache_beam.io.restriction_trackers.OffsetRestrictionTracker",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.watermark_estimators.html#apache_beam.io.watermark_estimators.ManualWatermarkEstimator",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.watermark_estimators.html#apache_beam.io.watermark_estimators.MonotonicWatermarkEstimator",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.io.watermark_estimators.html#apache_beam.io.watermark_estimators.WalltimeWatermarkEstimator",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.DoFn.get_input_batch_type",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.DoFn.get_output_batch_type",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.DoFn.unbounded_per_element",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.DoFn.yields_batches",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.DoFn.yields_elements",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.Flatten",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.FlattenWith",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.RestrictionProvider",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.Select",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.core.html#apache_beam.transforms.core.WatermarkEstimatorProvider",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.external.html#apache_beam.transforms.external.BeamJarExpansionService",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.external.html#apache_beam.transforms.external.ExternalTransform",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.external.html#apache_beam.transforms.external.JavaExternalTransform",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.external.html#apache_beam.transforms.external.JavaJarExpansionService",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.external.html#apache_beam.transforms.external.PayloadBuilder",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.transforms.ptransform.html#apache_beam.transforms.ptransform.PTransform.with_output_types",
+        "https://beam.apache.org/releases/pydoc/current/apache_beam.utils.shared.html",
+        "https://beam.apache.org/releases/pydoc/{{",
+        "https://blog.softwaremill.com/the-best-serialization-strategy-for-event-sourcing-9321c299632b",
+        "https://colab.sandbox.google.com/github/apache/beam/blob/master/examples/notebooks/get-started/learn_beam_basics_by_doing.ipynb",
+        "https://colab.sandbox.google.com/github/liferoad/beam/blob/learn-transforms/examples/notebooks/get-started/learn_beam_transforms_by_doing.ipynb",
+        "https://cwiki.apache.org/confluence/display/BEAM/Multi-language+Pipelines+Tips",
+        "https://cwiki.apache.org/confluence/display/BEAM/Transform+Service#TransformService-TransformsincludedintheTransformservice",
+        "https://cwiki.apache.org/confluence/display/BEAM/Transform+Service#TransformService-Upgradetransformswithoutupgradingthepipeline",
+        "https://datatracker.ietf.org/doc/html/rfc8141",
+        "https://docs.docker.com/compose/",
+        "https://docs.hazelcast.org/docs/3.12/manual/html-single/index.html#setting-up-clusters",
+        "https://docs.hazelcast.org/docs/4.0/manual/html-single/#setting-up-clusters",
+        "https://docs.python.org/3/library/typing.html#typing.NamedTuple",
+        "https://en.wikipedia.org/wiki/Augmented_Backus%E2%80%93Naur_form",
+        "https://en.wikipedia.org/wiki/MapReduce",
+        "https://github.com/apache/beam/blob/0f466e6bcd4ac8677c2bd9ecc8e6af3836b7f3b8/sdks/go/pkg/beam/pardo.go#L226",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/python/addprefix.py",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/python/javacount.py",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/python/javadatagenerator.py",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/src/main/java/org/apache/beam/examples/multilanguage/JavaCountBuilder.java",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/src/main/java/org/apache/beam/examples/multilanguage/JavaCountRegistrar.java",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/src/main/java/org/apache/beam/examples/multilanguage/JavaDataGenerator.java",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/src/main/java/org/apache/beam/examples/multilanguage/JavaPrefixBuilder.java",
+        "https://github.com/apache/beam/blob/master/examples/multi-language/src/main/java/org/apache/beam/examples/multilanguage/JavaPrefixRegistrar.java",
+        "https://github.com/apache/beam/blob/master/model/pipeline/src/main/proto/org/apache/beam/model/pipeline/v1/schema.proto",
+        "https://github.com/apache/beam/blob/master/sdks/go/pkg/beam/combine.go#L27",
+        "https://github.com/apache/beam/blob/master/sdks/go/pkg/beam/flatten.go",
+        "https://github.com/apache/beam/blob/master/sdks/go/pkg/beam/partition.go",
+        "https://github.com/apache/beam/blob/master/sdks/go/pkg/beam/pcollection.go#L39",
+        "https://github.com/apache/beam/blob/master/sdks/go/pkg/beam/pipeline.go#L62",
+        "https://github.com/apache/beam/blob/master/sdks/java/core/src/main/java/org/apache/beam/sdk/expansion/ExternalTransformRegistrar.java",
+        "https://github.com/apache/beam/blob/master/sdks/java/core/src/main/java/org/apache/beam/sdk/transforms/ExternalTransformBuilder.java",
+        "https://github.com/apache/beam/blob/master/sdks/java/core/src/main/java/org/apache/beam/sdk/util/construction/External.java",
+        "https://github.com/apache/beam/blob/master/sdks/java/core/src/test/java/org/apache/beam/sdk/util/construction/ValidateRunnerXlangTest.java",
+        "https://github.com/apache/beam/blob/master/sdks/java/extensions/python/src/main/java/org/apache/beam/sdk/extensions/python/PythonExternalTransform.java",
+        "https://github.com/apache/beam/blob/master/sdks/java/io/kafka/src/main/java/org/apache/beam/sdk/io/kafka/KafkaIO.java",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/io/kafka.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/pipeline.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/transforms/combiners.py#L523",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/transforms/core.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/transforms/external.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/transforms/sql.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/typehints/arrow_type_compatibility.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/typehints/batch.py",
+        "https://github.com/apache/beam/blob/master/sdks/python/apache_beam/typehints/pandas_type_compatibility.py",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/src/apache_beam/coders/row_coder.ts",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/src/apache_beam/serialization.ts",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/src/apache_beam/transforms/external.ts",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/src/apache_beam/transforms/group_and_combine.ts",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/src/apache_beam/transforms/internal.ts",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/src/apache_beam/transforms/python.ts",
+        "https://github.com/apache/beam/blob/master/sdks/typescript/tsconfig.json",
+        "https://github.com/apache/beam/issues/18602",
+        "https://github.com/apache/beam/issues/18721",
+        "https://github.com/apache/beam/issues/20705.",
+        "https://github.com/apache/beam/issues/20739.",
+        "https://github.com/apache/beam/issues/21031",
+        "https://github.com/apache/beam/issues/21767",
+        "https://github.com/apache/beam/issues/22964.",
+        "https://github.com/apache/beam/issues/22969",
+        "https://github.com/apache/beam/issues/23275",
+        "https://github.com/apache/beam/issues/new/choose",
+        "https://github.com/apache/beam/tree/master/sdks/go/pkg/beam/transforms",
+        "https://github.com/apache/beam/tree/master/sdks/java/core/src/main/java/org/apache/beam/sdk/coders",
+        "https://github.com/apache/beam/tree/master/sdks/python/apache_beam/coders",
+        "https://github.com/nokia/ts-serialize-closures",
+        "https://jet-start.sh/",
+        "https://jet-start.sh/download",
+        "https://json-schema.org/understanding-json-schema/reference/type",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/go/pkg/beam/core/graph/coder",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam#CrossLanguage",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam#CrossLanguagePayload",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam#ParDo",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam#UnnamedInput",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam#UnnamedOutput",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam/core/sdf#TimestampObservingWatermarkEstimator",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam/core/sdf#WallTimeWatermarkEstimator",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam/core/sdf#WatermarkEstimator",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2/go/pkg/beam/io/rtrackers/offsetrange",
+        "https://pkg.go.dev/github.com/apache/beam/sdks/v2@v2.40.0/go/pkg/beam/core/runtime/xlangx#UseAutomatedJavaExpansionService",
+        "https://s.apache.org/splittable-do-fn#heading=h.5cep9s8k4fxv"
+      ],
+      "commit": "673cf71f830be049871b3e010778e82890f1ce6b",
+      "source_version": "git:673cf71f830be049871b3e010778e82890f1ce6b"
+    },
+    "confluent_kafka": {
+      "repository": "confluentinc/confluent-kafka-python",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "producers": {
+          "guide": "docs/index.rst",
+          "example": "docs/index.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "consumers": {
+          "guide": "docs/kip-932-share-consumer.md",
+          "example": "docs/kip-932-share-consumer.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "delivery_callbacks": {
+          "guide": "docs/index.rst",
+          "example": "docs/index.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "offsets": {
+          "guide": "docs/kip-932-share-consumer.md",
+          "example": "docs/kip-932-share-consumer.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "consumer_groups": {
+          "guide": "docs/kip-932-share-consumer.md",
+          "example": "docs/kip-932-share-consumer.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "rebalances": {
+          "guide": "docs/kip-932-share-consumer.md",
+          "example": "docs/kip-932-share-consumer.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "transactions": {
+          "guide": "docs/index.rst",
+          "example": "docs/index.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "serialization": {
+          "guide": "src/confluent_kafka/serializing_producer.py",
+          "example": "src/confluent_kafka/serializing_producer.py",
+          "example_status": "example syntax found in selected guide",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/index.rst",
+          "url": "https://github.com/confluentinc/confluent-kafka-python/blob/4d306865a29fdec0162136265ed02ef2a745b146/docs/index.rst",
+          "sha256": "5d6839f6b6c579e1a53bdad702898391b6b9076e2c86772f17e13198194e50fa"
+        },
+        {
+          "path": "docs/kip-932-share-consumer.md",
+          "url": "https://github.com/confluentinc/confluent-kafka-python/blob/4d306865a29fdec0162136265ed02ef2a745b146/docs/kip-932-share-consumer.md",
+          "sha256": "2605a1961741262721060bee7d083b27b50af2d96f86994ecadb573a880e66c9"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/confluentinc/confluent-kafka-python/blob/4d306865a29fdec0162136265ed02ef2a745b146/pyproject.toml",
+          "sha256": "f3787a79d453f7ac9236e3e7c20b8a82db05e14ecf20984dd73c25afa46a00d6"
+        },
+        {
+          "path": "src/confluent_kafka/serializing_producer.py",
+          "url": "https://github.com/confluentinc/confluent-kafka-python/blob/4d306865a29fdec0162136265ed02ef2a745b146/src/confluent_kafka/serializing_producer.py",
+          "sha256": "dc6b5165ef7d87655868dfdddc66c9945da48a5a7f9ad15ff51af65bfc17557b"
+        }
+      ],
+      "issues": [
+        "docs/index.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "dependency_links": [
+        "https://cwiki.apache.org/confluence/display/KAFKA/KIP-848%3A+The+Next+Generation+of+the+Consumer+Rebalance+Protocol",
+        "https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka",
+        "https://docs.confluent.io/platform/current/clients/share-consumers.html",
+        "https://github.com/confluentinc/confluent-kafka-python/tree/master/examples",
+        "https://github.com/confluentinc/librdkafka/blob/master/INTRODUCTION.md#share-consumers-queues-for-kafka",
+        "https://github.com/edenhill/librdkafka/blob/master/CONFIGURATION.md",
+        "https://github.com/edenhill/librdkafka/blob/master/STATISTICS.md",
+        "https://github.com/edenhill/librdkafka/wiki/Statistics"
+      ],
+      "commit": "4d306865a29fdec0162136265ed02ef2a745b146",
+      "source_version": "git:4d306865a29fdec0162136265ed02ef2a745b146"
+    },
+    "pyiceberg": {
+      "repository": "apache/iceberg-python",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "catalogs": {
+          "guide": "mkdocs/docs/configuration.md",
+          "example": "mkdocs/docs/configuration.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schemas": {
+          "guide": "pyiceberg/table/update/schema.py",
+          "example": "pyiceberg/table/update/schema.py",
+          "example_status": "example syntax found in selected guide",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "selected source exported"
+        },
+        "partitioning": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "reads_writes": {
+          "guide": "mkdocs/docs/api.md",
+          "example": "mkdocs/docs/api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "snapshots": {
+          "guide": "mkdocs/docs/api.md",
+          "example": "mkdocs/docs/api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schema_evolution": {
+          "guide": "mkdocs/docs/api.md",
+          "example": "mkdocs/docs/api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "maintenance": {
+          "guide": "mkdocs/docs/api.md",
+          "example": "mkdocs/docs/api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "concurrency": {
+          "guide": "mkdocs/docs/api.md",
+          "example": "mkdocs/docs/api.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "mkdocs/docs/api.md",
+          "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/mkdocs/docs/api.md",
+          "sha256": "f2c914eaaae74f1a32a14bffdd29f765ca35259386c3b6a21af4b102923a22ad"
+        },
+        {
+          "path": "mkdocs/docs/configuration.md",
+          "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/mkdocs/docs/configuration.md",
+          "sha256": "d6f7ff08aae15b73c61305ead1128fee60f285b9c8e6f18a754ea954f03633a2"
+        },
+        {
+          "path": "pyiceberg/table/update/schema.py",
+          "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/pyiceberg/table/update/schema.py",
+          "sha256": "2237df0901c7c34ec07bae5ecd6c49b8e7d37a54f08307d362ac86b4bfa484e0"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/pyproject.toml",
+          "sha256": "db4c305cb9ad4983cea7fa9964dd14126b7f534f04c38c337bdb7fdb03c141ac"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://0.0.0.0:4443",
+        "http://127.0.0.1:8181",
+        "http://127.0.0.1:9000",
+        "http://localhost/",
+        "http://localhost:30080/realms/",
+        "http://localhost:9000",
+        "http://my.proxy.com:8080",
+        "http://my.signer:8080/s3",
+        "http://rest-catalog/ws/",
+        "http://www.apache.org/licenses/LICENSE-2.0",
+        "https://10.0.19.25/",
+        "https://aka.ms/onelakeircdocs",
+        "https://arrow.apache.org/",
+        "https://arrow.apache.org/docs/python/filesystems.html#azure-storage-file-system",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.RecordBatchReader.html",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.fs.S3FileSystem.html",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.large_binary.html",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.large_list.html",
+        "https://arrow.apache.org/docs/python/generated/pyarrow.large_string.html",
+        "https://auth-service/cc",
+        "https://auth.example.com/oauth/token",
+        "https://biglake.googleapis.com/iceberg/v1/restcatalog",
+        "https://console.cloud.google.com/biglake/metastore/catalogs",
+        "https://cos.ap-guangzhou.myqcloud.com",
+        "https://datafusion.apache.org/",
+        "https://datafusion.apache.org/python/user-guide/io/table_provider.html",
+        "https://datapythonista.me/blog/pandas-20-and-the-arrow-revolution-part-i",
+        "https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html",
+        "https://docs.bodo.ai/latest/quick_start/quickstart_local_iceberg/",
+        "https://docs.daft.ai/en/stable/io/iceberg/",
+        "https://docs.google.com/document/d/1bE1DcEGNzZAMiVJSZ0X1wElKLNkT9kRkk0hDlfkXzvU/edit#heading=h.ibflcctc9i1d",
+        "https://docs.python.org/3/library/concurrent.futures.html#threadpoolexecutor",
+        "https://docs.ray.io/en/latest/data/api/dataset.html",
+        "https://docs.sqlalchemy.org/en/20/core/engines.html#backend-specific-urls",
+        "https://docs.sqlalchemy.org/en/20/core/engines.html#sqlalchemy.create_engine.params.echo",
+        "https://docs.sqlalchemy.org/en/20/core/engines.html#sqlalchemy.create_engine.params.pool_pre_ping",
+        "https://github.com/apache/arrow/blob/639201bfa412db26ce45e73851432018af6c945e/python/pyarrow/_s3fs.pyx#L110",
+        "https://github.com/apache/arrow/pull/47609",
+        "https://github.com/apache/datafusion/issues/17374",
+        "https://github.com/apache/iceberg-python/issues/1551",
+        "https://github.com/apache/iceberg-python/issues/2152",
+        "https://github.com/apache/iceberg-python/issues/270",
+        "https://github.com/apache/iceberg-python/pull/473",
+        "https://github.com/azure/azurite",
+        "https://github.com/fsspec/adlfs/blob/adb9c53b74a0d420625b86dd00fbe615b43201d2/adlfs/spec.py#L125",
+        "https://glue.",
+        "https://glue.us-east-1.amazonaws.com",
+        "https://huggingface.co",
+        "https://iceberg.apache.org/docs/latest/aws/#object-store-file-layout",
+        "https://iceberg.apache.org/spec/#avro",
+        "https://iceberg.apache.org/spec/#orc",
+        "https://iceberg.apache.org/spec/#parquet",
+        "https://iceberg.apache.org/spec/#partition-evolution",
+        "https://iceberg.apache.org/spec/#snapshots",
+        "https://iceberg.apache.org/spec/#sorting",
+        "https://iceberg.apache.org/spec/#table-metadata-fields",
+        "https://iceberg.apache.org/spec/?column-projection#identifier-field-ids",
+        "https://iceberg.apache.org/spec/?h=name+mapping#name-mapping-serialization",
+        "https://iceberg.apache.org/terms/#catalog",
+        "https://learn.microsoft.com/en-us/azure/developer/python/sdk/authentication/credential-chains?tabs=dac#defaultazurecredential-overview",
+        "https://learn.microsoft.com/en-us/azure/storage/common/storage-configure-connection-string",
+        "https://onelake.table.fabric.microsoft.com/iceberg",
+        "https://parquet.apache.org/",
+        "https://parquet.apache.org/docs/concepts/",
+        "https://py.iceberg.apache.org/configuration/",
+        "https://repost.aws/knowledge-center/http-5xx-errors-s3",
+        "https://rest-catalog/ws",
+        "https://rest-catalog/ws/",
+        "https://rest-server:8181/",
+        "https://s3.oss-your-bucket-region.aliyuncs.com/",
+        "https://urllib3.readthedocs.io/en/latest/reference/urllib3.util.html#urllib3.util.Retry",
+        "https://www.alibabacloud.com/help/en/oss/developer-reference/use-amazon-s3-sdks-to-access-oss"
+      ],
+      "commit": "e3564a54c10960307147377c578680276865ed18",
+      "source_version": "git:e3564a54c10960307147377c578680276865ed18"
+    },
+    "great_expectations": {
+      "repository": "great-expectations/great_expectations",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "data_sources": {
+          "guide": "docs/docusaurus/docs/core/connect_to_data/connect_to_data.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "batches": {
+          "guide": "docs/docusaurus/docs/core/define_expectations/retrieve_a_batch_of_test_data.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "expectation_suites": {
+          "guide": "docs/docusaurus/docs/core/define_expectations/organize_expectation_suites.md",
+          "example": "docs/docusaurus/docs/core/define_expectations/organize_expectation_suites.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "validation_definitions": {
+          "guide": "docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+          "example": "docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "checkpoints": {
+          "guide": "docs/docusaurus/docs/core/trigger_actions_based_on_results/run_a_checkpoint.md",
+          "example": "docs/docusaurus/docs/core/trigger_actions_based_on_results/run_a_checkpoint.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "validation_results": {
+          "guide": "great_expectations/core/expectation_validation_result.py",
+          "example": "great_expectations/core/expectation_validation_result.py",
+          "example_status": "example syntax found in selected guide",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "selected source exported"
+        },
+        "data_docs": {
+          "guide": "docs/docusaurus/docs/core/configure_project_settings/configure_data_docs/configure_data_docs.md",
+          "example": "docs/docusaurus/docs/core/configure_project_settings/configure_data_docs/configure_data_docs.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/docusaurus/docs/core/configure_project_settings/configure_data_docs/configure_data_docs.md",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/configure_project_settings/configure_data_docs/configure_data_docs.md",
+          "sha256": "1d4dc289498021d1e2969a1facaee48ef6dadcc457e6b9b46012626bf09375b6"
+        },
+        {
+          "path": "docs/docusaurus/docs/core/connect_to_data/connect_to_data.md",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/connect_to_data/connect_to_data.md",
+          "sha256": "3732368de25c5f4e08c181a24ce5b58bd10edfd5558f6ddac4814d6bce4ba83f"
+        },
+        {
+          "path": "docs/docusaurus/docs/core/define_expectations/organize_expectation_suites.md",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/define_expectations/organize_expectation_suites.md",
+          "sha256": "13ca0320c156e345774bd8ea5f61250ce3bb08443a73ed54b857f0a4fd057349"
+        },
+        {
+          "path": "docs/docusaurus/docs/core/define_expectations/retrieve_a_batch_of_test_data.md",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/define_expectations/retrieve_a_batch_of_test_data.md",
+          "sha256": "cc0aff8901111efdd4d87ee9db531a3096f5dd6a824be0ed2636679f5f9bc509"
+        },
+        {
+          "path": "docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+          "sha256": "970fafc0a024cda7b4fb0752f790eb8fdd5ccece7b0f78e1798002eb3b941f85"
+        },
+        {
+          "path": "docs/docusaurus/docs/core/trigger_actions_based_on_results/run_a_checkpoint.md",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/docs/docusaurus/docs/core/trigger_actions_based_on_results/run_a_checkpoint.md",
+          "sha256": "c7b51a1c73d14e93a3943d36944a6d1e5f305f6949d5aba2cb52fe1dc1bf403d"
+        },
+        {
+          "path": "great_expectations/core/expectation_validation_result.py",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/great_expectations/core/expectation_validation_result.py",
+          "sha256": "18420a2c3e9a8ccaf9e99a4c7eed4dbb86b8c5dca3406673fab8796aaa845363"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/pyproject.toml",
+          "sha256": "46823226bab055079d765de32ec34a345e0f7a4c27b89bcf258cf0215fadc9dd"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [],
+      "commit": "e9adc77e24df0feb4ecdbdf80508f33f12eee414",
+      "source_version": "git:e9adc77e24df0feb4ecdbdf80508f33f12eee414"
+    },
+    "dask": {
+      "repository": "dask/dask",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "dataframes": {
+          "guide": "docs/source/dataframe.rst",
+          "example": "docs/source/dataframe.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "delayed_tasks": {
+          "guide": "docs/source/delayed.rst",
+          "example": "docs/source/delayed.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "partitions": {
+          "guide": "docs/source/dataframe-design.rst",
+          "example": "docs/source/dataframe-design.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "shuffles": {
+          "guide": "docs/source/dataframe-groupby.rst",
+          "example": "docs/source/dataframe-groupby.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "distributed_scheduling": {
+          "guide": "docs/source/scheduling.rst",
+          "example": "docs/source/scheduling.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "memory": {
+          "guide": "docs/source/best-practices.rst",
+          "example": "docs/source/best-practices.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "diagnostics": {
+          "guide": "docs/source/diagnostics-local.rst",
+          "example": "docs/source/diagnostics-local.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "best_practices": {
+          "guide": "docs/source/best-practices.rst",
+          "example": "docs/source/best-practices.rst",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/source/best-practices.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/best-practices.rst",
+          "sha256": "f2f67f8d9fb528f56852045345648312ef9d52153ba621cf67b7a096edd084d6"
+        },
+        {
+          "path": "docs/source/dataframe-design.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/dataframe-design.rst",
+          "sha256": "489f9384bbcb761bd508263fcdf9d17e5a9d8fcfed3b8246a2d2c58ad869f76a"
+        },
+        {
+          "path": "docs/source/dataframe-groupby.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/dataframe-groupby.rst",
+          "sha256": "fab2ecc9b4601ab7dc26500db5f5d59cff0928c3e69cfa55e215097d44fd6431"
+        },
+        {
+          "path": "docs/source/dataframe.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/dataframe.rst",
+          "sha256": "8ded5f87cc1183b0bad91de2618bd781bb058d9352d34a5793a21939796ba160"
+        },
+        {
+          "path": "docs/source/delayed.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/delayed.rst",
+          "sha256": "9bef9f055371d2b35dd1c6978ad14b95658a6f03c7e730bc66a2b2ca2cebdea8"
+        },
+        {
+          "path": "docs/source/diagnostics-local.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/diagnostics-local.rst",
+          "sha256": "7f69c6b45fc077f4fb72b45d7a73467f6fc8628bfd3b57765095e9c188e34cd6"
+        },
+        {
+          "path": "docs/source/scheduling.rst",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/scheduling.rst",
+          "sha256": "122b86ce0c17598b539a4dd80c873ea7f8bc61e868798ac60cd04b4db7b03d37"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/pyproject.toml",
+          "sha256": "8c678ee7776a134ba3c5b89bd1f0889d41dbefb3b17c12a1d82dbb3da7eb8110"
+        }
+      ],
+      "issues": [
+        "docs/source/best-practices.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "docs/source/delayed.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "docs/source/diagnostics-local.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "dependency_links": [
+        "https://blog.dask.org/2021/11/02/choosing-dask-chunk-sizes",
+        "https://coiled.io/?utm_source=dask-docs&utm_medium=dataframe",
+        "https://distributed.dask.org/en/latest/",
+        "https://docs.coiled.io/user_guide/datashader.html?utm_source=dask-docs&utm_medium=dataframe",
+        "https://docs.coiled.io/user_guide/uber-lyft.html?utm_source=dask-docs&utm_medium=dataframe",
+        "https://docs.coiled.io/user_guide/xgboost.html?utm_source=dask-docs&utm_medium=dataframe",
+        "https://docs.dask.org/en/stable/graphs.html#avoid-holding-the-gil",
+        "https://docs.dask.org/en/stable/scheduling.html#local-processes",
+        "https://docs.python.org/3/glossary.html#term-global-interpreter-lock",
+        "https://docs.python.org/3/library/multiprocessing.html#programming-guidelines",
+        "https://en.wikipedia.org/wiki/GeoTIFF",
+        "https://examples.dask.org/dataframe.html",
+        "https://examples.dask.org/delayed.html",
+        "https://github.com/dask/partd",
+        "https://github.com/joblib/loky",
+        "https://ipyparallel.readthedocs.io/en/latest/examples/Futures.html#Executors",
+        "https://mpi4py.readthedocs.io/en/latest/mpi4py.futures.html",
+        "https://orc.apache.org/",
+        "https://parquet.apache.org/",
+        "https://portal.hdfgroup.org/display/HDF5/HDF5",
+        "https://www.youtube.com/embed/AT2XtFehFSQ",
+        "https://www.youtube.com/embed/Gvuf6gSGA9M",
+        "https://www.youtube.com/embed/SHqFmynRxVU",
+        "https://zarr.readthedocs.io/en/stable/"
+      ],
+      "commit": "6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30",
+      "source_version": "git:6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30"
+    },
+    "delta_rs": {
+      "repository": "delta-io/delta-rs",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "reads": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "writes": {
+          "guide": "docs/usage/appending-overwriting-delta-lake-table.md",
+          "example": "docs/usage/appending-overwriting-delta-lake-table.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "merge": {
+          "guide": "docs/usage/merging-tables.md",
+          "example": "docs/usage/merging-tables.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "update_delete": {
+          "guide": "docs/usage/deleting-rows-from-delta-lake-table.md",
+          "example": "docs/usage/deleting-rows-from-delta-lake-table.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schema_changes": {
+          "guide": "docs/api/schema.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "table_versions": {
+          "guide": "docs/usage/loading-table.md",
+          "example": "docs/usage/loading-table.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "optimization": {
+          "guide": "docs/api/delta_table/delta_table_optimizer.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "vacuum": {
+          "guide": null,
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "missing"
+        },
+        "storage_configuration": {
+          "guide": "docs/api/storage.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "docs/api/delta_table/delta_table_optimizer.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/api/delta_table/delta_table_optimizer.md",
+          "sha256": "833e0a4896924a289310bba5e9063e6fecc75233f8de9effc96333a17d0618a2"
+        },
+        {
+          "path": "docs/api/schema.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/api/schema.md",
+          "sha256": "3e16028a1ea306f05cdb39149f5a4ea5ab407d85eb4f7c613bfa08b1e4852595"
+        },
+        {
+          "path": "docs/api/storage.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/api/storage.md",
+          "sha256": "33dd0a2aa820d4032cd0c1b43e48f419ffec0e1e882ab141bf84ed5916790819"
+        },
+        {
+          "path": "docs/usage/appending-overwriting-delta-lake-table.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/appending-overwriting-delta-lake-table.md",
+          "sha256": "8320b4cb6d202723f58db5fff418935349be1d149b20edb2f4b8bd24a407c691"
+        },
+        {
+          "path": "docs/usage/deleting-rows-from-delta-lake-table.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/deleting-rows-from-delta-lake-table.md",
+          "sha256": "4ffe6f6400322fb0d54c51be796fc05b20ec6b29de36f6de9b152e59fbed7e5f"
+        },
+        {
+          "path": "docs/usage/loading-table.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/loading-table.md",
+          "sha256": "645ac74fd802df0e13cf732a28de8b1318d95db955ccbeb665058153c4b5acd0"
+        },
+        {
+          "path": "docs/usage/merging-tables.md",
+          "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/merging-tables.md",
+          "sha256": "50f3401377934be2fb9bc585a6d11148679ae1aa59853aacad81fa2a6d7c5f38"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://localhost:8080",
+        "https://adb-1234567890.XX.azuredatabricks.net",
+        "https://delta-io.github.io/delta-rs/api/delta_table/#deltalake.DeltaTable.delete",
+        "https://delta-io.github.io/delta-rs/api/delta_table/delta_table_merger/",
+        "https://docs.rs/object_store/latest/object_store/aws/enum.AmazonS3ConfigKey.html#variants",
+        "https://docs.rs/object_store/latest/object_store/azure/enum.AzureConfigKey.html#variants",
+        "https://docs.rs/object_store/latest/object_store/gcp/enum.GoogleConfigKey.html#variants"
+      ],
+      "commit": "dc415dc0a0d2467334c6438c6e098b76d54b7b20",
+      "source_version": "git:dc415dc0a0d2467334c6438c6e098b76d54b7b20"
+    },
+    "openlineage": {
+      "repository": "OpenLineage/OpenLineage",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "python_client": {
+          "guide": "website/docs/client/python/usage.md",
+          "example": "website/docs/client/python/usage.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "jobs_runs_datasets": {
+          "guide": "website/docs/spec/run-cycle.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "events": {
+          "guide": "website/docs/spec/object-model.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "facets": {
+          "guide": "website/docs/spec/facets/facets.md",
+          "example": "website/docs/spec/facets/facets.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "transports": {
+          "guide": "website/docs/integrations/spark/configuration/transport.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        },
+        "configuration": {
+          "guide": "website/docs/client/python/configuration.md",
+          "example": "website/docs/client/python/configuration.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "integrations": {
+          "guide": "website/docs/integrations/spark/spark.md",
+          "example": null,
+          "example_status": "missing; manual follow-up required",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/pyproject.toml",
+          "sha256": "87246887ea171b5a1983733da5f70ec05ca5f023d43f1ad7a453baeabae47b84"
+        },
+        {
+          "path": "website/docs/client/python/configuration.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/client/python/configuration.md",
+          "sha256": "2172c1ccb4271e5e64b378aa2f0bc6faec328f87982d4232ecb4e998dd8f77ca"
+        },
+        {
+          "path": "website/docs/client/python/usage.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/client/python/usage.md",
+          "sha256": "1c656d342db6cd84ad6472067010037f5c8999cbfd8d67b758b2f183e25f20fb"
+        },
+        {
+          "path": "website/docs/integrations/spark/configuration/transport.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/integrations/spark/configuration/transport.md",
+          "sha256": "36973bf551ab182beb222928f8e61e5709c7adcccc39d8da9eaf2833967cc9fe"
+        },
+        {
+          "path": "website/docs/integrations/spark/spark.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/integrations/spark/spark.md",
+          "sha256": "f95843d62422db6cd4cf169b9bf5fdd0a89efb0d43d871c82e16d63a43e22200"
+        },
+        {
+          "path": "website/docs/spec/facets/facets.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/spec/facets/facets.md",
+          "sha256": "ab5ac54b788f039c1205fe723b45541bf486e6d5b74a8aa828613e59dd0c8b0e"
+        },
+        {
+          "path": "website/docs/spec/object-model.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/spec/object-model.md",
+          "sha256": "b5142d6e32cef4ee5389cca7a8b2b93bcddc6244881960420045223f2787635e"
+        },
+        {
+          "path": "website/docs/spec/run-cycle.md",
+          "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/spec/run-cycle.md",
+          "sha256": "94358b9dde1c013d1489bcd9841e7b56300cf33bc37f3384766cdb42af59b2a1"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "http://`,",
+        "http://another-backend:5000",
+        "http://backend:5000",
+        "http://example.com",
+        "http://example.com/api",
+        "http://localhost:3000`.",
+        "http://localhost:5000",
+        "http://localhost:5050",
+        "http://mymarquez.host:5000",
+        "https://`",
+        "https://airflow.apache.org/",
+        "https://auth.example.com/token",
+        "https://backend:5000",
+        "https://custom-s3-endpoint.com",
+        "https://custom-storage.example.com",
+        "https://datatracker.ietf.org/doc/draft-ietf-uuidrev-rfc4122bis/",
+        "https://datatracker.ietf.org/doc/html/rfc6749#section-2.3.1",
+        "https://datatracker.ietf.org/doc/html/rfc6749#section-4.4",
+        "https://docs.aws.amazon.com/general/latest/gr/datazone.html#datazone_region",
+        "https://docs.confluent.io/platform/current/clients/confluent-kafka-python/html/index.html#kafka-client-configuration",
+        "https://en.wikipedia.org/wiki/Universally_unique_identifier",
+        "https://filesystem-spec.readthedocs.io/",
+        "https://github.com/MarquezProject/marquez.git",
+        "https://github.com/OpenLineage/OpenLineage/blob/main/client/python/openlineage/client/transport/transport.py",
+        "https://github.com/OpenLineage/OpenLineage/blob/main/client/python/tests/test_http.py",
+        "https://github.com/OpenLineage/OpenLineage/blob/main/spec/OpenLineage.json",
+        "https://github.com/OpenLineage/OpenLineage/blob/v1-0-0/client",
+        "https://github.com/OpenLineage/OpenLineage/tree/main/integration#openlineage-integrations",
+        "https://github.com/openlineage-user",
+        "https://github.com/org/repo",
+        "https://github.com/org/repo`",
+        "https://github.com/some/airflow/dags/example/user_trends.py",
+        "https://iam.cloud.ibm.com/identity/token",
+        "https://myapp.com",
+        "https://openlineage.io/apidocs/openapi/",
+        "https://raw.githubusercontent.com/OpenLineage/OpenLineage/main/spec/OpenLineage.json#/definitions/MyCustomJobFacet",
+        "https://s3.amazonaws.com",
+        "https://swagger.io/docs/specification/using-ref/"
+      ],
+      "commit": "a5fba2187b4d34bd7b8b792b35eacf9089474486",
+      "source_version": "git:a5fba2187b4d34bd7b8b792b35eacf9089474486"
+    },
+    "sqlglot": {
+      "repository": "tobymao/sqlglot",
+      "requested_ref": "default branch at first run",
+      "topics": {
+        "parsing": {
+          "guide": "README.md",
+          "example": "README.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "expression_trees": {
+          "guide": "posts/ast_primer.md",
+          "example": "posts/ast_primer.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "dialect_translation": {
+          "guide": "README.md",
+          "example": "README.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        },
+        "schema_analysis": {
+          "guide": "sqlglot/schema.py",
+          "example": "sqlglot/schema.py",
+          "example_status": "example syntax found in selected guide",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "selected source exported"
+        },
+        "lineage": {
+          "guide": "sqlglot/lineage.py",
+          "example": "sqlglot/lineage.py",
+          "example_status": "example syntax found in selected guide",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "selected source exported"
+        },
+        "optimizer_rules": {
+          "guide": "sqlglot/optimizer/optimizer.py",
+          "example": "sqlglot/optimizer/optimizer.py",
+          "example_status": "example syntax found in selected guide",
+          "guide_kind": "API signatures/docstrings",
+          "guide_status": "selected source exported"
+        },
+        "limitations": {
+          "guide": "README.md",
+          "example": "README.md",
+          "example_status": "example syntax found in selected guide",
+          "guide_status": "selected source exported"
+        }
+      },
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/README.md",
+          "sha256": "2cfcf61e380b21d89a06e5615b3200370dff6841d3021c9bd96ba874823f5481"
+        },
+        {
+          "path": "posts/ast_primer.md",
+          "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/posts/ast_primer.md",
+          "sha256": "70ab915d4dada6fe64b188ee1a0c303ea7d26929474d2d9554f37d769a3ff1a1"
+        },
+        {
+          "path": "pyproject.toml",
+          "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/pyproject.toml",
+          "sha256": "7dcb1bda5a5fc983d98e0031a023d4447a298743e5159b56dcb4e7920e4cb059"
+        },
+        {
+          "path": "sqlglot/lineage.py",
+          "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/sqlglot/lineage.py",
+          "sha256": "8726b386a4b7bd6be8e491f7073ab3c553c61112cfd87da85b0a9e06fc667c2e"
+        },
+        {
+          "path": "sqlglot/optimizer/optimizer.py",
+          "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/sqlglot/optimizer/optimizer.py",
+          "sha256": "ebc8702580794305a8c1184072b3d540d23d7e2da1fc4144a0f48ee709830607"
+        },
+        {
+          "path": "sqlglot/schema.py",
+          "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/sqlglot/schema.py",
+          "sha256": "766562153b8244edf0c6e5169ef6cf829b3827f7c9ae61727fd0ae831ec682fd"
+        }
+      ],
+      "issues": [],
+      "dependency_links": [
+        "https://arrow.apache.org/docs/index.html",
+        "https://cloud.google.com/bigquery/",
+        "https://duckdb.org/",
+        "https://github.com/TobikoData/sqlmesh",
+        "https://github.com/apache/superset",
+        "https://github.com/dagster-io/dagster",
+        "https://github.com/dateutil/dateutil",
+        "https://github.com/dlt-hub/dlt",
+        "https://github.com/eakmanrq/sqlframe",
+        "https://github.com/fugue-project/fugue",
+        "https://github.com/ibis-project/ibis",
+        "https://github.com/kelsin/mysql-mimic",
+        "https://github.com/marsupialtail/quokka",
+        "https://github.com/moj-analytical-services/splink",
+        "https://github.com/pinterest/querybook",
+        "https://github.com/tobymao/sqlglot/blob/b0e8dc96ba179edb1776647b5bde4e704238b44d/sqlglot/errors.py#L9",
+        "https://github.com/tobymao/sqlglot/blob/main/CONTRIBUTING.md",
+        "https://github.com/tobymao/sqlglot/blob/main/benchmarks/parse.py",
+        "https://github.com/tobymao/sqlglot/blob/main/posts/ast_primer.md",
+        "https://github.com/tobymao/sqlglot/blob/main/posts/onboarding.md",
+        "https://github.com/tobymao/sqlglot/blob/main/posts/python_sql_engine.md",
+        "https://github.com/tobymao/sqlglot/blob/main/posts/sql_diff.md",
+        "https://github.com/tobymao/sqlglot/blob/main/sqlglot/dialects/__init__.py",
+        "https://github.com/tobymao/sqlglot/blob/main/sqlglot/optimizer/optimizer.py",
+        "https://github.com/tobymao/sqlglot/blob/main/tests/",
+        "https://github.com/tobymao/sqlglot/tree/main/sqlglot/dialects",
+        "https://github.com/tobymao/sqlglot/tree/main/sqlglot/optimizer",
+        "https://pandas.pydata.org/",
+        "https://pdoc.dev/",
+        "https://prestodb.io/",
+        "https://pypi.org/project/sqlglot-maxcompute",
+        "https://pypi.org/project/ydb-sqlglot-plugin",
+        "https://spark.apache.org/",
+        "https://sqlglot.com/",
+        "https://tobikodata.com/slack",
+        "https://trino.io/",
+        "https://visjs.github.io/vis-network/docs/network/",
+        "https://www.databricks.com/",
+        "https://www.snowflake.com/en/"
+      ],
+      "commit": "bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab",
+      "source_version": "git:bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab"
+    }
+  }
+}

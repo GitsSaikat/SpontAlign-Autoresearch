@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate mixed text and tabular records"
+  short_description: "Generate mixed text and tabular records"
+  default_prompt: "Use $sa-dgv-generate-mixed-structured-records to combine sampled fields and generated text under a coherent record schema."

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-construct-real-time-vintages",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sdmx1-0006",
+      "source_sha256": "f05eefa622aeb1daaf3913ad680ee6b922169cb635c5337f9ae9793df36da6d6",
+      "start_line": 1257,
+      "end_line": 1793,
+      "url": "https://github.com/khaeru/sdmx/blob/beaac45bd1e8ad15fb4525d3373d3bacbb3dece0/doc/walkthrough.rst",
+      "file": "sdmx1.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sdmx1-0005",
+      "source_sha256": "f05eefa622aeb1daaf3913ad680ee6b922169cb635c5337f9ae9793df36da6d6",
+      "start_line": 540,
+      "end_line": 1251,
+      "url": "https://github.com/khaeru/sdmx/blob/beaac45bd1e8ad15fb4525d3373d3bacbb3dece0/doc/sources.rst",
+      "file": "sdmx1.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tsibble-0007",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 494,
+      "end_line": 644,
+      "url": "https://cran.r-project.org/src/contrib/tsibble_1.2.0.tar.gz#man/tsibble.Rd",
+      "file": "tsibble.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsforecast-0006",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 1611,
+      "end_line": 1909,
+      "url": "https://github.com/Nixtla/statsforecast/blob/264166ec0ddbfd481ee8e0b71e5ca42d2c0676fc/nbs/docs/tutorials/MultipleSeasonalities.ipynb",
+      "file": "statsforecast.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsforecast-0005",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 1374,
+      "end_line": 1605,
+      "url": "https://github.com/Nixtla/statsforecast/blob/264166ec0ddbfd481ee8e0b71e5ca42d2c0676fc/nbs/docs/tutorials/IntermittentData.ipynb",
+      "file": "statsforecast.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

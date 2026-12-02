@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-allocation-robustness",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "riskfolio_lib:10",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 2125,
+      "end_line": 2732,
+      "url": "https://github.com/dcajasn/Riskfolio-Lib/blob/344b899eb72e5636330647f08e3c5d88a8f71a84/docs/source/riskfoliolib/portfolio.rst",
+      "file": "riskfolio_lib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "riskfolio_lib:13",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 3367,
+      "end_line": 10022,
+      "url": "https://github.com/dcajasn/Riskfolio-Lib/blob/344b899eb72e5636330647f08e3c5d88a8f71a84/riskfolio/src/Portfolio.py",
+      "file": "riskfolio_lib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:19",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 7067,
+      "end_line": 7299,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/examples/mean_risk/plot_9_uncertainty_set.py",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:18",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 6922,
+      "end_line": 7054,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/docs/user_guide/uncertainty_set.rst",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cvxportfolio:44",
+      "source_sha256": "30e98d34811fab87f44c5a544a64dbca3f2af0bf17ede7be807bccb7cedb4e8b",
+      "start_line": 10632,
+      "end_line": 10801,
+      "url": "https://github.com/cvxgrp/cvxportfolio/blob/351c782b9b8b395c1a5f886b77e0d55f1bc9396e/examples/risk_models.py",
+      "file": "cvxportfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

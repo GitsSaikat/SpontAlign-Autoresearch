@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-study-social-effect-transport",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "40ddecb5170c62e6bf527f7a574bddc6c33cdb6695d283ed8c0a050ab7404841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1297,
+      "end_line": 1539,
+      "source_label": "man/svyglm.Rd",
+      "excerpt_sha256": "32329d53fe4be0c8c177c498bf50724ac4ee8a75f41eeb4a82029c35247f9854",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WeightIt-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/WeightIt.txt",
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "start_line": 1536,
+      "end_line": 1944,
+      "source_label": "vignettes/WeightIt.Rmd",
+      "excerpt_sha256": "49c8cba9b02fb80ac22594cbf9d9050a4c2c33fd20c5cd4e540a00d3daf8a574",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WeightIt-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/WeightIt.txt",
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "start_line": 537,
+      "end_line": 868,
+      "source_label": "man/method_glm.Rd",
+      "excerpt_sha256": "6435013cb9b061efba400294e060257b158dfbbb1c74adc357739da1db6457e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/marginaleffects.txt",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_label": "man/slopes.Rd",
+      "excerpt_sha256": "694acdcfdddb4c0d38158cb05d4e84db5829554c122659393f1825d2a896f7f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/marginaleffects.txt",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 260,
+      "end_line": 1045,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "2c3e1190dac1f4ecff40f8449a51808d7b92cc7e4d2e5a16ec79fe162e6981b0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

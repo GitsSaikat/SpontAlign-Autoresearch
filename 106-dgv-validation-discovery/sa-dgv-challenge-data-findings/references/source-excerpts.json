@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "synthcity-0015",
+      "file": "synthcity.txt",
+      "source_path": "tutorials/tutorial5_differential_privacy.ipynb",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "reported_payload_sha256": "c5d8de69ba9808799454095f29ad7791942ad8476a1f2b9670d62dc51efc721c",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2117,
+      "excerpt_end_line": 2166,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthcity-0013",
+      "file": "synthcity.txt",
+      "source_path": "tutorials/tutorial3_survival_analysis.ipynb",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial3_survival_analysis.ipynb",
+      "reported_payload_sha256": "3cefb6c005321ec0f30d3f3d489c93392b9ccbadc5f026fe5f53d11966343c01",
+      "start_line": 1693,
+      "end_line": 1911,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1693,
+      "excerpt_end_line": 1742,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cleanlab-0010",
+      "file": "cleanlab.txt",
+      "source_path": "docs/source/tutorials/datalab/datalab_advanced.ipynb",
+      "url": "https://github.com/cleanlab/cleanlab/blob/750625747de1b26d8530954f51f0530bd0b51d3c/docs/source/tutorials/datalab/datalab_advanced.ipynb",
+      "reported_payload_sha256": "0becc38a526ad01688eed48674a88be4648846cd6b1e6c7c72e44e0d1dbbab4e",
+      "start_line": 650,
+      "end_line": 1204,
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "source_pin": {
+        "kind": "git",
+        "repository": "cleanlab/cleanlab",
+        "ref": "v2.9.0",
+        "commit": "750625747de1b26d8530954f51f0530bd0b51d3c",
+        "version_identity": "v2.9.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 650,
+      "excerpt_end_line": 699,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cleanlab-0011",
+      "file": "cleanlab.txt",
+      "source_path": "docs/source/tutorials/datalab/text.ipynb",
+      "url": "https://github.com/cleanlab/cleanlab/blob/750625747de1b26d8530954f51f0530bd0b51d3c/docs/source/tutorials/datalab/text.ipynb",
+      "reported_payload_sha256": "b4651ed6316f3f3e6c967db6e1155eb3fd276c4105871bbf642682fda77b1408",
+      "start_line": 1213,
+      "end_line": 1506,
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "source_pin": {
+        "kind": "git",
+        "repository": "cleanlab/cleanlab",
+        "ref": "v2.9.0",
+        "commit": "750625747de1b26d8530954f51f0530bd0b51d3c",
+        "version_identity": "v2.9.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1213,
+      "excerpt_end_line": 1262,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "anonymeter-0004",
+      "file": "anonymeter.txt",
+      "source_path": "src/anonymeter/evaluators/inference_evaluator.py",
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/inference_evaluator.py",
+      "reported_payload_sha256": "737868d99f1fa65a57fe07e86e96d27406d06ce1668a8f0bf21e06974743b23b",
+      "start_line": 380,
+      "end_line": 545,
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statice/anonymeter",
+        "ref": "v1.1.0",
+        "commit": "f5c61c592e6353ed402505d7095e9a27bf1b49b9",
+        "version_identity": "v1.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 380,
+      "excerpt_end_line": 429,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "anonymeter-0006",
+      "file": "anonymeter.txt",
+      "source_path": "src/anonymeter/evaluators/singling_out_evaluator.py",
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/singling_out_evaluator.py",
+      "reported_payload_sha256": "29d47a0e9fc216c0569c6a2c9ec43a0ccf9313e3f2395e4c50208c468fff5f57",
+      "start_line": 732,
+      "end_line": 1012,
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statice/anonymeter",
+        "ref": "v1.1.0",
+        "commit": "f5c61c592e6353ed402505d7095e9a27bf1b49b9",
+        "version_identity": "v1.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 732,
+      "excerpt_end_line": 781,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,34 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "metafor-0004",
+      "file": "metafor.txt",
+      "source_path": "man/escalc.Rd",
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/escalc.Rd",
+      "reported_payload_sha256": "258f8028ce5d6f2f7d90b6256443e9f748fa46f6550d683f31561363a20a409c",
+      "start_line": 346,
+      "end_line": 1147,
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "excerpt_start_line": 346,
+      "excerpt_end_line": 395,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "metafor-0008",
+      "file": "metafor.txt",
+      "source_path": "man/rma.mv.Rd",
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/rma.mv.Rd",
+      "reported_payload_sha256": "a3bbe80f136f08e8aa1390b353f27f36ae6874d843768de415b21b43b4c8b8a0",
+      "start_line": 1660,
+      "end_line": 1961,
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "excerpt_start_line": 1660,
+      "excerpt_end_line": 1709,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

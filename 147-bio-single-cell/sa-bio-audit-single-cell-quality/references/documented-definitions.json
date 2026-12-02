@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-single-cell-quality",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scanpy:15",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 4886,
+      "end_line": 6028,
+      "url": "https://github.com/scverse/scanpy/blob/3c6fce751a95e128eadcc5803825e0457f7eefc6/src/scanpy/preprocessing/_simple.py",
+      "file": "scanpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scanpy:7",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 3024,
+      "end_line": 3452,
+      "url": "https://github.com/scverse/scanpy/blob/3c6fce751a95e128eadcc5803825e0457f7eefc6/src/scanpy/experimental/pp/_highly_variable_genes.py",
+      "file": "scanpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scater:4",
+      "source_sha256": "4ca3f90be23c6283624b4ab7a7e2d26461c7164b298646f5a97cb05b895eda4d",
+      "start_line": 32,
+      "end_line": 320,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/scater_1.40.2.tar.gz#vignettes/overview.Rmd",
+      "file": "scater.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scater:5",
+      "source_sha256": "4ca3f90be23c6283624b4ab7a7e2d26461c7164b298646f5a97cb05b895eda4d",
+      "start_line": 390,
+      "end_line": 507,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/scater_1.40.2.tar.gz#man/plotXY.Rd",
+      "file": "scater.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anndata:24",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 1544,
+      "end_line": 1689,
+      "url": "https://github.com/scverse/anndata/blob/63e1117c58cd8bb428b1568878393c899f46c2b5/docs/tutorials/zarr-v3.md",
+      "file": "anndata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-perform-bayesian-physical-inference",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymc:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pymc.txt",
+      "source_sha256": "f582d9d449e800acaff0a3ce90b543489d52f14a3948b01691bee644bf85b246",
+      "start_line": 7917,
+      "end_line": 7990,
+      "source_label": "docs/source/api/samplers.rst",
+      "excerpt_sha256": "64a5b4116ae7499150113fb3af83ac651bdece112b551e1f63c037176b0cce54"
+    },
+    {
+      "source_id": "pymc:54",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pymc.txt",
+      "source_sha256": "f582d9d449e800acaff0a3ce90b543489d52f14a3948b01691bee644bf85b246",
+      "start_line": 1936,
+      "end_line": 2177,
+      "source_label": "examples/samplers/SMC-ABC_Lotka-Volterra_example.myst.md",
+      "excerpt_sha256": "443e2c2a61f9886b485fc22c3068e45f0802dacbfc4c52c93c21e78a519ce759",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "emcee:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/emcee.txt",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 37,
+      "end_line": 59,
+      "source_label": "docs/user/autocorr.rst",
+      "excerpt_sha256": "6167aafea09249c33b58d1be0b7bfdf1098da97bf34a7073e5fb9cb266908517"
+    },
+    {
+      "source_id": "emcee:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/emcee.txt",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 170,
+      "end_line": 892,
+      "source_label": "src/emcee/ensemble.py",
+      "excerpt_sha256": "7b7f079941d1e8ee17a96d18549ba146502045ea69702d3f85bf1bfb6cfd5623",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

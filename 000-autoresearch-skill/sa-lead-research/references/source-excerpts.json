@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "execution_status": "source_inspected",
+  "excerpts": [
+    {
+      "id": "botorch:7",
+      "file": "botorch.txt",
+      "source_path": "docs/acquisition.md",
+      "url": "https://github.com/meta-pytorch/botorch/blob/77ea79169616c285938cd86fa2942b6f251bb120/docs/acquisition.md",
+      "start_line": 893,
+      "end_line": 1079,
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "original_sha256": "503d2cfb77cad0eb634d4c81d51c49086bdca94ee45be75732164e05fc963718",
+      "original_file": "originals/botorch/main/docs/acquisition.md",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 893,
+      "excerpt_end_line": 1079,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "gymnasium:1",
+      "file": "gymnasium.txt",
+      "source_path": "docs/api/env.md",
+      "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/docs/api/env.md",
+      "start_line": 2225,
+      "end_line": 2310,
+      "source_sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "original_sha256": "9167e4831aa311708ed388e38bc590b14f34a162dc1c79e54a61cbf6ce5acf83",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 2225,
+      "excerpt_end_line": 2310,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cuda_python:11",
+      "file": "cuda_python.txt",
+      "source_path": "cuda_core/examples/host_launch.py",
+      "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/examples/host_launch.py",
+      "start_line": 479,
+      "end_line": 549,
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "original_sha256": "45e36be3d00be18f96081ae5da6bbe4a3496af3a81ac9f59d2a79d4bd280627b",
+      "original_file": "originals/cuda_python/main/cuda_core/examples/host_launch.py",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 479,
+      "excerpt_end_line": 549,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

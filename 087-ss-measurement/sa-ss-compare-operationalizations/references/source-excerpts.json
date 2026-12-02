@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "psych-0005",
+      "file": "psych.txt",
+      "source_path": "man/fa.Rd",
+      "url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz#man/fa.Rd",
+      "reported_payload_sha256": "19d5b175e298b455eb8aa3204ad02f7df815fc8f4434eade5e6a3f5a95a9362f",
+      "start_line": 420,
+      "end_line": 831,
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "excerpt_start_line": 420,
+      "excerpt_end_line": 469,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "psych-0004",
+      "file": "psych.txt",
+      "source_path": "man/alpha.Rd",
+      "url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz#man/alpha.Rd",
+      "reported_payload_sha256": "b280617214709b101c9007d8f1602be00ea7cadac6f055f9d82cfbf61406872f",
+      "start_line": 226,
+      "end_line": 410,
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "excerpt_start_line": 226,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lavaan-0006",
+      "file": "lavaan.txt",
+      "source_path": "man/lavOptions.Rd",
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/lavOptions.Rd",
+      "reported_payload_sha256": "8aacca349c4deb9721a0d66fcb724d003b5d2bb1c2dfbc1626242c571397e35e",
+      "start_line": 645,
+      "end_line": 1750,
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "excerpt_start_line": 645,
+      "excerpt_end_line": 694,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lavaan-0007",
+      "file": "lavaan.txt",
+      "source_path": "man/model.syntax.Rd",
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/model.syntax.Rd",
+      "reported_payload_sha256": "71f0c6ab82083f7926fcea99808a70def34b802afe41ea5e83dd3e7cb87a00bb",
+      "start_line": 1760,
+      "end_line": 2464,
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "excerpt_start_line": 1760,
+      "excerpt_end_line": 1809,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0009",
+      "file": "marginaleffects.txt",
+      "source_path": "man/slopes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "reported_payload_sha256": "81458727986eb50579c7a3c921b3177d0ddb6b567be4a1193a715fa53c434119",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 2362,
+      "excerpt_end_line": 2411,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0004",
+      "file": "marginaleffects.txt",
+      "source_path": "man/comparisons.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "reported_payload_sha256": "af966281505182fc8f9de9ee47aaa81fb8db5cc49158f22fd2620bce560c6cb0",
+      "start_line": 260,
+      "end_line": 1045,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 260,
+      "excerpt_end_line": 309,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

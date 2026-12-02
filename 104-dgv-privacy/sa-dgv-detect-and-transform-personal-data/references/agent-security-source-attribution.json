@@ -1,0 +1,65 @@
+{
+  "source_pins": {
+    "presidio": [
+      {
+        "component": "main",
+        "repository": "https://github.com/microsoft/presidio.git",
+        "commit": "05b60e1a6805f3b2c0ad6cbe7526ccd226647971",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:53.413961+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/microsoft/presidio/blob/05b60e1a6805f3b2c0ad6cbe7526ccd226647971/pyproject.toml",
+            "component": "main",
+            "sha256": "a12a0b7e9bbffe272d900781877e4c58570fa10287a2f02601edaaaa7e07d61f",
+            "git_object_id": "66b760e3a8db5ba5c2a8156265c6f2527e7efb5a",
+            "retrieved_at": "2026-11-06T20:26:54.147181+00:00",
+            "original": "originals/presidio/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "presidio": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/microsoft/presidio/blob/05b60e1a6805f3b2c0ad6cbe7526ccd226647971/LICENSE",
+        "component": "main",
+        "sha256": "f3e86ee59a49bcfb0d9a9547484d55224ea7b2d04f95b1947b4d18d17f6de535",
+        "git_object_id": "9afc65b563ea7064fb04f68e3bbe31a15080f666",
+        "retrieved_at": "2026-11-06T20:26:54.120194+00:00",
+        "original": "originals/presidio/main/LICENSE"
+      },
+      {
+        "path": "NOTICE",
+        "url": "https://github.com/microsoft/presidio/blob/05b60e1a6805f3b2c0ad6cbe7526ccd226647971/NOTICE",
+        "component": "main",
+        "sha256": "07997418ab87066ace8b0c9aceb76bea1291a77c62b16434b3d0b925af5b883f",
+        "git_object_id": "1b0d73e59a3bfa07ea007469bca01f939ae45428",
+        "retrieved_at": "2026-11-06T20:26:54.131341+00:00",
+        "original": "originals/presidio/main/NOTICE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "presidio:1",
+    "presidio:2",
+    "presidio:3",
+    "presidio:5",
+    "presidio:7",
+    "presidio:15",
+    "presidio:17",
+    "presidio:28"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

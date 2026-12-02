@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-spectral-physical-systems",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dedalus:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dedalus.txt",
+      "source_sha256": "5480ce3b0b2b9f63aa3ac479408504dd4fed0f1d987f28b6ad84d9fd759c9254",
+      "start_line": 5516,
+      "end_line": 6577,
+      "source_label": "dedalus/core/field.py",
+      "excerpt_sha256": "e69920491f6212cba289cfd0bc8a41ce679dcf41401a4b3df58d36e610a21c65",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dedalus:19",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/dedalus.txt",
+      "source_sha256": "5480ce3b0b2b9f63aa3ac479408504dd4fed0f1d987f28b6ad84d9fd759c9254",
+      "start_line": 890,
+      "end_line": 909,
+      "source_label": "docs/pages/examples/images/kdv_burgers.pdf",
+      "excerpt_sha256": "e39619d437352bca72f3430029858a0e323df8650d63ab9eea24979cc3298b57"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:52",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2832,
+      "end_line": 2865,
+      "source_label": "doc/source/tutorial/examples/signal_SpectralAnalysis_PeriodogramWelch.py",
+      "excerpt_sha256": "27c701a9a14930a890b1bbf9e505fe1e108d2e93be56759c2c3133b105219ebd"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-chromatin-accessibility",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "snapatac2:6",
+      "source_sha256": "d9629b4b75f066fc1adccf9281d4e7bbe4e8e95b7c770f0312a62be6999753c2",
+      "start_line": 638,
+      "end_line": 730,
+      "url": "https://github.com/scverse/SnapATAC2/blob/3ba8e7cc52584d099a374c15eb606b26eeeb1b8e/snapatac2/tools/_integration.py",
+      "file": "snapatac2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pysam:5",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 37,
+      "end_line": 278,
+      "url": "https://github.com/pysam-developers/pysam/blob/6261249228ed2a8e8afb73f3fe4e936c1485b941/pysam/libcalignmentfile.pyi",
+      "file": "pysam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:13",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 960,
+      "end_line": 1105,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/man/CCAIntegration.Rd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:14",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/vignettes/integration_rpca.Rmd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,94 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "datatrove-0007",
+      "file": "datatrove.txt",
+      "source_path": "examples/sentence_deduplication.py",
+      "url": "https://github.com/huggingface/datatrove/blob/1977fbb0f3c163d43cace334b073dda17fa3ef26/examples/sentence_deduplication.py",
+      "reported_payload_sha256": "25982618c71635a00db48de103a198a616e49ba26a5baa3bd065977335acc913",
+      "start_line": 1263,
+      "end_line": 1330,
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datatrove",
+        "ref": "v0.10.1",
+        "commit": "1977fbb0f3c163d43cace334b073dda17fa3ef26",
+        "version_identity": "v0.10.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1263,
+      "excerpt_end_line": 1312,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datatrove-0009",
+      "file": "datatrove.txt",
+      "source_path": "examples/url_deduplication.py",
+      "url": "https://github.com/huggingface/datatrove/blob/1977fbb0f3c163d43cace334b073dda17fa3ef26/examples/url_deduplication.py",
+      "reported_payload_sha256": "c5216c8b4ea44bee4b6d772e8902020f0a351c70f5f8caf6a9622c596a4adff9",
+      "start_line": 1429,
+      "end_line": 1508,
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datatrove",
+        "ref": "v0.10.1",
+        "commit": "1977fbb0f3c163d43cace334b073dda17fa3ef26",
+        "version_identity": "v0.10.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1429,
+      "excerpt_end_line": 1478,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0015",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "reported_payload_sha256": "b5c3c2b4e63972accbec3757d739e9c7c0c82976459092367b890c727f999ecc",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2157,
+      "excerpt_end_line": 2206,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0010",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/math/5_deduplication.py",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/math/5_deduplication.py",
+      "reported_payload_sha256": "edb6e3aa12f62535c7551fa7eebe4efaee855869e5462d662e8fa0485ee9d4c3",
+      "start_line": 1609,
+      "end_line": 1794,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1609,
+      "excerpt_end_line": 1658,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

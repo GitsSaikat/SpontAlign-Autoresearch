@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze drift and selection in QKD"
+  short_description: "Analyze drift and selection in QKD"
+  default_prompt: "Use $sa-qkd-analyze-drift-selection to detect calibration drift, nonstationarity, and biased acceptance that alter QKD inference."

@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandera-0001",
+      "file": "pandera.txt",
+      "title": "docs/source/checks.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/checks.md",
+      "reported_payload_sha256": "c7a81654f5854160db9b2cd2b1078bec786932b1a9c576ebfa63904ed44699f3",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported": "2026-11-04T18:11:24.906756+00:00",
+      "start_line": 21,
+      "end_line": 335,
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "excerpt_start_line": 62,
+      "excerpt_end_line": 97,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "great_expectations-0007",
+      "file": "great_expectations.txt",
+      "title": "great_expectations/core/expectation_validation_result.py",
+      "url": "https://github.com/great-expectations/great_expectations/blob/e9adc77e24df0feb4ecdbdf80508f33f12eee414/great_expectations/core/expectation_validation_result.py",
+      "reported_payload_sha256": "18420a2c3e9a8ccaf9e99a4c7eed4dbb86b8c5dca3406673fab8796aaa845363",
+      "commit": "e9adc77e24df0feb4ecdbdf80508f33f12eee414",
+      "exported": "2026-11-04T18:11:47.500361+00:00",
+      "start_line": 486,
+      "end_line": 666,
+      "source_sha256": "777096f3370085aefe5de5dd1815b1c80c321b2bdbed0048ee78e13e175473e0",
+      "excerpt_start_line": 486,
+      "excerpt_end_line": 521,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dagster-0001",
+      "file": "dagster.txt",
+      "title": "docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+      "reported_payload_sha256": "64bfe0c262333379c9d7975bd84f6e697c373643c58b785bd1f46979d015c0f3",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 21,
+      "end_line": 73,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 21,
+      "excerpt_end_line": 56,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

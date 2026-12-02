@@ -1,0 +1,38 @@
+{
+  "source_pins": {
+    "qutip": {
+      "requested_url": "https://qutip.readthedocs.io/en/stable/",
+      "resolved_url": "https://qutip.readthedocs.io/en/stable/",
+      "scope": "https://qutip.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:57.578019+00:00",
+      "reported_versions": [
+        "5.3"
+      ]
+    }
+  },
+  "rights_references": {
+    "qutip": [
+      "https://qutip.readthedocs.io/en/stable/copyright.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "qutip:4",
+      "url": "https://qutip.readthedocs.io/en/stable/guide/guide-states.html",
+      "original_sha256": "f31bc68a8b1577909d191f8538b515977d7e5ed724243f58b1c34f33ca1f8089"
+    },
+    {
+      "id": "qutip:6",
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html",
+      "original_sha256": "677f3484cdeb4e1992070ab1b1d13aef9547944e5b1d27b1891b9658a14eaaa4"
+    },
+    {
+      "id": "qutip:5",
+      "url": "https://qutip.readthedocs.io/en/stable/guide/guide-super.html",
+      "original_sha256": "eee4c1f8c8c497f2f79be734678764843874f073e63bcda0f248e0472f20ed0e"
+    }
+  ]
+}

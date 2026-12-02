@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "lightpipes:2",
+      "url": "https://opticspy.github.io/lightpipes/command-reference.html",
+      "file": "lightpipes.txt",
+      "source_sha256": "7e8c2e0710b57c796ab59422504bf82084d191d127e36f5e3740efcfa969d97b",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lightpipes:5",
+      "url": "https://opticspy.github.io/lightpipes/2DAiryBeam.html",
+      "file": "lightpipes.txt",
+      "source_sha256": "7e8c2e0710b57c796ab59422504bf82084d191d127e36f5e3740efcfa969d97b",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lightpipes:8",
+      "url": "https://opticspy.github.io/lightpipes/BesselBeamWithAxicon.html",
+      "file": "lightpipes.txt",
+      "source_sha256": "7e8c2e0710b57c796ab59422504bf82084d191d127e36f5e3740efcfa969d97b",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "diffractio:5",
+      "url": "https://diffractio.readthedocs.io/en/latest/source/tutorial_scalar/scalar_XY/sources_xy.html",
+      "file": "diffractio.txt",
+      "source_sha256": "6c50547825cbbcddf07aaff07122fddf87bdd7ead6263ac1199d06c9c56e9b27",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "diffractio:6",
+      "url": "https://diffractio.readthedocs.io/en/latest/source/tutorial_scalar/scalar_XY/masks_xy.html",
+      "file": "diffractio.txt",
+      "source_sha256": "6c50547825cbbcddf07aaff07122fddf87bdd7ead6263ac1199d06c9c56e9b27",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "diffractsim:2",
+      "url": "https://github.com/rafael-fuente/diffractsim/blob/fbe7c93919b0c0b71e9307a04d92acf00606d569/Simulations%20with%20lenses.md",
+      "file": "diffractsim.txt",
+      "source_sha256": "72615be9ea568b573648fa21c223070a3ffaf61e91b0b55df77b274bd3102954",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

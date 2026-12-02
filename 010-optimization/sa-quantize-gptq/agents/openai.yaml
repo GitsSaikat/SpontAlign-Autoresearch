@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quantize models with GPTQ"
+  short_description: "Quantize models with GPTQ"
+  default_prompt: "Use $sa-quantize-gptq to Run or evaluate GPTQ post-training weight quantization."

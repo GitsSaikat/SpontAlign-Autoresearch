@@ -1,0 +1,2092 @@
+{
+  "rateslib": [
+    {
+      "kind": "api_scope",
+      "source": "attack68/rateslib",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:08.157225+00:00"
+    }
+  ],
+  "quantlib": [
+    {
+      "kind": "api_scope",
+      "source": "lballabio/QuantLib",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:15.412022+00:00"
+    }
+  ],
+  "rquantlib": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/Option.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.228001+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/AsianOption.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.267578+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/BinaryOption.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.269575+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/CallableBond.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.331378+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/DiscountCurve.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.539801+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/Calendars.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.623992+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/BermudanSwaption.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.861064+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/SabrSwaption.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.977294+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/AffineSwaption.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:19.981115+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://cran.r-project.org/src/contrib/RQuantLib_0.4.29.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:29:20.077192+00:00"
+    }
+  ],
+  "pyportfolioopt": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/ExpectedReturns.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:21.718294+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/RiskModels.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:21.833508+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/GeneralEfficientFrontier.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:21.951322+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/BlackLitterman.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:22.062935+00:00"
+    },
+    {
+      "kind": "encoding",
+      "source": "cookbook/2-Mean-Variance-Optimisation.ipynb",
+      "detail": "UTF-8 replacement characters; original bytes retained.",
+      "recorded_at": "2026-11-05T00:29:24.376268+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "robertmartin8/PyPortfolioOpt",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:25.640828+00:00"
+    }
+  ],
+  "riskfolio_lib": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/source/riskfoliolib/plot.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:29.052471+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/source/riskfoliolib/risk.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:29.083494+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/source/riskfoliolib/portfolio.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:29.646972+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/source/riskfoliolib/hcportfolio.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:29.697760+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 22 - Dollar Neutral Portfolios.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:29.955762+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 32 - Risk Parity with Constraints using the Risk Budgeting Approach.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:30.247068+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 27 - Hierarchical Clustering and Networks.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:30.638353+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 30 - Hierarchical Portfolios with Custom Covariance.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:30.768417+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 23 - Hierarchical Risk Parity (HRP) Portfolio Optimization.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:30.876041+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 46 - Risk Parity with Risk Factors.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:31.069235+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 52 - Mean Kurtosis Optimization using Risk Factors.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:31.212415+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 2 - Portfolio Optimization using Risk Factors and Stepwise Regression.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:31.439203+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/source/riskfoliolib/parameters.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:31.454808+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 5 - Portfolio Optimization with Custom Parameters.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:31.569976+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/source/riskfoliolib/constraints.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:31.637939+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 20 - Constraints on Return and Risk Measures.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:31.787860+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Tutorial 25 - Constraints on Maximum Number of Assets.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:31.930798+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "dcajasn/Riskfolio-Lib",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:32.016195+00:00"
+    }
+  ],
+  "financepy": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/rates/example_ibor_lmm_products.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:10.867455+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/products/bonds/FINBONDCONVERTIBLE_ValuationAndConvergenceTest.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:11.614833+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/models/init.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:29:11.638566+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/models/init.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:11.787891+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/models/example_model_cev.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:11.972418+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/models/example_model_cir.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:12.128765+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/market/init.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:29:12.276140+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/bonds/init.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:29:12.743963+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/bonds/init.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:12.815191+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/bonds/helpers.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:12.955433+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/bonds/example_bond.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:13.187564+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/equity/init.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:29:13.517202+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/equity/init.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:13.647255+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/equity/example_equity_swap.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:13.727647+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/equity/example_equity_forward.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:13.855746+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/fx/init.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:29:13.986380+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/examples/scripts/credit/init.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:29:14.252321+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/rates/example_ois_curve.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:15.026964+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/market/curves/FINIBORSINGLECURVE_IborCurveCalibrateSmooth.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:15.395453+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/equity/example_equity_binomial_tree.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:15.814129+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/scripts/equity/example_equity_american_option_crr_tree.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:15.926175+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/products/bonds/FINBONDOPTION_Tree_Convergence_Zero_Vol.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:16.109106+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/products/equity/EQUITY_VANILLA_EUROPEAN_STYLE_MONTE_CARLO_SOBOL.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:16.291968+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/products/equity/EQUITY_VANILLA_EUROPEAN_STYLE_MONTE_CARLO_TIMINGS.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:16.427268+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/products/equity/EQUITY_VANILLA_OPTION_ValuationAndGreeks.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:16.630554+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/products/equity/EQUITY_VANILLA_OPTION_IntradayValuationAndGreeks.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:16.822937+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "domokane/FinancePy",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:34.319807+00:00"
+    }
+  ],
+  "cvxportfolio": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/forecasts.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.155514+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/user_provided_forecasters.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.171227+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/policies.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.299489+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/simple_policies.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.315434+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/optimization_policies.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.328408+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/costs.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.392036+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/market_neutral_nocosts.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.405582+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/constraints.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.602393+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/simulator.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:33.748241+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/case_shiller.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:34.465856+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/data_cleaning.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:34.966426+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/dow30.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:35.329763+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/etfs.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:35.678344+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/market_neutral.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:35.975056+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/risk_models.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:36.777402+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/timing.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:37.129994+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/examples/universes.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:37.455002+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "cvxgrp/cvxportfolio",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:43.880273+00:00"
+    }
+  ],
+  "cvxpy": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/source/api_reference/cvxpy.reductions.dcp2cone.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:44.914280+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "cvxpy/cvxpy",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:46.254059+00:00"
+    }
+  ],
+  "skfolio": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/mean_risk/plot_11_empirical_prior.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:36.127398+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/user_guide/factor_models.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:36.280379+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/mean_risk/plot_9_uncertainty_set.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:36.647861+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/user_guide/backtesting_and_evaluation.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:37.281791+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "skfolio/skfolio",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:51.342972+00:00"
+    }
+  ],
+  "portfolioanalytics": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/portfolio.spec.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:49.373176+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/objective.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:49.632241+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/add.objective.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:50.317753+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/constraint.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:50.591874+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/add.constraint.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:50.601206+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/constraints.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:50.636766+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/chart.RiskBudget.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:50.783093+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/optimize.portfolio.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:51.771415+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/combine.optimizations.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:52.133466+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/print.optimize.portfolio.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:52.142282+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/optimize.portfolio.rebalancing.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:52.446627+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/print.optimize.portfolio.rebalancing.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:52.653414+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/portfolio.moments.bl.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:52.927419+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/set.portfolio.moments.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:53.060281+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/optimize.portfolio.parallel.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:53.181372+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://cran.r-project.org/src/contrib/PortfolioAnalytics_2.1.2.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:29:53.182051+00:00"
+    }
+  ],
+  "statsmodels": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/autoregressions.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:52.862456+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/robust_models_0.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:52.942671+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/robust_models_1.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.017159+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/robust_models_0.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.106671+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/statespace_news.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.380930+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/statespace_arma_0.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.440820+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/statespace_sarimax_faq.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.647444+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/statespace_sarimax_pymc.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.761358+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/multivariate_ls.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:53.917883+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/regression_diagnostics.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:54.243398+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/regression_diagnostics.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:54.409293+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/python/statespace_forecasting.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:54.582230+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/notebooks/statespace_forecasting.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:54.663561+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "statsmodels/statsmodels",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:57.714219+00:00"
+    }
+  ],
+  "linearmodels": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/source/panel/reference.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:54.896077+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "bashtage/linearmodels",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:57.890338+00:00"
+    }
+  ],
+  "arch": [
+    {
+      "kind": "api_scope",
+      "source": "bashtage/arch",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:29:59.048585+00:00"
+    }
+  ],
+  "rugarch": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/ARFIMAdistribution-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:59.513461+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/ARFIMAfit-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:59.552837+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/uGARCHfit-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:59.554802+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/ugarchboot-methods.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:59.757266+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://alexiosg.r-universe.dev/src/contrib/rugarch_1.5-6.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:29:59.762814+00:00"
+    }
+  ],
+  "rmgarch": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/DCCfit-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.538923+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/DCCsim-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.540844+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/goGARCHfft-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.572152+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/goGARCHfit-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.573486+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/goGARCHsim-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.576298+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/dccfit-methods.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.609527+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/DCCforecast-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.617938+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/dccforecast-methods.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.620018+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/dccsim-methods.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.642207+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/cGARCHsim-class.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:00.644146+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://cran.r-project.org/src/contrib/rmgarch_1.4-3.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:30:00.644567+00:00"
+    }
+  ],
+  "highfrequency": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/quotesCleanup.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.378620+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/tradesCleanup.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.413215+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/tradesCleanupUsingQuotes.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.516947+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/matchTradesQuotes.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.522791+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/rRVar.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.577451+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/rMedRVar.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.609368+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/rMinRVar.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.611857+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/realizedMeasures.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.622259+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/BNSjumpTest.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.703041+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/liquidityMeasures.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.809555+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:30:02.811992+00:00"
+    }
+  ],
+  "performanceanalytics": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/Return.read.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:01.959623+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/Return.clean.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:01.961962+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/Return.annualized.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.054901+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/SharpeRatio.annualized.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.175509+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/Return.annualized.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.225125+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/SharpeRatio.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.286388+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/SharpeRatio.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.479343+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/SortinoRatio.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.653639+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/maxDrawdown.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.912523+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/findDrawdowns.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:02.994789+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/DownsideDeviation.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.146369+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/table.DownsideRisk.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.245482+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/DownsideDeviation.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.284795+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/VaR.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.319640+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/VaR.backtest.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.323614+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/chart.BarVaR.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.390854+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/VaR.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.465250+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/apply.rolling.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.548126+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/chart.RollingMean.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.554753+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "R/apply.rolling.R",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:03.606021+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:30:03.607084+00:00"
+    }
+  ],
+  "backtesting_py": [
+    {
+      "kind": "api_scope",
+      "source": "kernc/backtesting.py",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:05.110761+00:00"
+    }
+  ],
+  "ore": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "README.md",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:13.809451+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/userguide.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:50.886325+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/scriptedtrade.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:53.257724+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Examples/XvaRisk/Input/marketdata.csv",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:54.625142+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/curve_configurations/commodity_curves.tex",
+      "detail": "curve_configurations/intradaypowercurves",
+      "recorded_at": "2026-11-05T00:29:54.730955+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/UserGuide/shiftcurve.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:54.960311+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/yieldcurves",
+      "recorded_at": "2026-11-05T00:29:55.060826+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/default_curves_from_cds",
+      "recorded_at": "2026-11-05T00:29:55.061552+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/default_curves_other",
+      "recorded_at": "2026-11-05T00:29:55.069766+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/capfloorvolatility",
+      "recorded_at": "2026-11-05T00:29:55.070512+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/commodity_curves",
+      "recorded_at": "2026-11-05T00:29:55.071733+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/commodity_volatilities",
+      "recorded_at": "2026-11-05T00:29:55.072356+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/curveconfig.tex",
+      "detail": "curve_configurations/bond_future_volatilities",
+      "recorded_at": "2026-11-05T00:29:55.073082+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/bondpricingconfig.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:55.726076+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Examples/Exposure/Input/scenario.csv",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:56.691747+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Examples/Exposure/Input/scenarios.csv",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:57.119204+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Examples/MarketRisk/run_basescenario.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:57.216886+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/sensitivity.tex",
+      "detail": "parameterisation/sensitivity_commoditycurves",
+      "recorded_at": "2026-11-05T00:29:57.235369+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/sensitivity.tex",
+      "detail": "parameterisation/sensitivity_intradaypowercurves",
+      "recorded_at": "2026-11-05T00:29:57.236117+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Examples/XvaRisk/Input/sensitivity.xml",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:57.301116+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/DIM/pics/mpl_exposure_bermudan_poly_im.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:57.323924+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/DIM/pics/mpl_exposure_bermudan_poly_vm.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:57.339209+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/UserGuide/examples/mpl_basel_exposures.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:57.394168+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Docs/UserGuide/examples/mpl_basel_exposures.pdf",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:57.488134+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/UserGuide/examples/mpl_amc_nettingset.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:57.535876+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Docs/UserGuide/examples/mpl_amc_nettingset.pdf",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:57.584379+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/UserGuide/examples/mpl_nocollateral_epe.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:57.620107+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "Docs/UserGuide/examples/mpl_nocollateral_epe.pdf",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:29:57.677345+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "OREAnalytics/orea/engine/xvaenginecg.hpp",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:29:58.007332+00:00"
+    },
+    {
+      "kind": "missing_include",
+      "source": "Docs/UserGuide/parameterisation/stressconfig.tex",
+      "detail": "parameterisation/stressconfig_intradaypowercurves",
+      "recorded_at": "2026-11-05T00:29:58.018855+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/UserGuide/process.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:58.129183+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/UserGuide/example_mta_epe.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:58.163381+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/DIM/pics/mpl_simm_evolution_expected_swap_mva.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:58.193645+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/DIM/pics/fig_5_simm_evolution_expected_fxoption.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:58.217322+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "Docs/DIM/pics/mpl_simm_evolution_expected_bermudan_mva.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:29:58.236798+00:00"
+    },
+    {
+      "kind": "companion_cap",
+      "source": "OpenSourceRisk/Engine",
+      "detail": "Example/include companions remain pending: ['Examples/XvaRisk/run_xvaexplain.py', 'Docs/UserGuide/settings.tex', 'Docs/UserGuide/methods/intro.tex', 'Docs/UserGuide/methods/simulation.tex', 'Docs/UserGuide/methods/marketrisk.tex', 'Docs/UserGuide/methods/capital.tex', 'Docs/UserGuide/references.tex', 'Examples/Readme.md', 'Examples/conftest.py', 'Examples/ore_examples_helper.py', 'Examples/ore_wrapper.py', 'Examples/run_examples_testsuite.py', 'Examples/XvaRisk/run_sensi.py']",
+      "recorded_at": "2026-11-05T00:30:06.062197+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "OpenSourceRisk/Engine",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:06.062223+00:00"
+    }
+  ],
+  "backtrader": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/quickstart/quickstart.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.789895+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/strategy.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.861174+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/signal_strategy/signal_strategy.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.874851+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/order.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.889159+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/order_target/order_target.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.906262+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/broker.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.914050+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/commission-schemes/commission-schemes.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.931010+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/data-resampling/data-resampling.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:05.975973+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/data-replay/data-replay.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:06.002512+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/data-multitimeframe/data-multitimeframe.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:06.035505+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/analyzers-reference.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:06.356698+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/analyzers/analyzers.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:06.398350+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "backtrader/backtrader-docs",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:09.247213+00:00"
+    }
+  ],
+  "exchange_calendars": [
+    {
+      "kind": "api_scope",
+      "source": "gerrymanoim/exchange_calendars",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:10.798009+00:00"
+    }
+  ],
+  "hftbacktest": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/hftbacktest.data.utils.difforderbooksnapshot.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:07.969871+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Market Making with Alpha - Order Book Imbalance.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:08.009335+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Order Latency Data.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:08.041486+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Probability Queue Models.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:08.077057+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Queue-Based Market Making in Large Tick Size Assets.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:08.137330+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "nkaz001/hftbacktest",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:11.307421+00:00"
+    }
+  ],
+  "lightgbm": [
+    {
+      "kind": "api_scope",
+      "source": "microsoft/LightGBM",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:12.472336+00:00"
+    }
+  ],
+  "lifelines": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/left_censoring_experiments.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:13.268526+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Solving a mixture of exponentials and binning using interval censoring.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:13.276945+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/fitters/univariate/KaplanMeierFitter.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:13.283507+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/fitters/regression/CoxPHFitter.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:13.301038+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/fitters/regression/CoxTimeVaryingFitter.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:13.321906+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/fitters/regression/WeibullAFTFitter.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:13.362189+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/fitters/regression/LogNormalAFTFitter.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:13.367688+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/fitters/regression/LogLogisticAFTFitter.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:13.373243+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/haft_model.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:13.384668+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/Proportional hazard assumption.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:13.486359+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "CamDavidsonPilon/lifelines",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:13.486388+00:00"
+    }
+  ],
+  "vectorbt": [
+    {
+      "kind": "encoding",
+      "source": "docs/docs/assets/images/readme-portfolio.gif",
+      "detail": "UTF-8 replacement characters; original bytes retained.",
+      "recorded_at": "2026-11-05T00:30:06.730357+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "polakowo/vectorbt",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:13.518369+00:00"
+    }
+  ],
+  "scikit_survival": [
+    {
+      "kind": "api_scope",
+      "source": "sebp/scikit-survival",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:14.408767+00:00"
+    }
+  ],
+  "chainladder_python": [
+    {
+      "kind": "api_scope",
+      "source": "casact/chainladder-python",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:14.737590+00:00"
+    }
+  ],
+  "actuar": [
+    {
+      "kind": "pdf_fidelity",
+      "source": "inst/doc/distributions.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:18.155450+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/aggregateDist.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:18.478707+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/quantile.aggregateDist.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:18.688275+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/rcompound.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:18.997753+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "inst/doc/credibility.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:21.186313+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "man/ruin.Rd",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:21.325832+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "inst/doc/risk.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:25.627890+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "inst/doc/simulation.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:26.911177+00:00"
+    },
+    {
+      "kind": "cran_format",
+      "source": "https://cran.r-project.org/src/contrib/actuar_3.3-7.tar.gz",
+      "detail": "Rd/Rnw/Rmd are retained as source. Examples and vignettes were not built or run; full pinned source archive is available for missing includes.",
+      "recorded_at": "2026-11-05T00:30:27.016840+00:00"
+    }
+  ],
+  "scikit_learn": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/linear_model/plot_logistic_path.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:12.089674+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/linear_model/plot_logistic_multinomial.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:12.116188+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/linear_model/plot_logistic_l1_l2_sparsity.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:12.140390+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/ensemble/README.txt",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:12.223256+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/ensemble/plot_forest_iris.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:12.262196+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/model_selection/plot_multi_metric_evaluation.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:12.978570+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/cluster/plot_agglomerative_clustering_metrics.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:13.006104+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/model_selection/plot_tuned_decision_threshold.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:13.044807+00:00"
+    },
+    {
+      "kind": "companion_cap",
+      "source": "scikit-learn/scikit-learn",
+      "detail": "Example/include companions remain pending: ['examples/bicluster/plot_spectral_biclustering.py', 'examples/bicluster/plot_spectral_coclustering.py', 'examples/text/README.txt', 'examples/text/plot_document_clustering.py', 'examples/text/plot_hashing_vs_dict_vectorizer.py', 'examples/semi_supervised/README.txt', 'examples/semi_supervised/plot_label_propagation_digits.py', 'examples/semi_supervised/plot_label_propagation_digits_active_learning.py', 'examples/semi_supervised/plot_label_propagation_structure.py', 'examples/semi_supervised/plot_semi_supervised_newsgroups.py', 'examples/semi_supervised/plot_semi_supervised_versus_svm_iris.py', 'examples/inspection/plot_linear_model_coefficient_interpretation.py', 'examples/inspection/plot_partial_dependence_visualization_api.py', 'examples/inspection/plot_permutation_importance.py', 'examples/inspection/plot_permutation_importance_multicollinear.py', 'examples/bicluster/README.txt']",
+      "recorded_at": "2026-11-05T00:30:27.425998+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "scikit-learn/scikit-learn",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:27.426023+00:00"
+    }
+  ],
+  "dsge_jl": [
+    {
+      "kind": "api_scope",
+      "source": "FRBNY-DSGE/DSGE.jl",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:33.675534+00:00"
+    }
+  ],
+  "networkx": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/drawing/plot_directed.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:34.750144+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/drawing/plot_weighted_graph.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:34.870440+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/algorithms/centrality.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:34.992198+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/algorithms/plot_krackhardt_centrality.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:35.060099+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/algorithms/plot_betweenness_centrality.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:35.106384+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/algorithms/connectivity.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:35.159721+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/algorithms/community.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:35.232427+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/algorithms/flow.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:35.301670+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/generators.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:35.405385+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/readwrite/sparsegraph6.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:35.486467+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/reference/algorithms/non_randomness.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:35.517952+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "examples/drawing/plot_random_geometric_graph.py",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:35.556222+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "networkx/networkx",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:38.781213+00:00"
+    }
+  ],
+  "igraph": [
+    {
+      "kind": "api_scope",
+      "source": "igraph/python-igraph",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:40.114263+00:00"
+    }
+  ],
+  "wrds": [
+    {
+      "kind": "api_scope",
+      "source": "wharton/wrds",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:40.830513+00:00"
+    }
+  ],
+  "dynare": [
+    {
+      "kind": "unsupported_document",
+      "source": "https://www.dynare.org/manual/_sources/the-model-file.rst.txt",
+      "detail": "text/plain",
+      "recorded_at": "2026-11-05T00:30:41.331406+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.dynare.org/manual/",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:41.331436+00:00"
+    }
+  ],
+  "sec_edgar": [
+    {
+      "kind": "web_failed",
+      "source": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "detail": "PermissionError: Set SEC_USER_AGENT to your real name/contact before requesting SEC pages",
+      "recorded_at": "2026-11-05T00:30:41.337793+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://www.sec.gov/about/developer-resources",
+      "detail": "PermissionError: Set SEC_USER_AGENT to your real name/contact before requesting SEC pages",
+      "recorded_at": "2026-11-05T00:30:41.337901+00:00"
+    },
+    {
+      "kind": "landing_page_only_or_missing",
+      "source": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "detail": "No detailed methodological coverage established.",
+      "recorded_at": "2026-11-05T00:30:41.337916+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:41.337923+00:00"
+    }
+  ],
+  "hark": [
+    {
+      "kind": "pdf_fidelity",
+      "source": "docs/ConsumptionSavingModels.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:30.793458+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/ConsumptionSaving/ConsMedModel.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:30.816548+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/ConsumptionSaving/ConsHabitModel.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:30.870991+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/tools/incomeprocess.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:30.973699+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/ConsumptionSaving/ConsPortfolioModel.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:31.288390+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/tools/distribution.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:31.508424+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "docs/reference/tools/simulation.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:32.143801+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "econ-ark/HARK",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:41.697805+00:00"
+    }
+  ],
+  "sdmx1": [
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/sources.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:42.680700+00:00"
+    },
+    {
+      "kind": "unexpanded_directives",
+      "source": "doc/api/format.rst",
+      "detail": "Source directives retained. Only directly referenced local includes are followed; external API links require review.",
+      "recorded_at": "2026-11-05T00:30:42.923708+00:00"
+    },
+    {
+      "kind": "empty_extraction",
+      "source": "https://github.com/khaeru/sdmx/blob/beaac45bd1e8ad15fb4525d3373d3bacbb3dece0/sdmx/format/json.py",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:30:42.971098+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "khaeru/sdmx",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:43.129930+00:00"
+    }
+  ],
+  "edgartools": [
+    {
+      "kind": "example_dependencies_review",
+      "source": "notebooks/Fund-Filings.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:42.304498+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "notebooks/xbrl-financial-data-python.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:42.917770+00:00"
+    },
+    {
+      "kind": "example_dependencies_review",
+      "source": "notebooks/beneficial-ownership-sec-python.ipynb",
+      "detail": "Example directory too broad to add all files. Inputs/imports remain to be checked.",
+      "recorded_at": "2026-11-05T00:30:43.389134+00:00"
+    },
+    {
+      "kind": "api_scope",
+      "source": "dgunning/edgartools",
+      "detail": "Full selected API source files retained; generated references and dependency documentation are not recursively harvested.",
+      "recorded_at": "2026-11-05T00:30:45.811586+00:00"
+    }
+  ],
+  "french_data_library": [
+    {
+      "kind": "web_limit",
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+      "detail": "Depth/page bound; 22 links pending. ['https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/four_portfolios_btm_investment_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/four_portfolios_btm_prof_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/four_portfolios_prof_inv_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_daily_momentum_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_investment_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_investment_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_cfp.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_dp.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_ep.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_inv.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_op.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_momentum_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_momentum_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_profitability_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_profitability_emerging.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/th_2_portfolios_size_btm_investment_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/th_2_portfolios_size_btm_profitability_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/th_2_portfolios_size_profitability_investment_developed.html', 'https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library_202412_archive.html']",
+      "recorded_at": "2026-11-05T00:30:50.687488+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:50.687521+00:00"
+    }
+  ],
+  "basel_framework": [
+    {
+      "kind": "landing_page_only_or_missing",
+      "source": "https://www.bis.org/committees/bcbs/basel-framework",
+      "detail": "No detailed methodological coverage established.",
+      "recorded_at": "2026-11-05T00:30:52.878413+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.bis.org/committees/bcbs/basel-framework",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:52.878440+00:00"
+    }
+  ],
+  "eba_stress": [
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.eba.europa.eu/risk-and-data-analysis/risk-analysis/eu-wide-stress-testing",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:54.938050+00:00"
+    }
+  ],
+  "fred_alfred": [
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=12)",
+      "recorded_at": "2026-11-05T00:30:55.468080+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/series_search.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468262+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468328+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/series_vintagedates.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468381+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/series_releases.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468434+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/releases_dates.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468492+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468533+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/errors.html",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.468574+00:00"
+    },
+    {
+      "kind": "landing_page_only_or_missing",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/",
+      "detail": "No detailed methodological coverage established.",
+      "recorded_at": "2026-11-05T00:30:55.468581+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://fred.stlouisfed.org/docs/api/fred/",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:55.468585+00:00"
+    }
+  ],
+  "ngfs_scenarios": [
+    {
+      "kind": "web_failed",
+      "source": "https://www.ngfs.net/ngfs-scenarios-portal/data-resources/",
+      "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.ngfs.net/ngfs-scenarios-portal/data-resources/",
+      "recorded_at": "2026-11-05T00:30:55.817273+00:00"
+    },
+    {
+      "kind": "web_failed",
+      "source": "https://www.ngfs.net/en/publications-and-statistics/ngfs-publications/scenario-design-and-analysis",
+      "detail": "ConnectionError: host skipped after earlier access failure in this collection",
+      "recorded_at": "2026-11-05T00:30:55.817481+00:00"
+    },
+    {
+      "kind": "landing_page_only_or_missing",
+      "source": "https://www.ngfs.net/ngfs-scenarios-portal/data-resources/",
+      "detail": "No detailed methodological coverage established.",
+      "recorded_at": "2026-11-05T00:30:55.817494+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.ngfs.net/ngfs-scenarios-portal/data-resources/",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:55.817499+00:00"
+    }
+  ],
+  "ofr_stress": [
+    {
+      "kind": "landing_page_only_or_missing",
+      "source": "https://www.financialresearch.gov/financial-stress-index/",
+      "detail": "No detailed methodological coverage established.",
+      "recorded_at": "2026-11-05T00:30:56.211663+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.financialresearch.gov/financial-stress-index/",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:30:56.211850+00:00"
+    }
+  ],
+  "bis_statistics": [
+    {
+      "kind": "empty_extraction",
+      "source": "https://stats.bis.org/api-doc/v2/",
+      "detail": "No extractable text; original retained.",
+      "recorded_at": "2026-11-05T00:30:46.702812+00:00"
+    },
+    {
+      "kind": "unsupported_document",
+      "source": "https://data.bis.org/feed.xml",
+      "detail": "application/xml; charset=utf-8",
+      "recorded_at": "2026-11-05T00:30:54.234449+00:00"
+    },
+    {
+      "kind": "web_limit",
+      "source": "https://stats.bis.org/api-doc/v2/",
+      "detail": "Depth/page bound; 62 links pending. ['https://data.bis.org/topics/DER', 'https://data.bis.org/topics/DSR', 'https://data.bis.org/topics/DSS', 'https://data.bis.org/topics/EER', 'https://data.bis.org/topics/GLI', 'https://data.bis.org/topics/IDS', 'https://data.bis.org/topics/LBS', 'https://data.bis.org/topics/OTC_DER', 'https://data.bis.org/topics/RPP', 'https://data.bis.org/topics/XRU', 'https://data.bis.org/topics/XTD_DER', 'https://data.bis.org/release-calendar?filter=categoryId%3DCREDIT_GAPS', 'https://data.bis.org/release-calendar?filter=categoryId%3DTOTAL_CREDIT', 'https://data.bis.org/release-calendar/?filter=categoryId%3DCPP', 'https://data.bis.org/release-calendar/?filter=categoryId%3DRPP', 'https://data.bis.org/release-calendar?filter=categoryId%3DCBPOL', 'https://data.bis.org/release-calendar?filter=categoryId%3DCBS', 'https://data.bis.org/release-calendar?filter=categoryId%3DCBTA', 'https://data.bis.org/release-calendar?filter=categoryId%3DDSR', 'https://data.bis.org/release-calendar?filter=categoryId%3DDSS', 'https://data.bis.org/release-calendar?filter=categoryId%3DEER', 'https://data.bis.org/release-calendar?filter=categoryId%3DGLI', 'https://data.bis.org/release-calendar?filter=categoryId%3DIDS', 'https://data.bis.org/release-calendar?filter=categoryId%3DLBS', 'https://data.bis.org/release-calendar?filter=categoryId%3DOTC_DER', 'https://data.bis.org/release-calendar?filter=categoryId%3DXRU', 'https://data.bis.org/release-calendar?filter=categoryId%3DXTD_DER', 'https://data.bis.org/release-calendar?filter=categoryId=CPI', 'https://data.bis.org/topics/TOTAL_CREDIT/data/BIS,PDQ_F1_1,1.0', 'https://data.bis.org/topics/TOTAL_CREDIT/data/BIS,PDQ_F2_1,1.0', 'https://data.bis.org/topics/TOTAL_CREDIT/data/BIS,PDQ_F5_1,1.0', 'https://data.bis.org/topics/TOTAL_CREDIT/data/BIS,PDQ_F5_4,1.0', 'https://www.bis.org/publications/qr-201303/how-much-does-private-sector-really-borrow-new-database-total-credit-private-non-financial-sector', 'https://www.bis.org/publications/qr-201509/how-much-income-used-debt-payments-new-database-debt-service-ratios', 'https://www.bis.org/publications/qr-201509/new-database-general-government-debt', 'https://www.bis.org/pages/statistics/totcredit-changes.pdf', 'https://www.bis.org/statistics/totcredit/credgov_doc.pdf', 'https://www.bis.org/statistics/totcredit/credpriv_doc.pdf', 'https://data.bis.org/topics/CBS/tables-and-dashboards/BIS,CBS_B4,1.0', 'https://data.bis.org/topics/CBS/tables-and-dashboards/BIS,LBS_A5,1.0', 'https://data.bis.org/topics/CBS/tables-and-dashboards/BIS,LBS_A6_2,1.0', 'https://data.bis.org/topics/DER/tables-and-dashboards/BIS,DER_D11_3,1.0', 'https://data.bis.org/topics/GLI/tables-and-dashboards/BIS,GLI_E1,1.0', 'https://data.bis.org/topics/GLI/tables-and-dashboards/BIS,GLI_E2_1,1.0', 'https://data.bis.org/topics/GLI/tables-and-dashboards/BIS,GLI_E2_2,1.0', 'https://data.bis.org/topics/GLI/tables-and-dashboards/BIS,GLI_E2_3,1.0', 'https://data.bis.org/topics/OTC_DER/tables-and-dashboards/BIS,DER_D7,1.0', 'https://data.bis.org/topics/XRU/data', 'https://data.bis.org/topics/XTD_DER/tables-and-dashboards/BIS,XTD_D1,1.0', 'https://www.bis.org/statistics/totcredit.htm', 'https://www.bis.org/statistics/cp/cp_long_documentation.pdf', 'https://www.bis.org/bcbs/ccyb/index.htm', 'https://data.bis.org/topics/CPMI_CT/tables-and-dashboards/BIS,CPMI_CT6,1.0?mtm_campaign=cpmi24&mtm_kwd=card-payments-credit-transfers&mtm_source=news', 'https://data.bis.org/topics', 'https://data.bis.org/topics/CPMI_CT/tables-and-dashboards/BIS,CPMI_CT2,1.0?mtm_campaign=cpmi24&mtm_kwd=cash&mtm_source=news', 'https://data.bis.org/topics/CPMI_CT/tables-and-dashboards/BIS,CPMI_CT5,1.0?mtm_campaign=cpmi24&mtm_kwd=cashless-payments&mtm_source=news', 'https://data.bis.org/topics/CPMI_CT/tables-and-dashboards/BIS,CPMI_CT6E,1.0?mtm_campaign=cpmi24&mtm_kwd=fast-payments&mtm_source=news', 'https://data.bis.org/topics/DSS/tables-and-dashboards?activeTab=Climate+finance', 'https://data.bis.org/topics/RPP/tables-and-dashboards?mtm_campaign=RPPQ126&mtm_source=highlight', 'https://data.bis.org/topics/RPP/tables-and-dashboards?mtm_campaign=RPPQ425&mtm_source=highlight', 'https://data.bis.org/topics?topicFilter=CPMI&mtm_campaign=cpmi24&mtm_kwd=see-more&mtm_source=news', 'https://data.bis.org/help/explore-statistics/browse-by-topic']",
+      "recorded_at": "2026-11-05T00:31:11.693812+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://stats.bis.org/api-doc/v2/",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:31:11.693835+00:00"
+    }
+  ],
+  "ecb_stress": [
+    {
+      "kind": "pdf_fidelity",
+      "source": "/ecb/pub/pdf/ssm.macrofinancialscenariosclimateriskstresstest2022~bcac934986.en.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:57.018262+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "/ecb/pub/pdf/annex/ssm.pr220708_annex1.en.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:58.398157+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "/ecb/pub/pdf/annex/ssm.pr220708_annex2.en.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:30:58.995175+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "/ecb/pub/pdf/ssm.climate_stress_test_report.20220708~2e3cc0999f.en.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:31:03.065838+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "/press/letterstobanks/shared/pdf/2021/ssm.2021_letter_on_participation_in_the_2022_ECB_climate_risk_stress_test~48b409406e.en.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:31:03.588149+00:00"
+    },
+    {
+      "kind": "pdf_fidelity",
+      "source": "/ecb/pub/pdf/ssm.Report_2025_CCR-ES_202508.en.pdf",
+      "detail": "Original PDF retained. Text extraction may lose equations, tables or figures; no OCR/visual verification performed.",
+      "recorded_at": "2026-11-05T00:31:10.064271+00:00"
+    },
+    {
+      "kind": "web_limit",
+      "source": "https://www.bankingsupervision.europa.eu/activities/stresstests/html/index.en.html",
+      "detail": "Depth/page bound; 121 links pending. ['https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.es.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.et.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.fi.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.fr.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.ga.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.hr.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.hu.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.it.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.lt.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.lv.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.mt.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.nl.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.pl.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.pt.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.ro.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.sk.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.sl.html', 'https://www.bankingsupervision.europa.eu/about/thessm/climate/html/index.sv.html', 'https://www.bankingsupervision.europa.eu/home/search/html/climate_change.en.html', 'https://www.bankingsupervision.europa.eu/press/blog/2025/html/ssm.blog20250711~6b58023889.en.html', 'https://www.bankingsupervision.europa.eu/ecb/pub/pdf/annex/ssm.pr230417_annex.en.pdf', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_businessmodelassessmentsrepmethodology.en.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_methodologyforassessingcapitaladequacy.en.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.bg.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.cs.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.da.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.de.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.el.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.es.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.et.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.fi.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.fr.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.ga.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.hr.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.hu.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.it.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.lt.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.lv.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.mt.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.nl.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.pl.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.pt.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.ro.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.sk.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.sl.html', 'https://www.bankingsupervision.europa.eu/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.sv.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.bg.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.cs.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.da.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.de.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.el.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.es.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.et.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.fi.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.fr.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.ga.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.hr.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.hu.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.it.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.lt.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.lv.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.mt.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.nl.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.pl.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.pt.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.ro.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.sk.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.sl.html', 'https://www.bankingsupervision.europa.eu/activities/srep/pillar-2-methodology/html/index.sv.html', 'https://www.bankingsupervision.europa.eu/press/blog/2025/html/ssm.blog20250310~0a07f5d777.en.html', 'https://www.bankingsupervision.europa.eu/press/pubbydate/html/index.en.html?skey=supervisory%20methodology', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.bg.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.cs.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.da.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.de.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.el.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.es.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.et.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fi.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.fr.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.ga.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.hr.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.hu.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.it.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.lt.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.lv.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.mt.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.nl.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.pl.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.pt.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.ro.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.sk.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.sl.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/methodologies/html/index.sv.html', 'https://www.bankingsupervision.europa.eu/activities/srep/html/index.en.html', 'https://www.bankingsupervision.europa.eu/framework/lsi/srep_for_lsis/html/index.en.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.bg.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.cs.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.da.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.de.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.el.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.es.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.et.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.fi.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.fr.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.ga.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.hr.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.hu.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.it.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.lt.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.lv.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.mt.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.nl.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.pl.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.pt.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.ro.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.sk.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.sl.html', 'https://www.bankingsupervision.europa.eu/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.sv.html', 'https://www.bankingsupervision.europa.eu/press/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.en.html', 'https://www.bankingsupervision.europa.eu/press/speeches/date/2022/html/ssm.sp220218_annex~1f075839e6.en.pdf?9ed894f94f59a338cb8994d2c587abdf']",
+      "recorded_at": "2026-11-05T00:31:13.236184+00:00"
+    },
+    {
+      "kind": "institutional_scope_review",
+      "source": "https://www.bankingsupervision.europa.eu/activities/stresstests/html/index.en.html",
+      "detail": "PDF/page selection is automatic. Verify final/draft, effective date, exercise year, jurisdiction and methodology coverage per document. No claim of complete coverage.",
+      "recorded_at": "2026-11-05T00:31:13.236208+00:00"
+    }
+  ]
+}

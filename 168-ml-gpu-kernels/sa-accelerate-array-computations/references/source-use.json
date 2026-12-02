@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-accelerate-array-computations",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "cupy:21",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cupy.txt",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 1,
+      "end_line": 257,
+      "source_label": "docs/source/user_guide/memory.rst",
+      "excerpt_sha256": "39e26062b345f6b367d4f5075ee7011bfda05fda61d22d7b1b2c56b04cbc519e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cupy:24",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cupy.txt",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 779,
+      "end_line": 821,
+      "source_label": "examples/stream/cupy_event.py",
+      "excerpt_sha256": "acf518e5e300db3019c1df9b187f83a4be800cad86d66960499a3ddb786a4a94",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cupy:29",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cupy.txt",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 822,
+      "end_line": 850,
+      "source_label": "examples/stream/cupy_kernel.py",
+      "excerpt_sha256": "e7e831a122fbc23527d68e33eb9716b9b23eb32666afa7b9d4c1f1107e398aa4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cupy:33",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cupy.txt",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 721,
+      "end_line": 778,
+      "source_label": "examples/stream/map_reduce.py",
+      "excerpt_sha256": "e8c373d29a9546455f18775bf03c833cd51a2f9afe91843144ea780ee7adc933",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cupy:30",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cupy.txt",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 1113,
+      "end_line": 1173,
+      "source_label": "examples/stream/cupy_memcpy.py",
+      "excerpt_sha256": "22020b24aa36c1e930f7746b3d2af2a7300953e71fcc17185ca4621b46d71e70",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cupy:19",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cupy.txt",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 13489,
+      "end_line": 13524,
+      "source_label": "cupy/_binary/elementwise.py",
+      "excerpt_sha256": "2747b532001fc186b7c3d854d675771c2649c6402669889c2e3cb8ee819f99d2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-construct-metabolic-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cobrapy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cobrapy.txt",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 756,
+      "end_line": 994,
+      "source_label": "documentation_builder/constraints_objectives.ipynb",
+      "excerpt_sha256": "782d7ab952d9b1fa01050b75c13b90862f001b2d3dc687854cf90ffae1880228",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cobrapy:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cobrapy.txt",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 1379,
+      "end_line": 1964,
+      "source_label": "src/cobra/sampling/hr_sampler.py",
+      "excerpt_sha256": "a11c6c2a5fbb245af93f645c67d1203bea1c9d35ad6922876a043dbfd1087037",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "b70cfcf16a02b609d4ded42e57bef40df85224bc54d744b8ed3db026f5735a15",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "56f4f35cdf0b7968364b8f7381d85c7f6b1ce5f0ed729b0bf96722e3e267f03d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

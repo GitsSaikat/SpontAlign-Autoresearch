@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-challenge-strategy-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "arch:38",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 18076,
+      "end_line": 19388,
+      "source_label": "arch/bootstrap/multiple_comparison.py",
+      "excerpt_sha256": "15688e2c839e9d0841f43b43641df64b48b0eb1691394231822000840996089e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:36",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 17632,
+      "end_line": 17786,
+      "source_label": "doc/source/multiple-comparison/multiple-comparison-reference.rst",
+      "excerpt_sha256": "9edc140ff0a11c46da89ed2191b8bcfaeea243ca92763a180bbcd8b3187b874b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:33",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11586,
+      "end_line": 11811,
+      "source_label": "examples/model_selection/plot_1_multiple_randomized_cv.py",
+      "excerpt_sha256": "a3526cea0c3442db3439e5abca4b95029e2b3b055c731792c112ff470644436e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "source_label": "src/skfolio/model_selection/_validation.py",
+      "excerpt_sha256": "3c2e24b591cf09b7f55f21289ff9b931a5d8841f3e5a5746e8798245ee86c2b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "vectorbt:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/vectorbt.txt",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 249,
+      "end_line": 657,
+      "source_label": "README.md",
+      "excerpt_sha256": "255d72ab70453393909f1f91f6d596d94fb9544078bd4c6d5bba7ff7865433b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "vectorbt:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/vectorbt.txt",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 2426,
+      "end_line": 3131,
+      "source_label": "examples/StopSignals.ipynb",
+      "excerpt_sha256": "07c280255475b3c42a465bfa9c898a1a313ae74e064b07a7dd06476bab36d4e1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

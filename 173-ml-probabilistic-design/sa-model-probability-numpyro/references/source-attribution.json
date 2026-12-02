@@ -1,0 +1,34 @@
+{
+  "source_pins": {
+    "numpyro": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pyro-ppl/numpyro.git",
+        "commit": "bf3b66797a71987193ff4efbf1b1d0d185f287fc",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:28.456197+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "numpyro": [
+      {
+        "path": "LICENSE.md",
+        "url": "https://github.com/pyro-ppl/numpyro/blob/bf3b66797a71987193ff4efbf1b1d0d185f287fc/LICENSE.md",
+        "component": "main",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_object_id": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "retrieved_at": "2026-11-06T02:18:29.694417+00:00",
+        "original": "originals/numpyro/main/LICENSE.md"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

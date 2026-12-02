@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-anti-poverty-policy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfisca-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1015,
+      "end_line": 1037,
+      "source_label": "reforms.md",
+      "excerpt_sha256": "ed2a3ff1b994df99d57bad7d71915735cba9f1ab2c58df7e5e0c3aa8062b9129"
+    },
+    {
+      "source_id": "openfisca-0009",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1043,
+      "end_line": 1084,
+      "source_label": "simulation.md",
+      "excerpt_sha256": "04074da8c4fa650bcbbb124a7988ef7e04841b2ef05b5326c7e350739382a0de"
+    },
+    {
+      "source_id": "policyengine_us-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 697,
+      "end_line": 710,
+      "source_label": "README.md",
+      "excerpt_sha256": "ed94fb5dca21fbf6592177071386d61b989cb199b253813a7fba0ebdbce0524c"
+    },
+    {
+      "source_id": "policyengine_us-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 716,
+      "end_line": 731,
+      "source_label": "household_size.py",
+      "excerpt_sha256": "1bd63e7aef9855738bc0f66d97a9d85af9668126747977511cef8e8b6a488e22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 64,
+      "end_line": 98,
+      "source_label": "inst/CITATION",
+      "excerpt_sha256": "684be0ca9ec27d41499301d506ddecfa8b43fdb0981fe7c0ea1cae38b6bc7b1e"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 131,
+      "end_line": 260,
+      "source_label": "man/brrweights.Rd",
+      "excerpt_sha256": "6dcbae597a56057fca08f84ce710b21b78122d73edba07ea8b732e333cfa7e21",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

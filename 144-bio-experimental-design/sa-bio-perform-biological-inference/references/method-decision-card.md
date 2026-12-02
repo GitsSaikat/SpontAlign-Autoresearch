@@ -1,0 +1,3 @@
+# Scientific decision card: Design and inference
+
+Define the treatment-assignment unit and the biological sampling hierarchy before n. A simplified random-intercept model is y_ij = beta0 + beta1*T_i + u_i + epsilon_ij; extra technical j measurements do not create extra independent i units. Covariates cannot identify a treatment contrast absent overlap or design rank. State paired versus between-unit contrasts, controls, effect scale, missingness and stopping. Use design-matched power/precision analysis, not an invented sample-size guarantee. A posterior predictive check diagnoses mismatch under assumptions; it does not prove the mechanism. Keep selection/multiplicity and few-unit uncertainty visible.

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-analyze-proximal-splitting",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pepit-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 3135,
+      "end_line": 3261,
+      "source_label": "PEPit/examples/monotone_inclusions_variational_inequalities/proximal_point.py",
+      "excerpt_sha256": "733941456617749f741d29f6215029a78cd9177bc57aef327075f53745470010",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 1420,
+      "end_line": 2403,
+      "source_label": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+      "excerpt_sha256": "67e8f880fa537b51fd6fb7db1070de08d6eca12b938a4ed57bc8f41b818c4182",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

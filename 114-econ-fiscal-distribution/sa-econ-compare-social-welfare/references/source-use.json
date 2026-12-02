@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-compare-social-welfare",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "og_core-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 421,
+      "end_line": 654,
+      "source_label": "calibration.md",
+      "excerpt_sha256": "e3f533d60da8ebf36df7bb932cc88675d448df8cff7dd9eef1e8f56bca9f68ff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 661,
+      "end_line": 1494,
+      "source_label": "government.md",
+      "excerpt_sha256": "82a898611fbfcd6bd990eab6114fb25fdc3526cf617e7c433f1bca563a99e8dd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 140,
+      "end_line": 235,
+      "source_label": "README.md",
+      "excerpt_sha256": "2adcfbbe62172937426a32b94d7f918a7a09c3d1a8d709c9f79e6f12bd3c39b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "82fb90964baf51788330dbd120b4cd29d66e57fac2728a976abf3e179f615b5b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1097,
+      "end_line": 1309,
+      "source_label": "records.md",
+      "excerpt_sha256": "7b53f548560214882b6c80a9f205533588bb2fb1d5dba915f78cbc29ba8cf90f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

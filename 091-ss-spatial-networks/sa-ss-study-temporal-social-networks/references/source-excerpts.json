@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "tergm-0004",
+      "file": "tergm.txt",
+      "source_path": "man/simulate.tergm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/tergm_4.2.2.tar.gz#man/simulate.tergm.Rd",
+      "reported_payload_sha256": "0c6539069c07887d948b71adcfbd0559b7908e223ff4c946827043bf5b18a7e4",
+      "start_line": 201,
+      "end_line": 513,
+      "source_sha256": "8514ea38fbff888c93a8362d6b28638a42dd357ae3a53b7b17d04047a5ee45db",
+      "excerpt_start_line": 201,
+      "excerpt_end_line": 250,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "tergm-0007",
+      "file": "tergm.txt",
+      "source_path": "vignettes/tergm4_conversion.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/tergm_4.2.2.tar.gz#vignettes/tergm4_conversion.Rmd",
+      "reported_payload_sha256": "1f4734cc55dfb311c831eb9546a707486b22b9d7844a19e483307d19d685aaf2",
+      "start_line": 888,
+      "end_line": 1511,
+      "source_sha256": "8514ea38fbff888c93a8362d6b28638a42dd357ae3a53b7b17d04047a5ee45db",
+      "excerpt_start_line": 888,
+      "excerpt_end_line": 937,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "network-0008",
+      "file": "network.txt",
+      "source_path": "vignettes/networkVignette.Rnw",
+      "url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz#vignettes/networkVignette.Rnw",
+      "reported_payload_sha256": "98d2248d47b163e289c79932a9db9cc85c70d19c9ed3b5985212fe499b7e65f3",
+      "start_line": 972,
+      "end_line": 1963,
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "excerpt_start_line": 972,
+      "excerpt_end_line": 1021,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "network-0006",
+      "file": "network.txt",
+      "source_path": "man/network.Rd",
+      "url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz#man/network.Rd",
+      "reported_payload_sha256": "c9e312da59bb1f473eb5239a75093cff4b335db3ffabce51fec8f968d666c16f",
+      "start_line": 593,
+      "end_line": 909,
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "excerpt_start_line": 593,
+      "excerpt_end_line": 642,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ergm-0008",
+      "file": "ergm.txt",
+      "source_path": "vignettes/ergm.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/ergm_4.12.0.tar.gz#vignettes/ergm.Rmd",
+      "reported_payload_sha256": "58de35137cef6f9bfca4d6c93c8428152ea1ccd38fbf2b0e9c927713d26db426",
+      "start_line": 1607,
+      "end_line": 2705,
+      "source_sha256": "23029e9d591bb3f692a600c1a2713b820c82f0c4ba651cad3283fb0fb8000c03",
+      "excerpt_start_line": 1607,
+      "excerpt_end_line": 1656,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ergm-0004",
+      "file": "ergm.txt",
+      "source_path": "man/ergm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/ergm_4.12.0.tar.gz#man/ergm.Rd",
+      "reported_payload_sha256": "9a4f2bc91fb2731a3cf06554785061d3fe928403f75611ccc18bb9b3123072ec",
+      "start_line": 283,
+      "end_line": 742,
+      "source_sha256": "23029e9d591bb3f692a600c1a2713b820c82f0c4ba651cad3283fb0fb8000c03",
+      "excerpt_start_line": 283,
+      "excerpt_end_line": 332,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit LLM-generated social annotations"
+  short_description: "Audit LLM-generated social annotations"
+  default_prompt: "Use $sa-ss-audit-llm-social-annotations to validate automated annotations before using them in social conclusions."

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-audit-theorem-trust",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lean-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/lean.txt",
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "start_line": 9112,
+      "end_line": 9961,
+      "source_label": "https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/",
+      "excerpt_sha256": "36ced257828eecd60dabfdc74d4c12439e8a90523f0b0466978d7ababebc158e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 38,
+      "end_line": 262,
+      "source_label": "lakefile.lean",
+      "excerpt_sha256": "1650758a28f7fdde44f54d754fab86fbecf0e7baffd0ff18f83ad63c9b715a63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "isabelle_afp-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/isabelle_afp.txt",
+      "source_sha256": "2c46a1e7c1493ed59ec9b8c99f1e00022f14e1f01d250589db331608d38325fd",
+      "start_line": 108,
+      "end_line": 2860,
+      "source_label": "src/Doc/Nitpick/document/root.tex",
+      "excerpt_sha256": "267cdb2820f8f31c51aeb3e6c3073b3add0b4b51d14caa0ef449e81f7f3b9476",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-multilingual-text",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "nemo_curator-0015",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 2157,
+      "end_line": 2491,
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "file": "nemo_curator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nemo_curator-0009",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 1443,
+      "end_line": 1599,
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/math/2_text_preprocess.py",
+      "file": "nemo_curator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "transformers-0008",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 1752,
+      "end_line": 2083,
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/generation_strategies.md",
+      "file": "transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "transformers-0007",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 1661,
+      "end_line": 1742,
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/generation_features.md",
+      "file": "transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sentence_transformers-0004",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 645,
+      "end_line": 806,
+      "url": "https://github.com/UKPLab/sentence-transformers/blob/0b6937d55981e3486caf9b64ad2664c9a9edb51d/docs/cross_encoder/pretrained_models.md",
+      "file": "sentence_transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

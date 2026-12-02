@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-biological-network-explanations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "cobrapy:4",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 2424,
+      "end_line": 2599,
+      "url": "https://github.com/opencobra/cobrapy/blob/fdbcc96fde1e73856e5f948c9b3114c3c0258d42/src/cobra/flux_analysis/moma.py",
+      "file": "cobrapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cobrapy:5",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 2247,
+      "end_line": 2423,
+      "url": "https://github.com/opencobra/cobrapy/blob/fdbcc96fde1e73856e5f948c9b3114c3c0258d42/src/cobra/flux_analysis/room.py",
+      "file": "cobrapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "decoupler:4",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 587,
+      "end_line": 930,
+      "url": "https://github.com/scverse/decoupler/blob/27f0006793b241b6e9459da0430c26ae3ab8d8dc/src/decoupler/pl/_network.py",
+      "file": "decoupler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "decoupler:6",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 46,
+      "end_line": 137,
+      "url": "https://github.com/scverse/decoupler/blob/27f0006793b241b6e9459da0430c26ae3ab8d8dc/src/decoupler/_skills/data/references/resources.md",
+      "file": "decoupler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

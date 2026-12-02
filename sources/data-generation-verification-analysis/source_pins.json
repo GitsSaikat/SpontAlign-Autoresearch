@@ -1,0 +1,325 @@
+{
+  "sdv": {
+    "kind": "git",
+    "repository": "sdv-dev/SDV",
+    "ref": "v2.1.0",
+    "commit": "64cc8a4539e27ca0dc933212b9ed7769bb55671f",
+    "version_identity": "v2.1.0",
+    "reused_previous_checkout": false
+  },
+  "ctgan": {
+    "kind": "git",
+    "repository": "sdv-dev/CTGAN",
+    "ref": "v0.13.0",
+    "commit": "d912585040251b715f4c22e285ca51dc500269d0",
+    "version_identity": "v0.13.0",
+    "reused_previous_checkout": false
+  },
+  "copulas": {
+    "kind": "git",
+    "repository": "sdv-dev/Copulas",
+    "ref": "v0.15.0",
+    "commit": "3b155bfcecf61d0d42b07f533746d3395b59327f",
+    "version_identity": "v0.15.0",
+    "reused_previous_checkout": false
+  },
+  "rdt": {
+    "kind": "git",
+    "repository": "sdv-dev/RDT",
+    "ref": "v2.1.0",
+    "commit": "025ddc34f3118528fbc7ffdcafee5067a0a10c39",
+    "version_identity": "v2.1.0",
+    "reused_previous_checkout": false
+  },
+  "synthcity": {
+    "kind": "git",
+    "repository": "vanderschaarlab/synthcity",
+    "ref": "v0.2.12",
+    "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+    "version_identity": "v0.2.12",
+    "reused_previous_checkout": false
+  },
+  "faker": {
+    "kind": "git",
+    "repository": "joke2k/faker",
+    "ref": "v40.44.0",
+    "commit": "685ea97a9fbb4ab36dc32ea4d318498992f7ba7e",
+    "version_identity": "v40.44.0",
+    "reused_previous_checkout": false
+  },
+  "distilabel": {
+    "kind": "git",
+    "repository": "argilla-io/distilabel",
+    "ref": "1.5.3",
+    "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+    "version_identity": "1.5.3",
+    "reused_previous_checkout": false
+  },
+  "nemo_curator": {
+    "kind": "git",
+    "repository": "NVIDIA-NeMo/Curator",
+    "ref": "v1.4.0",
+    "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+    "version_identity": "v1.4.0",
+    "reused_previous_checkout": false
+  },
+  "nemo_data_designer": {
+    "kind": "git",
+    "repository": "NVIDIA-NeMo/DataDesigner",
+    "ref": "v0.10.0",
+    "commit": "4d311265a7247e8be9d9acb7c5b2991be4f59204",
+    "version_identity": "v0.10.0",
+    "reused_previous_checkout": false
+  },
+  "transformers": {
+    "kind": "git",
+    "repository": "huggingface/transformers",
+    "ref": "v5.22.1",
+    "commit": "446a570e62b04a89ea001604ada7366baac2ea67",
+    "version_identity": "v5.22.1",
+    "reused_previous_checkout": false
+  },
+  "pandera": {
+    "kind": "git",
+    "repository": "unionai-oss/pandera",
+    "ref": "v0.35.0",
+    "commit": "02b375ab43f39f8c5c5108695c1791fa04f99a26",
+    "version_identity": "v0.35.0",
+    "reused_previous_checkout": false
+  },
+  "great_expectations": {
+    "kind": "git",
+    "repository": "great-expectations/great_expectations",
+    "ref": "1.24.1",
+    "commit": "2f5da9ef5ab427a0c29a22047a561621cb500edc",
+    "version_identity": "1.24.1",
+    "reused_previous_checkout": false
+  },
+  "pydantic": {
+    "kind": "git",
+    "repository": "pydantic/pydantic",
+    "ref": "core-v2.50.2",
+    "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+    "version_identity": "core-v2.50.2",
+    "reused_previous_checkout": false
+  },
+  "jsonschema": {
+    "kind": "git",
+    "repository": "python-jsonschema/jsonschema",
+    "ref": "v4.26.0",
+    "commit": "a7277432b0f7bcd0551f6e589d30457017125df4",
+    "version_identity": "v4.26.0",
+    "reused_previous_checkout": false
+  },
+  "hypothesis": {
+    "kind": "git",
+    "repository": "HypothesisWorks/hypothesis",
+    "ref": "v6.170.14",
+    "commit": "255a880b2f626852a139934e7893479039db7d1e",
+    "version_identity": "v6.170.14",
+    "reused_previous_checkout": false
+  },
+  "cleanlab": {
+    "kind": "git",
+    "repository": "cleanlab/cleanlab",
+    "ref": "v2.9.0",
+    "commit": "750625747de1b26d8530954f51f0530bd0b51d3c",
+    "version_identity": "v2.9.0",
+    "reused_previous_checkout": false
+  },
+  "sdmetrics": {
+    "kind": "git",
+    "repository": "sdv-dev/SDMetrics",
+    "ref": "v0.33.0",
+    "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+    "version_identity": "v0.33.0",
+    "reused_previous_checkout": false
+  },
+  "anonymeter": {
+    "kind": "git",
+    "repository": "statice/anonymeter",
+    "ref": "v1.1.0",
+    "commit": "f5c61c592e6353ed402505d7095e9a27bf1b49b9",
+    "version_identity": "v1.1.0",
+    "reused_previous_checkout": false
+  },
+  "presidio": {
+    "kind": "git",
+    "repository": "microsoft/presidio",
+    "ref": "2.2.366",
+    "commit": "211afc337241aee8bf495f282e83ef639a5d015f",
+    "version_identity": "2.2.366",
+    "reused_previous_checkout": false
+  },
+  "evidently": {
+    "kind": "git",
+    "repository": "evidentlyai/evidently",
+    "ref": "v0.7.23",
+    "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+    "version_identity": "v0.7.23",
+    "reused_previous_checkout": false
+  },
+  "argilla": {
+    "kind": "git",
+    "repository": "argilla-io/argilla",
+    "ref": "v2.8.0",
+    "commit": "78cb5183f72e59857cf4da3015c42a91c3b46205",
+    "version_identity": "v2.8.0",
+    "reused_previous_checkout": false
+  },
+  "opacus": {
+    "kind": "git",
+    "repository": "pytorch/opacus",
+    "ref": "v1.6.0",
+    "commit": "ee79782e5478ccf0435154659c08938bdd3ba4ca",
+    "version_identity": "v1.6.0",
+    "reused_previous_checkout": false
+  },
+  "diffprivlib": {
+    "kind": "git",
+    "repository": "IBM/differential-privacy-library",
+    "ref": "0.6.6",
+    "commit": "5d9c9d873c99295f14b0cfb61866fafbf3cc4684",
+    "version_identity": "0.6.6",
+    "reused_previous_checkout": false
+  },
+  "datasets": {
+    "kind": "git",
+    "repository": "huggingface/datasets",
+    "ref": "5.1.0",
+    "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+    "version_identity": "5.1.0",
+    "reused_previous_checkout": false
+  },
+  "datatrove": {
+    "kind": "git",
+    "repository": "huggingface/datatrove",
+    "ref": "v0.10.1",
+    "commit": "1977fbb0f3c163d43cace334b073dda17fa3ef26",
+    "version_identity": "v0.10.1",
+    "reused_previous_checkout": false
+  },
+  "polars": {
+    "kind": "git",
+    "repository": "pola-rs/polars",
+    "ref": "py-2.1.0",
+    "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+    "version_identity": "py-2.1.0",
+    "reused_previous_checkout": false
+  },
+  "pandas": {
+    "kind": "git",
+    "repository": "pandas-dev/pandas",
+    "ref": "v3.1.1",
+    "commit": "3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1",
+    "version_identity": "v3.1.1",
+    "reused_previous_checkout": false
+  },
+  "duckdb": {
+    "kind": "git",
+    "repository": "duckdb/duckdb-web",
+    "ref": "v1.3",
+    "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+    "version_identity": "v1.3",
+    "reused_previous_checkout": false
+  },
+  "pyarrow": {
+    "kind": "git",
+    "repository": "apache/arrow",
+    "ref": "apache-arrow-26.0.1",
+    "commit": "9e5d6978e9acf372cc989aaaf94e863fe8582c90",
+    "version_identity": "apache-arrow-26.0.1",
+    "reused_previous_checkout": false
+  },
+  "scipy": {
+    "kind": "git",
+    "repository": "scipy/scipy",
+    "ref": "v1.18.1",
+    "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+    "version_identity": "v1.18.1",
+    "reused_previous_checkout": false
+  },
+  "statsmodels": {
+    "kind": "git",
+    "repository": "statsmodels/statsmodels",
+    "ref": null,
+    "commit": "278ff9950636cdd4939b4055e339a8e681d79cab",
+    "version_identity": "commit:278ff9950636cdd4939b4055e339a8e681d79cab",
+    "reused_previous_checkout": true
+  },
+  "scikit_learn": {
+    "kind": "git",
+    "repository": "scikit-learn/scikit-learn",
+    "ref": "1.9.1",
+    "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+    "version_identity": "1.9.1",
+    "reused_previous_checkout": false
+  },
+  "spacy": {
+    "kind": "git",
+    "repository": "explosion/spaCy",
+    "ref": "release-v3.8.19",
+    "commit": "3287d8d27bc0bf8239abcc68c6718fa43e5c5efc",
+    "version_identity": "release-v3.8.19",
+    "reused_previous_checkout": false
+  },
+  "sentence_transformers": {
+    "kind": "git",
+    "repository": "UKPLab/sentence-transformers",
+    "ref": "v6.2.0",
+    "commit": "0b6937d55981e3486caf9b64ad2664c9a9edb51d",
+    "version_identity": "v6.2.0",
+    "reused_previous_checkout": false
+  },
+  "evaluate": {
+    "kind": "git",
+    "repository": "huggingface/evaluate",
+    "ref": "v0.4.6",
+    "commit": "a4fcb45252709bd07fba897afd4575735716664f",
+    "version_identity": "v0.4.6",
+    "reused_previous_checkout": false
+  },
+  "ragas": {
+    "kind": "git",
+    "repository": "explodinggradients/ragas",
+    "ref": "v0.4.3",
+    "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+    "version_identity": "v0.4.3",
+    "reused_previous_checkout": false
+  },
+  "synthpop": {
+    "kind": "cran",
+    "package": "synthpop",
+    "version": "1.9-3",
+    "source_url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz",
+    "archive_sha256": "65d4146e8ca5ac1236d42a89eec057291f57b1224645e958909f9539b9c54ff5"
+  },
+  "simstudy": {
+    "kind": "cran",
+    "package": "simstudy",
+    "version": "0.9.2",
+    "source_url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz",
+    "archive_sha256": "63d0bd4757ad242208c54646f5dbe74abad84da9111848577e150fbd27c5f005"
+  },
+  "quanteda": {
+    "kind": "cran",
+    "package": "quanteda",
+    "version": "4.5.1",
+    "source_url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz",
+    "archive_sha256": "e12880392e72ee43b9f303114cdbbc86853ca6cc3d41c4bd30fd866812ac9c54"
+  },
+  "quanteda.textstats": {
+    "kind": "cran",
+    "package": "quanteda.textstats",
+    "version": "0.97.2",
+    "source_url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz",
+    "archive_sha256": "36db8f7a19627983ceeefc726a3d7fe0e9ff5685597dab82e2354b4e255ff42f"
+  },
+  "quanteda.textmodels": {
+    "kind": "cran",
+    "package": "quanteda.textmodels",
+    "version": "0.9.10",
+    "source_url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz",
+    "archive_sha256": "1182375c7b16285d748c50227c2ade54b91d9364ed8038521a98879205a01979"
+  }
+}

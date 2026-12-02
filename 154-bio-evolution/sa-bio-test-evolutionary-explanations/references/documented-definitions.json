@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-evolutionary-explanations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "msprime:5",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 5283,
+      "end_line": 7384,
+      "url": "https://github.com/tskit-dev/msprime/blob/0d2c3be2a7a0f4f8305d16dce4bf961825f21b8f/docs/demography.md",
+      "file": "msprime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "msprime:6",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 7385,
+      "end_line": 11811,
+      "url": "https://github.com/tskit-dev/msprime/blob/0d2c3be2a7a0f4f8305d16dce4bf961825f21b8f/msprime/demography.py",
+      "file": "msprime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:11",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/optimize.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:24",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

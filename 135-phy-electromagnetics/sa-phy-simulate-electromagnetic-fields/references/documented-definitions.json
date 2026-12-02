@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-electromagnetic-fields",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "meep:15",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 2101,
+      "end_line": 2173,
+      "url": "https://github.com/NanoComp/meep/blob/93edc0fb9234952b0e224221cd58f007d362a9c3/python/examples/pw-source.py",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

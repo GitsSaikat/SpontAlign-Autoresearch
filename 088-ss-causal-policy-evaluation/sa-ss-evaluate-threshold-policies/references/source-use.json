@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-evaluate-threshold-policies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdrobust-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdrobust.txt",
+      "source_sha256": "e7329ae8a948452a326090956004b750c6872b1c2e073bdcabf6802107f19776",
+      "start_line": 75,
+      "end_line": 234,
+      "source_label": "man/rdbwselect.Rd",
+      "excerpt_sha256": "e4e0d41274cdf4f46667de0f632a114154f8d50d992ea96ca3e22bb0a7729177",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdrobust-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdrobust.txt",
+      "source_sha256": "e7329ae8a948452a326090956004b750c6872b1c2e073bdcabf6802107f19776",
+      "start_line": 393,
+      "end_line": 697,
+      "source_label": "man/rdrobust.Rd",
+      "excerpt_sha256": "fc715ded11cfa3b391d159eb166b6b748c2fa19a964c0e8219fdd771929ef706",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rddensity-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rddensity.txt",
+      "source_sha256": "d64556df5741d66ed402660ecd0345929e9f291a3a4f1d8ba37cb892131a2a40",
+      "start_line": 176,
+      "end_line": 380,
+      "source_label": "man/rddensity.Rd",
+      "excerpt_sha256": "7744ca026cfe280e7297c9afc67667c4878716a8b5186525bb4955430f1f9dff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rddensity-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rddensity.txt",
+      "source_sha256": "d64556df5741d66ed402660ecd0345929e9f291a3a4f1d8ba37cb892131a2a40",
+      "start_line": 390,
+      "end_line": 702,
+      "source_label": "man/rdplotdensity.Rd",
+      "excerpt_sha256": "4d56e410ee1e3eb474eaf48e82f03be4cfc4be39a37bda4b1e8afa1ca0c50d6b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdpower-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdpower.txt",
+      "source_sha256": "a9a1d25c99ca0a6f56c76066ba11ae8a70d0580e76de397f1452478038b88d5a",
+      "start_line": 69,
+      "end_line": 223,
+      "source_label": "man/rdmde.Rd",
+      "excerpt_sha256": "fcd341607f0aa9721e407030ddc01b1e23613c72129cad88a08d4fc6e92ba04e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdpower-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdpower.txt",
+      "source_sha256": "a9a1d25c99ca0a6f56c76066ba11ae8a70d0580e76de397f1452478038b88d5a",
+      "start_line": 233,
+      "end_line": 393,
+      "source_label": "man/rdpower.Rd",
+      "excerpt_sha256": "8610037894e6f92dd23a1182dc36390b55f353be945ef23d05e01f3126f0bbf7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdlocrand-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdlocrand.txt",
+      "source_sha256": "b443a66c4f12e89aea57741714b9ccee1756a75082a1d62cf850db9f7e7635c2",
+      "start_line": 69,
+      "end_line": 254,
+      "source_label": "man/rdrandinf.Rd",
+      "excerpt_sha256": "279a7c390ba052f133e48a0247ad7fdf336405aa0050c2d6e9d8eb1b1f0d88ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdlocrand-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdlocrand.txt",
+      "source_sha256": "b443a66c4f12e89aea57741714b9ccee1756a75082a1d62cf850db9f7e7635c2",
+      "start_line": 509,
+      "end_line": 738,
+      "source_label": "man/rdwinselect.Rd",
+      "excerpt_sha256": "6ca6d2ed598fa5335bbabf9e7c73c7818b533e237fc2f5ecd83182a15bc02bc1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdmulti-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdmulti.txt",
+      "source_sha256": "f5fadad0ad0c1cec96eb99ea8ad8cf821aacbbff5ee23b822d9b0667a8a33a83",
+      "start_line": 68,
+      "end_line": 250,
+      "source_label": "man/rdmc.Rd",
+      "excerpt_sha256": "e1cbfe07e0118d69010d7bfe6afd54dae83e76839752c533467bb2ead8b2025b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdmulti-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdmulti.txt",
+      "source_sha256": "f5fadad0ad0c1cec96eb99ea8ad8cf821aacbbff5ee23b822d9b0667a8a33a83",
+      "start_line": 423,
+      "end_line": 675,
+      "source_label": "man/rdms.Rd",
+      "excerpt_sha256": "ea79af3599bfc6c024062ea61b60ae747ef34a0601fb0703da8e8de919daec7e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

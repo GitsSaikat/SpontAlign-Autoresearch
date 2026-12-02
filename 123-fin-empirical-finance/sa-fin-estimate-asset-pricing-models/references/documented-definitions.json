@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-estimate-asset-pricing-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "linearmodels:11",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2211,
+      "end_line": 2493,
+      "url": "https://github.com/bashtage/linearmodels/blob/5b85e0d7dc8695cb7761aecfd3e90ef2fd3ddc38/doc/source/asset-pricing/mathematical-detail.txt",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "linearmodels:12",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2506,
+      "end_line": 2751,
+      "url": "https://github.com/bashtage/linearmodels/blob/5b85e0d7dc8695cb7761aecfd3e90ef2fd3ddc38/examples/asset-pricing_examples.ipynb",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "french_data_library:21",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 424,
+      "end_line": 431,
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_5_factors_2x3.html",
+      "file": "french_data_library.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "french_data_library:22",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 444,
+      "end_line": 451,
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors.html",
+      "file": "french_data_library.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels:17",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 3166,
+      "end_line": 4073,
+      "url": "https://github.com/statsmodels/statsmodels/blob/17510eac7b1f38e4cd3216047fb7413c40aa27cd/docs/source/statespace.rst",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels:33",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 7553,
+      "end_line": 10086,
+      "url": "https://github.com/statsmodels/statsmodels/blob/17510eac7b1f38e4cd3216047fb7413c40aa27cd/statsmodels/stats/diagnostic.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

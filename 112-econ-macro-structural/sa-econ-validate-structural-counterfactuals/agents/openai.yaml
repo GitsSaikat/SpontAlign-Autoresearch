@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate structural counterfactuals"
+  short_description: "Validate structural counterfactuals"
+  default_prompt: "Use $sa-econ-validate-structural-counterfactuals to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

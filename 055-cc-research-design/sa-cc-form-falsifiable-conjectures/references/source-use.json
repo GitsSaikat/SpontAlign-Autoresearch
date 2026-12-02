@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-form-falsifiable-conjectures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/mathlib.txt",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 19,
+      "end_line": 416,
+      "source_label": "Big-O, little-o and Theta definitions",
+      "excerpt_sha256": "ba46993c325f8e9a1e6feafe311e18175e56d6007c1d235b5a12acdd51cc8998",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "coq_complexity-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 691,
+      "end_line": 878,
+      "source_label": "theories/Complexity/Definitions.v",
+      "excerpt_sha256": "8e7c1ad101fdfad1adf3c7bdd0b4fcf8c7c7de8083fa0f0889eb1dd27524e3aa",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

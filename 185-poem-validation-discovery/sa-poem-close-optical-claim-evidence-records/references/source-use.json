@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-close-optical-claim-evidence-records",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "s4:6",
+      "role": "definition",
+      "use_for": "close optical claim and evidence records",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2403,
+      "end_line": 2436,
+      "source_label": "Units & Coordinates — S4 1.1 documentation",
+      "excerpt_sha256": "cdefe6d7a22f8653c3312e9ec7318e30a0662388f93102a79fa27910668407ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:6",
+      "role": "definition",
+      "use_for": "close optical claim and evidence records",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 318,
+      "end_line": 675,
+      "source_label": "Basic usage of pyElli — pyElli latest documentation",
+      "excerpt_sha256": "a9bd297545d82abce9be80032ecba6a08ebfe56580556c3ce573dc3271ea0163",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qcodes:5",
+      "role": "definition",
+      "use_for": "close optical claim and evidence records",
+      "source_file": "sources/photonics/qcodes.txt",
+      "source_sha256": "83df87316fc297b92ef5e2c8993d8e9ca953720dc580633a1eab046f3cc7b0c5",
+      "start_line": 207,
+      "end_line": 562,
+      "source_label": "A ParameterWithSetpoints Example with Dual Setpoints - QCoDeS 0.63.0.dev181 documentation",
+      "excerpt_sha256": "74bac48c15bcb8bdfe95c14cf69a26720dcbf7173368d36f1722b012bb712507",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tttrlib:7",
+      "role": "definition",
+      "use_for": "close optical claim and evidence records",
+      "source_file": "sources/photonics/tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "start_line": 407,
+      "end_line": 554,
+      "source_label": "10.6.5. TTTR file conversion between formats — tttrlib v0.27.0",
+      "excerpt_sha256": "999357246504a3eba442f8f6e7eb014e15cda9ea181cd51d6827d29085fd2e99",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

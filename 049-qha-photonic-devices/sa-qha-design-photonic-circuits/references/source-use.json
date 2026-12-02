@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-design-photonic-circuits",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "gdsfactory-1312",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 18922,
+      "end_line": 18960,
+      "source_label": "edge\\_coupler\\_silicon",
+      "excerpt_sha256": "a9ae36fc5b47cf21eea1a4a7ba28b678c73cf28974e1aea75a4411504299d6db",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0321",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 9427,
+      "end_line": 9672,
+      "source_label": "S-Parameters of a Directional Coupler",
+      "excerpt_sha256": "cfa001352057dc55e3e2883483fab04df9ed7e2668b6e61ae2fdc1055fd6e5d5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory-1314",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 19001,
+      "end_line": 19039,
+      "source_label": "edge\\_coupler\\_silicon",
+      "excerpt_sha256": "97116a3e692a555af21998350ad9a585d5e52d9783f564f3e7fce7c8edacb63a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0140",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4064,
+      "end_line": 4069,
+      "source_label": "[Mixing lumped and wave ports](#Mixing-lumped-and-wave-ports)",
+      "excerpt_sha256": "dd599a5a4d08a900259fe0a56e36ee7df7022f1eb7f349e3929a955804da810f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0263",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 7537,
+      "end_line": 7555,
+      "source_label": "[Scattering Parameters](#Scattering-Parameters)",
+      "excerpt_sha256": "2aeb963f9810bd213d3199c4ddbd2c73b7b30a879f5143398fe86577415d9722",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0038",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 1553,
+      "end_line": 1595,
+      "source_label": "kqcircuits.elements.capacitive\\_x\\_coupler",
+      "excerpt_sha256": "384716b75592815e0f2ad904a430413a63e06306ac53ec81dea6c4e5a54aee81",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0168",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2355,
+      "end_line": 2362,
+      "source_label": "Can Meep model Raman scattering?",
+      "excerpt_sha256": "912ef111c205847802b41253fc01991b447fd8c60bfd5f89871dd7da8fba4a5c"
+    }
+  ]
+}

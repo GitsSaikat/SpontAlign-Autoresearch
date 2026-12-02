@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-independent-data-references",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 168,
+      "end_line": 205,
+      "source_label": "doc/source/tutorial/stats.rst",
+      "excerpt_sha256": "740777246b57e36f6a395b238ab441cd0d6ccf9b9cbc3872dbbbb1a07ebe53d9"
+    },
+    {
+      "source_id": "duckdb-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 878,
+      "end_line": 1191,
+      "source_label": "docs/stable/data/parquet/overview.md",
+      "excerpt_sha256": "2bf7a5997a8828963d3bbba81ff4f53b379a41fff7e09b5e6d6a2f6fec3147f6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 507,
+      "end_line": 728,
+      "source_label": "docs/stable/data/csv/overview.md",
+      "excerpt_sha256": "3f77f672e6308818b3c3032d222329338e100cad6616b311e1efa218374773ec",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 984,
+      "end_line": 1172,
+      "source_label": "docs/source/user-guide/expressions/missing-data.md",
+      "excerpt_sha256": "1a90d3c4b6310dbbad9ac5b167d9bb630b2b1c83f7b21eb6465796343679dede",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

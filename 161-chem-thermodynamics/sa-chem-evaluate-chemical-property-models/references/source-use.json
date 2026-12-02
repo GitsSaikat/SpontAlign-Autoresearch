@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-evaluate-chemical-property-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "chemicals:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemicals.txt",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 3007,
+      "end_line": 6231,
+      "source_label": "chemicals/viscosity.py",
+      "excerpt_sha256": "2dce9e14afa0b60d4c9439477dbbf496eb12e1ed99ac3dc9308461326e177b4d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemicals:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemicals.txt",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 6232,
+      "end_line": 9418,
+      "source_label": "chemicals/heat_capacity.py",
+      "excerpt_sha256": "6c9909a53e65d0df7d5f883dc5d8a9d4bf16bce249c9393153a0f2eb393a9c2f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 2504,
+      "end_line": 5921,
+      "source_label": "thermo/mixture.py",
+      "excerpt_sha256": "d08560f48a72d623571d2dd76aa97435ee85208c1377d177ffa68943578364b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 5922,
+      "end_line": 16787,
+      "source_label": "thermo/eos.py",
+      "excerpt_sha256": "d75acce9a83894a8766d8a8027db861ab99d156ecbeee8c56fcce16ef44b3dc4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "coolprop:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/coolprop.txt",
+      "source_sha256": "ef618c58a82af56fa62706bc570905abc9048f39d3467e0a970cee673b6cae2e",
+      "start_line": 1247,
+      "end_line": 1577,
+      "source_label": "Web/fluid_properties/IF97.rst",
+      "excerpt_sha256": "254104fe2ab05d46ad91888e676eb121414c7e3c8b3ab6269c7ccfcae21c9dac",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "coolprop:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/coolprop.txt",
+      "source_sha256": "ef618c58a82af56fa62706bc570905abc9048f39d3467e0a970cee673b6cae2e",
+      "start_line": 1578,
+      "end_line": 2116,
+      "source_label": "Web/fluid_properties/Mixtures.rst",
+      "excerpt_sha256": "743fb9e9983974dffc3d144728766c89cdf0bb0de2b596b1cdfa5f645e9a7eac",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

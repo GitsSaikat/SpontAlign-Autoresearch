@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-construct-social-networks",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "network-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/network.txt",
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "start_line": 593,
+      "end_line": 909,
+      "source_label": "man/network.Rd",
+      "excerpt_sha256": "f9b9713017479c31ab4051273f4898496a0b3ca60ab661f9d8b549fd0fa851de",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "network-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/network.txt",
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "start_line": 972,
+      "end_line": 1963,
+      "source_label": "vignettes/networkVignette.Rnw",
+      "excerpt_sha256": "454c2e7a8500b059edaf4637a8df7943e0e50bf2378700239c30eae9b144a49b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statnet-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/statnet.txt",
+      "source_sha256": "82bc91e1e484ca380a2e13c97c983d96583c53467bde1299905e5b63f6cad31b",
+      "start_line": 212,
+      "end_line": 343,
+      "source_label": "man/update_statnet.Rd",
+      "excerpt_sha256": "2e1412b885e9651137c7ba061b24b2997f363b5a7b0eac030a7eac3af43e5419",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

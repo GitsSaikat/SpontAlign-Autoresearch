@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-market-power",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyblp-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 606,
+      "end_line": 1353,
+      "source_label": "post_estimation.ipynb",
+      "excerpt_sha256": "9e74a91d7750bd3501935206bce4013607ba8d52246e3267719f893ddc1ea4ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyblp-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 219,
+      "end_line": 600,
+      "source_label": "background.rst",
+      "excerpt_sha256": "3847b3c74e5815143d278fa603e29c7b8e5cb63f5bef67332688375a2adb8bff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/linearmodels.txt",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 946,
+      "end_line": 1158,
+      "source_label": "asset-pricing_examples.ipynb",
+      "excerpt_sha256": "d17da7f0f0abc619cbc9722b1ce7565a8c8175699e326991919a6e55e044f6a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/linearmodels.txt",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 1164,
+      "end_line": 1595,
+      "source_label": "iv_basic-examples.ipynb",
+      "excerpt_sha256": "adbdc786d3954d3b4c8d02f9964c878e9dd105156ea76ce682ee7163f52c8b68",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 2370,
+      "end_line": 3186,
+      "source_label": "man/slopes.Rd",
+      "excerpt_sha256": "7b225c0c2137f4af49b8d8b73031b65e372760bc43596a03774e0ca0d69517e6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 233,
+      "end_line": 257,
+      "source_label": "inst/CITATION",
+      "excerpt_sha256": "9b514840a05a5c93d01db07fad3d935924513128934eaab11aec4fbcf4d695b6"
+    }
+  ]
+}

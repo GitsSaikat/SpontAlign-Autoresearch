@@ -1,0 +1,54 @@
+{
+  "source_pins": {
+    "garak": [
+      {
+        "component": "main",
+        "repository": "https://github.com/NVIDIA/garak.git",
+        "commit": "42badcdef40d569a7ce53db0286e3e6f177a0607",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.17.2.pre1",
+        "declared_versions": {
+          "pyproject.toml": "0.17.2.pre1"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:21.475377+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/NVIDIA/garak/blob/42badcdef40d569a7ce53db0286e3e6f177a0607/pyproject.toml",
+            "component": "main",
+            "sha256": "a0abae03d4ab55f9d2c97ac107e0de02a6d7b18ee81f6e93b8a25c7c6c4f6b0b",
+            "git_object_id": "4d456ed68b71a3ad53cff908e872bf5a35a4be15",
+            "retrieved_at": "2026-11-06T20:26:22.439813+00:00",
+            "original": "originals/garak/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "garak": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/NVIDIA/garak/blob/42badcdef40d569a7ce53db0286e3e6f177a0607/LICENSE",
+        "component": "main",
+        "sha256": "f12c175308d657ab393ca79f063063501273d43c14200d3ba7b214ca8e50523e",
+        "git_object_id": "95a30a74add17ce9befd719761ef4837ded45b23",
+        "retrieved_at": "2026-11-06T20:26:22.413109+00:00",
+        "original": "originals/garak/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "garak:3",
+    "garak:10",
+    "garak:12",
+    "garak:13",
+    "garak:14",
+    "garak:15"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

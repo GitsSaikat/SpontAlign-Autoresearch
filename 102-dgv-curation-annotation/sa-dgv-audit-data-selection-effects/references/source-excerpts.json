@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "polars-0004",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "reported_payload_sha256": "92f79e4bddc0caa779376af8d3efd3f9b3f5e43b16b2f28244d61eac9845f5d5",
+      "start_line": 449,
+      "end_line": 677,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 449,
+      "excerpt_end_line": 498,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0003",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "start_line": 226,
+      "end_line": 439,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 226,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scipy-0006",
+      "file": "scipy.txt",
+      "source_path": "doc/source/tutorial/stats/resampling.rst",
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/stats/resampling.rst",
+      "reported_payload_sha256": "44866647fc874aca3344ac9c62e2f51d05023b847cf27c505bd541829458856d",
+      "start_line": 251,
+      "end_line": 362,
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 251,
+      "excerpt_end_line": 300,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scipy-0004",
+      "file": "scipy.txt",
+      "source_path": "doc/source/tutorial/stats.rst",
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/stats.rst",
+      "reported_payload_sha256": "740777246b57e36f6a395b238ab441cd0d6ccf9b9cbc3872dbbbb1a07ebe53d9",
+      "start_line": 168,
+      "end_line": 205,
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 168,
+      "excerpt_end_line": 205,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evidently-0010",
+      "file": "evidently.txt",
+      "source_path": "src/evidently/metrics/data_quality.py",
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/src/evidently/metrics/data_quality.py",
+      "reported_payload_sha256": "aac7161c2234faf557da671fd5725d8f7de08891e13427170ae97862e70afecb",
+      "start_line": 1883,
+      "end_line": 1918,
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1883,
+      "excerpt_end_line": 1918,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evidently-0003",
+      "file": "evidently.txt",
+      "source_path": "examples/cookbook/descriptors.ipynb",
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/examples/cookbook/descriptors.ipynb",
+      "reported_payload_sha256": "9ec0605dbcdc530e86eb062dacbcd7c6cbb740df71aa28f2ccfbce84779228de",
+      "start_line": 481,
+      "end_line": 1079,
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 481,
+      "excerpt_end_line": 530,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

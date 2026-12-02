@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-market-power",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyblp-0004",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 606,
+      "end_line": 1353,
+      "url": "https://github.com/jeffgortmaker/pyblp/blob/16536807004b16c24fb40b931531b45b33884e00/docs/notebooks/tutorial/post_estimation.ipynb",
+      "file": "pyblp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyblp-0003",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 219,
+      "end_line": 600,
+      "url": "https://github.com/jeffgortmaker/pyblp/blob/16536807004b16c24fb40b931531b45b33884e00/docs/background.rst",
+      "file": "pyblp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "linearmodels-0008",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 946,
+      "end_line": 1158,
+      "url": "https://github.com/bashtage/linearmodels/blob/89c34872291d7f1fbdd2a56b91d26546d153c2db/examples/asset-pricing_examples.ipynb",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "linearmodels-0009",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 1164,
+      "end_line": 1595,
+      "url": "https://github.com/bashtage/linearmodels/blob/89c34872291d7f1fbdd2a56b91d26546d153c2db/examples/iv_basic-examples.ipynb",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0009",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 2370,
+      "end_line": 3186,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

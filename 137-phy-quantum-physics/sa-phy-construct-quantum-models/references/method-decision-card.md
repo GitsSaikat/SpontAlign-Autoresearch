@@ -1,0 +1,3 @@
+# Scientific decision card: Quantum physics
+
+Specify Hamiltonian, basis ordering, hbar and frequency conventions, symmetry sectors, state and observables. Check Hermiticity, trace, state positivity and appropriate conservation laws. A Lindblad simulation can preserve positivity while a Markov approximation is physically unsuitable. Compare tiny exact diagonalization against tensor-network calculations before size scaling. Track bond dimension, truncation, variance, discarded weight and finite-size/time errors. Distinguish entanglement growth from integration failure. For transport specify leads, modes, energy reference and current normalization. An apparent many-body phase needs converged size/regime evidence, not one fitted order parameter.

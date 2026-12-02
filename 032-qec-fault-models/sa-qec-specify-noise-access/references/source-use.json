@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-specify-noise-access",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "stim-0227",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 26542,
+      "end_line": 26868,
+      "source_label": "stim analyze_errors",
+      "excerpt_sha256": "5544386fb38e700353fc506a8892ae0c729982d77bf1dc4cb8035c78b1a93578",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0470",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 23416,
+      "end_line": 23439,
+      "source_label": "stim.TableauSimulator.depolarize1",
+      "excerpt_sha256": "fa9fd44860fdb6000bc9f1dee58c612560ec10d1ae0ebcac2b1ecae8b362e8f3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0471",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 23440,
+      "end_line": 23465,
+      "source_label": "stim.TableauSimulator.depolarize2",
+      "excerpt_sha256": "cb76d9200b2fdc9e57f9fa6b8daed41a270d94073e7dc5192324805db6441d1e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0020",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 456,
+      "end_line": 485,
+      "source_label": "Assymetric error channels",
+      "excerpt_sha256": "d9651cb3637dcb8450dcf543743b91228bf69f358f028df35ab2389de051c738"
+    },
+    {
+      "source_id": "ldpc-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 19,
+      "end_line": 58,
+      "source_label": "Welcome to LDPC’s documentation!",
+      "excerpt_sha256": "323400102729c254904e90ea4cf7a58ecfca8cdb7fb0d4e37b0d6dda27720241"
+    },
+    {
+      "source_id": "ldpc-0036",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 1407,
+      "end_line": 1670,
+      "source_label": "BP Decoder",
+      "excerpt_sha256": "f1b3079c5033899493290a2de70502966f7e38c9e39c76460b6f518530489767",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

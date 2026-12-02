@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "execution_status": "collected_not_executed",
+  "excerpts": [
+    {
+      "id": "kwant:11",
+      "file": "kwant.txt",
+      "source_path": "doc/source/tutorial/graphene.rst",
+      "url": "https://gitlab.kwant-project.org/kwant/kwant/-/blob/e1603f8817e1459f2544ae84831e78a3e4b79430/doc/source/tutorial/graphene.rst",
+      "start_line": 950,
+      "end_line": 1290,
+      "source_sha256": "2f93783651348ee77f600b5be073475ce6e54b63ab686e7d237ebbf2ec150d28",
+      "original_file": null,
+      "original_sha256": "f151ed7df1f396893c058ea29b5660b10dd071451c19fa38daaf3d966d3dd190",
+      "native_original_in_zip": false,
+      "source_component": "main",
+      "pin_reference": "kwant/main",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": false,
+        "api_tested": false,
+        "numerically_verified": false,
+        "independently_reproduced": false,
+        "hardware_executed": false
+      },
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 968,
+      "excerpt_end_line": 1047,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "kwant:19",
+      "file": "kwant.txt",
+      "source_path": "doc/source/tutorial/spin_potential_shape.rst",
+      "url": "https://gitlab.kwant-project.org/kwant/kwant/-/blob/e1603f8817e1459f2544ae84831e78a3e4b79430/doc/source/tutorial/spin_potential_shape.rst",
+      "start_line": 3561,
+      "end_line": 4284,
+      "source_sha256": "2f93783651348ee77f600b5be073475ce6e54b63ab686e7d237ebbf2ec150d28",
+      "original_file": null,
+      "original_sha256": "c4cf2236e72307885071b7c35cc46a3417053679e3773a7f622d6eef58ef7b0e",
+      "native_original_in_zip": false,
+      "source_component": "main",
+      "pin_reference": "kwant/main",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": false,
+        "api_tested": false,
+        "numerically_verified": false,
+        "independently_reproduced": false,
+        "hardware_executed": false
+      },
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 3602,
+      "excerpt_end_line": 3681,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

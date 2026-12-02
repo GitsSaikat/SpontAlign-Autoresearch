@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-causal-sensitivity",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "HonestDiD-0006",
+      "source_sha256": "f28a5acf7187d84c3ec5db5cb8c4be42df4ed5e456555fc7febf4b8a9dbbc2be",
+      "start_line": 326,
+      "end_line": 545,
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults_relativeMagnitudes.Rd",
+      "file": "HonestDiD.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "HonestDiD-0004",
+      "source_sha256": "f28a5acf7187d84c3ec5db5cb8c4be42df4ed5e456555fc7febf4b8a9dbbc2be",
+      "start_line": 152,
+      "end_line": 215,
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityPlot.Rd",
+      "file": "HonestDiD.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sensemakr-0006",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 883,
+      "end_line": 1047,
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#man/robustness_value.Rd",
+      "file": "sensemakr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sensemakr-0008",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 1251,
+      "end_line": 1607,
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#vignettes/sensemakr.Rmd",
+      "file": "sensemakr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dowhy-0011",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 1717,
+      "end_line": 1991,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/sensitivity_analysis_testing.ipynb",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-construct-omics-study-objects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "SummarizedExperiment:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/SummarizedExperiment.txt",
+      "source_sha256": "46a75fba6c25589979965ae8ac12bcac7ff2160cf28b75f53ab5f19d95b5d2be",
+      "start_line": 1586,
+      "end_line": 1781,
+      "source_label": "man/Assays-class.Rd",
+      "excerpt_sha256": "aa7bcda53936a58278e0d07ad23e9368906e074ff904f98b240b378a489354c0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "SummarizedExperiment:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/SummarizedExperiment.txt",
+      "source_sha256": "46a75fba6c25589979965ae8ac12bcac7ff2160cf28b75f53ab5f19d95b5d2be",
+      "start_line": 2461,
+      "end_line": 2935,
+      "source_label": "R/Assays-class.R",
+      "excerpt_sha256": "7a9fb03dda39282beb8c7d8ffe5b52a4b4e2d1eab5f96373244311e3351b3c76",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "4a9efff19cdb9066d72819f470cd2946b0821be12d7c4dff64a9e252facda52e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "56f4f35cdf0b7968364b8f7381d85c7f6b1ce5f0ed729b0bf96722e3e267f03d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anndata:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/anndata.txt",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 1544,
+      "end_line": 1689,
+      "source_label": "docs/tutorials/zarr-v3.md",
+      "excerpt_sha256": "a94b2af48c7260c082c04c73aff65cc6ea3fd2650933c6df38b64bd167501989",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anndata:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/anndata.txt",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 2177,
+      "end_line": 2481,
+      "source_label": "docs/tutorials/concatenation.rst",
+      "excerpt_sha256": "5969780a8334b578cc833fb2d431aa9aff815aedc0003e50fa7d44f647bb8a0e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

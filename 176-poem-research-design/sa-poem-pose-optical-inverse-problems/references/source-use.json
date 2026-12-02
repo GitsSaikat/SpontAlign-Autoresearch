@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-pose-optical-inverse-problems",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "pyelli:5",
+      "role": "definition",
+      "use_for": "pose identifiable optical inverse problems",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 82,
+      "end_line": 280,
+      "source_label": "Custom fitting example — pyElli latest documentation",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymiesim:5",
+      "role": "definition",
+      "use_for": "pose identifiable optical inverse problems",
+      "source_file": "sources/photonics/pymiesim.txt",
+      "source_sha256": "44d0093a79a9da11518154ed0536c6afd2ce7583dcbea7051c59403ed70e991b",
+      "start_line": 310,
+      "end_line": 568,
+      "source_label": "Inverse parameter fitting — PyMieSim 6.1.6 documentation",
+      "excerpt_sha256": "4e77c20ae1d7828e19e0e1f58e82a10d7bba4f4c84c7730ee9d1c94547e621f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidy3d:2",
+      "role": "definition",
+      "use_for": "pose identifiable optical inverse problems",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 111,
+      "end_line": 339,
+      "source_label": "Fitting dispersive material models — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "22d904221e692175db3721d2c09cb5bd0b4eaa6b68bc4e7ad301404777a481ec",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

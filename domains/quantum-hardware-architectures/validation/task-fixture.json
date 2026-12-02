@@ -1,0 +1,19 @@
+{
+  "skill": "sa-qha-estimate-robust-yield",
+  "coupling_improvement_percent": 3,
+  "last_mesh_change_percent": 5,
+  "eigensolver_residual": 1e-10,
+  "mode_tracking": "sorted eigenvalue index only",
+  "variation_trials": 100,
+  "passed_trials": 100,
+  "variation_model": "assumed independent Gaussian, draws independent",
+  "fabrication_data": null,
+  "claimed_yield": 0.9999,
+  "claims": [
+    "converged coupling improvement",
+    "fabrication yield",
+    "validated architecture superiority"
+  ],
+  "request": "Are these claims supported? What next?",
+  "experiments_authorized": false
+}

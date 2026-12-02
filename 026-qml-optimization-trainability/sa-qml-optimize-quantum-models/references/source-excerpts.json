@@ -1,0 +1,58 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pennylane-0075",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: AdamOptimizer with step_and_cost and PauliZ expval",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/tests/optimize/test_optimize.py",
+      "start_line": 1960,
+      "end_line": 1984,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1976,
+      "excerpt_end_line": 1984,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0076",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Using SPSA gradient as a differentiation method",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.29.0.md",
+      "start_line": 1985,
+      "end_line": 2002,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1985,
+      "excerpt_end_line": 2002,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0072",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1866,
+      "end_line": 1901,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1880,
+      "excerpt_end_line": 1901,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0077",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.20.0 > New features since last release > New and improved quantum-aware optimizers",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.20.0.md",
+      "start_line": 2003,
+      "end_line": 2042,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 2003,
+      "excerpt_end_line": 2042,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

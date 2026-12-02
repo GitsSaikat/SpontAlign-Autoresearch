@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-construct-chemical-datasets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandas:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 5089,
+      "end_line": 8497,
+      "source_label": "pandas/core/reshape/merge.py",
+      "excerpt_sha256": "870885934f6a8cf35c886053ee5c044874d684745ea3b9d095ce06264df89ddc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 3249,
+      "end_line": 3451,
+      "source_label": "doc/source/reference/groupby.rst",
+      "excerpt_sha256": "e59f640f66764e6928b1033c102c4e1b1eb5712c9eee843e4ba82acc77ff7390"
+    },
+    {
+      "source_id": "numpy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/numpy.txt",
+      "source_sha256": "01097e42cbde3ff96805f0f3adb6c045c0f90e81c8dd54e31039cb93fca53065",
+      "start_line": 271,
+      "end_line": 593,
+      "source_label": "doc/source/user/basics.broadcasting.rst",
+      "excerpt_sha256": "7ce4f7e2f0412dedabc4b760b7b55de385a314ba075d439ef2e46980decac58e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/numpy.txt",
+      "source_sha256": "01097e42cbde3ff96805f0f3adb6c045c0f90e81c8dd54e31039cb93fca53065",
+      "start_line": 72,
+      "end_line": 270,
+      "source_label": "doc/source/reference/random/c-api.rst",
+      "excerpt_sha256": "2fa77b07e602f37bd5fb5f473445eb91620d765bbe1358bb1dd0de5e03cdbfa6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cclib:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cclib.txt",
+      "source_sha256": "6d58d99b02d06853b6fd968ceb19c0efd76e600a29b746fc719261840093d936",
+      "start_line": 42,
+      "end_line": 153,
+      "source_label": "doc/sphinx/attributes.py",
+      "excerpt_sha256": "36a8b37f5c09c6079a90eeb8a1ebf555ec2c81ed41db911832f62bee54fb135b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cclib:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cclib.txt",
+      "source_sha256": "6d58d99b02d06853b6fd968ceb19c0efd76e600a29b746fc719261840093d936",
+      "start_line": 215,
+      "end_line": 687,
+      "source_label": "cclib/parser/data.py",
+      "excerpt_sha256": "f1dbfd8e9027e4691ea12c233d983c488da3acb5e3da75a332259b6f2f9162c6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

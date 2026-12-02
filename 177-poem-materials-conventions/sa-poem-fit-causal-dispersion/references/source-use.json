@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-fit-causal-dispersion",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "tidy3d:2",
+      "role": "definition",
+      "use_for": "fit and challenge optical dispersion models",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 111,
+      "end_line": 339,
+      "source_label": "Fitting dispersive material models — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "22d904221e692175db3721d2c09cb5bd0b4eaa6b68bc4e7ad301404777a481ec",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:3",
+      "role": "definition",
+      "use_for": "fit and challenge optical dispersion models",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 676,
+      "end_line": 1395,
+      "source_label": "Dispersions — pyElli latest documentation",
+      "excerpt_sha256": "2763ccf4ddf847618078e3d52d412c6be17f403370f89beb64641123aa82a7f8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:5",
+      "role": "definition",
+      "use_for": "fit and challenge optical dispersion models",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 82,
+      "end_line": 280,
+      "source_label": "Custom fitting example — pyElli latest documentation",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run scoped KoAT complexity analysis"
+  short_description: "Run scoped KoAT complexity analysis"
+  default_prompt: "Use $sa-cc-run-koat-analysis to obtain and interpret automated runtime bounds for a supported integer transition system."

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-strategy-research",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "backtesting_py:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtesting_py.txt",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 2591,
+      "end_line": 2722,
+      "source_label": "doc/examples/Strategies Library.ipynb",
+      "excerpt_sha256": "939ed042738bc9098ab3aaae9b2509488b9030cb7a2697c6ace731016ec394a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "backtesting_py:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtesting_py.txt",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 2735,
+      "end_line": 2843,
+      "source_label": "doc/examples/Strategies Library.py",
+      "excerpt_sha256": "e6a5390dc20b0f9fcc0c8162fa3ae675da1736c1f5ab485b266d283f6ad24b8a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "vectorbt:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/vectorbt.txt",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 2426,
+      "end_line": 3131,
+      "source_label": "examples/StopSignals.ipynb",
+      "excerpt_sha256": "1379fed59858a68c2d7d7e99ca2da1276865c5c6cb3ea2c6e26383f5a6b67cba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "vectorbt:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/vectorbt.txt",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 3144,
+      "end_line": 3417,
+      "source_label": "examples/TelegramSignals.ipynb",
+      "excerpt_sha256": "3d7ab9de2a62299d7d15750ab5136bb50333a2a374fc96ee42d8c4d7ec49ae9a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "source_label": "src/skfolio/model_selection/_validation.py",
+      "excerpt_sha256": "3c2e24b591cf09b7f55f21289ff9b931a5d8841f3e5a5746e8798245ee86c2b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 3261,
+      "end_line": 6526,
+      "source_label": "docs/user_guide/factor_models.rst",
+      "excerpt_sha256": "ae126542b0aff3edaedee9b9325a8844f962025fee9af46b43088040b313d2ce",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

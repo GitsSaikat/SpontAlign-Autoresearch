@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-price-financial-derivatives",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:39",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 19599,
+      "end_line": 19901,
+      "source_label": "Examples/AsianOption/AsianOption.cpp",
+      "excerpt_sha256": "8110dd835babcb926af9dac9ee799d05a272f9d7eb449a06462937527fc91ada"
+    },
+    {
+      "source_id": "quantlib:61",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 23439,
+      "end_line": 23843,
+      "source_label": "Examples/EquityOption/EquityOption.cpp",
+      "excerpt_sha256": "2b8666556c9c1b20e8014c2fd1231d2b2e0af046c553ea91afe3ce3ad4749100"
+    },
+    {
+      "source_id": "financepy:45",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 16295,
+      "end_line": 17203,
+      "source_label": "examples/scripts/equity/example_equity_american_option_crr_tree.py",
+      "excerpt_sha256": "424bc457d27c1ac011b86bd786bf712a98085aadc4e79faddb44f56d326d2bf1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "financepy:51",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 19911,
+      "end_line": 20293,
+      "source_label": "examples/notebooks/products/equity/EQUITY_VANILLA_OPTION_ValuationAndGreeks.ipynb",
+      "excerpt_sha256": "ce746ed269ecb69084875e0123f5c64bf7de076ef56977d5d3583b2b98d90983",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rquantlib:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rquantlib.txt",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 375,
+      "end_line": 494,
+      "source_label": "R/option.R",
+      "excerpt_sha256": "dc417fa9d400c3ae10c65758607b63f66e805365cedbbfef519514568c5287b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rquantlib:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rquantlib.txt",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 210,
+      "end_line": 282,
+      "source_label": "man/AsianOption.Rd",
+      "excerpt_sha256": "93d5dbc5f200f1f71319a3027d420a534f2faec1c9a8b2344b22da75b358756d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

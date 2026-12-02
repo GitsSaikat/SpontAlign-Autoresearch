@@ -1,0 +1,1652 @@
+{
+  "schema_version": 1,
+  "from_seed_skills": 98,
+  "to_skills": 1077,
+  "mappings": [
+    {
+      "old_name": "autoresearch",
+      "old_path": "0-autoresearch-skill",
+      "new_name": "sa-lead-research",
+      "new_path": "000-autoresearch-skill/sa-lead-research",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "implementing-llms-litgpt",
+      "old_path": "01-model-architecture/litgpt",
+      "new_name": "sa-train-litgpt",
+      "new_path": "001-model-architecture/sa-train-litgpt",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "mamba-architecture",
+      "old_path": "01-model-architecture/mamba",
+      "new_name": "sa-build-mamba",
+      "new_path": "001-model-architecture/sa-build-mamba",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "nanogpt",
+      "old_path": "01-model-architecture/nanogpt",
+      "new_name": "sa-experiment-nanogpt",
+      "new_path": "001-model-architecture/sa-experiment-nanogpt",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "rwkv-architecture",
+      "old_path": "01-model-architecture/rwkv",
+      "new_name": "sa-build-rwkv",
+      "new_path": "001-model-architecture/sa-build-rwkv",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "distributed-llm-pretraining-torchtitan",
+      "old_path": "01-model-architecture/torchtitan",
+      "new_name": "sa-pretrain-torchtitan",
+      "new_path": "001-model-architecture/sa-pretrain-torchtitan",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "huggingface-tokenizers",
+      "old_path": "02-tokenization/huggingface-tokenizers",
+      "new_name": "sa-train-hf-tokenizer",
+      "new_path": "002-tokenization/sa-train-hf-tokenizer",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "sentencepiece",
+      "old_path": "02-tokenization/sentencepiece",
+      "new_name": "sa-train-sentencepiece",
+      "new_path": "002-tokenization/sa-train-sentencepiece",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "axolotl",
+      "old_path": "03-fine-tuning/axolotl",
+      "new_name": "sa-finetune-axolotl",
+      "new_path": "003-fine-tuning/sa-finetune-axolotl",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "llama-factory",
+      "old_path": "03-fine-tuning/llama-factory",
+      "new_name": "sa-finetune-llamafactory",
+      "new_path": "003-fine-tuning/sa-finetune-llamafactory",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "peft-fine-tuning",
+      "old_path": "03-fine-tuning/peft",
+      "new_name": "sa-adapt-model-peft",
+      "new_path": "003-fine-tuning/sa-adapt-model-peft",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "unsloth",
+      "old_path": "03-fine-tuning/unsloth",
+      "new_name": "sa-finetune-unsloth",
+      "new_path": "003-fine-tuning/sa-finetune-unsloth",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "nnsight-remote-interpretability",
+      "old_path": "04-mechanistic-interpretability/nnsight",
+      "new_name": "sa-trace-model-nnsight",
+      "new_path": "004-mechanistic-interpretability/sa-trace-model-nnsight",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "pyvene-interventions",
+      "old_path": "04-mechanistic-interpretability/pyvene",
+      "new_name": "sa-intervene-pyvene",
+      "new_path": "004-mechanistic-interpretability/sa-intervene-pyvene",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "sparse-autoencoder-training",
+      "old_path": "04-mechanistic-interpretability/saelens",
+      "new_name": "sa-analyze-sparse-features",
+      "new_path": "004-mechanistic-interpretability/sa-analyze-sparse-features",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "transformer-lens-interpretability",
+      "old_path": "04-mechanistic-interpretability/transformer-lens",
+      "new_name": "sa-inspect-transformerlens",
+      "new_path": "004-mechanistic-interpretability/sa-inspect-transformerlens",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "nemo-curator",
+      "old_path": "05-data-processing/nemo-curator",
+      "new_name": "sa-curate-nemo",
+      "new_path": "005-data-processing/sa-curate-nemo",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ray-data",
+      "old_path": "05-data-processing/ray-data",
+      "new_name": "sa-process-ray-data",
+      "new_path": "005-data-processing/sa-process-ray-data",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "grpo-rl-training",
+      "old_path": "06-post-training/grpo-rl-training",
+      "new_name": "sa-train-grpo",
+      "new_path": "006-post-training/sa-train-grpo",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "miles-rl-training",
+      "old_path": "06-post-training/miles",
+      "new_name": "sa-train-miles",
+      "new_path": "006-post-training/sa-train-miles",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "openrlhf-training",
+      "old_path": "06-post-training/openrlhf",
+      "new_name": "sa-train-openrlhf",
+      "new_path": "006-post-training/sa-train-openrlhf",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "simpo-training",
+      "old_path": "06-post-training/simpo",
+      "new_name": "sa-train-simpo",
+      "new_path": "006-post-training/sa-train-simpo",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "slime-rl-training",
+      "old_path": "06-post-training/slime",
+      "new_name": "sa-train-slime",
+      "new_path": "006-post-training/sa-train-slime",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "torchforge-rl-training",
+      "old_path": "06-post-training/torchforge",
+      "new_name": "sa-train-torchforge",
+      "new_path": "006-post-training/sa-train-torchforge",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "fine-tuning-with-trl",
+      "old_path": "06-post-training/trl-fine-tuning",
+      "new_name": "sa-train-trl",
+      "new_path": "006-post-training/sa-train-trl",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "verl-rl-training",
+      "old_path": "06-post-training/verl",
+      "new_name": "sa-train-verl",
+      "new_path": "006-post-training/sa-train-verl",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "constitutional-ai",
+      "old_path": "07-safety-alignment/constitutional-ai",
+      "new_name": "sa-design-constitutional-feedback",
+      "new_path": "007-safety-alignment/sa-design-constitutional-feedback",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "llamaguard",
+      "old_path": "07-safety-alignment/llamaguard",
+      "new_name": "sa-evaluate-llamaguard",
+      "new_path": "007-safety-alignment/sa-evaluate-llamaguard",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "nemo-guardrails",
+      "old_path": "07-safety-alignment/nemo-guardrails",
+      "new_name": "sa-configure-nemo-rails",
+      "new_path": "007-safety-alignment/sa-configure-nemo-rails",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "prompt-guard",
+      "old_path": "07-safety-alignment/prompt-guard",
+      "new_name": "sa-detect-prompt-injection",
+      "new_path": "007-safety-alignment/sa-detect-prompt-injection",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "huggingface-accelerate",
+      "old_path": "08-distributed-training/accelerate",
+      "new_name": "sa-distribute-accelerate",
+      "new_path": "008-distributed-training/sa-distribute-accelerate",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "deepspeed",
+      "old_path": "08-distributed-training/deepspeed",
+      "new_name": "sa-scale-deepspeed",
+      "new_path": "008-distributed-training/sa-scale-deepspeed",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "training-llms-megatron",
+      "old_path": "08-distributed-training/megatron-core",
+      "new_name": "sa-scale-megatron",
+      "new_path": "008-distributed-training/sa-scale-megatron",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "pytorch-fsdp2",
+      "old_path": "08-distributed-training/pytorch-fsdp2",
+      "new_name": "sa-shard-pytorch-fsdp2",
+      "new_path": "008-distributed-training/sa-shard-pytorch-fsdp2",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "pytorch-lightning",
+      "old_path": "08-distributed-training/pytorch-lightning",
+      "new_name": "sa-train-lightning",
+      "new_path": "008-distributed-training/sa-train-lightning",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ray-train",
+      "old_path": "08-distributed-training/ray-train",
+      "new_name": "sa-lead-ray-train",
+      "new_path": "008-distributed-training/sa-lead-ray-train",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "lambda-labs-gpu-cloud",
+      "old_path": "09-infrastructure/lambda-labs",
+      "new_name": "sa-provision-lambda",
+      "new_path": "009-infrastructure/sa-provision-lambda",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "modal-serverless-gpu",
+      "old_path": "09-infrastructure/modal",
+      "new_name": "sa-execute-modal",
+      "new_path": "009-infrastructure/sa-execute-modal",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "skypilot-multi-cloud-orchestration",
+      "old_path": "09-infrastructure/skypilot",
+      "new_name": "sa-schedule-skypilot",
+      "new_path": "009-infrastructure/sa-schedule-skypilot",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "awq-quantization",
+      "old_path": "10-optimization/awq",
+      "new_name": "sa-quantize-awq",
+      "new_path": "010-optimization/sa-quantize-awq",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "quantizing-models-bitsandbytes",
+      "old_path": "10-optimization/bitsandbytes",
+      "new_name": "sa-quantize-bitsandbytes",
+      "new_path": "010-optimization/sa-quantize-bitsandbytes",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "optimizing-attention-flash",
+      "old_path": "10-optimization/flash-attention",
+      "new_name": "sa-optimize-attention",
+      "new_path": "010-optimization/sa-optimize-attention",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "gguf-quantization",
+      "old_path": "10-optimization/gguf",
+      "new_name": "sa-convert-gguf",
+      "new_path": "010-optimization/sa-convert-gguf",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "gptq",
+      "old_path": "10-optimization/gptq",
+      "new_name": "sa-quantize-gptq",
+      "new_path": "010-optimization/sa-quantize-gptq",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "hqq-quantization",
+      "old_path": "10-optimization/hqq",
+      "new_name": "sa-quantize-hqq",
+      "new_path": "010-optimization/sa-quantize-hqq",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ml-training-recipes",
+      "old_path": "10-optimization/ml-training-recipes",
+      "new_name": "sa-diagnose-training",
+      "new_path": "010-optimization/sa-diagnose-training",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "evaluating-code-models",
+      "old_path": "11-evaluation/bigcode-evaluation-harness",
+      "new_name": "sa-evaluate-code-models",
+      "new_path": "011-evaluation/sa-evaluate-code-models",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "evaluating-llms-harness",
+      "old_path": "11-evaluation/lm-evaluation-harness",
+      "new_name": "sa-evaluate-lm-harness",
+      "new_path": "011-evaluation/sa-evaluate-lm-harness",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "nemo-evaluator-sdk",
+      "old_path": "11-evaluation/nemo-evaluator",
+      "new_name": "sa-evaluate-nemo",
+      "new_path": "011-evaluation/sa-evaluate-nemo",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "llama-cpp",
+      "old_path": "12-inference-serving/llama-cpp",
+      "new_name": "sa-serve-llamacpp",
+      "new_path": "012-inference-serving/sa-serve-llamacpp",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "sglang",
+      "old_path": "12-inference-serving/sglang",
+      "new_name": "sa-serve-sglang",
+      "new_path": "012-inference-serving/sa-serve-sglang",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "tensorrt-llm",
+      "old_path": "12-inference-serving/tensorrt-llm",
+      "new_name": "sa-serve-tensorrt",
+      "new_path": "012-inference-serving/sa-serve-tensorrt",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "serving-llms-vllm",
+      "old_path": "12-inference-serving/vllm",
+      "new_name": "sa-serve-vllm",
+      "new_path": "012-inference-serving/sa-serve-vllm",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "mlflow",
+      "old_path": "13-mlops/mlflow",
+      "new_name": "sa-track-mlflow",
+      "new_path": "013-mlops/sa-track-mlflow",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "experiment-tracking-swanlab",
+      "old_path": "13-mlops/swanlab",
+      "new_name": "sa-track-swanlab",
+      "new_path": "013-mlops/sa-track-swanlab",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "tensorboard",
+      "old_path": "13-mlops/tensorboard",
+      "new_name": "sa-inspect-tensorboard",
+      "new_path": "013-mlops/sa-inspect-tensorboard",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "weights-and-biases",
+      "old_path": "13-mlops/weights-and-biases",
+      "new_name": "sa-track-wandb",
+      "new_path": "013-mlops/sa-track-wandb",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "evolving-ai-agents",
+      "old_path": "14-agents/a-evolve",
+      "new_name": "sa-evolve-agent-policies",
+      "new_path": "014-agents/sa-evolve-agent-policies",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "autogpt-agents",
+      "old_path": "14-agents/autogpt",
+      "new_name": "sa-build-autogpt-workflows",
+      "new_path": "014-agents/sa-build-autogpt-workflows",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "crewai-multi-agent",
+      "old_path": "14-agents/crewai",
+      "new_name": "sa-coordinate-crewai",
+      "new_path": "014-agents/sa-coordinate-crewai",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "langchain",
+      "old_path": "14-agents/langchain",
+      "new_name": "sa-build-langchain-agents",
+      "new_path": "014-agents/sa-build-langchain-agents",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "llamaindex",
+      "old_path": "14-agents/llamaindex",
+      "new_name": "sa-build-llamaindex-research",
+      "new_path": "014-agents/sa-build-llamaindex-research",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "chroma",
+      "old_path": "15-rag/chroma",
+      "new_name": "sa-index-chroma",
+      "new_path": "015-rag/sa-index-chroma",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "faiss",
+      "old_path": "15-rag/faiss",
+      "new_name": "sa-index-faiss",
+      "new_path": "015-rag/sa-index-faiss",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "pinecone",
+      "old_path": "15-rag/pinecone",
+      "new_name": "sa-index-pinecone",
+      "new_path": "015-rag/sa-index-pinecone",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "qdrant-vector-search",
+      "old_path": "15-rag/qdrant",
+      "new_name": "sa-index-qdrant",
+      "new_path": "015-rag/sa-index-qdrant",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "sentence-transformers",
+      "old_path": "15-rag/sentence-transformers",
+      "new_name": "sa-embed-sentence-transformers",
+      "new_path": "015-rag/sa-embed-sentence-transformers",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "dspy",
+      "old_path": "16-prompt-engineering/dspy",
+      "new_name": "sa-optimize-dspy",
+      "new_path": "016-prompt-engineering/sa-optimize-dspy",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "guidance",
+      "old_path": "16-prompt-engineering/guidance",
+      "new_name": "sa-constrain-guidance",
+      "new_path": "016-prompt-engineering/sa-constrain-guidance",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "instructor",
+      "old_path": "16-prompt-engineering/instructor",
+      "new_name": "sa-extract-instructor",
+      "new_path": "016-prompt-engineering/sa-extract-instructor",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "outlines",
+      "old_path": "16-prompt-engineering/outlines",
+      "new_name": "sa-constrain-outlines",
+      "new_path": "016-prompt-engineering/sa-constrain-outlines",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "langsmith-observability",
+      "old_path": "17-observability/langsmith",
+      "new_name": "sa-trace-langsmith",
+      "new_path": "017-observability/sa-trace-langsmith",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "phoenix-observability",
+      "old_path": "17-observability/phoenix",
+      "new_name": "sa-trace-phoenix",
+      "new_path": "017-observability/sa-trace-phoenix",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "audiocraft-audio-generation",
+      "old_path": "18-multimodal/audiocraft",
+      "new_name": "sa-generate-audiocraft",
+      "new_path": "018-multimodal/sa-generate-audiocraft",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "blip-2-vision-language",
+      "old_path": "18-multimodal/blip-2",
+      "new_name": "sa-analyze-blip2",
+      "new_path": "018-multimodal/sa-analyze-blip2",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "clip",
+      "old_path": "18-multimodal/clip",
+      "new_name": "sa-compare-clip",
+      "new_path": "018-multimodal/sa-compare-clip",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "evaluating-cosmos-policy",
+      "old_path": "18-multimodal/cosmos-policy",
+      "new_name": "sa-evaluate-cosmos",
+      "new_path": "018-multimodal/sa-evaluate-cosmos",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "llava",
+      "old_path": "18-multimodal/llava",
+      "new_name": "sa-evaluate-llava",
+      "new_path": "018-multimodal/sa-evaluate-llava",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "fine-tuning-serving-openpi",
+      "old_path": "18-multimodal/openpi",
+      "new_name": "sa-adapt-openpi",
+      "new_path": "018-multimodal/sa-adapt-openpi",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "fine-tuning-openvla-oft",
+      "old_path": "18-multimodal/openvla-oft",
+      "new_name": "sa-adapt-openvla-oft",
+      "new_path": "018-multimodal/sa-adapt-openvla-oft",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "segment-anything-model",
+      "old_path": "18-multimodal/segment-anything",
+      "new_name": "sa-segment-sam",
+      "new_path": "018-multimodal/sa-segment-sam",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "stable-diffusion-image-generation",
+      "old_path": "18-multimodal/stable-diffusion",
+      "new_name": "sa-generate-diffusion-assets",
+      "new_path": "018-multimodal/sa-generate-diffusion-assets",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "whisper",
+      "old_path": "18-multimodal/whisper",
+      "new_name": "sa-transcribe-whisper",
+      "new_path": "018-multimodal/sa-transcribe-whisper",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "knowledge-distillation",
+      "old_path": "19-emerging-techniques/knowledge-distillation",
+      "new_name": "sa-distill-models",
+      "new_path": "019-emerging-techniques/sa-distill-models",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "long-context",
+      "old_path": "19-emerging-techniques/long-context",
+      "new_name": "sa-extend-context",
+      "new_path": "019-emerging-techniques/sa-extend-context",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "model-merging",
+      "old_path": "19-emerging-techniques/model-merging",
+      "new_name": "sa-merge-models",
+      "new_path": "019-emerging-techniques/sa-merge-models",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "model-pruning",
+      "old_path": "19-emerging-techniques/model-pruning",
+      "new_name": "sa-prune-models",
+      "new_path": "019-emerging-techniques/sa-prune-models",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "moe-training",
+      "old_path": "19-emerging-techniques/moe-training",
+      "new_name": "sa-train-mixture-experts",
+      "new_path": "019-emerging-techniques/sa-train-mixture-experts",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "speculative-decoding",
+      "old_path": "19-emerging-techniques/speculative-decoding",
+      "new_name": "sa-evaluate-speculative-decoding",
+      "new_path": "019-emerging-techniques/sa-evaluate-speculative-decoding",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "academic-plotting",
+      "old_path": "20-ml-paper-writing/academic-plotting",
+      "new_name": "sa-plot-research-evidence",
+      "new_path": "020-ml-paper-writing/sa-plot-research-evidence",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ml-paper-writing",
+      "old_path": "20-ml-paper-writing/ml-paper-writing",
+      "new_name": "sa-write-evidence-manuscripts",
+      "new_path": "020-ml-paper-writing/sa-write-evidence-manuscripts",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "presenting-conference-talks",
+      "old_path": "20-ml-paper-writing/presenting-conference-talks",
+      "new_name": "sa-present-research",
+      "new_path": "020-ml-paper-writing/sa-present-research",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "systems-paper-writing",
+      "old_path": "20-ml-paper-writing/systems-paper-writing",
+      "new_name": "sa-write-systems-manuscripts",
+      "new_path": "020-ml-paper-writing/sa-write-systems-manuscripts",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "brainstorming-research-ideas",
+      "old_path": "21-research-ideation/brainstorming-research-ideas",
+      "new_name": "sa-form-research-hypotheses",
+      "new_path": "021-research-ideation/sa-form-research-hypotheses",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "creative-thinking-for-research",
+      "old_path": "21-research-ideation/creative-thinking-for-research",
+      "new_name": "sa-reframe-research-problems",
+      "new_path": "021-research-ideation/sa-reframe-research-problems",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ara-compiler",
+      "old_path": "22-agent-native-research-artifact/compiler",
+      "new_name": "sa-compile-research-artifacts",
+      "new_path": "022-agent-native-research-artifact/sa-compile-research-artifacts",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ara-research-manager",
+      "old_path": "22-agent-native-research-artifact/research-manager",
+      "new_name": "sa-record-research-provenance",
+      "new_path": "022-agent-native-research-artifact/sa-record-research-provenance",
+      "status": "rewritten"
+    },
+    {
+      "old_name": "ara-rigor-reviewer",
+      "old_path": "22-agent-native-research-artifact/rigor-reviewer",
+      "new_name": "sa-review-research-rigor",
+      "new_path": "022-agent-native-research-artifact/sa-review-research-rigor",
+      "status": "rewritten"
+    }
+  ],
+  "notes": [
+    "All 98 seed skills are retained and renamed.",
+    "Two new skills were added to every category.",
+    "Aliases resolve old frontmatter names, folders, and category/skill paths.",
+    "Installed old copies are not deleted or overwritten automatically; migration requires reviewing user edits.",
+    "Release 2.1.0 adds 35 QML skills without renaming or moving the 144 existing skills.",
+    "Release 2.2.0 adds 34 QEC skills without changing the 179 prior skill names or paths.",
+    "Release 2.3.0 adds 38 QKD skills; all 213 previous names, aliases and paths remain valid.",
+    "Release 2.4.0 adds 46 hardware skills; all 251 prior names, paths and aliases remain valid.",
+    "Release 2.5.0 adds 40 computational complexity skills; all 297 prior names, paths and aliases remain valid.",
+    "Release 2.6.0 adds 50 ML/AI theory skills; all 337 prior names, paths and aliases remain valid.",
+    "Release 2.7.0 adds 60 research data engineering skills; all 387 prior names, paths and aliases remain valid.",
+    "Release 2.8.0 applies the user-authorized naming and supported-procedure revision; previous selectors remain available as aliases.",
+    "Release 2.9.0 adds 76 AI for Social Science workflows across 12 categories. All 447 prior names, paths, aliases and skill entry documents remain unchanged.",
+    "Release 2.10.0 adds 76 Data Generation, Verification and Analysis skills across 12 categories. All 523 prior names, paths, aliases and skill entry documents remain unchanged.",
+    "Release 2.11.0 adds 66 Economics workflows across 12 categories. All 599 prior names, paths, aliases and skill entry documents remain unchanged.",
+    "Release 2.12.0 adds 68 Finance workflows across 12 categories. All 665 prior names, paths, aliases and skill entry documents remain unchanged.",
+    "Release 2.13.0 adds 70 Physics workflows across 12 categories. All 733 prior names, paths, aliases and skill entry documents remain unchanged.",
+    "Release 2.14.0 adds 76 Biology workflows across 13 categories. All 803 previous names, paths, aliases and SKILL.md bytes remain unchanged.",
+    "Release 2.15.0 adds 71 Chemistry workflows across 12 categories. All 879 previous names, paths, aliases and SKILL.md bytes remain unchanged.",
+    "Release 2.16.0 preserves all 950 names, paths and aliases. User-authorized documentation revisions are verified through domains/documentation-review/revisions.json; historical baseline records remain unchanged.",
+    "Release 2.17.0 adds 20 ML/GPU workflows in six categories and updates 13 core workflows using supplied definitions. All prior selectors are preserved; authorized revisions are recorded in domains/ml-gpu/revisions.json.",
+    "Release 2.18.0 adds 14 scientific agent, security and predictive workflows in existing categories and updates 17 established workflows. All 970 prior names, paths and aliases are preserved. Authorized edits are recorded in domains/agent-security/revisions.json.",
+    "Release 2.19.0 adds 15 journal manuscript writing skills in one category and a journal-specific branch in three existing workflows. All 984 prior selectors remain unchanged; authorized revisions are recorded in domains/journal-writing/revisions.json.",
+    "Release 2.20.0 adds 14 simulated peer-review skills in one category and routes four existing workflows to a source-grounded rehearsal process. All 999 previous selectors are preserved; authorized revisions are recorded in domains/peer-review/revisions.json.",
+    "The photonics, optics, and electromagnetism module adds 64 photonics/optics/electromagnetism workflows in ten categories and extends 15 existing workflows with additive source records. All 1013 prior selectors are preserved; revisions are recorded in domains/photonics/revisions.json."
+  ],
+  "category_mappings": [
+    {
+      "old_category": "0-autoresearch-skill",
+      "new_category": "000-autoresearch-skill",
+      "status": "renamed"
+    },
+    {
+      "old_category": "01-model-architecture",
+      "new_category": "001-model-architecture",
+      "status": "renamed"
+    },
+    {
+      "old_category": "02-tokenization",
+      "new_category": "002-tokenization",
+      "status": "renamed"
+    },
+    {
+      "old_category": "03-fine-tuning",
+      "new_category": "003-fine-tuning",
+      "status": "renamed"
+    },
+    {
+      "old_category": "04-mechanistic-interpretability",
+      "new_category": "004-mechanistic-interpretability",
+      "status": "renamed"
+    },
+    {
+      "old_category": "05-data-processing",
+      "new_category": "005-data-processing",
+      "status": "renamed"
+    },
+    {
+      "old_category": "06-post-training",
+      "new_category": "006-post-training",
+      "status": "renamed"
+    },
+    {
+      "old_category": "07-safety-alignment",
+      "new_category": "007-safety-alignment",
+      "status": "renamed"
+    },
+    {
+      "old_category": "08-distributed-training",
+      "new_category": "008-distributed-training",
+      "status": "renamed"
+    },
+    {
+      "old_category": "09-infrastructure",
+      "new_category": "009-infrastructure",
+      "status": "renamed"
+    },
+    {
+      "old_category": "10-optimization",
+      "new_category": "010-optimization",
+      "status": "renamed"
+    },
+    {
+      "old_category": "11-evaluation",
+      "new_category": "011-evaluation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "12-inference-serving",
+      "new_category": "012-inference-serving",
+      "status": "renamed"
+    },
+    {
+      "old_category": "13-mlops",
+      "new_category": "013-mlops",
+      "status": "renamed"
+    },
+    {
+      "old_category": "14-agents",
+      "new_category": "014-agents",
+      "status": "renamed"
+    },
+    {
+      "old_category": "15-rag",
+      "new_category": "015-rag",
+      "status": "renamed"
+    },
+    {
+      "old_category": "16-prompt-engineering",
+      "new_category": "016-prompt-engineering",
+      "status": "renamed"
+    },
+    {
+      "old_category": "17-observability",
+      "new_category": "017-observability",
+      "status": "renamed"
+    },
+    {
+      "old_category": "18-multimodal",
+      "new_category": "018-multimodal",
+      "status": "renamed"
+    },
+    {
+      "old_category": "19-emerging-techniques",
+      "new_category": "019-emerging-techniques",
+      "status": "renamed"
+    },
+    {
+      "old_category": "20-ml-paper-writing",
+      "new_category": "020-ml-paper-writing",
+      "status": "renamed"
+    },
+    {
+      "old_category": "21-research-ideation",
+      "new_category": "021-research-ideation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "22-agent-native-research-artifact",
+      "new_category": "022-agent-native-research-artifact",
+      "status": "renamed"
+    },
+    {
+      "old_category": "23-qml-research-design",
+      "new_category": "023-qml-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "24-qml-data-encoding",
+      "new_category": "024-qml-data-encoding",
+      "status": "renamed"
+    },
+    {
+      "old_category": "25-qml-models",
+      "new_category": "025-qml-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "26-qml-optimization-trainability",
+      "new_category": "026-qml-optimization-trainability",
+      "status": "renamed"
+    },
+    {
+      "old_category": "27-qml-execution",
+      "new_category": "027-qml-execution",
+      "status": "renamed"
+    },
+    {
+      "old_category": "28-qml-noise-mitigation",
+      "new_category": "028-qml-noise-mitigation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "29-qml-evaluation-discovery",
+      "new_category": "029-qml-evaluation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "30-qec-research-design",
+      "new_category": "030-qec-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "31-qec-code-construction",
+      "new_category": "031-qec-code-construction",
+      "status": "renamed"
+    },
+    {
+      "old_category": "32-qec-fault-models",
+      "new_category": "032-qec-fault-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "33-qec-decoding",
+      "new_category": "033-qec-decoding",
+      "status": "renamed"
+    },
+    {
+      "old_category": "34-qec-experiment-execution",
+      "new_category": "034-qec-experiment-execution",
+      "status": "renamed"
+    },
+    {
+      "old_category": "35-qec-scaling-resources",
+      "new_category": "035-qec-scaling-resources",
+      "status": "renamed"
+    },
+    {
+      "old_category": "36-qec-validation-discovery",
+      "new_category": "036-qec-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "37-qkd-research-design",
+      "new_category": "037-qkd-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "38-qkd-protocol-channel-models",
+      "new_category": "038-qkd-protocol-channel-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "39-qkd-security-analysis",
+      "new_category": "039-qkd-security-analysis",
+      "status": "renamed"
+    },
+    {
+      "old_category": "40-qkd-finite-key-statistics",
+      "new_category": "040-qkd-finite-key-statistics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "41-qkd-postprocessing",
+      "new_category": "041-qkd-postprocessing",
+      "status": "renamed"
+    },
+    {
+      "old_category": "42-qkd-experimental-cv",
+      "new_category": "042-qkd-experimental-cv",
+      "status": "renamed"
+    },
+    {
+      "old_category": "43-qkd-network-systems",
+      "new_category": "043-qkd-network-systems",
+      "status": "renamed"
+    },
+    {
+      "old_category": "44-qkd-validation-discovery",
+      "new_category": "044-qkd-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "45-qha-research-design",
+      "new_category": "045-qha-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "46-qha-superconducting-circuits",
+      "new_category": "046-qha-superconducting-circuits",
+      "status": "renamed"
+    },
+    {
+      "old_category": "47-qha-electromagnetic-analysis",
+      "new_category": "047-qha-electromagnetic-analysis",
+      "status": "renamed"
+    },
+    {
+      "old_category": "48-qha-layout-fabrication",
+      "new_category": "048-qha-layout-fabrication",
+      "status": "renamed"
+    },
+    {
+      "old_category": "49-qha-photonic-devices",
+      "new_category": "049-qha-photonic-devices",
+      "status": "renamed"
+    },
+    {
+      "old_category": "50-qha-semiconductor-spin",
+      "new_category": "050-qha-semiconductor-spin",
+      "status": "renamed"
+    },
+    {
+      "old_category": "51-qha-dynamics-control",
+      "new_category": "051-qha-dynamics-control",
+      "status": "renamed"
+    },
+    {
+      "old_category": "52-qha-optimization-uncertainty",
+      "new_category": "052-qha-optimization-uncertainty",
+      "status": "renamed"
+    },
+    {
+      "old_category": "53-qha-architecture-codesign",
+      "new_category": "053-qha-architecture-codesign",
+      "status": "renamed"
+    },
+    {
+      "old_category": "54-qha-validation-discovery",
+      "new_category": "054-qha-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "55-cc-research-design",
+      "new_category": "055-cc-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "56-cc-cost-models",
+      "new_category": "056-cc-cost-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "57-cc-algorithm-bounds",
+      "new_category": "057-cc-algorithm-bounds",
+      "status": "renamed"
+    },
+    {
+      "old_category": "58-cc-reductions-hardness",
+      "new_category": "058-cc-reductions-hardness",
+      "status": "renamed"
+    },
+    {
+      "old_category": "59-cc-advanced-models",
+      "new_category": "059-cc-advanced-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "60-cc-formal-verification",
+      "new_category": "060-cc-formal-verification",
+      "status": "renamed"
+    },
+    {
+      "old_category": "61-cc-automated-analysis",
+      "new_category": "061-cc-automated-analysis",
+      "status": "renamed"
+    },
+    {
+      "old_category": "62-cc-validation-discovery",
+      "new_category": "062-cc-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "63-mlt-research-design",
+      "new_category": "063-mlt-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "64-mlt-mathematical-models",
+      "new_category": "064-mlt-mathematical-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "65-mlt-statistical-learning",
+      "new_category": "065-mlt-statistical-learning",
+      "status": "renamed"
+    },
+    {
+      "old_category": "66-mlt-optimization-theory",
+      "new_category": "066-mlt-optimization-theory",
+      "status": "renamed"
+    },
+    {
+      "old_category": "67-mlt-stochastic-dynamics",
+      "new_category": "067-mlt-stochastic-dynamics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "68-mlt-representation-theory",
+      "new_category": "068-mlt-representation-theory",
+      "status": "renamed"
+    },
+    {
+      "old_category": "69-mlt-conjectures-counterexamples",
+      "new_category": "069-mlt-conjectures-counterexamples",
+      "status": "renamed"
+    },
+    {
+      "old_category": "70-mlt-formal-proof-engineering",
+      "new_category": "070-mlt-formal-proof-engineering",
+      "status": "renamed"
+    },
+    {
+      "old_category": "71-mlt-computer-assisted-analysis",
+      "new_category": "071-mlt-computer-assisted-analysis",
+      "status": "renamed"
+    },
+    {
+      "old_category": "72-mlt-validation-discovery",
+      "new_category": "072-mlt-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "73-de-research-design",
+      "new_category": "073-de-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "74-de-ingestion",
+      "new_category": "074-de-ingestion",
+      "status": "renamed"
+    },
+    {
+      "old_category": "75-de-schema-semantics",
+      "new_category": "075-de-schema-semantics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "76-de-transformations",
+      "new_category": "076-de-transformations",
+      "status": "renamed"
+    },
+    {
+      "old_category": "77-de-storage-snapshots",
+      "new_category": "077-de-storage-snapshots",
+      "status": "renamed"
+    },
+    {
+      "old_category": "78-de-orchestration-recovery",
+      "new_category": "078-de-orchestration-recovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "79-de-distributed-performance",
+      "new_category": "079-de-distributed-performance",
+      "status": "renamed"
+    },
+    {
+      "old_category": "80-de-streaming",
+      "new_category": "080-de-streaming",
+      "status": "renamed"
+    },
+    {
+      "old_category": "81-de-quality-lineage",
+      "new_category": "081-de-quality-lineage",
+      "status": "renamed"
+    },
+    {
+      "old_category": "82-de-validation-discovery",
+      "new_category": "082-de-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "83-ss-research-design",
+      "new_category": "083-ss-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "84-ss-questionnaire-design",
+      "new_category": "084-ss-questionnaire-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "85-ss-qualitative-mixed-methods",
+      "new_category": "085-ss-qualitative-mixed-methods",
+      "status": "renamed"
+    },
+    {
+      "old_category": "86-ss-sampling-data",
+      "new_category": "086-ss-sampling-data",
+      "status": "renamed"
+    },
+    {
+      "old_category": "87-ss-measurement",
+      "new_category": "087-ss-measurement",
+      "status": "renamed"
+    },
+    {
+      "old_category": "88-ss-causal-policy-evaluation",
+      "new_category": "088-ss-causal-policy-evaluation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "89-ss-statistical-models",
+      "new_category": "089-ss-statistical-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "90-ss-ai-text-measurement",
+      "new_category": "090-ss-ai-text-measurement",
+      "status": "renamed"
+    },
+    {
+      "old_category": "91-ss-spatial-networks",
+      "new_category": "091-ss-spatial-networks",
+      "status": "renamed"
+    },
+    {
+      "old_category": "92-ss-social-policy-simulation",
+      "new_category": "092-ss-social-policy-simulation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "93-ss-evidence-synthesis",
+      "new_category": "093-ss-evidence-synthesis",
+      "status": "renamed"
+    },
+    {
+      "old_category": "94-ss-validation-discovery",
+      "new_category": "094-ss-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "95-dgv-research-design",
+      "new_category": "095-dgv-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "96-dgv-data-formatting",
+      "new_category": "096-dgv-data-formatting",
+      "status": "renamed"
+    },
+    {
+      "old_category": "97-dgv-feature-engineering",
+      "new_category": "097-dgv-feature-engineering",
+      "status": "renamed"
+    },
+    {
+      "old_category": "98-dgv-controlled-simulation",
+      "new_category": "098-dgv-controlled-simulation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "99-dgv-tabular-generation",
+      "new_category": "099-dgv-tabular-generation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "100-dgv-text-generation",
+      "new_category": "100-dgv-text-generation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "101-dgv-structural-verification",
+      "new_category": "101-dgv-structural-verification",
+      "status": "renamed"
+    },
+    {
+      "old_category": "102-dgv-curation-annotation",
+      "new_category": "102-dgv-curation-annotation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "103-dgv-quality-utility",
+      "new_category": "103-dgv-quality-utility",
+      "status": "renamed"
+    },
+    {
+      "old_category": "104-dgv-privacy",
+      "new_category": "104-dgv-privacy",
+      "status": "renamed"
+    },
+    {
+      "old_category": "105-dgv-analysis",
+      "new_category": "105-dgv-analysis",
+      "status": "renamed"
+    },
+    {
+      "old_category": "106-dgv-validation-discovery",
+      "new_category": "106-dgv-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "107-econ-research-design",
+      "new_category": "107-econ-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "108-econ-data-measurement",
+      "new_category": "108-econ-data-measurement",
+      "status": "renamed"
+    },
+    {
+      "old_category": "109-econ-econometrics",
+      "new_category": "109-econ-econometrics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "110-econ-causal-policy-evaluation",
+      "new_category": "110-econ-causal-policy-evaluation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "111-econ-forecasting",
+      "new_category": "111-econ-forecasting",
+      "status": "renamed"
+    },
+    {
+      "old_category": "112-econ-macro-structural",
+      "new_category": "112-econ-macro-structural",
+      "status": "renamed"
+    },
+    {
+      "old_category": "113-econ-industrial-organization",
+      "new_category": "113-econ-industrial-organization",
+      "status": "renamed"
+    },
+    {
+      "old_category": "114-econ-fiscal-distribution",
+      "new_category": "114-econ-fiscal-distribution",
+      "status": "renamed"
+    },
+    {
+      "old_category": "115-econ-spatial-environment",
+      "new_category": "115-econ-spatial-environment",
+      "status": "renamed"
+    },
+    {
+      "old_category": "116-econ-optimization-equilibrium",
+      "new_category": "116-econ-optimization-equilibrium",
+      "status": "renamed"
+    },
+    {
+      "old_category": "117-econ-policy-development",
+      "new_category": "117-econ-policy-development",
+      "status": "renamed"
+    },
+    {
+      "old_category": "118-econ-validation-discovery",
+      "new_category": "118-econ-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "119-fin-research-design",
+      "new_category": "119-fin-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "120-fin-data-measurement",
+      "new_category": "120-fin-data-measurement",
+      "status": "renamed"
+    },
+    {
+      "old_category": "121-fin-pricing-risk",
+      "new_category": "121-fin-pricing-risk",
+      "status": "renamed"
+    },
+    {
+      "old_category": "122-fin-portfolio-allocation",
+      "new_category": "122-fin-portfolio-allocation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "123-fin-empirical-finance",
+      "new_category": "123-fin-empirical-finance",
+      "status": "renamed"
+    },
+    {
+      "old_category": "124-fin-strategy-execution",
+      "new_category": "124-fin-strategy-execution",
+      "status": "renamed"
+    },
+    {
+      "old_category": "125-fin-credit-consumers",
+      "new_category": "125-fin-credit-consumers",
+      "status": "renamed"
+    },
+    {
+      "old_category": "126-fin-insurance-risk",
+      "new_category": "126-fin-insurance-risk",
+      "status": "renamed"
+    },
+    {
+      "old_category": "127-fin-systemic-institutions",
+      "new_category": "127-fin-systemic-institutions",
+      "status": "renamed"
+    },
+    {
+      "old_category": "128-fin-climate-transition",
+      "new_category": "128-fin-climate-transition",
+      "status": "renamed"
+    },
+    {
+      "old_category": "129-fin-financial-policy",
+      "new_category": "129-fin-financial-policy",
+      "status": "renamed"
+    },
+    {
+      "old_category": "130-fin-validation-discovery",
+      "new_category": "130-fin-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "131-phy-research-design",
+      "new_category": "131-phy-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "132-phy-mathematical-models",
+      "new_category": "132-phy-mathematical-models",
+      "status": "renamed"
+    },
+    {
+      "old_category": "133-phy-numerical-methods",
+      "new_category": "133-phy-numerical-methods",
+      "status": "renamed"
+    },
+    {
+      "old_category": "134-phy-continuum-pde",
+      "new_category": "134-phy-continuum-pde",
+      "status": "renamed"
+    },
+    {
+      "old_category": "135-phy-electromagnetics",
+      "new_category": "135-phy-electromagnetics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "136-phy-materials-atomistics",
+      "new_category": "136-phy-materials-atomistics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "137-phy-quantum-physics",
+      "new_category": "137-phy-quantum-physics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "138-phy-fluids-transport",
+      "new_category": "138-phy-fluids-transport",
+      "status": "renamed"
+    },
+    {
+      "old_category": "139-phy-particles-detectors",
+      "new_category": "139-phy-particles-detectors",
+      "status": "renamed"
+    },
+    {
+      "old_category": "140-phy-astro-plasma",
+      "new_category": "140-phy-astro-plasma",
+      "status": "renamed"
+    },
+    {
+      "old_category": "141-phy-experimental-inference",
+      "new_category": "141-phy-experimental-inference",
+      "status": "renamed"
+    },
+    {
+      "old_category": "142-phy-validation-discovery",
+      "new_category": "142-phy-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "143-bio-research-design",
+      "new_category": "143-bio-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "144-bio-experimental-design",
+      "new_category": "144-bio-experimental-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "145-bio-sequence-genomics",
+      "new_category": "145-bio-sequence-genomics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "146-bio-bulk-omics",
+      "new_category": "146-bio-bulk-omics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "147-bio-single-cell",
+      "new_category": "147-bio-single-cell",
+      "status": "renamed"
+    },
+    {
+      "old_category": "148-bio-spatial-perturbation",
+      "new_category": "148-bio-spatial-perturbation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "149-bio-microbiome",
+      "new_category": "149-bio-microbiome",
+      "status": "renamed"
+    },
+    {
+      "old_category": "150-bio-imaging",
+      "new_category": "150-bio-imaging",
+      "status": "renamed"
+    },
+    {
+      "old_category": "151-bio-molecular-biophysics",
+      "new_category": "151-bio-molecular-biophysics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "152-bio-proteomics",
+      "new_category": "152-bio-proteomics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "153-bio-systems-biology",
+      "new_category": "153-bio-systems-biology",
+      "status": "renamed"
+    },
+    {
+      "old_category": "154-bio-evolution",
+      "new_category": "154-bio-evolution",
+      "status": "renamed"
+    },
+    {
+      "old_category": "155-bio-validation-discovery",
+      "new_category": "155-bio-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "156-chem-research-design",
+      "new_category": "156-chem-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "157-chem-identity-data",
+      "new_category": "157-chem-identity-data",
+      "status": "renamed"
+    },
+    {
+      "old_category": "158-chem-quantum-chemistry",
+      "new_category": "158-chem-quantum-chemistry",
+      "status": "renamed"
+    },
+    {
+      "old_category": "159-chem-atomistic-dynamics",
+      "new_category": "159-chem-atomistic-dynamics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "160-chem-free-energy",
+      "new_category": "160-chem-free-energy",
+      "status": "renamed"
+    },
+    {
+      "old_category": "161-chem-thermodynamics",
+      "new_category": "161-chem-thermodynamics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "162-chem-kinetics-mechanisms",
+      "new_category": "162-chem-kinetics-mechanisms",
+      "status": "renamed"
+    },
+    {
+      "old_category": "163-chem-materials-chemistry",
+      "new_category": "163-chem-materials-chemistry",
+      "status": "renamed"
+    },
+    {
+      "old_category": "164-chem-analytical-chemistry",
+      "new_category": "164-chem-analytical-chemistry",
+      "status": "renamed"
+    },
+    {
+      "old_category": "165-chem-electrochemistry",
+      "new_category": "165-chem-electrochemistry",
+      "status": "renamed"
+    },
+    {
+      "old_category": "166-chem-chemical-learning",
+      "new_category": "166-chem-chemical-learning",
+      "status": "renamed"
+    },
+    {
+      "old_category": "167-chem-validation-discovery",
+      "new_category": "167-chem-validation-discovery",
+      "status": "renamed"
+    },
+    {
+      "old_category": "168-ml-gpu-kernels",
+      "new_category": "168-ml-gpu-kernels",
+      "status": "renamed"
+    },
+    {
+      "old_category": "169-ml-tabular-time-series",
+      "new_category": "169-ml-tabular-time-series",
+      "status": "renamed"
+    },
+    {
+      "old_category": "170-ml-vision-processing",
+      "new_category": "170-ml-vision-processing",
+      "status": "renamed"
+    },
+    {
+      "old_category": "171-ml-language-modeling",
+      "new_category": "171-ml-language-modeling",
+      "status": "renamed"
+    },
+    {
+      "old_category": "172-ml-control-learning",
+      "new_category": "172-ml-control-learning",
+      "status": "renamed"
+    },
+    {
+      "old_category": "173-ml-probabilistic-design",
+      "new_category": "173-ml-probabilistic-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "174-journal-manuscript-writing",
+      "new_category": "174-journal-manuscript-writing",
+      "status": "renamed"
+    },
+    {
+      "old_category": "175-simulated-peer-review",
+      "new_category": "175-simulated-peer-review",
+      "status": "renamed"
+    },
+    {
+      "old_category": "176-poem-research-design",
+      "new_category": "176-poem-research-design",
+      "status": "renamed"
+    },
+    {
+      "old_category": "177-poem-materials-conventions",
+      "new_category": "177-poem-materials-conventions",
+      "status": "renamed"
+    },
+    {
+      "old_category": "178-poem-electromagnetic-devices",
+      "new_category": "178-poem-electromagnetic-devices",
+      "status": "renamed"
+    },
+    {
+      "old_category": "179-poem-photonic-chips",
+      "new_category": "179-poem-photonic-chips",
+      "status": "renamed"
+    },
+    {
+      "old_category": "180-poem-imaging-wavefronts",
+      "new_category": "180-poem-imaging-wavefronts",
+      "status": "renamed"
+    },
+    {
+      "old_category": "181-poem-scattering-polarization",
+      "new_category": "181-poem-scattering-polarization",
+      "status": "renamed"
+    },
+    {
+      "old_category": "182-poem-fibers-nonlinear-optics",
+      "new_category": "182-poem-fibers-nonlinear-optics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "183-poem-quantum-optics",
+      "new_category": "183-poem-quantum-optics",
+      "status": "renamed"
+    },
+    {
+      "old_category": "184-poem-measurement-automation",
+      "new_category": "184-poem-measurement-automation",
+      "status": "renamed"
+    },
+    {
+      "old_category": "185-poem-validation-discovery",
+      "new_category": "185-poem-validation-discovery",
+      "status": "renamed"
+    }
+  ]
+}

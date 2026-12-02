@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-create-parametric-layouts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "gdsfactory-1814",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 41428,
+      "end_line": 41520,
+      "source_label": "Importing a PDK from GDS Files",
+      "excerpt_sha256": "bf0fc3237940d5856786682a0eeba274698ac58fa194cc46062e803995470cfc"
+    },
+    {
+      "source_id": "kqcircuits-0362",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15363,
+      "end_line": 15412,
+      "source_label": "Ports",
+      "excerpt_sha256": "24db5838f36af0ad93039924efa53e6eda1558486421a281bc5d3d92c4fa0b97",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory-1816",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 41561,
+      "end_line": 41953,
+      "source_label": "Add ports from pins",
+      "excerpt_sha256": "2aacf9e2f5010c3afb1e47dfc47b25e38fdcc91371b8bef596c880404b434201",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0099",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 5593,
+      "end_line": 5638,
+      "source_label": "kqcircuits.masks.mask\\_export",
+      "excerpt_sha256": "78ea02ea365359d6c3c527a993026653f0c536b58c42b03a8e97636550d03543",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0323",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 9681,
+      "end_line": 9713,
+      "source_label": "Importing a GDS Layer using a Tuple",
+      "excerpt_sha256": "68dc13375326b206231f58e1424b3aa42ca88c6039131e31c8919ef451b0713a"
+    },
+    {
+      "source_id": "palace-0161",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4724,
+      "end_line": 4727,
+      "source_label": "[Controlling inactive ports](#Controlling-inactive-ports)",
+      "excerpt_sha256": "224e302205788bf660fa12cffa9aba51a636dcaed9158262227d10341f6618e1"
+    },
+    {
+      "source_id": "meep-0141",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2203,
+      "end_line": 2206,
+      "source_label": "Does Meep support importing GDS files?",
+      "excerpt_sha256": "6f2708490b6c7112674690ab5f2f21fe54047e3e3a9b1e64cf4a656de46fd216"
+    }
+  ]
+}

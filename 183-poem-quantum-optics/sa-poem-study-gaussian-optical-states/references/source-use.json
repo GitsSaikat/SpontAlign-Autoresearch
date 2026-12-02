@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-gaussian-optical-states",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "strawberry_fields:5",
+      "role": "definition",
+      "use_for": "study multimode Gaussian optical states",
+      "source_file": "sources/photonics/strawberry_fields.txt",
+      "source_sha256": "f51a49193d27ebc2f22c9bc50c40e0c33a3a33844113716561adff07abf8b086",
+      "start_line": 1801,
+      "end_line": 2375,
+      "source_label": "sf.backends.BaseGaussianState — Strawberry Fields 0.24.0-dev documentation",
+      "excerpt_sha256": "79312d8fb93d82887932dfb6641dd12b7da020f070f9babf2f62bd4ecfd9de4b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "strawberry_fields:7",
+      "role": "definition",
+      "use_for": "study multimode Gaussian optical states",
+      "source_file": "sources/photonics/strawberry_fields.txt",
+      "source_sha256": "f51a49193d27ebc2f22c9bc50c40e0c33a3a33844113716561adff07abf8b086",
+      "start_line": 851,
+      "end_line": 1303,
+      "source_label": "sf.backends.GaussianBackend — Strawberry Fields 0.24.0-dev documentation",
+      "excerpt_sha256": "0c5ad1b36baad2e880b2cdac10ae781d81bad9551e64512aabb8e7237aaf744b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "the_walrus:2",
+      "role": "definition",
+      "use_for": "study multimode Gaussian optical states",
+      "source_file": "sources/photonics/the_walrus.txt",
+      "source_sha256": "c8d85b332bf755e6f52b636d8b983983cc917fcc62282018d2420506ba036318",
+      "start_line": 82,
+      "end_line": 278,
+      "source_label": "Gaussian States in the Fock basis — The Walrus 0.23.0-dev documentation",
+      "excerpt_sha256": "2086eff15ee3b0acf4882a7481bd5f099eb1677b91c06d205090949553fca4c4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

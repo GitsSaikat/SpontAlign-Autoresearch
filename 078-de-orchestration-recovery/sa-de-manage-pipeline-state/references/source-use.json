@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-manage-pipeline-state",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dlt-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dlt.txt",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 2755,
+      "end_line": 2921,
+      "source_label": "docs/website/docs/general-usage/state.md",
+      "excerpt_sha256": "9be50e9ebec3f3a9a060a233d28098b945f9e9e1e4ccadfc398a41209f95f278",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fsspec-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/fsspec.txt",
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "start_line": 21,
+      "end_line": 493,
+      "source_label": "docs/source/features.rst",
+      "excerpt_sha256": "ecb3c4c1e7c40b32e3370ed1c362098f99995d9530174d4932d4bfcc39292d0a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqlalchemy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlalchemy.txt",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_label": "doc/build/core/connections.rst",
+      "excerpt_sha256": "896d98a3f2bd54fbd2ec27224eade0dfe13ce33d80b368438b23e180037d46e6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

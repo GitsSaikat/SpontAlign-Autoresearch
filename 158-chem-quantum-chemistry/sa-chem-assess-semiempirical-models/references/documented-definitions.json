@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-assess-semiempirical-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "xtb:6",
+      "source_sha256": "6a0c3fc3bfa50488f082361524ef1ae6ce2dcb81f5b2b9c38aaadbd13fa04ed5",
+      "start_line": 2182,
+      "end_line": 2689,
+      "url": "https://github.com/grimme-lab/xtb/blob/4b8c987066c7e9bd0c2b727ce026fb9a581c273a/src/freq/io.f90",
+      "file": "xtb.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tblite:6",
+      "source_sha256": "f8a5d0f0231568044d54e0b4296464035e0584eda2ec771e82b8ddb81a2c4102",
+      "start_line": 861,
+      "end_line": 1266,
+      "url": "https://github.com/tblite/tblite/blob/c6f66b93f7b3ed5db77698021822eaedb8074ce6/doc/spec/parameter.rst",
+      "file": "tblite.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:11",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 884,
+      "end_line": 1519,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/optimize.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:15",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1520,
+      "end_line": 1824,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/neb.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

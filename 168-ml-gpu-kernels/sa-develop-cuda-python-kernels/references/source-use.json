@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-develop-cuda-python-kernels",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "cuda_python:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 479,
+      "end_line": 549,
+      "source_label": "cuda_core/examples/host_launch.py",
+      "excerpt_sha256": "f46cfb7d558bb2d328b64c73f07334640b956df8a1c392d366aa27c18ddd77e1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cuda_python:20",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 550,
+      "end_line": 619,
+      "source_label": "cuda_core/examples/host_copy.py",
+      "excerpt_sha256": "6f6060b29486dadf89bda2b5357351174f3a88385e174de3f43ad717906ecbd9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cuda_python:12",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 4519,
+      "end_line": 5614,
+      "source_label": "cuda_core/tests/test_launcher.py",
+      "excerpt_sha256": "5219707c8ab654b20d81f2c293536a48372a4c3aa400522f5ab03f33b7d4d286",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cuda_python:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 8471,
+      "end_line": 9082,
+      "source_label": "cuda_core/tests/test_stream.py",
+      "excerpt_sha256": "204744bdeccc9b8f4d71e6640d100124dda3ff859492f40fb84dac2103ba8544",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cuda_python:8",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 6299,
+      "end_line": 6720,
+      "source_label": "cuda_core/tests/test_event.py",
+      "excerpt_sha256": "ff84b5bb132e46e3e56dca06ab22e6a22615f228bc8d2cb1beac5364910da849",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cuda_python:16",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 1,
+      "end_line": 157,
+      "source_label": "cuda_core/docs/source/error_handling.rst",
+      "excerpt_sha256": "5f0031b5338ccb1496c5531796454b5caf274e098f02edf2c4863408d767e16d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

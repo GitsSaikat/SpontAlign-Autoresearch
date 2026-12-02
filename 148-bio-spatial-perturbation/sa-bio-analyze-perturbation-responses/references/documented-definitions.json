@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-perturbation-responses",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pertpy:8",
+      "source_sha256": "965d64671b172a43f20dead8fb8b96ecc89afddae80f2edfe2a505e0f4462b64",
+      "start_line": 540,
+      "end_line": 874,
+      "url": "https://github.com/scverse/pertpy/blob/3279fad7dc05792202fffe236ead5e7c99b91b29/src/pertpy/tools/_distances/_distance_tests.py",
+      "file": "pertpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pertpy:7",
+      "source_sha256": "965d64671b172a43f20dead8fb8b96ecc89afddae80f2edfe2a505e0f4462b64",
+      "start_line": 1598,
+      "end_line": 3230,
+      "url": "https://github.com/scverse/pertpy/blob/3279fad7dc05792202fffe236ead5e7c99b91b29/src/pertpy/tools/_distances/_distances.py",
+      "file": "pertpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scvi_tools:10",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 318,
+      "end_line": 549,
+      "url": "https://github.com/scverse/scvi-tools/blob/a83b4d09c20c6e1ab32633138014e9b9755cc488/docs/user_guide/background/differential_expression.md",
+      "file": "scvi_tools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scvi_tools:12",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 46,
+      "end_line": 90,
+      "url": "https://github.com/scverse/scvi-tools/blob/a83b4d09c20c6e1ab32633138014e9b9755cc488/docs/user_guide/use_case/scvi_criticism.md",
+      "file": "scvi_tools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas:21",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "url": "https://github.com/pandas-dev/pandas/blob/63557341ca757fe15cd6a372913d9f35785450e5/doc/source/user_guide/groupby.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas:17",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "url": "https://github.com/pandas-dev/pandas/blob/63557341ca757fe15cd6a372913d9f35785450e5/doc/source/user_guide/missing_data.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,169 @@
+{
+  "source_pins": {
+    "inspect_ai": [
+      {
+        "component": "main",
+        "repository": "https://github.com/UKGovernmentBEIS/inspect_ai.git",
+        "commit": "3acc0a50e6765f4a857dc72f3c8ab31fba6616ff",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:08.393005+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/pyproject.toml",
+            "component": "main",
+            "sha256": "ff08dfb7c3da33f33c99aad102bdc4b5e4dd6b4d3b23c704b66bbe08c1237178",
+            "git_object_id": "6f515c1f1aa29f02f67b1505294f191d3cfcd691",
+            "retrieved_at": "2026-11-06T20:27:08.937718+00:00",
+            "original": "originals/inspect_ai/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ],
+    "mapie": [
+      {
+        "component": "main",
+        "repository": "https://github.com/scikit-learn-contrib/MAPIE.git",
+        "commit": "c073876f271d28a05e4c2b53639293ff3a805203",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:23.402894+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/pyproject.toml",
+            "component": "main",
+            "sha256": "24dcbfd0eb54aec35c3990ea6bd890092f2e0214aabe83e41f395415287bbd83",
+            "git_object_id": "202f70d41f95d63fcc1809698c836b7b7be40974",
+            "retrieved_at": "2026-11-06T20:27:23.765830+00:00",
+            "original": "originals/mapie/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ],
+    "river": [
+      {
+        "component": "main",
+        "repository": "https://github.com/online-ml/river.git",
+        "commit": "4768de0579f977315e65cd23ee658534c1d62c26",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.26.1",
+        "declared_versions": {
+          "pyproject.toml": "0.26.1"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:27.351927+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/pyproject.toml",
+            "component": "main",
+            "sha256": "834115891407eb28c87fcb23870162c607809a060382d029e25328c48612d75a",
+            "git_object_id": "8ac05cfabca7e4ed23e35fd09601d546b018acc5",
+            "retrieved_at": "2026-11-06T20:27:27.943043+00:00",
+            "original": "originals/river/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "inspect_ai": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/CITATION.cff",
+        "component": "main",
+        "sha256": "468e79ef52400bd121231338d7146d408c8be27cbcec57dab68ddd54879f1d65",
+        "git_object_id": "5ae4de08eeaf7ead77508e13476a56fd7ec8ac77",
+        "retrieved_at": "2026-11-06T20:27:08.905842+00:00",
+        "original": "originals/inspect_ai/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/LICENSE",
+        "component": "main",
+        "sha256": "c593c2afc81388521eaeb03f0d1a4b01bc3e5147ed9cb16c1f129e5be353b6af",
+        "git_object_id": "72fc87742ef8a944fab4f28fe6231696c62f2fa4",
+        "retrieved_at": "2026-11-06T20:27:08.921657+00:00",
+        "original": "originals/inspect_ai/main/LICENSE"
+      }
+    ],
+    "mapie": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/CITATION.cff",
+        "component": "main",
+        "sha256": "d32572198863f1523328b9b7d91f8aca3de9c5cc43dc86ab5ce95f353b1d8d9c",
+        "git_object_id": "95dae699a89deba3ed357086646a690b5deec862",
+        "retrieved_at": "2026-11-06T20:27:23.741495+00:00",
+        "original": "originals/mapie/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/LICENSE",
+        "component": "main",
+        "sha256": "92372faa472615c49bd4255fb56d998644e60b255b1093c7dad969ac70c1a60c",
+        "git_object_id": "b21fc64411494ec1f50371e8b530fd792a84a1d2",
+        "retrieved_at": "2026-11-06T20:27:23.750654+00:00",
+        "original": "originals/mapie/main/LICENSE"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/THIRD_PARTY_NOTICES.md",
+        "component": "main",
+        "sha256": "f3cca56cbe051c6162c8ff1923941e851cc1c3997780e28733787f6be0bb1b11",
+        "git_object_id": "111e328dfc8b580bc12e74475e13d33f074b8aa2",
+        "retrieved_at": "2026-11-06T20:27:23.760318+00:00",
+        "original": "originals/mapie/main/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "river": [
+      {
+        "path": "CITATION.bib",
+        "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/CITATION.bib",
+        "component": "main",
+        "sha256": "db4f3aed5f077a9018f7ad6924f49e95290d94d08502a0093255f704c134d011",
+        "git_object_id": "bb94fafcc2f78c734df228afde6c56f012e28c0d",
+        "retrieved_at": "2026-11-06T20:27:27.931452+00:00",
+        "original": "originals/river/main/CITATION.bib"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/LICENSE",
+        "component": "main",
+        "sha256": "e87f2c8f1ba611702af10cba745e6ceb773d32310135ed55aa2722c55dd0d077",
+        "git_object_id": "c3a351f973d0b1b38eadc6ae72917bfc5ce24f8e",
+        "retrieved_at": "2026-11-06T20:27:27.937145+00:00",
+        "original": "originals/river/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "inspect_ai:1",
+    "inspect_ai:6",
+    "inspect_ai:25",
+    "inspect_ai:30",
+    "river:2",
+    "mapie:24",
+    "mapie:25"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

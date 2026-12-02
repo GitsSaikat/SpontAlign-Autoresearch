@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-free-energy-corrections",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "alchemlyb:4",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 498,
+      "end_line": 750,
+      "url": "https://github.com/alchemistry/alchemlyb/blob/2ee6900be44bb4971227433ec4ce889d0994a41c/docs/parsing.rst",
+      "file": "alchemlyb.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymbar:11",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 57,
+      "end_line": 244,
+      "url": "https://github.com/choderalab/pymbar/blob/ed40ec3bbef03bb08938ad1a74d459b0d1ab81f7/examples/umbrella-sampling-fes/umbrella-sampling.py",
+      "file": "pymbar.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

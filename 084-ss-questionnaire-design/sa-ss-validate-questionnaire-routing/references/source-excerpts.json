@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "survey-0007",
+      "file": "survey.txt",
+      "source_path": "man/svyby.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svyby.Rd",
+      "reported_payload_sha256": "ed6ba59be86bd864b2a42ebf7cb672b7f88cfb894d6c19ec8550588845eda0eb",
+      "start_line": 839,
+      "end_line": 1054,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 839,
+      "excerpt_end_line": 888,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0008",
+      "file": "survey.txt",
+      "source_path": "man/svydesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "reported_payload_sha256": "a757abb0179218ab0353cf4678502dd5de744e0b4915867a6a76116bc4c6156d",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0008",
+      "file": "targets.txt",
+      "source_path": "man/tar_target.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_target.Rd",
+      "reported_payload_sha256": "6a1fc440f0a7839e7b708655e9a7da9933eefa3edb56e0a6db99ba0bdd1c3d2d",
+      "start_line": 1318,
+      "end_line": 1837,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 1318,
+      "excerpt_end_line": 1367,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0007",
+      "file": "targets.txt",
+      "source_path": "man/tar_option_set.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_option_set.Rd",
+      "reported_payload_sha256": "9a2b6952878cefabb3e018f5a8bdd639f4fe2ff6abf4339af1d89ca4b6e811ac",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 729,
+      "excerpt_end_line": 778,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

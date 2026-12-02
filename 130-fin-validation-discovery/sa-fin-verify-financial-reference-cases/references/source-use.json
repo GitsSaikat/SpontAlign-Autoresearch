@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-verify-financial-reference-cases",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 12201,
+      "end_line": 13475,
+      "source_label": "test-suite/cashflows.cpp",
+      "excerpt_sha256": "a09c337c1d251571a297b575d4e87174e09377218f2ebb95b5e5f7470be19fc6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantlib:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 11956,
+      "end_line": 12027,
+      "source_label": "ql/cashflow.cpp",
+      "excerpt_sha256": "917b3c8be384f43b7fa5ebed0278095ed807d7844da58ce92928d01bf0490110"
+    },
+    {
+      "source_id": "financepy:47",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 17609,
+      "end_line": 18858,
+      "source_label": "financepy/models/bk_tree.py",
+      "excerpt_sha256": "dbd9461b00250845f41cd35961236514e9ba07bf5b358ae9a5ac388f31981d99",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "financepy:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 1378,
+      "end_line": 1411,
+      "source_label": "examples/notebooks/products/bonds/data/giltBondPrices.txt",
+      "excerpt_sha256": "8e4c7eca7617782ba7aca23afba13238f7d7fc133f7d86d3f4a7e3c5418e68b3"
+    },
+    {
+      "source_id": "performanceanalytics:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 383,
+      "end_line": 660,
+      "source_label": "vignettes/portfolio_returns.Rnw",
+      "excerpt_sha256": "acaa5c87d325a4489a4dc9defe09133f92e84ebe4f5e73a1cb63733252ac3df0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 673,
+      "end_line": 821,
+      "source_label": "inst/doc/portfolio_returns.R",
+      "excerpt_sha256": "80ffafa5900da2071bf6f3d9ab9dada613da775613abe1bfade9923385315784",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

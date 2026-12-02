@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-characterize-optical-spectrum-measurements",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "pymeasure:3",
+      "role": "definition",
+      "use_for": "characterize optical spectrum measurements",
+      "source_file": "sources/photonics/pymeasure.txt",
+      "source_sha256": "17987128332c5e09b4bdf8d221056cf22e7e56b169749826d5a46bd06b0b5120",
+      "start_line": 34,
+      "end_line": 183,
+      "source_label": "Anritsu MS9710C Optical Spectrum Analyzer — PyMeasure 0.1.dev560+ge4bdd4a11.d20261030 documentation",
+      "excerpt_sha256": "679251637c1449790a4f465e7d3acfdf4b721a127a4aaf9ffdcd020a10753056",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymeasure:4",
+      "role": "definition",
+      "use_for": "characterize optical spectrum measurements",
+      "source_file": "sources/photonics/pymeasure.txt",
+      "source_sha256": "17987128332c5e09b4bdf8d221056cf22e7e56b169749826d5a46bd06b0b5120",
+      "start_line": 1,
+      "end_line": 33,
+      "source_label": "Anritsu MS9740A Optical Spectrum Analyzer — PyMeasure 0.1.dev560+ge4bdd4a11.d20261030 documentation",
+      "excerpt_sha256": "2ab45633ed6a7b0a9dba27764e2721bdd5916d920935dc89afb8ee49100dc1fb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymeasure:5",
+      "role": "definition",
+      "use_for": "characterize optical spectrum measurements",
+      "source_file": "sources/photonics/pymeasure.txt",
+      "source_sha256": "17987128332c5e09b4bdf8d221056cf22e7e56b169749826d5a46bd06b0b5120",
+      "start_line": 184,
+      "end_line": 632,
+      "source_label": "Yokogawa AQ6370 Series of Optical Spectrum Analyzers — PyMeasure 0.1.dev560+ge4bdd4a11.d20261030 documentation",
+      "excerpt_sha256": "0940f5690abf96e7f461c4cf068e1d975389d24c574df98691667af5ad074566",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymeasure:6",
+      "role": "definition",
+      "use_for": "characterize optical spectrum measurements",
+      "source_file": "sources/photonics/pymeasure.txt",
+      "source_sha256": "17987128332c5e09b4bdf8d221056cf22e7e56b169749826d5a46bd06b0b5120",
+      "start_line": 633,
+      "end_line": 762,
+      "source_label": "Connecting to an instrument — PyMeasure 0.1.dev560+ge4bdd4a11.d20261030 documentation",
+      "excerpt_sha256": "e0c8340f6d384217460d59e91e68ff5ab4340ed918de6b556cbc2b92da6a393a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

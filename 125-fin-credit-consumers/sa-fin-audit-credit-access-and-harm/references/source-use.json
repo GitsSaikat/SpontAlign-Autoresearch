@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-credit-access-and-harm",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_learn:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 17845,
+      "end_line": 19722,
+      "source_label": "sklearn/calibration.py",
+      "excerpt_sha256": "5909ff045eb70ef1ac4c75bc268dfe09c3033165b26a10aeba1a59c45d010549",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:25",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 17277,
+      "end_line": 17660,
+      "source_label": "doc/modules/calibration.rst",
+      "excerpt_sha256": "ecdf3370b8604bc1603c223c80a34e1d461d75fb0aa388e5c37aa9381cbd8aec",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lightgbm:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lightgbm.txt",
+      "source_sha256": "e37883ea8c7ae98b9bd4c4a4c7f56c5bc62aace780dc57259b61634098b35176",
+      "start_line": 263,
+      "end_line": 1750,
+      "source_label": "docs/Parameters.rst",
+      "excerpt_sha256": "e5b9ad6d64420538f381955658365a6b6364ac45ceca49bd86f8d778d47e6282",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lightgbm:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lightgbm.txt",
+      "source_sha256": "e37883ea8c7ae98b9bd4c4a4c7f56c5bc62aace780dc57259b61634098b35176",
+      "start_line": 1763,
+      "end_line": 1984,
+      "source_label": "docs/Parameters-Tuning.rst",
+      "excerpt_sha256": "d82039b6821a6b80f80879662352acec15b7cc67e16ef5cc0c775e930e7c0d10",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:32",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13414,
+      "end_line": 13555,
+      "source_label": "examples/Calibration/Life_Cycle_example.ipynb",
+      "excerpt_sha256": "a1e0b7d8bcc16b16ec5967607bbfa2d5d6b77bdb3a4c281bf583ff88a4a48fc7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "source_label": "examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "excerpt_sha256": "1ff9eab337c3e25571278b29242c61405b5a91ebdebe19105b96ce909201f866",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

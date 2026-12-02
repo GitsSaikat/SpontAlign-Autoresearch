@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze approximation and numerical complexity"
+  short_description: "Analyze approximation and numerical complexity"
+  default_prompt: "Use $sa-cc-analyze-approximation-costs to connect accuracy guarantees with encoded input size and computational cost."

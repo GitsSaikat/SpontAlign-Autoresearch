@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-reform-incidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tax_calculator-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1382,
+      "end_line": 1658,
+      "source_label": "Differences_Explained.md",
+      "excerpt_sha256": "0f2dbd9683bfc7eae9c07f871db68c632203ebf01ed4c4da66f2ace74221ea71",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "bd54b6ef5ae748084b2046deb975118c7177c31c797cfcb283454ed054d1a2b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfisca-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1015,
+      "end_line": 1037,
+      "source_label": "reforms.md",
+      "excerpt_sha256": "02485c2f872c6123afb4dbb8affd504121df73e2a4e98ab26ce55c5672b1e577"
+    },
+    {
+      "source_id": "openfisca-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 831,
+      "end_line": 909,
+      "source_label": "tests.md",
+      "excerpt_sha256": "203de7b8885eb636fba328993c90a67e35f7cebcbb631d0ab04f44f0545a534e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 131,
+      "end_line": 260,
+      "source_label": "man/brrweights.Rd",
+      "excerpt_sha256": "6dcbae597a56057fca08f84ce710b21b78122d73edba07ea8b732e333cfa7e21",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 390,
+      "end_line": 604,
+      "source_label": "man/svrepdesign.Rd",
+      "excerpt_sha256": "c864e7a53d21625075c295f344669e20da7147d86b549316b6c5bc34f49cf5f0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

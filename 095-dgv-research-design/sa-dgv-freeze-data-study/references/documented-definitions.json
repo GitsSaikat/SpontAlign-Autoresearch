@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-freeze-data-study",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scikit_learn-0013",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/model_evaluation.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn-0007",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1546,
+      "end_line": 3768,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/clustering.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sdmetrics-0010",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 946,
+      "end_line": 1203,
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/timeseries/detection.py",
+      "file": "sdmetrics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sdmetrics-0004",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 456,
+      "end_line": 543,
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/demos.py",
+      "file": "sdmetrics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "transformers-0008",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 1752,
+      "end_line": 2083,
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/generation_strategies.md",
+      "file": "transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "transformers-0012",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 2587,
+      "end_line": 3150,
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/src/transformers/generation/stopping_criteria.py",
+      "file": "transformers.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

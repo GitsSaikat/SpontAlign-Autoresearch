@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-audit-boundaries-materials",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep-0256",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 4076,
+      "end_line": 4080,
+      "source_label": "What is a Good Rule of Thumb for the PML thickness?",
+      "excerpt_sha256": "96aa7fff53b58084e474d1d7eddd9eb44a55c92cf4de86bcfe90a72190e5f0e1"
+    },
+    {
+      "source_id": "palace-0038",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 988,
+      "end_line": 1012,
+      "source_label": "[Superconductor](#config-boundaries-superconductor)",
+      "excerpt_sha256": "6a90d420be80e61cc1e6cfc316ce4ddfc9f39676c9a0adaa7e8800998903e3c1"
+    },
+    {
+      "source_id": "meep-0036",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 530,
+      "end_line": 539,
+      "source_label": "Floating-Point Precision of the Fields and Materials Arrays",
+      "excerpt_sha256": "3cede4496f243daee62436a3a987a92447aba76cefa82ad78edfb735838d4cf3"
+    },
+    {
+      "source_id": "qtcad-0276",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 20802,
+      "end_line": 20812,
+      "source_label": "Perfect electric conductor boundaries ([`API reference`](../../API_reference/qtcad.device.device/#qtcad.device.device.Device.new_pec_bnd \"qtcad.device.device.Device.new_pec_bnd\"))",
+      "excerpt_sha256": "1cbd76e3eda160d3a3b62d4ac6a1d58274106ab5245327a8709da84827aff07d"
+    },
+    {
+      "source_id": "palace-0203",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5758,
+      "end_line": 5782,
+      "source_label": "[Interior boundaries](#Interior-boundaries)",
+      "excerpt_sha256": "59d53b6c49336a69ff4c21b27b05489af541022a04e8707e488a74c5b74ab837"
+    },
+    {
+      "source_id": "qtcad-0463",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 29141,
+      "end_line": 29206,
+      "source_label": "1.4.6. Specifying physical regions and boundaries",
+      "excerpt_sha256": "5bdde9368d809cef7717852427431aebbb7fa647b92e93dce6c2fcf9aa5e53c2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory-1723",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 36314,
+      "end_line": 36385,
+      "source_label": "Background materials",
+      "excerpt_sha256": "4df629430e8a56cfa6c4c6d6e3ea4609ba4078129d277b44dde3b62b20162d53"
+    }
+  ]
+}

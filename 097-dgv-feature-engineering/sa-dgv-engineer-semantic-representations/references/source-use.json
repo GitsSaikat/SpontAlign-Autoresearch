@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-engineer-semantic-representations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sentence_transformers-0013",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 2191,
+      "end_line": 2225,
+      "source_label": "examples/sparse_encoder/evaluation/sparse_similarity_evaluator.py",
+      "excerpt_sha256": "e2b8f468ea19f9911193d03e288f5f2bee918b13132e646fbeaae1627fd450ad"
+    },
+    {
+      "source_id": "sentence_transformers-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 2146,
+      "end_line": 2181,
+      "source_label": "examples/sparse_encoder/evaluation/sparse_mse_evaluator.py",
+      "excerpt_sha256": "519316275bb809f86bc42fb96cde9ddcf5037c21230003b71cbead335f928e58"
+    },
+    {
+      "source_id": "scikit_learn-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1546,
+      "end_line": 3768,
+      "source_label": "doc/modules/clustering.rst",
+      "excerpt_sha256": "d391f838bfadfa2e7cdc60203d3039f504932bc28f0cbf47a0d5b42b09cda5c0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 10917,
+      "end_line": 12228,
+      "source_label": "doc/modules/preprocessing.rst",
+      "excerpt_sha256": "bf7c7945cecaad9cbb38eca0d16d75e08ec404f60cb7a31c6dbe761160e9a76f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-infer-circuit-spectra",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scqubits-0392",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 33333,
+      "end_line": 33356,
+      "url": "https://scqubits.readthedocs.io/en/latest/_generated/scqubits.FluxQubit.get_spectrum_vs_paramvals.html",
+      "title": "scqubits.FluxQubit.get\\_spectrum\\_vs\\_paramvals",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0418",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 26337,
+      "end_line": 26402,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/environments/approximations.html",
+      "title": "[`\"aaa\"` Fit Power Spectrum using AAA Algorithm](#id7)",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0418",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 34142,
+      "end_line": 34165,
+      "url": "https://scqubits.readthedocs.io/en/latest/_generated/scqubits.Fluxonium.get_spectrum_vs_paramvals.html",
+      "title": "scqubits.Fluxonium.get\\_spectrum\\_vs\\_paramvals",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0416",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 26151,
+      "end_line": 26236,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/environments/approximations.html",
+      "title": "[`\"ps\"` Fit Power Spectrum with Lorentzians](#id5)",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0549",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 26010,
+      "end_line": 26151,
+      "url": "https://meep.readthedocs.io/en/master/Scheme_Tutorials/Resonant_Modes_and_Transmission_in_a_Waveguide_Cavity/",
+      "title": "Transmission Spectrum",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

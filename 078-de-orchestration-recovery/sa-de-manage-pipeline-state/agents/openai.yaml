@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage checkpoints and pipeline state"
+  short_description: "Manage checkpoints and pipeline state"
+  default_prompt: "Use $sa-de-manage-pipeline-state to make persistent workflow state auditable recoverable and consistent with durable outputs."

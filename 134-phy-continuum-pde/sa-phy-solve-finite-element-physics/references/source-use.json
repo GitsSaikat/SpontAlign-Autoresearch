@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-finite-element-physics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dolfinx:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "source_label": "cpp/demo/mixed_poisson/main.cpp",
+      "excerpt_sha256": "71c3b3dd1453fed2d8bfa74c9e25788bd169d5c6b2432594bac8bb9dc0beece9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1807,
+      "end_line": 2019,
+      "source_label": "python/demo/demo_poisson.py",
+      "excerpt_sha256": "0859942fb3a7eea729f662f1d6b98b75b122410ae12721d35a2035534839f8f5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dealii:27",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dealii.txt",
+      "source_sha256": "a490f43b73560932b8a0065aadfade8c247d80a528933a8cd708e48a4341b1a2",
+      "start_line": 5559,
+      "end_line": 6128,
+      "source_label": "examples/step-37/doc/intro.dox",
+      "excerpt_sha256": "73a06e6599e2b36a245f25b3df1943c7a75f8a59c4409031c46316d2191d09f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dealii:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dealii.txt",
+      "source_sha256": "a490f43b73560932b8a0065aadfade8c247d80a528933a8cd708e48a4341b1a2",
+      "start_line": 4410,
+      "end_line": 4936,
+      "source_label": "examples/step-3/doc/intro.dox",
+      "excerpt_sha256": "37183706ba62ed4d5b15d0adaaddcc4d10902c83b0e67f44f13253dbe59987b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mfem:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/mfem.txt",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 165,
+      "end_line": 517,
+      "source_label": "examples/ex1p.cpp",
+      "excerpt_sha256": "3eb1bc9e2782196d97a5fb1684e7362b5394e211f25f02e9dfe651b018e951a7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mfem:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/mfem.txt",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 1635,
+      "end_line": 1946,
+      "source_label": "examples/ex1.cpp",
+      "excerpt_sha256": "276f3ac0dc77c4e6597dfbdbeabfc1dcc469b0b9f8e9beb83bb5d06533037fba",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

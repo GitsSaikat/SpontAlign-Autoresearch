@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-backtest-leakage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "skfolio:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "source_label": "src/skfolio/model_selection/_validation.py",
+      "excerpt_sha256": "3c2e24b591cf09b7f55f21289ff9b931a5d8841f3e5a5746e8798245ee86c2b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 3261,
+      "end_line": 6526,
+      "source_label": "docs/user_guide/factor_models.rst",
+      "excerpt_sha256": "f3519f2450e1c7e95a98d8cfd23383e50edb40570004f326d732b2651fe0856f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:39",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 17980,
+      "end_line": 18264,
+      "source_label": "docs/examples/feat004_demo_enhanced_validation.py",
+      "excerpt_sha256": "55b99b6d97bfe58319b715ac78bf385f081030113d0e15e2a487a8ce0fc4fa68",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:13",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 4384,
+      "end_line": 7345,
+      "source_label": "edgar/_filings.py",
+      "excerpt_sha256": "cad5236eaac0c2477d8e47f4ac359630f94cab255f16a05e7347833c0d29ddb5"
+    },
+    {
+      "source_id": "exchange_calendars:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/exchange_calendars.txt",
+      "source_sha256": "66fdf60e98a5831a835adb951f071b9725ff9f134068ce75853b0a6f0a12d501",
+      "start_line": 792,
+      "end_line": 1059,
+      "source_label": "docs/tutorials/sessions.ipynb",
+      "excerpt_sha256": "a4606e73eb0cb7331d41b0ce38c7bef1b3fa5dafeef14c4cd1223aef6389ecef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "exchange_calendars:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/exchange_calendars.txt",
+      "source_sha256": "66fdf60e98a5831a835adb951f071b9725ff9f134068ce75853b0a6f0a12d501",
+      "start_line": 1072,
+      "end_line": 1449,
+      "source_label": "exchange_calendars/us_holidays.py",
+      "excerpt_sha256": "da9ba155f506c2b8c44c250bf1b27b0182f67d55745035f05f286424a1498c39",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

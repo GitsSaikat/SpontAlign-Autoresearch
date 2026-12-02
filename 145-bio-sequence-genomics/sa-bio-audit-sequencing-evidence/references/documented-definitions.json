@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-sequencing-evidence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pysam:7",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 854,
+      "end_line": 1145,
+      "url": "https://github.com/pysam-developers/pysam/blob/6261249228ed2a8e8afb73f3fe4e936c1485b941/pysam/Pileup.py",
+      "file": "pysam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pysam:5",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 37,
+      "end_line": 278,
+      "url": "https://github.com/pysam-developers/pysam/blob/6261249228ed2a8e8afb73f3fe4e936c1485b941/pysam/libcalignmentfile.pyi",
+      "file": "pysam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cyvcf2:5",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 147,
+      "end_line": 265,
+      "url": "https://github.com/brentp/cyvcf2/blob/08c81f1062de132e3c1d1456bda57ed55e2e408a/cyvcf2/tests/test_writer.py",
+      "file": "cyvcf2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cyvcf2:2",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 266,
+      "end_line": 493,
+      "url": "https://github.com/brentp/cyvcf2/blob/08c81f1062de132e3c1d1456bda57ed55e2e408a/README.md",
+      "file": "cyvcf2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

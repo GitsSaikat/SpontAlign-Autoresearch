@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-identify-cell-states",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scanpy:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 510,
+      "end_line": 820,
+      "source_label": "src/scanpy/tools/_marker_gene_overlap.py",
+      "excerpt_sha256": "97bce7dc3f8ddb5ad2bd0ffff4227308af8fe32b3f99cd0e3f0e68a2ddf2453f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scanpy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 2625,
+      "end_line": 3023,
+      "source_label": "src/scanpy/neighbors/_bbknn.py",
+      "excerpt_sha256": "7075cd1b5c07a11fd001d55fcc657ea9629e42da3c303ed2c29f8d3070404cbe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "seurat:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 761,
+      "end_line": 849,
+      "source_label": "man/FindMultiModalNeighbors.Rd",
+      "excerpt_sha256": "47551b6fe9169b849d5091d04c7ac15a5b76694300698771686e06f95021ef03",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "seurat:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "source_label": "vignettes/multimodal_vignette.Rmd",
+      "excerpt_sha256": "51e70f668e36ea06212282b29040b7edd57d36ac796d791f4dcae1adb2506f8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scran:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scran.txt",
+      "source_sha256": "ae9905a7d160a698260f749f5065d909fc5d7761f5b8e19ce21e816460e67025",
+      "start_line": 237,
+      "end_line": 409,
+      "source_label": "man/findMarkers.Rd",
+      "excerpt_sha256": "b84a2cf62f876450c50f94888f2a5c4eed51543793e5f98fa1986a7318280e5a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scran:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scran.txt",
+      "source_sha256": "ae9905a7d160a698260f749f5065d909fc5d7761f5b8e19ce21e816460e67025",
+      "start_line": 410,
+      "end_line": 633,
+      "source_label": "man/scoreMarkers.Rd",
+      "excerpt_sha256": "863a601165c9834cf272616ccaa8be2efe49feb33d4771e4ddc5dcf37a353973",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

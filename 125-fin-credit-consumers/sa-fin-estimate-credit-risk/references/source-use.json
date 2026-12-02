@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-estimate-credit-risk",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_learn:25",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 17277,
+      "end_line": 17660,
+      "source_label": "doc/modules/calibration.rst",
+      "excerpt_sha256": "ecdf3370b8604bc1603c223c80a34e1d461d75fb0aa388e5c37aa9381cbd8aec",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:27",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 17692,
+      "end_line": 17832,
+      "source_label": "examples/calibration/plot_calibration.py",
+      "excerpt_sha256": "653955b7a112ee4847df39df6b0022a6256dfd1bafb7920785d51f398d682c08",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lightgbm:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lightgbm.txt",
+      "source_sha256": "e37883ea8c7ae98b9bd4c4a4c7f56c5bc62aace780dc57259b61634098b35176",
+      "start_line": 263,
+      "end_line": 1750,
+      "source_label": "docs/Parameters.rst",
+      "excerpt_sha256": "6e5ee25e4f29b9142d1e6ebc4c71e5c452a00729438b777243df6a122634fbb5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lightgbm:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lightgbm.txt",
+      "source_sha256": "e37883ea8c7ae98b9bd4c4a4c7f56c5bc62aace780dc57259b61634098b35176",
+      "start_line": 1763,
+      "end_line": 1984,
+      "source_label": "docs/Parameters-Tuning.rst",
+      "excerpt_sha256": "d82039b6821a6b80f80879662352acec15b7cc67e16ef5cc0c775e930e7c0d10",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:31",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 7185,
+      "end_line": 7352,
+      "source_label": "examples/python/regression_diagnostics.py",
+      "excerpt_sha256": "7da37d2c7e04c3f07574ebf7170adc636992578078c20edaf7ee8836389d7300",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:32",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 7365,
+      "end_line": 7540,
+      "source_label": "examples/notebooks/regression_diagnostics.ipynb",
+      "excerpt_sha256": "960818f103890fa03ecd9267c9de6388cbd32b699fbb6cb5f9422e9df64a4c0a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

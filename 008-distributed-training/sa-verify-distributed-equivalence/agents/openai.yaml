@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify distributed equivalence"
+  short_description: "Verify distributed equivalence"
+  default_prompt: "Use $sa-verify-distributed-equivalence to Compare single-worker and distributed training semantics."

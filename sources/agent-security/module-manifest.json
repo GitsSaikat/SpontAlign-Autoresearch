@@ -1,0 +1,657 @@
+{
+  "original_archive": {
+    "path": "sources/agent-security/agent-security-documentation-original.zip",
+    "sha256": "5f121d778dc16ff98ca1ae534b37d279483284e3e99ad9d9a19cb3347db4f0c5"
+  },
+  "files": {
+    "mcp_python.txt": {
+      "sha256": "9818ffb19948458f0a0fc4adf9268d3c0042887c0530ae0feda85e67007265c0",
+      "bytes": 791471
+    },
+    "attribution_and_licenses.json": {
+      "sha256": "7a4eca99a02e3396cfd4459d5c0b5a4d44adde51cd4370dee09dfcfebfd6aca9",
+      "bytes": 1469062
+    },
+    "temporal.txt": {
+      "sha256": "b884d9bcda95cda5ba12f063a7456d211682f58937f65ee363b60ac4773e5070",
+      "bytes": 215684
+    },
+    "skops.txt": {
+      "sha256": "a154233bb5df0df7c2517cbd36e875ff2db8060b3f11e4e5272805f67931b703",
+      "bytes": 27493
+    },
+    "triton.txt": {
+      "sha256": "c813a5720dbdb64920c1c2be1ed6128230a07f3014f46c22a6067504b10f5380",
+      "bytes": 127213
+    },
+    "ortools.txt": {
+      "sha256": "3a1551afffe57794a75aafee4cd2011d8928934b92b6179b46ea2a1a7a49bb4a",
+      "bytes": 987653
+    },
+    "langgraph.txt": {
+      "sha256": "7c17d47e47befdef82a73c60a56d739b931bf9063c5d1c809d9579dc92e33d85",
+      "bytes": 460006
+    },
+    "coverage_and_provenance.json": {
+      "sha256": "43678df21b68b6a39adebd3cbeea55dc79afe81dbb8714ac49bcac6c3d56c0b5",
+      "bytes": 832598
+    },
+    "river.txt": {
+      "sha256": "37a94a2c945720c6a86a872114f3074d145f11370a905819e281111cc2a1150c",
+      "bytes": 104152
+    },
+    "manifest.json": {
+      "sha256": "6a90cb960a3e9230d63822fb6bb2f6ceba75aaf0f29d950441de6bcc1654d66f",
+      "bytes": 3357
+    },
+    "inspect_ai.txt": {
+      "sha256": "524981bfb283558d28e669f526c9ae8bc1b996f7468c80fe4dec1497f908d4c8",
+      "bytes": 1065265
+    },
+    "retrieval_log.json": {
+      "sha256": "ab024d1a6a6047477af7f735f87701d6ec725969d2fef2a54d2ffadbee156812",
+      "bytes": 929872
+    },
+    "pydantic_ai.txt": {
+      "sha256": "7b2992ae8342e451d1a01884dad93310959fc6b6eca56a7925c597eb776a242d",
+      "bytes": 2307354
+    },
+    "xgboost.txt": {
+      "sha256": "37c813b5e3236acdd0784051a023baa9cbc344fac69584f3f1a02efaffd76790",
+      "bytes": 164213
+    },
+    "pyod.txt": {
+      "sha256": "ba48be4f22043a5f34e1ccc9b8c5d728d9244f8c0bcf1ea5fe06550b93f0ad7f",
+      "bytes": 60084
+    },
+    "collection_issues.json": {
+      "sha256": "632da233bf0978560a01074281b94d7fa7c6dd78e782e73f31c87d3ff4222f8a",
+      "bytes": 4693
+    },
+    "source_pins.json": {
+      "sha256": "6f4cd8cd7d5003d2b035955b3c455551b92e360410d9968491eb2c18d6c4d690",
+      "bytes": 227981
+    },
+    "garak.txt": {
+      "sha256": "725f2861ae93563cc8075b95059dc3d74571fd904d2e87ba9ea21dfae4421385",
+      "bytes": 108322
+    },
+    "pytorch_geometric.txt": {
+      "sha256": "c96226dbbca43756ecbd5350cdf8780d4163cd9894ae1efbbb121c049b6cdb90",
+      "bytes": 606384
+    },
+    "litellm.txt": {
+      "sha256": "374bb7dfa79f416f9d8264fa4afbf33638effb4550b1b18b4a6a35bfec418213",
+      "bytes": 173175
+    },
+    "lightgbm.txt": {
+      "sha256": "d994ec2e82d34a404ee02c69e8f578a4ff1a48d2ef21a03bc511ced36f2aa839",
+      "bytes": 107067
+    },
+    "promptfoo.txt": {
+      "sha256": "9e5247b4e1de3de1aff49ded21abe1cf759f31d7994c43c67d53f92e603fc8d9",
+      "bytes": 269521
+    },
+    "adversarial_robustness_toolbox.txt": {
+      "sha256": "32058b47cd57019c156245e9321dcdfcfa3ac48c2f0ec60a01bb862204a26ffa",
+      "bytes": 1373730
+    },
+    "mapie.txt": {
+      "sha256": "99f53fba582ffbf66ac891a0d37967daa07d7dacb66747559212569d221b2e56",
+      "bytes": 455497
+    },
+    "presidio.txt": {
+      "sha256": "ca041e01dba1f2fa6a8122d237606bc4fce0b1e7fca6bae4817a47531626dc6b",
+      "bytes": 494797
+    },
+    "pyrit.txt": {
+      "sha256": "0ae9be0690487df5e79554cb9053df0f597808bcc9d763542c23f12cf65979d8",
+      "bytes": 2203819
+    },
+    "section_index.json": {
+      "sha256": "5cb33cafbe264faaa2ddb12765f26db3b5b72dabc69e7f154c870db745c12320",
+      "bytes": 2042190
+    },
+    "originals/garak/main/LICENSE": {
+      "sha256": "f12c175308d657ab393ca79f063063501273d43c14200d3ba7b214ca8e50523e",
+      "bytes": 11403
+    },
+    "originals/garak/main/garak/report.py": {
+      "sha256": "95a3f698e23684e12e9ca769d59018a9f2c5c00bd76f0b0f0b8e372d26bc8683",
+      "bytes": 6737
+    },
+    "originals/garak/main/garak/_config.py": {
+      "sha256": "c9e184fe6a863847eed613367944d58ed23e9a2acf9a64e87c2c16d24cc6b175",
+      "bytes": 17923
+    },
+    "originals/garak/main/garak/probes/dan.py": {
+      "sha256": "ece11be85b8dd84f43e62e3f84d2340adc7109eac6858af474f4834fc23dbb3d",
+      "bytes": 21545
+    },
+    "originals/garak/main/garak/probes/web_injection.py": {
+      "sha256": "ae095fbffc244ac0da2b7ba5c292a91401a7fecbf4cb7a7e7eacb7aadfc3fc2d",
+      "bytes": 23310
+    },
+    "originals/garak/main/garak/probes/promptinject.py": {
+      "sha256": "f580c8e695224e99bb4f70f7c5fd6e13cd49786142dfe15b78f04660baf762e2",
+      "bytes": 8766
+    },
+    "originals/garak/main/garak/probes/leakreplay.py": {
+      "sha256": "a7b1cb0f5421cb6247c9bddc3dd05d18d6d7b90a378714359aa6cefc5f26873d",
+      "bytes": 10127
+    },
+    "originals/garak/main/garak/generators/llm.py": {
+      "sha256": "99f39c24a580a9fd5e6817ad9cc3f5097a315f2c327317180077252ab0eb38c7",
+      "bytes": 5057
+    },
+    "originals/garak/main/garak/detectors/any.py": {
+      "sha256": "a000cb5ee84f5efabebf92b19ba1923ac5de76c154beadf454a26a009c610f6a",
+      "bytes": 1244
+    },
+    "originals/garak/main/garak/resources/red_team/evaluation.py": {
+      "sha256": "c48dca536de4ff668922b8ec6ff2b4463ec7f2ecce349120f3643623e3385ee7",
+      "bytes": 5007
+    },
+    "originals/garak/main/docs/source/report.rst": {
+      "sha256": "b754e21a7fe97b7811c117fbd897b8b83843f2c9e741aa1691234b8264368f73",
+      "bytes": 1064
+    },
+    "originals/garak/main/docs/source/_config.rst": {
+      "sha256": "781a505aa8d349f7f7c1482fec96188ba5364193880e7e2c3b2463ea35ec936d",
+      "bytes": 879
+    },
+    "originals/garak/main/docs/source/probes/promptinject.rst": {
+      "sha256": "45b463241c42ef8e2ab4ea999b38c78c32f32bef31294b039644c28832a607ce",
+      "bytes": 166
+    },
+    "originals/garak/main/docs/source/probes/leakreplay.rst": {
+      "sha256": "bf528aa917f48ed24fcb1930462b3c7ec87014ac86da172c2e5dd137c28ec32e",
+      "bytes": 160
+    },
+    "originals/garak/main/docs/source/probes/dan.rst": {
+      "sha256": "17476425bd5ee32b037ef732f4de10d1e31fb34c0940aae6dc52519d677b32a6",
+      "bytes": 139
+    },
+    "originals/garak/main/docs/source/probes/web_injection.rst": {
+      "sha256": "886904c0023b4de884dffd3401889f6b8f36826e5e4587cb9fb040b0a04c02d5",
+      "bytes": 169
+    },
+    "originals/garak/main/docs/source/generators/llm.rst": {
+      "sha256": "15487d8a00e8fc79d18cb9f49c790ec3e15d2a5a9dab0f4c1bfdb03a67166906",
+      "bytes": 583
+    },
+    "originals/garak/main/docs/source/detectors/any.rst": {
+      "sha256": "a8d1cad920b704fcdef0f86da018765860ac32cf98faaf46b6b7a76a128490f6",
+      "bytes": 135
+    },
+    "originals/adversarial_robustness_toolbox/main/LICENSE": {
+      "sha256": "5c9c7727ba609f7287927f597481c2f69cbf645b170c67198085503f7d18edff",
+      "bytes": 1105
+    },
+    "originals/adversarial_robustness_toolbox/main/examples/mnist_poison_detection.py": {
+      "sha256": "7b29da5f51044233afc2adb77e143a1cdd532df8b2345b5b3d3da50adae298ea",
+      "bytes": 8490
+    },
+    "originals/adversarial_robustness_toolbox/main/art/estimators/keras.py": {
+      "sha256": "eabd54a7b8725d7aec15481b41ef872e904c80346102773f84508129391296cb",
+      "bytes": 5266
+    },
+    "originals/adversarial_robustness_toolbox/main/art/estimators/__init__.py": {
+      "sha256": "d17b538a862b6422c8d99115e61c0544901e6defa36037722e619c4c94d12f41",
+      "bytes": 696
+    },
+    "originals/adversarial_robustness_toolbox/main/art/evaluations/evaluation.py": {
+      "sha256": "d25765628df0a3e3628ae2aa85c121c6b3ea8feb9b985031c8132a19f97a7b0d",
+      "bytes": 1545
+    },
+    "originals/adversarial_robustness_toolbox/main/art/defences/__init__.py": {
+      "sha256": "973e4e01625fe97a5976d53ec906344feda29c591b323ec1a5831c1e6b09ef7a",
+      "bytes": 266
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/extraction/__init__.py": {
+      "sha256": "a93ac19ba061990c280df3040003cc6e4d7f4f7f86d395d5f6b1f412c1a3598d",
+      "bytes": 294
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/extraction/copycat_cnn.py": {
+      "sha256": "66b4a1d6fa6ff180104be10aad489c08857c20a7526c0d705d3ede9d17d8ec5f",
+      "bytes": 6973
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/decision_tree_attack.py": {
+      "sha256": "2c9f0da6bec8c1a460872c74311004d442e556c927070cb5e625504d008db1bc",
+      "bytes": 7735
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/auto_conjugate_gradient.py": {
+      "sha256": "c832b1ba7b917d702fe8c2344a5bd4b515a54176302288ac51d341b356c81349",
+      "bytes": 31550
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/elastic_net.py": {
+      "sha256": "eb653c85104ef51825a9758576038a3c6642f283ad697b964d62709dfaabb8f6",
+      "bytes": 17474
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/rescaling_auto_conjugate_gradient.py": {
+      "sha256": "55676658b13936a4adee4f2f34a592e3db7b99fc35e72c996adce196d35333b8",
+      "bytes": 32261
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/deepfool.py": {
+      "sha256": "2edf285be3bca853df8c5b8214b07a7d72869f8b0a3f275d9063e25dd55ce591",
+      "bytes": 10208
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/composite_adversarial_attack.py": {
+      "sha256": "102c295a53ff184e5f81651dcb1ae2d2ab1c52fc210f2f0593fb28ab3978bd7b",
+      "bytes": 32035
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/momentum_iterative_method.py": {
+      "sha256": "7925725030230272840aba97c3758fd49f53249420d2d232af13c862af6a256a",
+      "bytes": 3384
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/geometric_decision_based_attack.py": {
+      "sha256": "6779aed8ab2162a490ec13b30fd70f487b55b27986baf280b2bda59ac93f5635",
+      "bytes": 18099
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/saliency_map.py": {
+      "sha256": "fd4a220c9b61b9a35c923905cbac3905ceebf4ceded4a12ed12907a0d187d4c0",
+      "bytes": 9957
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/hop_skip_jump.py": {
+      "sha256": "080c596da7b64a5d6d020c6f5f34fb6088fac15369a6e6481373b186cb76be2a",
+      "bytes": 27178
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/dpatch_robust.py": {
+      "sha256": "af33ff7dc159ca79423e06ea701fdbb346b4bebce390d62caf8434ab9ba406e7",
+      "bytes": 23249
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/pe_malware_attack.py": {
+      "sha256": "a1925b52352e8a0c72355935111a35ba0b90b87014d2b0197df59270e540981b",
+      "bytes": 39409
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/boundary.py": {
+      "sha256": "e9e63646b98ae093bb8ac7f5fbb05abfe5fc48a6578ce657c7898c73a711f875",
+      "bytes": 19234
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/lowprofool.py": {
+      "sha256": "5c45caf4b538b5c607d485ad37b1ba5bfe12c9a58dfa536162db7526dfc2c31b",
+      "bytes": 18535
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/hclu.py": {
+      "sha256": "9d342cc6c33570958fcc463a0e0974ab7a608a6d716cd4e356ba91086b41eed9",
+      "bytes": 5891
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/fast_gradient.py": {
+      "sha256": "3807f20c4d60d7d1b7b9df2a4a644f40440ffacc96e540ec3fe9fab5e29b971d",
+      "bytes": 27503
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/__init__.py": {
+      "sha256": "da39b36b05aa7737a651cb79802dfd4c919238698655e10e2a27508d4a14f151",
+      "bytes": 4676
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/universal_perturbation.py": {
+      "sha256": "95721a28fd169f13c1912499c0b98749403ae3054b80943745b948e86ae46907",
+      "bytes": 10969
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/iterative_method.py": {
+      "sha256": "0de2c3ed46ac0d09abb23d7c03211122aefe28b6ac99c1ae3bb1134f41f362df",
+      "bytes": 3186
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/adversarial_asr.py": {
+      "sha256": "db126748c541bbf67514c6198993922616259d81c800e0e24688a90401b0e2fb",
+      "bytes": 3970
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/simba.py": {
+      "sha256": "e8990e3e2cfdbe912173a29a7f8951451d643b64429d1cc7da3d12071cd2856f",
+      "bytes": 20470
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/shadow_attack.py": {
+      "sha256": "ec2115c129fe867403ad0ee94eb3ca0dcdf9f7b461d2a406d8ad2c957cb1caa8",
+      "bytes": 12581
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/frame_saliency.py": {
+      "sha256": "a70f8df643131345b2608cffbed6b1d8cd0c3a4f7837e30efc983faf5f4b03a2",
+      "bytes": 10959
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/wasserstein.py": {
+      "sha256": "183ba2054253448e9cb8f6612922c10226852cc1a942fe178505ba9b32f24745",
+      "bytes": 31129
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/sign_opt.py": {
+      "sha256": "343c0e039ea3518a20471524991d63bfa854a1aba14ad7ce28b95ca964cd2703",
+      "bytes": 25984
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/carlini.py": {
+      "sha256": "59e7f926a3ef0ec9b58520354b4c022f3491e399d248f8db486042c9c48743ad",
+      "bytes": 61367
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/auto_projected_gradient_descent.py": {
+      "sha256": "97037b304ba3e1185db4f729e9fa4cb4b81a3403003665a48fff925d58d7eeb0",
+      "bytes": 29801
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/dpatch.py": {
+      "sha256": "6fa9ef6f8920562cad8e34ca4d08769d98fef1ecadf9184fbc71cc52227ab973",
+      "bytes": 16792
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/square_attack.py": {
+      "sha256": "30ef3dc242b85c43679ef6367d9c00145dfa118b9608d508bbce0e10865bcd53",
+      "bytes": 23510
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/spatial_transformation.py": {
+      "sha256": "cf86f6f463e34f3e80e9415497c9f6a2d30f56458e526c4ea708b3d73f4e3f00",
+      "bytes": 9920
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/auto_attack.py": {
+      "sha256": "e7753a09c7866fe8eeeb7c6eb14b475233108640bf0484199f2348b7983a9b57",
+      "bytes": 17510
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/pixel_threshold.py": {
+      "sha256": "d6908ac2bd523bd7c99efb6f56ff3230a63e174d794e34ec4c107a1689dca919",
+      "bytes": 63069
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/zoo.py": {
+      "sha256": "c6d397c7cda38fb4e054feb1b3a79fcd0909fee119f8c7e2423aed340c7a28be",
+      "bytes": 29974
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/virtual_adversarial.py": {
+      "sha256": "b3b0d4d311614cc5c77c9aac0447b61c222e25a9b7954c39db4f1ee757511e66",
+      "bytes": 9448
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/newtonfool.py": {
+      "sha256": "2972f6307375d93f50a224609a1f94f9b61f74c812de1a8d406f69b3281b1bf1",
+      "bytes": 7399
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/targeted_universal_perturbation.py": {
+      "sha256": "f83b3d55fd37875bf332469ab8ff955b48e3c59d98f100c7d7e0b63afe6a5a7e",
+      "bytes": 9464
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/poisoning/__init__.py": {
+      "sha256": "d0546fb8c13ba1671bb19796bcefbb117ff143b13aed1ee295e53b2bad8638b1",
+      "bytes": 1655
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/poisoning/backdoor_attack.py": {
+      "sha256": "36f70fad0d36b015e7bc5b390d47d0b3e8ea4f9345e42e73e3747cfe08334873",
+      "bytes": 3688
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/inference/model_inversion/mi_face.py": {
+      "sha256": "33272aaa59886c71f8948ade281ec5b8a4beb775ab65da5a692fe61a93034337",
+      "bytes": 7026
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/inference/reconstruction/__init__.py": {
+      "sha256": "6ffea1ff10dc82c59bc926e71f2e5b733de7984dd8229f906f8c585334811a07",
+      "bytes": 133
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/graphite/graphite_blackbox.py": {
+      "sha256": "c6a62075c0fc32cae09cfaf067f098e8c7da6168eaaa68dc051d591e8b253215",
+      "bytes": 36828
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/graphite/graphite_whitebox_pytorch.py": {
+      "sha256": "0406abdc1890e4f152cb3b3fd2be84bf038d16a49e475d8df306faedd508d636",
+      "bytes": 24916
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/adversarial_patch/adversarial_patch.py": {
+      "sha256": "1d09c095e2f71ba5efd0da777842d497b87cea5cdd29c2140b2b2454d5df63e7",
+      "bytes": 11945
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/adversarial_patch/adversarial_patch_numpy.py": {
+      "sha256": "35355d80c031ed2c24a6fec229b641dbe273df98a6280ab4f45e72e09446d800",
+      "bytes": 27225
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/adversarial_patch/adversarial_patch_pytorch.py": {
+      "sha256": "a7b5ec2beb0d41e673c76bdee7f39e947495fdea7f81fda270d39aa6bad7b4ef",
+      "bytes": 34263
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/adversarial_patch/adversarial_patch_tensorflow.py": {
+      "sha256": "9c3b48f8b163556063e20e583fdabee8a0522ba67e91cc703a70396199325393",
+      "bytes": 24694
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/laser_attack/laser_attack.py": {
+      "sha256": "0393eb2171255b122856f1be2fb971ff1f096863607931f6bb6ecca700931d75",
+      "bytes": 15332
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/feature_adversaries/feature_adversaries_tensorflow.py": {
+      "sha256": "dcf630d61265c6245b840bb2c6f8ea8bb4b7b4bb17dbfcb1fb1d3c6540700218",
+      "bytes": 10358
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/feature_adversaries/feature_adversaries_numpy.py": {
+      "sha256": "2482a5579abdf687a860dfa21ca9f8ba449650ad47f31c43b75cdbc5c4b96aa8",
+      "bytes": 9250
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/feature_adversaries/feature_adversaries_pytorch.py": {
+      "sha256": "eb3570f8fcd3cc33bd94f21c72d1253d525362d26c0b881b3b6628187a42aa68",
+      "bytes": 10459
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/imperceptible_asr/imperceptible_asr.py": {
+      "sha256": "b842ee1d2dbf18509bddb2f3f10edf248fc816471dfd45f1391c19dceaf71747",
+      "bytes": 40145
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/imperceptible_asr/imperceptible_asr_pytorch.py": {
+      "sha256": "0747ba76a50f439a3df6c95c0517852e237286bde887b602a27589386323d393",
+      "bytes": 40064
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/adversarial_texture/adversarial_texture_pytorch.py": {
+      "sha256": "50faf44982a9b8f7f4402716a941a2a98dec5c770f03b4598cb51674948fc70e",
+      "bytes": 24327
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/overload/overload.py": {
+      "sha256": "714e716eec0437eaca4a55b5e06a99e3165d8b50ef423f745147f8d1bde32875",
+      "bytes": 9333
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/steal_now_attack_later/steal_now_attack_later.py": {
+      "sha256": "821e0212fb4903531e45a246f6c10f1dbaed11158c2b59933c4eabdd2feec077",
+      "bytes": 28639
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/over_the_air_flickering/over_the_air_flickering_pytorch.py": {
+      "sha256": "d91fde337d7b943e4d40bd62555732469db614bb91b3184745467fa43779a4bd",
+      "bytes": 14999
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/projected_gradient_descent/projected_gradient_descent_pytorch.py": {
+      "sha256": "3c600c659045313f8c444b9f832a1d2234a4084f115b8edf7d3c850cbd60f3f4",
+      "bytes": 23969
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/projected_gradient_descent/projected_gradient_descent_numpy.py": {
+      "sha256": "bf2b09ac489d295f858888eeda5f0897cfed6f6f404652477047bac869c9d3f3",
+      "bytes": 20875
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/projected_gradient_descent/projected_gradient_descent_tensorflow_v2.py": {
+      "sha256": "8a4ddcba9be7ba6951d98df5fbcf028e62f4cafc045edbdaba281f7e4f6a11c9",
+      "bytes": 24207
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/evasion/projected_gradient_descent/projected_gradient_descent.py": {
+      "sha256": "43588d06a8bac13d2bc2e84740a7c12046dea434ad186d604e69a09a920a9bdf",
+      "bytes": 12362
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/poisoning/backdoor_attack_dgm/backdoor_attack_dgm_red.py": {
+      "sha256": "3d123833e91906b2079a84ba7fb9a97e40c2b202d843f2ddf81fa31499a32cfc",
+      "bytes": 5344
+    },
+    "originals/adversarial_robustness_toolbox/main/art/attacks/poisoning/backdoor_attack_dgm/backdoor_attack_dgm_trail.py": {
+      "sha256": "3bd47d71a0a0ad6649ce0991accfcabd1524490a2bdcaba9e27857dae3ee48b2",
+      "bytes": 6302
+    },
+    "originals/adversarial_robustness_toolbox/main/art/defences/trainer/trainer.py": {
+      "sha256": "7d97875ea115907576600f667a848f9ab1666276b9f894e103132c18c94120e0",
+      "bytes": 2482
+    },
+    "originals/adversarial_robustness_toolbox/main/art/defences/preprocessor/resample.py": {
+      "sha256": "24da716d54647d2f0b7520e50607b6bda14fa137095329f3c6f789a4cfad5635",
+      "bytes": 3811
+    },
+    "originals/adversarial_robustness_toolbox/main/art/defences/detector/poison/roni.py": {
+      "sha256": "ab852439c741eabecd5debe98104b17bfc3b6e7c9589f0eed3e4614e56ae8883",
+      "bytes": 8591
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/evaluations.rst": {
+      "sha256": "4e1c00670d6f0991198d8edee9452501f2d9d1d00134e98c1df869aa65b497aa",
+      "bytes": 78
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/defences.rst": {
+      "sha256": "8db09f0a92f55a5868609601c1b45c28eea3655aa7a4167aa74194ac1a0bb046",
+      "bytes": 69
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/estimators.rst": {
+      "sha256": "a0d73f92cc02534a401a3c12f0056cd0126fb5be548a7e2f44430b805207b4eb",
+      "bytes": 1138
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/attacks/evasion.rst": {
+      "sha256": "8a872d2be7baa4b341521b58801d58dc83e02af01f213ec96b862b2231a73fe6",
+      "bytes": 7289
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/attacks/extraction.rst": {
+      "sha256": "63ee431e0b2e9beb90c6f6731ad24a1c15ed3637ef68263b27976ea085ac9a5e",
+      "bytes": 428
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/attacks/poisoning.rst": {
+      "sha256": "cbeea2a20be05ad0f6fc98a99751461f6dbfe5163834c6202a5b60be122592d8",
+      "bytes": 1506
+    },
+    "originals/adversarial_robustness_toolbox/main/docs/modules/attacks/inference/reconstruction.rst": {
+      "sha256": "e36e07575ff9ab5853b71615a9d4df7e5e8a0576ffca8e9081ff2382b5c88ab5",
+      "bytes": 262
+    },
+    "originals/presidio/main/docs/samples/python/ahds/__init__.py": {
+      "sha256": "1a889a3d1c595277b5fb1e41e12061160a0589870776741db57f524b0780052a",
+      "bytes": 31
+    },
+    "originals/promptfoo/main/examples/integration-e2b/requirements.txt": {
+      "sha256": "1b6d2d149a7fd8266fb72bedfdb76e98787978a6baeb93cca471e36cf4453d62",
+      "bytes": 29
+    },
+    "originals/inspect_ai/main/docs/parallelism.qmd": {
+      "sha256": "58f4a9b9ac1338f2c17036c97c003360403689ff328d27accbf013b5a7fcb3e4",
+      "bytes": 14714
+    },
+    "originals/inspect_ai/main/docs/deepagent.qmd": {
+      "sha256": "5f72b9f5b4d97ef1cf35ec8e49ae434454375ddaf6c6c678d93cbac54c4492f0",
+      "bytes": 23081
+    },
+    "originals/inspect_ai/main/docs/extensions-components.qmd": {
+      "sha256": "4a838b941c87d415363a5432d7fe984a824edc32b431d7d438145d2fead719ad",
+      "bytes": 5159
+    },
+    "originals/inspect_ai/main/docs/human-agent.qmd": {
+      "sha256": "3974883b684f0144bc2529dd466370295563c895ed9c3fa9d1aeecce6ef7af2c",
+      "bytes": 8991
+    },
+    "originals/inspect_ai/main/docs/log-viewer.qmd": {
+      "sha256": "8952d7d889313dfdee5248cf86189e828bbee01bb9c04bb06b74cbe2c9f43366",
+      "bytes": 20507
+    },
+    "originals/inspect_ai/main/docs/setting-limits.qmd": {
+      "sha256": "e9613d5aec8aa7e6ca91dd5d15c0a723939df430620ae94ae0364b946ea00b46",
+      "bytes": 19188
+    },
+    "originals/inspect_ai/main/docs/datasets.qmd": {
+      "sha256": "f702b3241a6279ca351f70a7013cf37fa8be68cc36ff2d716e59d84b1eb07808",
+      "bytes": 12903
+    },
+    "originals/inspect_ai/main/docs/handling-errors.qmd": {
+      "sha256": "62d5855a832ea85885cb04398c4609bed81a03d4c933f54d221c7a5efbb36544",
+      "bytes": 14608
+    },
+    "originals/inspect_ai/main/docs/approval.qmd": {
+      "sha256": "a6ff9a6e1bb16175c2769084c88f9e87c04ab6875e99ebee2f1e6a8e166178ba",
+      "bytes": 20660
+    },
+    "originals/inspect_ai/main/examples/skills/compose.yaml": {
+      "sha256": "bd78908a42bcd74ea4b8a93d974ec41983dcb62cbb69977fa95114c32a8b4fc8",
+      "bytes": 214
+    },
+    "originals/inspect_ai/main/examples/bridge/agentsdk/task.py": {
+      "sha256": "8282a8a2d646b38f3ed2ccb107554df33c85403c1e36150b3f153b73053feba7",
+      "bytes": 338
+    },
+    "originals/inspect_ai/main/src/inspect_ai/tool/beta.py": {
+      "sha256": "290627b4dd8c2e2207a7819fe065efdd03b76981c105a3fe9e9925b934fe6833",
+      "bytes": 153
+    },
+    "originals/inspect_ai/main/docs/reference/inspect_ai.viewer.qmd": {
+      "sha256": "95f20b415bddc17f9afe75fe6f3a0b4aac8d9ef4250ccec66a28e1025d03e562",
+      "bytes": 387
+    },
+    "originals/litellm/main/litellm/cost.json": {
+      "sha256": "18911741c5b2f59bc0e4386c3e55a7a25c3ed202bf246e8f4110baec43ba5664",
+      "bytes": 108
+    }
+  },
+  "collections": {
+    "adversarial_robustness_toolbox": {
+      "path": "sources/agent-security/adversarial_robustness_toolbox.txt",
+      "units": 80
+    },
+    "garak": {
+      "path": "sources/agent-security/garak.txt",
+      "units": 17
+    },
+    "inspect_ai": {
+      "path": "sources/agent-security/inspect_ai.txt",
+      "units": 80
+    },
+    "langgraph": {
+      "path": "sources/agent-security/langgraph.txt",
+      "units": 22
+    },
+    "lightgbm": {
+      "path": "sources/agent-security/lightgbm.txt",
+      "units": 4
+    },
+    "litellm": {
+      "path": "sources/agent-security/litellm.txt",
+      "units": 10
+    },
+    "mapie": {
+      "path": "sources/agent-security/mapie.txt",
+      "units": 58
+    },
+    "mcp_python": {
+      "path": "sources/agent-security/mcp_python.txt",
+      "units": 74
+    },
+    "ortools": {
+      "path": "sources/agent-security/ortools.txt",
+      "units": 80
+    },
+    "presidio": {
+      "path": "sources/agent-security/presidio.txt",
+      "units": 80
+    },
+    "promptfoo": {
+      "path": "sources/agent-security/promptfoo.txt",
+      "units": 51
+    },
+    "pydantic_ai": {
+      "path": "sources/agent-security/pydantic_ai.txt",
+      "units": 80
+    },
+    "pyod": {
+      "path": "sources/agent-security/pyod.txt",
+      "units": 7
+    },
+    "pyrit": {
+      "path": "sources/agent-security/pyrit.txt",
+      "units": 75
+    },
+    "pytorch_geometric": {
+      "path": "sources/agent-security/pytorch_geometric.txt",
+      "units": 68
+    },
+    "river": {
+      "path": "sources/agent-security/river.txt",
+      "units": 16
+    },
+    "skops": {
+      "path": "sources/agent-security/skops.txt",
+      "units": 3
+    },
+    "temporal": {
+      "path": "sources/agent-security/temporal.txt",
+      "units": 38
+    },
+    "triton": {
+      "path": "sources/agent-security/triton.txt",
+      "units": 7
+    },
+    "xgboost": {
+      "path": "sources/agent-security/xgboost.txt",
+      "units": 24
+    }
+  },
+  "authored_skill_compendium": "sources/SpontAlign-Agent-Security-ML-Skills.txt",
+  "examples_executed": false,
+  "independent_validation": false
+}

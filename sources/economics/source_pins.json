@@ -1,0 +1,335 @@
+{
+  "fixest": {
+    "kind": "cran",
+    "package": "fixest",
+    "version": "0.14.2",
+    "source_url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz",
+    "archive_sha256": "17372a789aaf9a3b04e8e0324feaf0f3c3c16f517baeb75e46289340332f0ee9"
+  },
+  "plm": {
+    "kind": "cran",
+    "package": "plm",
+    "version": "2.6-7",
+    "source_url": "https://cran.r-project.org/src/contrib/plm_2.6-7.tar.gz",
+    "archive_sha256": "6e33fac27d478738d3dec8d87b95ad4c55a33630609a75e031215a0e0b29dee1"
+  },
+  "ivreg": {
+    "kind": "cran",
+    "package": "ivreg",
+    "version": "0.6-8",
+    "source_url": "https://cran.r-project.org/src/contrib/ivreg_0.6-8.tar.gz",
+    "archive_sha256": "cc750dc4596a41ceabc7aaccd8c831db9a56025a4b7f7b3b6bae79efd57455b5"
+  },
+  "sandwich": {
+    "kind": "cran",
+    "package": "sandwich",
+    "version": "3.1-3",
+    "source_url": "https://cran.r-project.org/src/contrib/sandwich_3.1-3.tar.gz",
+    "archive_sha256": "960006cf4fcbada936b43acd04ddd8c0d1255570f41dda046ce778873f546134"
+  },
+  "marginaleffects": {
+    "kind": "cran",
+    "package": "marginaleffects",
+    "version": "1.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz",
+    "archive_sha256": "950c3ca5398d22f2847cca8ec8c00b06c709b57d505eb249382d5addbaa350ff"
+  },
+  "did": {
+    "kind": "cran",
+    "package": "did",
+    "version": "2.5.1",
+    "source_url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz",
+    "archive_sha256": "d8c09312fff542324640835912cc77de000a705a171288d1738c4a8efc9bbc72"
+  },
+  "rdrobust": {
+    "kind": "cran",
+    "package": "rdrobust",
+    "version": "4.1.1",
+    "source_url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz",
+    "archive_sha256": "3d860f2531154b6de816c6d8836e11018bf70b866757057bd753490e12d8ae33"
+  },
+  "rddensity": {
+    "kind": "cran",
+    "package": "rddensity",
+    "version": "3.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rddensity_3.0.tar.gz",
+    "archive_sha256": "a9c45ab0f6b86ead4d91084db16513d4156b7f59b0472510b63deb5dee6f305d"
+  },
+  "rdpower": {
+    "kind": "cran",
+    "package": "rdpower",
+    "version": "3.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rdpower_3.0.tar.gz",
+    "archive_sha256": "99bb59aa5ef01adc1c69eefb25fe7fd3e9e3003c767f497b79b16229bd83e305"
+  },
+  "rdlocrand": {
+    "kind": "cran",
+    "package": "rdlocrand",
+    "version": "3.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rdlocrand_3.0.tar.gz",
+    "archive_sha256": "31f14db289d4dfbf4cb5712e320148013baeb5e41fbab13cd18b5dd83a6e7496"
+  },
+  "rdmulti": {
+    "kind": "cran",
+    "package": "rdmulti",
+    "version": "2.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rdmulti_2.0.0.tar.gz",
+    "archive_sha256": "f83e0196e9ca7e7a4d576e0e9fb25ca49a9397af1502ecffb0a1f679c6adef6d"
+  },
+  "synthdid": {
+    "kind": "git",
+    "repository": "synth-inference/synthdid",
+    "ref": null,
+    "commit": "70c1ce3eac58e28c30b67435ca377bb48baa9b8a",
+    "version_identity": "commit:70c1ce3eac58e28c30b67435ca377bb48baa9b8a",
+    "reused_previous_checkout": true
+  },
+  "HonestDiD": {
+    "kind": "cran",
+    "package": "HonestDiD",
+    "version": "0.2.8",
+    "source_url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz",
+    "archive_sha256": "05ff569461a487c14637a02936e84dd65698809453d9b630290c31287ff408fe"
+  },
+  "sensemakr": {
+    "kind": "cran",
+    "package": "sensemakr",
+    "version": "0.1.6",
+    "source_url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz",
+    "archive_sha256": "bf27b92781f4746cdc7b2401d592c674baf0b05286573a936a2b24ccf3ad9be4"
+  },
+  "fable": {
+    "kind": "cran",
+    "package": "fable",
+    "version": "0.5.0",
+    "source_url": "https://cran.r-project.org/src/contrib/fable_0.5.0.tar.gz",
+    "archive_sha256": "a1f1e39b0dd0491182d7394aa28b831005197ebe34fc04b35e61b49c96ac3586"
+  },
+  "tsibble": {
+    "kind": "cran",
+    "package": "tsibble",
+    "version": "1.2.0",
+    "source_url": "https://cran.r-project.org/src/contrib/tsibble_1.2.0.tar.gz",
+    "archive_sha256": "60a7e2fd99dd4ada3334573991c3e16dff597ed72c53d5b584ee4e71ae1b49ef"
+  },
+  "feasts": {
+    "kind": "cran",
+    "package": "feasts",
+    "version": "0.5.0",
+    "source_url": "https://cran.r-project.org/src/contrib/feasts_0.5.0.tar.gz",
+    "archive_sha256": "4d85699fd0d2501ba7ad7f781b0e50ddf04dd31d8e8fe6e896664c08ebdbc063"
+  },
+  "WDI": {
+    "kind": "cran",
+    "package": "WDI",
+    "version": "2.8.0",
+    "source_url": "https://cran.r-project.org/src/contrib/WDI_2.8.0.tar.gz",
+    "archive_sha256": "dd6cd05bace1d6f50e5774e0a80da30140da3713a6a09b80635ae60e2212d3fa"
+  },
+  "eurostat": {
+    "kind": "cran",
+    "package": "eurostat",
+    "version": "4.1.1",
+    "source_url": "https://cran.r-project.org/src/contrib/eurostat_4.1.1.tar.gz",
+    "archive_sha256": "8f5a84c260c30406901d2e9bd8d541eb27ceb82b56f25ad48642e87560f43ca3"
+  },
+  "survey": {
+    "kind": "cran",
+    "package": "survey",
+    "version": "4.5",
+    "source_url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz",
+    "archive_sha256": "8a2ab01759f9acf6000274255edf00e342dfbf320a39fb76d42594e4d262b519"
+  },
+  "statsmodels": {
+    "kind": "git",
+    "repository": "statsmodels/statsmodels",
+    "ref": null,
+    "commit": "278ff9950636cdd4939b4055e339a8e681d79cab",
+    "version_identity": "commit:278ff9950636cdd4939b4055e339a8e681d79cab",
+    "reused_previous_checkout": true
+  },
+  "linearmodels": {
+    "kind": "git",
+    "repository": "bashtage/linearmodels",
+    "ref": "v7.1",
+    "commit": "89c34872291d7f1fbdd2a56b91d26546d153c2db",
+    "version_identity": "v7.1",
+    "reused_previous_checkout": false
+  },
+  "pyfixest": {
+    "kind": "git",
+    "repository": "py-econometrics/pyfixest",
+    "ref": "v0.60.0",
+    "commit": "73c69625a2ab9b1dfde1df72b7dbaed8c3f2cd7a",
+    "version_identity": "v0.60.0",
+    "reused_previous_checkout": false
+  },
+  "libpysal": {
+    "kind": "git",
+    "repository": "pysal/libpysal",
+    "ref": null,
+    "commit": "bd918875ada2612f20ee64c6866cabd2adc7184e",
+    "version_identity": "commit:bd918875ada2612f20ee64c6866cabd2adc7184e",
+    "reused_previous_checkout": true
+  },
+  "spreg": {
+    "kind": "git",
+    "repository": "pysal/spreg",
+    "ref": null,
+    "commit": "b1350d4beeba3eec3c7388d2ffc7a71521736196",
+    "version_identity": "commit:b1350d4beeba3eec3c7388d2ffc7a71521736196",
+    "reused_previous_checkout": true
+  },
+  "econml": {
+    "kind": "git",
+    "repository": "py-why/EconML",
+    "ref": null,
+    "commit": "f0fc2e7d39d20e1a9d9201233fb7945e88cab0cc",
+    "version_identity": "commit:f0fc2e7d39d20e1a9d9201233fb7945e88cab0cc",
+    "reused_previous_checkout": true
+  },
+  "dowhy": {
+    "kind": "git",
+    "repository": "py-why/dowhy",
+    "ref": null,
+    "commit": "178ecc9c690a02f2801c1f70da2695f5744186cc",
+    "version_identity": "commit:178ecc9c690a02f2801c1f70da2695f5744186cc",
+    "reused_previous_checkout": true
+  },
+  "arch": {
+    "kind": "git",
+    "repository": "bashtage/arch",
+    "ref": "v8.0.0",
+    "commit": "038d78b709e75f2590890757af32705817a6fad8",
+    "version_identity": "v8.0.0",
+    "reused_previous_checkout": false
+  },
+  "statsforecast": {
+    "kind": "git",
+    "repository": "Nixtla/statsforecast",
+    "ref": "v2.1.1",
+    "commit": "264166ec0ddbfd481ee8e0b71e5ca42d2c0676fc",
+    "version_identity": "v2.1.1",
+    "reused_previous_checkout": false
+  },
+  "quantecon": {
+    "kind": "git",
+    "repository": "QuantEcon/QuantEcon.py",
+    "ref": "v0.13.1",
+    "commit": "8c85f1b2bdb8410b50093cc9ed0bc2c2155334e9",
+    "version_identity": "v0.13.1",
+    "reused_previous_checkout": false
+  },
+  "hark": {
+    "kind": "git",
+    "repository": "econ-ark/HARK",
+    "ref": "0.17.2",
+    "commit": "269085077b84cb50feb49d0cd54bbf4da5fa3199",
+    "version_identity": "0.17.2",
+    "reused_previous_checkout": false
+  },
+  "sequence_jacobian": {
+    "kind": "git",
+    "repository": "shade-econ/sequence-jacobian",
+    "ref": "v1.0.0",
+    "commit": "7f3f95c617af2b30ae9370d5e34a0e009ea4f24f",
+    "version_identity": "v1.0.0",
+    "reused_previous_checkout": false
+  },
+  "dsge_jl": {
+    "kind": "git",
+    "repository": "FRBNY-DSGE/DSGE.jl",
+    "ref": "v1.3.0",
+    "commit": "45c26624ec225d6d355219cde71638f6171694ad",
+    "version_identity": "v1.3.0",
+    "reused_previous_checkout": false
+  },
+  "og_core": {
+    "kind": "git",
+    "repository": "PSLmodels/OG-Core",
+    "ref": "v0.24.1",
+    "commit": "a14606cf904a9678c8f15f809d4507615cbcf5f2",
+    "version_identity": "v0.24.1",
+    "reused_previous_checkout": false
+  },
+  "pyblp": {
+    "kind": "git",
+    "repository": "jeffgortmaker/pyblp",
+    "ref": "v1.3.0",
+    "commit": "16536807004b16c24fb40b931531b45b33884e00",
+    "version_identity": "v1.3.0",
+    "reused_previous_checkout": false
+  },
+  "biogeme": {
+    "kind": "git",
+    "repository": "michelbierlaire/biogeme",
+    "ref": "v3.3.5",
+    "commit": "bab4050ea9bb79de925fa03b5e589c01c6bdf1e0",
+    "version_identity": "v3.3.5",
+    "reused_previous_checkout": false
+  },
+  "openfisca": {
+    "kind": "git",
+    "repository": "openfisca/openfisca-doc",
+    "ref": null,
+    "commit": "35577e3c38b3439695df77dde859ea21a7c99125",
+    "version_identity": "commit:35577e3c38b3439695df77dde859ea21a7c99125",
+    "reused_previous_checkout": true
+  },
+  "tax_calculator": {
+    "kind": "git",
+    "repository": "PSLmodels/Tax-Calculator",
+    "ref": "6.9.0",
+    "commit": "3ae49a2216b0bbb1ec1be388623d272f9c7fc7ae",
+    "version_identity": "6.9.0",
+    "reused_previous_checkout": false
+  },
+  "policyengine_us": {
+    "kind": "git",
+    "repository": "PolicyEngine/policyengine-us",
+    "ref": null,
+    "commit": "cfba583a0b18d4ce97d6a2ffae3a05458b24b745",
+    "version_identity": "commit:cfba583a0b18d4ce97d6a2ffae3a05458b24b745",
+    "reused_previous_checkout": true
+  },
+  "pymrio": {
+    "kind": "git",
+    "repository": "IndEcol/pymrio",
+    "ref": "v0.7.0",
+    "commit": "ed4084d4de78ac741aca38179375fe4d1033ae94",
+    "version_identity": "v0.7.0",
+    "reused_previous_checkout": false
+  },
+  "pyomo": {
+    "kind": "git",
+    "repository": "Pyomo/pyomo",
+    "ref": "6.10.1",
+    "commit": "a656fd2342dda53cc7b4e53fb1a1dce64a3bf488",
+    "version_identity": "6.10.1",
+    "reused_previous_checkout": false
+  },
+  "jump": {
+    "kind": "git",
+    "repository": "jump-dev/JuMP.jl",
+    "ref": "v1.32.1",
+    "commit": "35669eb339a93a7a5b8b7687bc635c2b6ef35252",
+    "version_identity": "v1.32.1",
+    "reused_previous_checkout": false
+  },
+  "gamspy": {
+    "kind": "git",
+    "repository": "GAMS-dev/gamspy",
+    "ref": "v1.29.3",
+    "commit": "b9e8b6390e8954187c1bf2ca0c79af0ce1ce98f4",
+    "version_identity": "v1.29.3",
+    "reused_previous_checkout": false
+  },
+  "sdmx1": {
+    "kind": "git",
+    "repository": "khaeru/sdmx",
+    "ref": "v2.28.0",
+    "commit": "beaac45bd1e8ad15fb4525d3373d3bacbb3dece0",
+    "version_identity": "v2.28.0",
+    "reused_previous_checkout": false
+  }
+}

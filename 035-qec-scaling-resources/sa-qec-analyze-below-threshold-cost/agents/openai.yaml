@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze below-threshold overhead"
+  short_description: "Analyze below-threshold overhead"
+  default_prompt: "Use $sa-qec-analyze-below-threshold-cost to Estimate resource requirements for a target logical reliability without unsupported extrapolation."

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-map-literature-assumptions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "stim-api-0106",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 9506,
+      "end_line": 9607,
+      "source_label": "stim.Circuit.detector_error_model",
+      "excerpt_sha256": "8a2d9744f9d5cc19bc506363890b80199a0131690b7b223337b0f092e587b3f1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-0011",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 2571,
+      "end_line": 2573,
+      "source_label": "glue/sample/README.md",
+      "excerpt_sha256": "a7972c80e2e2ed4a4dcf35ba88b2609ad6743be0ae810ddd1c28994ac975ba77"
+    },
+    {
+      "source_id": "stim-api-0211",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 13964,
+      "end_line": 13973,
+      "source_label": "stim.CompiledDetectorSampler",
+      "excerpt_sha256": "ba0cb5172ef505eab0aa2b110f1e9845e478a644028550db204b606044115951",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0213",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 14032,
+      "end_line": 14043,
+      "source_label": "stim.CompiledDetectorSampler.__repr__",
+      "excerpt_sha256": "0e7781c71ea1fe831a4d99cdba2770bc882ac5c1d542a1550be2f64d76606069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 19,
+      "end_line": 58,
+      "source_label": "Welcome to LDPC’s documentation!",
+      "excerpt_sha256": "323400102729c254904e90ea4cf7a58ecfca8cdb7fb0d4e37b0d6dda27720241"
+    },
+    {
+      "source_id": "sinter-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 2588,
+      "end_line": 2609,
+      "source_label": "How it works",
+      "excerpt_sha256": "3d4f35a647ef3c495900a3d29d5e18b5070c2e3c84f614bfbdae3eacfce7f1ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-0022",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 2845,
+      "end_line": 2911,
+      "source_label": "The csv format for sample statistics",
+      "excerpt_sha256": "96e0705dc1ebdabd6ba22489936018dc616512b6d6667ea1577e7f44bca83c63"
+    }
+  ]
+}

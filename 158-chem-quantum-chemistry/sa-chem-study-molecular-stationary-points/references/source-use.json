@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-molecular-stationary-points",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ase:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 884,
+      "end_line": 1519,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "1b4235caa2d6162c5a282dcde46fd4a54116e3b9f6214d92677f0640d6835c41",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1520,
+      "end_line": 1824,
+      "source_label": "doc/ase/neb.rst",
+      "excerpt_sha256": "8c6d242fbd4d2b63e3c1c14659d74f46816bae9a254c29ff25f0c047c7acf185",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 4945,
+      "end_line": 5088,
+      "source_label": "doc/sphinxman/source/freq.rst",
+      "excerpt_sha256": "c130551d7af54b7a02fbf5f9cb7df0fb264314455d7c46ff2ce50c1b2d65511e"
+    },
+    {
+      "source_id": "psi4:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 2371,
+      "end_line": 3697,
+      "source_label": "doc/sphinxman/source/scf.rst",
+      "excerpt_sha256": "b961bad3d4a9353fda40cf09e53b33918492a0f24b8bc5ac5155ef32c1288b73",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gaussian:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 4,
+      "end_line": 2751,
+      "source_label": "pages/dbfabb569b190db1f92190d918841abb53f07ae3e86f32741b0561b29374e2d6.html",
+      "excerpt_sha256": "8bcf2425e90319621b7deb05fc944645e1a9b2aafc2c15897b6b249648ee480d"
+    },
+    {
+      "source_id": "gaussian:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 3222,
+      "end_line": 4928,
+      "source_label": "pages/11a5a9f7bdd7a3bf9c794dd40b7656eddf7d9a7be72f633c98432e2fd13e698f.html",
+      "excerpt_sha256": "3ad2ad40b9237ae17c548ea8798d11fa341364f988cc8d6a81e2c62a0759aa5c"
+    }
+  ]
+}

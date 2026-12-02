@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construct discriminating data counterexamples"
+  short_description: "Construct discriminating data counterexamples"
+  default_prompt: "Use $sa-dgv-construct-adversarial-data-cases to find small datasets that distinguish competing verification or analysis claims."

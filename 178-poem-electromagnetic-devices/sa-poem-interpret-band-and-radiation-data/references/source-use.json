@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-interpret-band-and-radiation-data",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "mpb:2",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/mpb.txt",
+      "source_sha256": "1210ea9e86a0a3e53773813aeb04338df333ccc2756dec83c8383c530897072c",
+      "start_line": 606,
+      "end_line": 1007,
+      "source_label": "Tutorial - MPB Documentation",
+      "excerpt_sha256": "8dc22102f3372b21e52c7b8159bb06abad0661630ee860071af1b38aea1abbee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mpb:3",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/mpb.txt",
+      "source_sha256": "1210ea9e86a0a3e53773813aeb04338df333ccc2756dec83c8383c530897072c",
+      "start_line": 1,
+      "end_line": 335,
+      "source_label": "Data Analysis - MPB Documentation",
+      "excerpt_sha256": "b7b8cbcc35217b9f76619d1d6a50f3fcac2ea33ece5821dc18989046f461654e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "legume:4",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/legume.txt",
+      "source_sha256": "7fb587f9546621d6d147c64459dabd300e7c4b8684ee03196e3fa0e577a2bead",
+      "start_line": 13,
+      "end_line": 25,
+      "source_label": "legume.GuidedModeExp.freqs — legume 1.0.3 documentation",
+      "excerpt_sha256": "a0b9ecf2239263816db4ca39cad32af4d8355d8662d70b4f782c151db60754e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "legume:5",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/legume.txt",
+      "source_sha256": "7fb587f9546621d6d147c64459dabd300e7c4b8684ee03196e3fa0e577a2bead",
+      "start_line": 26,
+      "end_line": 38,
+      "source_label": "legume.GuidedModeExp.freqs_im — legume 1.0.3 documentation",
+      "excerpt_sha256": "aba6206b10c37a482e2e8277ca9498e4911d22f82ca91e4094c35b88e12fbc1f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "legume:6",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/legume.txt",
+      "source_sha256": "7fb587f9546621d6d147c64459dabd300e7c4b8684ee03196e3fa0e577a2bead",
+      "start_line": 1,
+      "end_line": 12,
+      "source_label": "legume.GuidedModeExp.eigvecs — legume 1.0.3 documentation",
+      "excerpt_sha256": "b79f2cd7849f02e8b3e317733fd42683a37a486ffb322ca256114e670e12dc87",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "legume:7",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/legume.txt",
+      "source_sha256": "7fb587f9546621d6d147c64459dabd300e7c4b8684ee03196e3fa0e577a2bead",
+      "start_line": 39,
+      "end_line": 51,
+      "source_label": "legume.GuidedModeExp.kpoints — legume 1.0.3 documentation",
+      "excerpt_sha256": "e2025f3d6d3a7b9002e19f6db0ad9691ceb08833228c6d1c175cf80a1ced3c96",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "legume:8",
+      "role": "definition",
+      "use_for": "interpret photonic bands and radiation data",
+      "source_file": "sources/photonics/legume.txt",
+      "source_sha256": "7fb587f9546621d6d147c64459dabd300e7c4b8684ee03196e3fa0e577a2bead",
+      "start_line": 52,
+      "end_line": 64,
+      "source_label": "legume.GuidedModeExp.gvec — legume 1.0.3 documentation",
+      "excerpt_sha256": "e4f0cf7f51695681268d4633607c491a02187ec14a1dff49331afc20b466b9dd",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

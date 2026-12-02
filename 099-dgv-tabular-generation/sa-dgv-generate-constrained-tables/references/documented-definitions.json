@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-constrained-tables",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sdv-0009",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 2396,
+      "end_line": 2821,
+      "url": "https://github.com/sdv-dev/SDV/blob/64cc8a4539e27ca0dc933212b9ed7769bb55671f/sdv/sequential/par.py",
+      "file": "sdv.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sdv-0004",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 625,
+      "end_line": 781,
+      "url": "https://github.com/sdv-dev/SDV/blob/64cc8a4539e27ca0dc933212b9ed7769bb55671f/sdv/cag/programmable_constraint.py",
+      "file": "sdv.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdt-0004",
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "start_line": 609,
+      "end_line": 901,
+      "url": "https://github.com/sdv-dev/RDT/blob/025ddc34f3118528fbc7ffdcafee5067a0a10c39/rdt/hyper_transformer.py",
+      "file": "rdt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdt-0005",
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "start_line": 911,
+      "end_line": 1142,
+      "url": "https://github.com/sdv-dev/RDT/blob/025ddc34f3118528fbc7ffdcafee5067a0a10c39/rdt/transformers/categorical.py",
+      "file": "rdt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandera-0010",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 3184,
+      "end_line": 4145,
+      "url": "https://github.com/unionai-oss/pandera/blob/02b375ab43f39f8c5c5108695c1791fa04f99a26/docs/source/polars.md",
+      "file": "pandera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandera-0003",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 213,
+      "end_line": 524,
+      "url": "https://github.com/unionai-oss/pandera/blob/02b375ab43f39f8c5c5108695c1791fa04f99a26/docs/source/checks.md",
+      "file": "pandera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

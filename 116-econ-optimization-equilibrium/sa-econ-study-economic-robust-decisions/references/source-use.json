@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-study-economic-robust-decisions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyomo-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 412,
+      "end_line": 527,
+      "source_label": "README.md",
+      "excerpt_sha256": "2742ba23d326e2495512015c3a4e6bf395ef61580f445359ae60ce3127dd4bb5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyomo-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 1681,
+      "end_line": 1880,
+      "source_label": "DietProblem.pdf",
+      "excerpt_sha256": "c034f98bb5e4b777000678bc4a688f4a93553577082fd16bf04bc850336361e8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jump-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/jump.txt",
+      "source_sha256": "b574c2e3421f138d39f69a773b2a8e798f1662bced4ac0662e9b3cef5b67f2b1",
+      "start_line": 3403,
+      "end_line": 4047,
+      "source_label": "lp_sensitivity2.jl",
+      "excerpt_sha256": "e9e41e48e4bae07bc040581d78646739202c343a3bfc31f53f125b5526a8b19b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jump-0009",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/jump.txt",
+      "source_sha256": "b574c2e3421f138d39f69a773b2a8e798f1662bced4ac0662e9b3cef5b67f2b1",
+      "start_line": 3169,
+      "end_line": 3397,
+      "source_label": "complementarity.jl",
+      "excerpt_sha256": "27f39ad72aec715b03f74b9f2bfc8862862276bcb5a11281ea9207beb0104202"
+    },
+    {
+      "source_id": "gamspy-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/gamspy.txt",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 182,
+      "end_line": 197,
+      "source_label": "gamspy._container.rst",
+      "excerpt_sha256": "102993352a6e3319ab40b79da2285eba4a1ada8a9952b52fc8d68e3dd52a93d0"
+    },
+    {
+      "source_id": "gamspy-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/gamspy.txt",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 203,
+      "end_line": 234,
+      "source_label": "gamspy._model.rst",
+      "excerpt_sha256": "ffd5dc6e086c52e8b65978b79abdc5baa5274b21cc1dcd828ea3a13abfcdf2a2"
+    }
+  ]
+}

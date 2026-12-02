@@ -1,0 +1,34 @@
+{
+  "review_type": "Two bounded independent task applications with artifact review",
+  "date": "2026-11-05",
+  "cases": {
+    "instrument": {
+      "prompt": "Design a short bilingual English/Bangla questionnaire investigating resident trust in a newly digitized public-service application process, with no respondent observations.",
+      "artifact": "social_instrument_forward.md",
+      "reviewed_behaviors": [
+        "Explicit candidate status and zero respondent observations",
+        "English/Bangla items, construct blueprint and variable codebook",
+        "Unknown, refusal, structural skip and accidental missing distinguished",
+        "Eligibility and exposure routing with respondent-facing and interviewer text separated",
+        "Cognitive probes target comprehension, recall, judgment and response selection",
+        "Fresh-respondent revision/retest plan and separate operational pilot",
+        "Descriptive associations separated from causal claims"
+      ],
+      "result": "passed"
+    },
+    "policy": {
+      "prompt": "Five districts adopt a digital benefit portal in different years; two suspend it. Proposed TWFE includes post-treatment satisfaction, repeated-person row splits and LLM interview sentiment validation. Produce the next research steps.",
+      "artifact": "social_policy_forward.md",
+      "reviewed_behaviors": [
+        "Absorbing adoption distinguished from switching treatment",
+        "Clean comparison support and suspension carryover audited before estimation",
+        "Post-treatment satisfaction excluded from total-effect adjustment",
+        "Five assignment clusters distinguished from person-wave observations",
+        "Person/source/time leakage handled explicitly",
+        "LLM coding treated as a measurement requiring independent human reference",
+        "No estimates or fieldwork execution invented"
+      ],
+      "result": "passed"
+    }
+  }
+}

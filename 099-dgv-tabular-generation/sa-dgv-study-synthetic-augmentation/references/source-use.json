@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-study-synthetic-augmentation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "synthcity-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_label": "tutorials/tutorial5_differential_privacy.ipynb",
+      "excerpt_sha256": "fb6646e871959c497f6dea385588bde501473eafda2031d68c16bdaddc790fca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 1238,
+      "end_line": 1514,
+      "source_label": "src/synthcity/plugins/core/plugin.py",
+      "excerpt_sha256": "856e6a6a033839457f75f8ec764a3a0f59c4ad38796e36b01bfe2b6ae1db61a9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ctgan-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ctgan.txt",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 369,
+      "end_line": 454,
+      "source_label": "ctgan/data_transformer.py",
+      "excerpt_sha256": "a4278ee414c0324319c9578c289d82979ff78379ef40d6d023c5b04540b9cdff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ctgan-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ctgan.txt",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 482,
+      "end_line": 657,
+      "source_label": "ctgan/synthesizers/ctgan.py",
+      "excerpt_sha256": "88968d07ee9d6fa177572178a66c2b138e0a1bce84020f7aea9a8bcf58f3a4ba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 4402,
+      "end_line": 5427,
+      "source_label": "doc/modules/cross_validation.rst",
+      "excerpt_sha256": "42922f52cf64fc8cf593c0d6fdc349e58d5676635ebcfc76a790986968ee4b38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1178,
+      "end_line": 1536,
+      "source_label": "doc/modules/calibration.rst",
+      "excerpt_sha256": "967565c380af51966c9def16ce87be0c5a2e71dcfc6a01954daba298dc4af0d2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

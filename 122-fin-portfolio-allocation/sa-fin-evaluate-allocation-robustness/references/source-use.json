@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-allocation-robustness",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "riskfolio_lib:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/riskfolio_lib.txt",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 2125,
+      "end_line": 2732,
+      "source_label": "docs/source/riskfoliolib/portfolio.rst",
+      "excerpt_sha256": "a84e149a3bfed3f1234c2771e7a11e260f536ad0849e3b54825214fc908da78f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "riskfolio_lib:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/riskfolio_lib.txt",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 3367,
+      "end_line": 10022,
+      "source_label": "riskfolio/src/Portfolio.py",
+      "excerpt_sha256": "2f1140580ba190e15cfe419f9d1a94fe19d27b970eeaec9b2c6bf60a8c821327",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 7067,
+      "end_line": 7299,
+      "source_label": "examples/mean_risk/plot_9_uncertainty_set.py",
+      "excerpt_sha256": "06d3d5c3366c5b98efc2223c4cc2d6a515e3dee8f19aa952d1def5a73f152833",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:18",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 6922,
+      "end_line": 7054,
+      "source_label": "docs/user_guide/uncertainty_set.rst",
+      "excerpt_sha256": "f89eebb0e8018b1e468c3480865a608e52b9ee178a49b879f9462913770da962",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cvxportfolio:44",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/cvxportfolio.txt",
+      "source_sha256": "30e98d34811fab87f44c5a544a64dbca3f2af0bf17ede7be807bccb7cedb4e8b",
+      "start_line": 10632,
+      "end_line": 10801,
+      "source_label": "examples/risk_models.py",
+      "excerpt_sha256": "f0e931e590338f71244fc83a6b89772678dbab9f50f0c3c8e74bd192fcea2101",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cvxportfolio:30",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/cvxportfolio.txt",
+      "source_sha256": "30e98d34811fab87f44c5a544a64dbca3f2af0bf17ede7be807bccb7cedb4e8b",
+      "start_line": 9126,
+      "end_line": 9153,
+      "source_label": "docs/examples/risk_models.rst",
+      "excerpt_sha256": "a3e4c0d5e68020c96ec0b9e69b22ec268830f2bd33857017ee8d5969d4ad2846"
+    }
+  ]
+}

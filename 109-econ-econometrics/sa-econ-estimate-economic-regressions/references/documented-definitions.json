@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-estimate-economic-regressions",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "statsmodels-0012",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 2707,
+      "end_line": 2995,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/examples/python/ols.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels-0011",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 2589,
+      "end_line": 2701,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/examples/python/influence_glm_logit.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0005",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 372,
+      "end_line": 1124,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feglm.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0006",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 1130,
+      "end_line": 1977,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feols.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1688,
+      "end_line": 2364,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/predictions.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

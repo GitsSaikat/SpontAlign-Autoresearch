@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-separate-reaction-and-transport",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "cantera:11",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 3084,
+      "end_line": 3254,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/samples/python/reactors/pfr.py",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:8",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 4312,
+      "end_line": 5099,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/integrate.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:9",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 5158,
+      "end_line": 6330,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_bvp.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

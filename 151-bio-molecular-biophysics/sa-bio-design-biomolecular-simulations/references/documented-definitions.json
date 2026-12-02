@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-biomolecular-simulations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openmm:23",
+      "source_sha256": "847ba598426c2caeea6a7986d9bf569a1d5b421819759f9eaf33c47ae51f45ad",
+      "start_line": 261,
+      "end_line": 1942,
+      "url": "https://github.com/openmm/openmm/blob/ba0aa236ac4d07241382869604c4d2ea58c4f3f5/docs-source/usersguide/application/02_running_sims.rst",
+      "file": "openmm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openmm:27",
+      "source_sha256": "847ba598426c2caeea6a7986d9bf569a1d5b421819759f9eaf33c47ae51f45ad",
+      "start_line": 3764,
+      "end_line": 3945,
+      "url": "https://github.com/openmm/openmm/blob/ba0aa236ac4d07241382869604c4d2ea58c4f3f5/docs-source/usersguide/library/07_testing_validation.rst",
+      "file": "openmm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdtraj:7",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 710,
+      "end_line": 836,
+      "url": "https://github.com/mdtraj/mdtraj/blob/432af8f5d89d6cfb4c98226e947f364f7e51ff42/docs/atom_selection.rst",
+      "file": "mdtraj.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-calibrate-shot-noise",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qosst-1116",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19320,
+      "end_line": 19337,
+      "url": "https://github.com/qosst/qosst-bob/blob/ffa3061efcd0d8698c79ac263f2bcf845527fb0c/qosst_bob/data.py",
+      "title": "OptimizationResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str, parameters: Dict) -> None",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

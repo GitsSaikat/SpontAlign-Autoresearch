@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "excerpts": [
+    {
+      "id": "tidy3d:2",
+      "file": "tidy3d.txt",
+      "source_path": "Fitting dispersive material models \u2014 Tidy3D Electromagnetic Solver",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/notebooks/Fitting.html",
+      "start_line": 111,
+      "end_line": 339,
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "original_sha256": "0ad0184a998c5a19acb515fce2c59c3a74deaf942be017b3357353c17160642c",
+      "original_file": "originals/tidy3d/0ad0184a998c5a19acb515fce2c59c3a74deaf942be017b3357353c17160642c.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "22d904221e692175db3721d2c09cb5bd0b4eaa6b68bc4e7ad301404777a481ec",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyelli:3",
+      "file": "pyelli.txt",
+      "source_path": "Dispersions \u2014 pyElli latest documentation",
+      "url": "https://pyelli.readthedocs.io/en/latest/dispersions.html",
+      "start_line": 676,
+      "end_line": 1395,
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "original_sha256": "6b6184d70192fc63c9ceb2fbc1c5e13b13c14c83b0384d9df349d5990bac6efd",
+      "original_file": "originals/pyelli/6b6184d70192fc63c9ceb2fbc1c5e13b13c14c83b0384d9df349d5990bac6efd.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "2763ccf4ddf847618078e3d52d412c6be17f403370f89beb64641123aa82a7f8",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyelli:5",
+      "file": "pyelli.txt",
+      "source_path": "Custom fitting example \u2014 pyElli latest documentation",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_03_custom_fitting.html",
+      "start_line": 82,
+      "end_line": 280,
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "original_sha256": "0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78",
+      "original_file": "originals/pyelli/0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

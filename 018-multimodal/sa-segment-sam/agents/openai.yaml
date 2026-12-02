@@ -1,0 +1,4 @@
+interface:
+  display_name: "Segment images with SAM"
+  short_description: "Segment images with SAM research workflow"
+  default_prompt: "Use $sa-segment-sam to Generate or evaluate prompt-conditioned masks with Segment Anything."

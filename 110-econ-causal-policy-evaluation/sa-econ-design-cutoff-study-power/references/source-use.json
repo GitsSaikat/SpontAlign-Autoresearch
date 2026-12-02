@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-cutoff-study-power",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdpower-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdpower.txt",
+      "source_sha256": "e69b3b6a3c658b2d245d2968c689225dbc92b3d7ac44c10c046a7d17d3931622",
+      "start_line": 235,
+      "end_line": 400,
+      "source_label": "man/rdpower.Rd",
+      "excerpt_sha256": "29d280da677fafe7eb7a73980295d62df7569fd76f04854cc385d48c1edb6ce7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdpower-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdpower.txt",
+      "source_sha256": "e69b3b6a3c658b2d245d2968c689225dbc92b3d7ac44c10c046a7d17d3931622",
+      "start_line": 406,
+      "end_line": 649,
+      "source_label": "man/rdsampsi.Rd",
+      "excerpt_sha256": "9fc1accf89a3c34ab2d5b6e7121ae0c865bcf9ce7e23a27c57467102a0f10585",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdmulti-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdmulti.txt",
+      "source_sha256": "f5abd050a4e29e0b526e6fed977bd768c18a1a5fe9de60001183a552ed7d8301",
+      "start_line": 69,
+      "end_line": 256,
+      "source_label": "man/rdmc.Rd",
+      "excerpt_sha256": "6c322c0d6474a9f5a75dbeeba7df563d97dc38bdd8e43689e9dc802eed9c1167",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdmulti-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdmulti.txt",
+      "source_sha256": "f5abd050a4e29e0b526e6fed977bd768c18a1a5fe9de60001183a552ed7d8301",
+      "start_line": 262,
+      "end_line": 420,
+      "source_label": "man/rdmcplot.Rd",
+      "excerpt_sha256": "7edef82995ef84594aae532aad77f7d8994a1b5fed614552d2b5d7d1365fcb79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdlocrand-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdlocrand.txt",
+      "source_sha256": "ef80f4afd09d59cd2ae0dd856d00ede9be38a8402160bc93be4257c76ccd5ff0",
+      "start_line": 70,
+      "end_line": 260,
+      "source_label": "man/rdrandinf.Rd",
+      "excerpt_sha256": "18432ed6dad132e098a762e78181715646bcb3cfca0a132a64bd0da63e1da887",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdlocrand-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdlocrand.txt",
+      "source_sha256": "ef80f4afd09d59cd2ae0dd856d00ede9be38a8402160bc93be4257c76ccd5ff0",
+      "start_line": 266,
+      "end_line": 383,
+      "source_label": "man/rdrbounds.Rd",
+      "excerpt_sha256": "d6f9509e474f0c2b0219e4a8c9b2d9df74ad90ca2deff2d0281046e0f05de752",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

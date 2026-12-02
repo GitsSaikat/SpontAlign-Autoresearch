@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-quantum-optical-interfaces",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "qutip:6",
+      "role": "definition",
+      "use_for": "connect optical components to emitter, detector, and quantum-state dynamics",
+      "source_file": "sources/photonics/qutip.txt",
+      "source_sha256": "268d8046d6587abaaa4c093ae7f48780591072a8ec5893fdd39a0bce6d7f8d9d",
+      "start_line": 271,
+      "end_line": 580,
+      "source_label": "Lindblad Master Equation Solver — QuTiP 5.3 Documentation",
+      "excerpt_sha256": "7f0894ed66c6b157899010415e7934de52ca932afbad71d8dcffb7d16bd86172",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "perceval:4",
+      "role": "definition",
+      "use_for": "connect optical components to emitter, detector, and quantum-state dynamics",
+      "source_file": "sources/photonics/perceval.txt",
+      "source_sha256": "c062d157d3a397fcb35bb686c2591efd231c1a2737bf20fb26d223dbd1833499",
+      "start_line": 1,
+      "end_line": 287,
+      "source_label": "NoisySamplingSimulator — perceval v1.3 documentation",
+      "excerpt_sha256": "4c560cfe74b4a523ace42b1e7bcea7547105cee32e000bc9a8a389dd843616f2",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "simphony:3",
+      "role": "definition",
+      "use_for": "connect optical components to emitter, detector, and quantum-state dynamics",
+      "source_file": "sources/photonics/simphony.txt",
+      "source_sha256": "1cdeda743bc2ce8953f9ef048abb9d6adef7e6a39437694fb8544441e2aae682",
+      "start_line": 288,
+      "end_line": 701,
+      "source_label": "Quantum simulation — simphony",
+      "excerpt_sha256": "c5b3f81cd66ff27ad94676c4ceb87736cb8d07e08b903d93f1b1faa208786635",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

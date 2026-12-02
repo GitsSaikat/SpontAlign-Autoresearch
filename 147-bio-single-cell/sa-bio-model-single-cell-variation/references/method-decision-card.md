@@ -1,0 +1,3 @@
+# Scientific decision card: Single-cell inference
+
+Distinguish cell measurement, donor sampling and intervention assignment. Define the target as cell state, donor-level expression or tissue abundance; captured cell fractions depend on dissociation and capture. Compare donor-aware aggregation/hierarchical inference where appropriate. QC can exclude a real stressed state, and integration can erase the condition effect. Split donors before learned processing. UMAP distances, cluster separation and marker tests on the selected clusters are exploratory evidence. Pseudotime is not measured time or lineage. Preserve unknown cell labels and test new donors, not random cells from the same preparations.

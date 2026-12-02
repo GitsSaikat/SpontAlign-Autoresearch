@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-biological-source-support",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "tskit:4",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 37,
+      "end_line": 972,
+      "url": "https://github.com/tskit-dev/tskit/blob/f29bfa1ca9c3bd3d1fcebf41850ece1a3e9f0170/docs/metadata.md",
+      "file": "tskit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cyvcf2:2",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 266,
+      "end_line": 493,
+      "url": "https://github.com/brentp/cyvcf2/blob/08c81f1062de132e3c1d1456bda57ed55e2e408a/README.md",
+      "file": "cyvcf2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cyvcf2:5",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 147,
+      "end_line": 265,
+      "url": "https://github.com/brentp/cyvcf2/blob/08c81f1062de132e3c1d1456bda57ed55e2e408a/cyvcf2/tests/test_writer.py",
+      "file": "cyvcf2.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

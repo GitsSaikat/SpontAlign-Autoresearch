@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-boundary-electromagnetics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scuff_em:40",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scuff_em.txt",
+      "source_sha256": "a0fa483288cc2c166e9377ead76c04818f4ad918264f3f09409704213adfc2c4",
+      "start_line": 2947,
+      "end_line": 3127,
+      "source_label": "doc/docs/examples/MieScattering/MieScattering.md",
+      "excerpt_sha256": "e98b325b2db617e8e0faa1cfec51b2f7929675fe172576fdd3639d5f540b0f7d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scuff_em:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scuff_em.txt",
+      "source_sha256": "a0fa483288cc2c166e9377ead76c04818f4ad918264f3f09409704213adfc2c4",
+      "start_line": 1039,
+      "end_line": 1108,
+      "source_label": "doc/docs/examples/MieScattering/Sphere.geo",
+      "excerpt_sha256": "406381b47f2f3632530f7fa7cbaf2c4a1296eacfa7a314cc8f132dc5b1d8c0b2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gmsh:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/gmsh.txt",
+      "source_sha256": "ce6d58f2a9b2db6af381e2250406bddd0260552cf8b76a9971af11647b10b9cd",
+      "start_line": 5048,
+      "end_line": 6331,
+      "source_label": "doc/texinfo/opt_mesh.texi",
+      "excerpt_sha256": "cf43a255ba2e2bbc73d4dd578554c3d0f0744de6fb58806cb909d1d787192011",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gmsh:12",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/gmsh.txt",
+      "source_sha256": "ce6d58f2a9b2db6af381e2250406bddd0260552cf8b76a9971af11647b10b9cd",
+      "start_line": 521,
+      "end_line": 555,
+      "source_label": "examples/api/mesh_quality.py",
+      "excerpt_sha256": "ca4087d460c4725243bc51557b1fab26016010ae58dccc01299ce8908c560670"
+    }
+  ]
+}

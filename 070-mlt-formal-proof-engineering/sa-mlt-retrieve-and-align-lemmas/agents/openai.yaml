@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retrieve and align mathematical lemmas"
+  short_description: "Retrieve and align mathematical lemmas"
+  default_prompt: "Use $sa-mlt-retrieve-and-align-lemmas to find reusable formal premises and verify their applicability to a learning-theory proof."

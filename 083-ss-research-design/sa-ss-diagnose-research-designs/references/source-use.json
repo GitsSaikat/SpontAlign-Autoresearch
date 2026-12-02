@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-diagnose-research-designs",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 278,
+      "end_line": 365,
+      "source_label": "man/declare_estimator.Rd",
+      "excerpt_sha256": "3896aed4c5057c1afbe40540ff7b0222732f5c2b6979c50e5af04f2bfc9924fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 388,
+      "end_line": 567,
+      "source_label": "man/potential_outcomes.Rd",
+      "excerpt_sha256": "7009ea4d634e9147dd11a7fbd1c973036ce3eb098b468c7edb994c767c2eb8aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 296,
+      "end_line": 378,
+      "source_label": "man/fabricate.Rd",
+      "excerpt_sha256": "eae1893b89c46084bb9e39ae900c4043efbcb0cacb252ee2357e04003933c61d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "randomizr-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/randomizr.txt",
+      "source_sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "start_line": 123,
+      "end_line": 237,
+      "source_label": "man/block_and_cluster_ra.Rd",
+      "excerpt_sha256": "b152b2252d70ba1a65138920a55cf25db9ba9f736a8fd89788ecb7be5010b136",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "randomizr-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/randomizr.txt",
+      "source_sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "start_line": 504,
+      "end_line": 589,
+      "source_label": "man/cluster_ra.Rd",
+      "excerpt_sha256": "3d1f25c0d0c907f81180221a86894b0b528ebc851a9a7e079dd60356af38e36e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "estimatr-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/estimatr.txt",
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "start_line": 1007,
+      "end_line": 1863,
+      "source_label": "vignettes/mathematical-notes.Rmd",
+      "excerpt_sha256": "ffd3051630bd9c5ef62266452afa7e12b61d2dd93829261a0493c3a60c69144f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "estimatr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/estimatr.txt",
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "start_line": 824,
+      "end_line": 997,
+      "source_label": "man/lm_robust.Rd",
+      "excerpt_sha256": "dab4c7ba443bdad1cf32280437173f11bd291bd52a9268896eebd23ab83f7e06",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

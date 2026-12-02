@@ -1,0 +1,4 @@
+interface:
+  display_name: "Specify Gymnasium experiments"
+  short_description: "Define and verify an RL environment contract with Gymnasium"
+  default_prompt: "Use $sa-specify-gymnasium-experiments to define and verify an RL environment contract with Gymnasium; select retained definitions, test a tiny case and record the scientific evidence."

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-track-mode-dependent-pulse-dispersion",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "gnlse_python:5",
+      "role": "definition",
+      "use_for": "track mode-dependent pulse dispersion",
+      "source_file": "sources/photonics/gnlse_python.txt",
+      "source_sha256": "3a7fcc2e2bd058922fd8dee90e4fba1cb7cf20bce2703a4a71dfa521dcf939d4",
+      "start_line": 168,
+      "end_line": 265,
+      "source_label": "Consideration of mode profile dispersion — gnlse-python  documentation",
+      "excerpt_sha256": "0eb220723b3ea51449de25b21d2a1a51d64992717cb254049b3b15585b4d2dd8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "femwell:4",
+      "role": "definition",
+      "use_for": "track mode-dependent pulse dispersion",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 516,
+      "end_line": 657,
+      "source_label": "Dispersion — Femwell",
+      "excerpt_sha256": "fd43087019a2f648be6cb57f52d8f82a7958f095d28d0fb54cb51a0937a74a79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "femwell:5",
+      "role": "definition",
+      "use_for": "track mode-dependent pulse dispersion",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 658,
+      "end_line": 837,
+      "source_label": "Calculate GVD of waveguide — Femwell",
+      "excerpt_sha256": "8300a90c1b8dad762d5033a8fcf1660d90f70bd5a6bd65276ab4d0d32f861027",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "luna_jl:7",
+      "role": "definition",
+      "use_for": "track mode-dependent pulse dispersion",
+      "source_file": "sources/photonics/luna_jl.txt",
+      "source_sha256": "573de3d9e72d5f505a21e76ba54cb5dc0a33cb5ef43056570d8725b2e5a39935",
+      "start_line": 315,
+      "end_line": 732,
+      "source_label": "Modes.jl · Luna Documentation",
+      "excerpt_sha256": "1b2adbd09875caf26e001af2b7e630a2d943925ebe9322086d07a6df975c9422",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

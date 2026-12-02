@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "metafor-0009",
+      "file": "metafor.txt",
+      "source_path": "man/rma.uni.Rd",
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/rma.uni.Rd",
+      "reported_payload_sha256": "9b56463e23a4f7ee5a2079ce1f0e37b11b4bab4c4e8304490453e4c0d459e33a",
+      "start_line": 1971,
+      "end_line": 2704,
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "excerpt_start_line": 1971,
+      "excerpt_end_line": 2020,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "metafor-0008",
+      "file": "metafor.txt",
+      "source_path": "man/rma.mv.Rd",
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/rma.mv.Rd",
+      "reported_payload_sha256": "a3bbe80f136f08e8aa1390b353f27f36ae6874d843768de415b21b43b4c8b8a0",
+      "start_line": 1660,
+      "end_line": 1961,
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "excerpt_start_line": 1660,
+      "excerpt_end_line": 1709,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "openfisca-0004",
+      "file": "openfisca.txt",
+      "source_path": "source/coding-the-legislation/legislation_parameters.md",
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/coding-the-legislation/legislation_parameters.md",
+      "reported_payload_sha256": "33e325f0daeeb37fa5c9814b153fa639f1b33543cc7927b53dcf4acf70c2fb84",
+      "start_line": 828,
+      "end_line": 1179,
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "excerpt_start_line": 828,
+      "excerpt_end_line": 877,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "openfisca-0008",
+      "file": "openfisca.txt",
+      "source_path": "source/key-concepts/periods_instants.md",
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/key-concepts/periods_instants.md",
+      "reported_payload_sha256": "4e347cdff5557622dd20c61f756bd6b684848acc95f8309c4242e7ce5243e325",
+      "start_line": 1336,
+      "end_line": 1359,
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "excerpt_start_line": 1336,
+      "excerpt_end_line": 1359,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0012",
+      "file": "DeclareDesign.txt",
+      "source_path": "vignettes/declaredesign2.0.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "reported_payload_sha256": "ee8cc6a1dfd9bec4c4dce1e50f7a993372f066ee730178bed130aaf91ad159c3",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 770,
+      "excerpt_end_line": 819,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0010",
+      "file": "DeclareDesign.txt",
+      "source_path": "man/redesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/redesign.Rd",
+      "reported_payload_sha256": "ef06926e28c27efcc6c8371631e82169a184a0b5711548b6456cb84250ba116b",
+      "start_line": 620,
+      "end_line": 709,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 620,
+      "excerpt_end_line": 669,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

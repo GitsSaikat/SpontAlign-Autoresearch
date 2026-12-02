@@ -1,0 +1,50 @@
+{
+  "source_pins": {
+    "miepython": {
+      "requested_url": "https://miepython.readthedocs.io/en/latest/",
+      "resolved_url": "https://miepython.readthedocs.io/en/latest/",
+      "scope": "https://miepython.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.823192+00:00",
+      "reported_versions": [
+        "3.3.1"
+      ]
+    },
+    "treams": {
+      "requested_url": "https://tfp-photonics.github.io/treams/",
+      "resolved_url": "https://tfp-photonics.github.io/treams/",
+      "scope": "https://tfp-photonics.github.io/treams/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:36.069166+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "miepython": [
+      "https://github.com/scottprahl/miepython/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/miepython"
+    ],
+    "treams": []
+  },
+  "selected_sources": [
+    {
+      "id": "treams:2",
+      "url": "https://tfp-photonics.github.io/treams/smatrix.html",
+      "original_sha256": "50f68eab12b7416cc46647aa8f367a5753500582ea92820fd96d905451f5bb31"
+    },
+    {
+      "id": "treams:5",
+      "url": "https://tfp-photonics.github.io/treams/notebooks/cluster.html",
+      "original_sha256": "af118be319e4debeb0f25ba98c7a4f05930d67c296767e6a3e47bee9114d478c"
+    },
+    {
+      "id": "miepython:4",
+      "url": "https://miepython.readthedocs.io/en/latest/14_boundary_conditions.html",
+      "original_sha256": "f0625c4494bfbd63fca429c97ac727ac11d9771ace5f8cce5033ffc25e0959fc"
+    }
+  ]
+}

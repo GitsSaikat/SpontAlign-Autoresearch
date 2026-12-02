@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-compare-material-phase-stability",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pymatgen:4",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 746,
+      "end_line": 878,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/src/pymatgen/cli/pmg_structure.py",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymatgen:5",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 879,
+      "end_line": 1251,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/src/pymatgen/analysis/interfaces/zsl.py",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "phonopy:15",
+      "source_sha256": "b9dd59ccfa67111ccb5ca00117d470a9d3aaa463514b456498899ac3222fe468",
+      "start_line": 39,
+      "end_line": 2023,
+      "url": "https://github.com/phonopy/phonopy/blob/5159dfff299eba79a14b76896393bef3c33404e7/doc/aniso-thermal-expansion.md",
+      "file": "phonopy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "phonopy:4",
+      "source_sha256": "b9dd59ccfa67111ccb5ca00117d470a9d3aaa463514b456498899ac3222fe468",
+      "start_line": 2024,
+      "end_line": 2279,
+      "url": "https://github.com/phonopy/phonopy/blob/5159dfff299eba79a14b76896393bef3c33404e7/doc/random-displacements.md",
+      "file": "phonopy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cp2k:19",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 7367,
+      "end_line": 7556,
+      "url": "https://github.com/cp2k/cp2k/blob/bc428196533ec1afec9844324d6ed8d98daaa661/docs/getting-started/foreword-and-faq.md",
+      "file": "cp2k.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cp2k:34",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 2594,
+      "end_line": 3077,
+      "url": "https://github.com/cp2k/cp2k/blob/bc428196533ec1afec9844324d6ed8d98daaa661/docs/methods/electronic_structure/molecular_orbitals.md",
+      "file": "cp2k.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

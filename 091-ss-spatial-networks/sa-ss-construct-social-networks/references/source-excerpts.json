@@ -1,0 +1,48 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "network-0006",
+      "file": "network.txt",
+      "source_path": "man/network.Rd",
+      "url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz#man/network.Rd",
+      "reported_payload_sha256": "c9e312da59bb1f473eb5239a75093cff4b335db3ffabce51fec8f968d666c16f",
+      "start_line": 593,
+      "end_line": 909,
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "excerpt_start_line": 593,
+      "excerpt_end_line": 642,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "network-0008",
+      "file": "network.txt",
+      "source_path": "vignettes/networkVignette.Rnw",
+      "url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz#vignettes/networkVignette.Rnw",
+      "reported_payload_sha256": "98d2248d47b163e289c79932a9db9cc85c70d19c9ed3b5985212fe499b7e65f3",
+      "start_line": 972,
+      "end_line": 1963,
+      "source_sha256": "99222f05e8fe3c6350fab5cedd32f3ad961ec437794a785aec69cdcacd8c8d24",
+      "excerpt_start_line": 972,
+      "excerpt_end_line": 1021,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "statnet-0005",
+      "file": "statnet.txt",
+      "source_path": "man/update_statnet.Rd",
+      "url": "https://cran.r-project.org/src/contrib/statnet_2019.6.tar.gz#man/update_statnet.Rd",
+      "reported_payload_sha256": "a134acc0e7ea9cab9dc7367bfea48690c69d3bb9a1ca1613f0d6a83a7bce72f9",
+      "start_line": 212,
+      "end_line": 343,
+      "source_sha256": "82bc91e1e484ca380a2e13c97c983d96583c53467bde1299905e5b63f6cad31b",
+      "excerpt_start_line": 212,
+      "excerpt_end_line": 261,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

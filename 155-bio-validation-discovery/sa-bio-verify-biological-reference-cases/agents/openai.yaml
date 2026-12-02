@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify biological reference cases"
+  short_description: "Verify biological reference cases"
+  default_prompt: "Use $sa-bio-verify-biological-reference-cases to investigate this biological question. Recover state, derive rival predictions, run a bounded informative study, challenge findings and preserve biological-unit evidence."

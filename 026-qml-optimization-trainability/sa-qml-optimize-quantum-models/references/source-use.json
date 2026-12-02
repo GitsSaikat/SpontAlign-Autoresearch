@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-optimize-quantum-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0075",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1960,
+      "end_line": 1984,
+      "source_label": "CODE EXAMPLE: AdamOptimizer with step_and_cost and PauliZ expval",
+      "excerpt_sha256": "aa96fe674a12b6677ae0e61f99cf54a207d35166b0628162591e849ea24e0948",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0076",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1985,
+      "end_line": 2002,
+      "source_label": "CODE EXAMPLE: Using SPSA gradient as a differentiation method",
+      "excerpt_sha256": "9a7f2a4beb494329e03211b4f80b4f1eb2cf2950051538270b78a217b977d71c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0072",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1866,
+      "end_line": 1901,
+      "source_label": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "excerpt_sha256": "c4426c5879ba254d7406d0e3159a5a00838fed79c81426c011257b4a7e1d63a9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0077",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2003,
+      "end_line": 2042,
+      "source_label": "DOCUMENTATION: Release 0.20.0 > New features since last release > New and improved quantum-aware optimizers",
+      "excerpt_sha256": "a08d36d64d0b640fd8afe51013626004e195aaae3a4df73cbc323af76f37e27e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

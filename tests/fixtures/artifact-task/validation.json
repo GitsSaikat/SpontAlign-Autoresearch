@@ -1,0 +1,16 @@
+{
+  "run_id": "forward-check-001",
+  "status": "passed",
+  "checks": {
+    "json_parse": true,
+    "source_hash_matches": true,
+    "numeric_fidelity": true,
+    "mean_check": true,
+    "coverage_all_four_sentences": true,
+    "comparative_claim_has_no_evidence": true,
+    "no_invented_experiments": true,
+    "claim_cross_references": true
+  },
+  "scope": "Source fidelity, structural references, coverage, and arithmetic only.",
+  "retries": 0
+}

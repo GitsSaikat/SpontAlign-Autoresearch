@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-build-variational-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0036",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 884,
+      "end_line": 914,
+      "source_label": "CODE EXAMPLE: Parameter initialization with BasicEntanglerLayers.shape",
+      "excerpt_sha256": "7431d8b9eb9372f775b6eaa30f858d1481d7a5ebb418a866dcd39da634915d1b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0038",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 940,
+      "end_line": 956,
+      "source_label": "CODE EXAMPLE: QNode with BasicEntanglerLayers",
+      "excerpt_sha256": "89bc2845cd6bd74cc3c7a05b548dfb09790ff8e58b01e66fd60f3da8a712bf0c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0121",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3101,
+      "end_line": 3124,
+      "source_label": "CODE EXAMPLE: Stack compilation transforms on a QNode",
+      "excerpt_sha256": "ecbb3841b6a1157a9529c0e59589165c20259ef0e96ae301bd7f4ff5e062af24",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0075",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1960,
+      "end_line": 1984,
+      "source_label": "CODE EXAMPLE: AdamOptimizer with step_and_cost and PauliZ expval",
+      "excerpt_sha256": "0c8b6f422f8e027ee795f4b08cdc12fddbc4f9f7061d8f8e57e9f92abdb00c57",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0096",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 20923,
+      "end_line": 21094,
+      "source_label": "Error mitigation with Pennylane on IBMQ backends — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "f3c5d24e0514e4d1f2803a4d6ea7ae12c2c2d09fdfe72c055e740f27dd513dbc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0103",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 22920,
+      "end_line": 23143,
+      "source_label": "Mitigating the energy landscape of a variational circuit with Mitiq and PennyLane — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "f7aa2b8aa610f61bb61e0eb648f4d510171970b267f33f573128716a2389a1f0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

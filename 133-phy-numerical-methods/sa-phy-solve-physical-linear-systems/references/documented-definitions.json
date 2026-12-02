@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-physical-linear-systems",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "petsc_petsc4py:9",
+      "source_sha256": "383c538ef7fa9ec16bbaa418d3a4b9bc95608a41a4f23a15058d7dbf0f4c1028",
+      "start_line": 1447,
+      "end_line": 1549,
+      "url": "https://gitlab.com/petsc/petsc/-/blob/737a3c7e4285989fdb48e0705dbbcd4982624be1/src/binding/petsc4py/demo/legacy/bratu2d/bratu2d.py",
+      "file": "petsc_petsc4py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "petsc_petsc4py:41",
+      "source_sha256": "383c538ef7fa9ec16bbaa418d3a4b9bc95608a41a4f23a15058d7dbf0f4c1028",
+      "start_line": 2533,
+      "end_line": 2733,
+      "url": "https://gitlab.com/petsc/petsc/-/blob/737a3c7e4285989fdb48e0705dbbcd4982624be1/src/binding/petsc4py/demo/legacy/petsc-examples/ksp/ex23.py",
+      "file": "petsc_petsc4py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:21",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/sparse.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:44",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3694,
+      "end_line": 3796,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/examples/newton_krylov_preconditioning.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

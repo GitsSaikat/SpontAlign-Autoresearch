@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-audit-theory-assumptions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0026",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 645,
+      "end_line": 674,
+      "source_label": "CODE EXAMPLE: Merge Amplitude Embedding Transform Example",
+      "excerpt_sha256": "1be727b32c14abc686574f9b537b80d3e576f3e120f69966d0bbe2bf579edd36",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0127",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3256,
+      "end_line": 3276,
+      "source_label": "CODE EXAMPLE: Create a QuantumTape and inspect operations and measurements",
+      "excerpt_sha256": "4ec3e775eb314c1ae925bd7d2b10ed879b16f246f9f8cf41db2939526d24f105",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0077",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 17827,
+      "end_line": 18155,
+      "source_label": "About Error Mitigation — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "7ef850074d83cfafa34f500781fbaac63be7e114600699323ef0052b18dee42e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0040",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 987,
+      "end_line": 1013,
+      "source_label": "DOCUMENTATION: Measurements",
+      "excerpt_sha256": "a8a10788f3fa10bcaadcc52f84b82141e204a8b65ee25a921a3c4ce2bf87811b"
+    },
+    {
+      "source_id": "pennylane-0041",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1014,
+      "end_line": 1042,
+      "source_label": "DOCUMENTATION: Measurements > Combined measurements",
+      "excerpt_sha256": "52e5264624c2e2209fa709b7cbc3f147c2371753eed681abb126cff2143b0387",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0022",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10526,
+      "end_line": 10682,
+      "source_label": "Calibration — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "ef8979d407729816f6eafcab4275f10a03712117845a34ae9ff47df2e0f2661c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

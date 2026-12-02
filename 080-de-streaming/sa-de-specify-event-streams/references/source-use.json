@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-specify-event-streams",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "confluent_kafka-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/confluent_kafka.txt",
+      "source_sha256": "37071d0665c018fc9ef3fadc1f12bcc9ed1e163c2645133b06f9ffcccceed99b",
+      "start_line": 1594,
+      "end_line": 1752,
+      "source_label": "src/confluent_kafka/serializing_producer.py",
+      "excerpt_sha256": "95887b923f394fe1c74582ed4d97c12e1256a1c66a772c9ac829f9611f1cb5a1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "beam-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/beam.txt",
+      "source_sha256": "b9cc4367b49248a7d717d7c9c5bf8d4a8d81a92dbd006ee6ffac572b7724bc1a",
+      "start_line": 21,
+      "end_line": 8959,
+      "source_label": "website/www/site/content/en/documentation/programming-guide.md",
+      "excerpt_sha256": "aa0c5f6cfcd4927f719d958f7929af6510f6425c9be8d689dd3acf5c3070828a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

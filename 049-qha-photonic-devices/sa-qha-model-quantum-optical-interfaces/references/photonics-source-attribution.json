@@ -1,0 +1,62 @@
+{
+  "source_pins": {
+    "perceval": {
+      "requested_url": "https://perceval.quandela.net/docs/v1.3/index.html",
+      "resolved_url": "https://perceval.quandela.net/docs/v1.3/index.html",
+      "scope": "https://perceval.quandela.net/docs/v1.3/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:06.236860+00:00",
+      "reported_versions": []
+    },
+    "qutip": {
+      "requested_url": "https://qutip.readthedocs.io/en/stable/",
+      "resolved_url": "https://qutip.readthedocs.io/en/stable/",
+      "scope": "https://qutip.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:57.578019+00:00",
+      "reported_versions": [
+        "5.3"
+      ]
+    },
+    "simphony": {
+      "requested_url": "https://simphonyphotonics.readthedocs.io/en/latest/",
+      "resolved_url": "https://simphonyphotonics.readthedocs.io/en/latest/",
+      "scope": "https://simphonyphotonics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:36.255864+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    }
+  },
+  "rights_references": {
+    "perceval": [],
+    "qutip": [
+      "https://qutip.readthedocs.io/en/stable/copyright.html"
+    ],
+    "simphony": []
+  },
+  "selected_sources": [
+    {
+      "id": "qutip:6",
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html",
+      "original_sha256": "677f3484cdeb4e1992070ab1b1d13aef9547944e5b1d27b1891b9658a14eaaa4"
+    },
+    {
+      "id": "perceval:4",
+      "url": "https://perceval.quandela.net/docs/v1.3/reference/simulators/noisy_sampling_simulator.html",
+      "original_sha256": "7fa21207a25ab284b116dd3a6757de12b0982cdb13c4f49321bcc7906409f912"
+    },
+    {
+      "id": "simphony:3",
+      "url": "https://simphonyphotonics.readthedocs.io/en/latest/tutorials/quantum.html",
+      "original_sha256": "fd1c62f7ae07a07f153a0b7f97f563e246ee52094d6f6a1500fbad811186fc1e"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze reform incidence"
+  short_description: "Analyze reform incidence for research"
+  default_prompt: "Use $sa-econ-analyze-reform-incidence to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate market counterfactuals"
+  short_description: "Evaluate market counterfactuals"
+  default_prompt: "Use $sa-econ-evaluate-market-counterfactuals to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

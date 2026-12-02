@@ -1,0 +1,65 @@
+{
+  "source_pins": {
+    "femwell": {
+      "requested_url": "https://helgegehring.github.io/femwell/",
+      "resolved_url": "https://helgegehring.github.io/femwell/",
+      "scope": "https://helgegehring.github.io/femwell/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.300492+00:00",
+      "reported_versions": []
+    },
+    "gnlse_python": {
+      "requested_url": "https://gnlse.readthedocs.io/en/latest/",
+      "resolved_url": "https://gnlse.readthedocs.io/en/latest/",
+      "scope": "https://gnlse.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:52.295020+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "luna_jl": {
+      "requested_url": "https://lupo-lab.com/Luna.jl/stable/",
+      "resolved_url": "https://lupo-lab.com/Luna.jl/stable/",
+      "scope": "https://lupo-lab.com/Luna.jl/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:45.529676+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "femwell": [],
+    "gnlse_python": [
+      "https://choosealicense.com/licenses/mit/"
+    ],
+    "luna_jl": []
+  },
+  "selected_sources": [
+    {
+      "id": "gnlse_python:5",
+      "url": "https://gnlse.readthedocs.io/en/latest/examples/example_effective_mode_area.html",
+      "original_sha256": "c0daa8ef5557b4eb3ab7a413ea48a0912a1b3732319c4bf99f40f1200a2c3e73"
+    },
+    {
+      "id": "femwell:4",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/vary_wavelength.html",
+      "original_sha256": "f5b6f23326303bffa5b1dc34e0e4799e1e47b479bd42e8861ad2c3279cee7308"
+    },
+    {
+      "id": "femwell:5",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/calculate_GVD.html",
+      "original_sha256": "66e87254896760d570a98d0330b95f49e1b6efdcade8852f68624bd1b02a44c4"
+    },
+    {
+      "id": "luna_jl:7",
+      "url": "https://lupo-lab.com/Luna.jl/stable/modules/Modes.html",
+      "original_sha256": "a918b7d54d611e809f9302b6fd6fe586385bc0acefe94bd93e9c77494f070eb6"
+    }
+  ]
+}

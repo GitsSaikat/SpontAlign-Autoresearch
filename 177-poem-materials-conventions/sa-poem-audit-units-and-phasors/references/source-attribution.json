@@ -1,0 +1,83 @@
+{
+  "source_pins": {
+    "grcwa": {
+      "requested_url": "https://grcwa.readthedocs.io/en/latest/",
+      "resolved_url": "https://grcwa.readthedocs.io/en/latest/",
+      "scope": "https://grcwa.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:12.298140+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "raysect": {
+      "requested_url": "https://www.raysect.org/",
+      "resolved_url": "https://www.raysect.org/",
+      "scope": "https://www.raysect.org/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:10.829386+00:00",
+      "reported_versions": []
+    },
+    "s4": {
+      "requested_url": "https://web.stanford.edu/group/fan/S4/",
+      "resolved_url": "https://web.stanford.edu/group/fan/S4/",
+      "scope": "https://web.stanford.edu/group/fan/S4/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:08.322505+00:00",
+      "reported_versions": [
+        "1.1"
+      ]
+    }
+  },
+  "rights_references": {
+    "grcwa": [],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "raysect": [
+      "https://www.raysect.org/license.html"
+    ],
+    "s4": [
+      "https://web.stanford.edu/group/fan/S4/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:2",
+      "url": "https://meep.readthedocs.io/en/stable/Units_and_Nonlinearity/",
+      "original_sha256": "8f06de26b6c018497c263b0469c4f82e52da7805fa6b6b30812710cf902d3c05"
+    },
+    {
+      "id": "s4:6",
+      "url": "https://web.stanford.edu/group/fan/S4/units.html",
+      "original_sha256": "2cc425e7aa480e8bde7995a6b65ee73dbb010565361c0fd37e5af7789ee259ad"
+    },
+    {
+      "id": "grcwa:3",
+      "url": "https://grcwa.readthedocs.io/en/latest/convention.html",
+      "original_sha256": "6a06502d3aa8d5918dc7aa8d6f0f3b9c5c6927f1a55ec37e35d03d49cf8840b2"
+    },
+    {
+      "id": "raysect:8",
+      "url": "https://www.raysect.org/api_reference/core/units.html",
+      "original_sha256": "1792003a383912604c7fe56d88d8c1b4352cc940aa0d7a0a545d98164e2bc071"
+    }
+  ]
+}

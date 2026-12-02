@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-build-autogpt-workflows",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "425eff6e9e3ddac68c713da169f96e3b2a3dc3862048330a19fe12137703243a"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "87a74e5922e7ffd800eabb9f2eed988e4f43de2f43aa5d294755835fe3aa8d09"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "2ff05725f8cf15ff0ea9c062b559220e89fcce79a69bca266bc5b8b766f1c501"
+    }
+  ]
+}

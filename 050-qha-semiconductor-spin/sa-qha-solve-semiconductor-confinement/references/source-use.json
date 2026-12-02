@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-solve-semiconductor-confinement",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-0675",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 38322,
+      "end_line": 38368,
+      "source_label": "4.4.4. Setting up the adaptive-mesh Poisson solver",
+      "excerpt_sha256": "0ea964c46873cb01bb24c73bb80f8ee2c45bfcc0bf7621147b17e70edcd7784d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0676",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 38369,
+      "end_line": 38513,
+      "source_label": "4.5. Solving the Poisson and Schrödinger equations",
+      "excerpt_sha256": "8608de1d902abd9456baccf8e54d64d47153b6731d858580ddc92bc959bd6cc8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0204",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5783,
+      "end_line": 5788,
+      "source_label": "[Periodic boundary](#Periodic-boundary)",
+      "excerpt_sha256": "b0e517de90eb06d48bc24506eb7352f8a357f086f05a0df602d1c2e28faacabf"
+    },
+    {
+      "source_id": "palace-0210",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5887,
+      "end_line": 5894,
+      "source_label": "[Supported mesh formats](#Supported-mesh-formats)",
+      "excerpt_sha256": "a8fbe2e3c8fc5dec9733d1ae98cde5415fca9d5234f5d69bf3807e969bb531fa"
+    },
+    {
+      "source_id": "meep-0164",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2339,
+      "end_line": 2342,
+      "source_label": "Is it possible to specify the boundary conditions independently?",
+      "excerpt_sha256": "f65968e3d149cd9d019b4083b3055097f303002d223119aafc88f3ee8c5e0409"
+    },
+    {
+      "source_id": "meep-0493",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 22204,
+      "end_line": 22207,
+      "source_label": "Boundary Effects",
+      "excerpt_sha256": "820ead3ed02a44bbb8d92a7a88e76cf0e7783b9d22ca2e46a05d70720abfd1be"
+    },
+    {
+      "source_id": "pyepr-0069",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 8649,
+      "end_line": 8656,
+      "source_label": "[Step 5 — Mesh refinement](#id6)",
+      "excerpt_sha256": "2a4b88d4b4feb5a567cb8cf1f1c846cb1b16cb73b6adcba3dac94a7889e908db"
+    }
+  ]
+}

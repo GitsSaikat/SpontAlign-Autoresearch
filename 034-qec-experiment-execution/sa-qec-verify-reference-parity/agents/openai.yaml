@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify QEC representation and reference parity"
+  short_description: "Verify QEC representation and reference parity"
+  default_prompt: "Use $sa-qec-verify-reference-parity to Cross-check matrices, circuits, detector models, and decoder outputs against independent tiny references."

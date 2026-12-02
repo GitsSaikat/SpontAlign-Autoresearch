@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover failed data runs"
+  short_description: "Recover failed data runs research workflow"
+  default_prompt: "Use $sa-de-recover-failed-data-runs to diagnose a failed pipeline and resume without hiding partial or invalid outcomes."

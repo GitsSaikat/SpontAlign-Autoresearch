@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify quantum gradients"
+  short_description: "Verify quantum gradients research workflow"
+  default_prompt: "Use $sa-qml-verify-quantum-gradients to Select and validate analytic, adjoint, backpropagation, parameter-shift, or stochastic gradients."

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-lead-discovery",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "coq_complexity-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 19,
+      "end_line": 78,
+      "source_label": "README.md",
+      "excerpt_sha256": "adf068a05fbf217a57174061345fb28aabdfbfbac8aff02cab5cbee32273e505",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "isabelle_hol-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/isabelle_hol.txt",
+      "source_sha256": "1170a22ad84c889df1a90689cff4c91e0fc6b1befe615f625c41cdb5cfd3353e",
+      "start_line": 19,
+      "end_line": 54,
+      "source_label": "NREST: nondeterministic result monad with time",
+      "excerpt_sha256": "b9cf7e72680e4eba41acbd94ffbc8d406a73c2f7fa996bec470e7d5cf9ccf408",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/mathlib.txt",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 19,
+      "end_line": 416,
+      "source_label": "Big-O, little-o and Theta definitions",
+      "excerpt_sha256": "504c0a1e69afc14278032caca650d005db8f013c20c5361d129e218b78c346db",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-harmonize-financial-conventions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 2524,
+      "end_line": 2822,
+      "source_label": "ql/time/calendar.cpp",
+      "excerpt_sha256": "f343c5d80bca9157600e1227d035f6e20b6af59e8f1038ae5541293e104fd2b5"
+    },
+    {
+      "source_id": "quantlib:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 2835,
+      "end_line": 3124,
+      "source_label": "ql/time/calendar.hpp",
+      "excerpt_sha256": "9a5199d1db9e61f9cd602cc17a742121dc1df5d5fd3224ed31dcc726955edce3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 13879,
+      "end_line": 14105,
+      "source_label": "python/rateslib/instruments/bonds/conventions/accrued.py",
+      "excerpt_sha256": "d95771ebca00e5d51b3ad43031caa8b2775f041f72332665244ff5006a15588e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:22",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 14118,
+      "end_line": 14683,
+      "source_label": "python/rateslib/instruments/bonds/conventions/discounting.py",
+      "excerpt_sha256": "f5db013575cffe1d3879af27d06549205a7b96fb151ee5ccb2353e570b1bbd1e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rquantlib:16",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rquantlib.txt",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 2565,
+      "end_line": 3057,
+      "source_label": "src/calendars.cpp",
+      "excerpt_sha256": "d4b00ade6ec6183b0bc897fe0c9e417d67fc6748d84ef2e2daf452f6629e24af",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rquantlib:14",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rquantlib.txt",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 2056,
+      "end_line": 2295,
+      "source_label": "man/Calendars.Rd",
+      "excerpt_sha256": "16a3b73fe61661b1661d5dcdfa4887e9c6c375b5e1dd937375681b87586a2917",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

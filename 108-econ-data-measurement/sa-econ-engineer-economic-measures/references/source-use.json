@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-engineer-economic-measures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "marginaleffects-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 2370,
+      "end_line": 3186,
+      "source_label": "man/slopes.Rd",
+      "excerpt_sha256": "7b225c0c2137f4af49b8d8b73031b65e372760bc43596a03774e0ca0d69517e6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 233,
+      "end_line": 257,
+      "source_label": "inst/CITATION",
+      "excerpt_sha256": "9b514840a05a5c93d01db07fad3d935924513128934eaab11aec4fbcf4d695b6"
+    },
+    {
+      "source_id": "tsibble-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/tsibble.txt",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 291,
+      "end_line": 310,
+      "source_label": "inst/CITATION",
+      "excerpt_sha256": "169759ab6989907b104707e32183bb161cdb5b1961ac7677df6476efcabe094c"
+    },
+    {
+      "source_id": "tsibble-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tsibble.txt",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 316,
+      "end_line": 368,
+      "source_label": "man/has_gaps.Rd",
+      "excerpt_sha256": "f0e48fdca134aa0b00ca0fc706852d00edfeda14759d72c4fa64ecb182af494a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0010",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 2094,
+      "end_line": 2583,
+      "source_label": "vector_ar.rst",
+      "excerpt_sha256": "0547bb9f80cb4d935204cd1c75e4ad54271a45dc03f8953fb41366b61f5065f0"
+    },
+    {
+      "source_id": "statsmodels-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 3658,
+      "end_line": 3870,
+      "source_label": "stationarity_detrending_adf_kpss.py",
+      "excerpt_sha256": "01c0424791d8e6c67b3e0f955328f584169eca7779aaed6a11dbf988ba37d214",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

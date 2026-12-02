@@ -1,0 +1,1219 @@
+{
+  "original_archive": {
+    "path": "sources/ml-gpu/ml-gpu-documentation-original.zip",
+    "sha256": "b2b035e93aa7c97513ca2f240c6607babcf41ef9fcd43e6494bbfbbfce16f19a"
+  },
+  "files": {
+    "manifest.json": {
+      "sha256": "36afb4a03cea9efd8432df19d4e62066357748c8b0496eb86321f0ef9a17108a",
+      "bytes": 3397
+    },
+    "torchrl.txt": {
+      "sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "bytes": 1645430
+    },
+    "mmdetection.txt": {
+      "sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "bytes": 921804
+    },
+    "gensim.txt": {
+      "sha256": "e3ca95b2609e0b26578e4520ce962fc7b33cc0ac51627d969542685471eca696",
+      "bytes": 494814
+    },
+    "collection_issues.json": {
+      "sha256": "7da127131497d57dc9699fc6553c01e9afecab7701364368934d36dad998b715",
+      "bytes": 4851
+    },
+    "imbalanced_learn.txt": {
+      "sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "bytes": 247859
+    },
+    "cuda_python.txt": {
+      "sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "bytes": 363227
+    },
+    "botorch.txt": {
+      "sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "bytes": 505204
+    },
+    "pyro.txt": {
+      "sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "bytes": 953757
+    },
+    "section_index.json": {
+      "sha256": "3ab54813077786828a41eeb350793e08bd9e07e5b9ba50978c74662d0e2ff4a9",
+      "bytes": 2480941
+    },
+    "kornia.txt": {
+      "sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "bytes": 1900555
+    },
+    "catboost.txt": {
+      "sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "bytes": 506868
+    },
+    "gymnasium.txt": {
+      "sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "bytes": 687584
+    },
+    "openvino.txt": {
+      "sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "bytes": 401481
+    },
+    "stable_baselines3.txt": {
+      "sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "bytes": 595942
+    },
+    "source_pins.json": {
+      "sha256": "f5851ee5e022575d78f31b889db0614452fc70b170098e359450dc81d878d0ce",
+      "bytes": 9950
+    },
+    "gpytorch.txt": {
+      "sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "bytes": 615133
+    },
+    "attribution_and_licenses.json": {
+      "sha256": "e41c3b267bfe24fc6a12d1260564c9b9b747253ace5c0b7264984c40fe383b16",
+      "bytes": 300070
+    },
+    "retrieval_log.json": {
+      "sha256": "3eaee15f7e0fe262f5ff39bd03c49253901ec0c2d839298b122d56dd2e341c5c",
+      "bytes": 1163126
+    },
+    "numpyro.txt": {
+      "sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "bytes": 1487184
+    },
+    "cupy.txt": {
+      "sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "bytes": 464518
+    },
+    "numba.txt": {
+      "sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "bytes": 888809
+    },
+    "coverage_and_provenance.json": {
+      "sha256": "0aac105ec46f80a15eee728879290bf21744d7fb02a7463a68617caec240a916",
+      "bytes": 1040419
+    },
+    "albumentationsx.txt": {
+      "sha256": "57b1456a8a3698ab18e8a9fb7c6c4df5890cbd0aa79210cb68023305bc765475",
+      "bytes": 614819
+    },
+    "sktime.txt": {
+      "sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "bytes": 1594744
+    },
+    "spacy.txt": {
+      "sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "bytes": 511249
+    },
+    "rllib.txt": {
+      "sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "bytes": 373797
+    },
+    "originals/catboost/main/LICENSE": {
+      "sha256": "a2574dd20dd0af8e0bd25b34b38c1bb11912ff319ee4f41436395df0b1d19309",
+      "bytes": 11370
+    },
+    "originals/catboost/main/catboost/tutorials/ranking/README.md": {
+      "sha256": "2916d6f849c23edaa4b56a7e0ff44cdef36345e5c69618dda620edd70e7dcefe",
+      "bytes": 121
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/input-data_graph-description.md": {
+      "sha256": "e223c81be0b95d04f0fa3b2c25ea7564b53e8fd823bf2ef45b0c71e3507c42e6",
+      "bytes": 1126
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_to_classifier.md": {
+      "sha256": "83817da2d3fb89ea3ade4f774475b7efb3a515c6ac96c3d0a8f97164c6bd5a61",
+      "bytes": 1448
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_to_regressor.md": {
+      "sha256": "f29228c214b742aed85114a5b1251333589f8f7a39bd7530a7b87a988777766e",
+      "bytes": 1439
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_group_id.md": {
+      "sha256": "fbfe520e79ecf1197251c10a66ba13a5701268010a75c26fb11ac1945ad03fb8",
+      "bytes": 861
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/shap-values.md": {
+      "sha256": "4bb3c4fbbec95a01f08b560af8643edc796786136a0c491da7fd686469a3646b",
+      "bytes": 2650
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/algorithm-main-stages_cat-to-numberic.md": {
+      "sha256": "f1806de80ff20ba22a0d673ab9120d0905c70c3d28549c6210103e524b3e13b3",
+      "bytes": 5383
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/input-data_column-descfile.md": {
+      "sha256": "9b508626bdf358401407cb282d88e783951fdfc0ef759bed0a62fbea682a9fd9",
+      "bytes": 4149
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_tokenizer.md": {
+      "sha256": "c0bda2c6c8c40833d82958cefb8d687408aea1c7e4d65580891484182982305e",
+      "bytes": 945
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_label.md": {
+      "sha256": "47cf9d1e9ad3409aa235ab47e49de1c33236c99f30a93425155904a32ab905f8",
+      "bytes": 1015
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_cat_feature_indices.md": {
+      "sha256": "c1e84c08ee03a10dd936e7c169a53cf788fc1201200ad2e09e43d465e2a5870d",
+      "bytes": 322
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_catboost.md": {
+      "sha256": "00cdf61e7bed78792735b5d1c33e7320a4dba48c1c9461c4c3e2328a7efacb66",
+      "bytes": 9298
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_embedding_feature_indices.md": {
+      "sha256": "dc6ae5364631d234d81bffbee20ff2ccb4d27a947139936b91b968c077d345ae",
+      "bytes": 346
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_features.md": {
+      "sha256": "ae486aa165d3561dcef32bcb3c5e9dc11eab6b066f196b38b5f0ed034ca32e5b",
+      "bytes": 290
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_catboostclassifier_fit.md": {
+      "sha256": "358f59b66b57cfaa559abe686c252570defa8851528805a512910189e30413b1",
+      "bytes": 14564
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/export-coreml.md": {
+      "sha256": "4d3d6dffbddbbeae3280dacf337ba74a6204d49a0addd16d750d9d03339d0132",
+      "bytes": 1468
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/input-data_group-weights.md": {
+      "sha256": "0038027ba890a3c5d120dbac4e000b7de23d37f0ca9f971d78f592fc79f09c98",
+      "bytes": 1428
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/input-data_pairs-description.md": {
+      "sha256": "19dfbb4d38b5587a3a39a5fc346f18643f93159eee35373b1e86769553e1ff4d",
+      "bytes": 1045
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_dictionary.md": {
+      "sha256": "3aa32b3f1aa1689fe48f9a9cba90ff5fed124c61bbac5e11d217c6994e080784",
+      "bytes": 2552
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_catboost_fit.md": {
+      "sha256": "2f44eb7e2572d16ccdd6f1a83f740e53e64989c610982f03e49feced21c4b5ec",
+      "bytes": 19980
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_text_feature_indices.md": {
+      "sha256": "2fc4ac6b0a206f3b438e5aa5643a933488e369a552dc39d289b6ad97c906594c",
+      "bytes": 704
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_attributes.md": {
+      "sha256": "ce503d9af7051a15781f387cf3575181f73a4eefebc151936137444088f5591d",
+      "bytes": 521
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/algorithm-missing-values-processing.md": {
+      "sha256": "0463894c345ee1afcbefb14cf4f61e802c291a4ff7c67191810012f17ec8fb98",
+      "bytes": 2960
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/input-data_custom-borders.md": {
+      "sha256": "423bfabdf7b7a7695bcb274490f7131d5dee6e043c85c6312e441b232cd407f8",
+      "bytes": 1335
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/algorithm-main-stages_text-to-numeric.md": {
+      "sha256": "cdc852d688ab9fdf2a32f64baae09a31e88032df5e9aa76a6885fe88ad17cb3f",
+      "bytes": 5357
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool_get_baseline.md": {
+      "sha256": "b91f476eb4ad574f0c2238a6f4db496344109e9884dd8a4f2853091b375cd9c2",
+      "bytes": 290
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_pool.md": {
+      "sha256": "3da8fa4066ef615e1f17286f759b26c1886be98de1c733d64f0a42751327a895",
+      "bytes": 18853
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_catboostregressor.md": {
+      "sha256": "2de050f1861ac1d8a9ccb34a56a5ccf30e589bd2eb56ffbe618f43fdd6e17e60",
+      "bytes": 14358
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/loss-functions-ranking.md": {
+      "sha256": "b71206f34ff5ddf6ba4764c0fdf624cf77aaccc897ccdec0673564a2807725da",
+      "bytes": 31704
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_catboostclassifier.md": {
+      "sha256": "fd427d56a912ae49844c43913c1940cab6ab28ffbc5c1ebf3d3e5c21f1b83144",
+      "bytes": 16943
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/python-reference_catboostranker.md": {
+      "sha256": "533482df9751d81de677b5c22d67cf00b659d62aa3033936575389c4a28bb305",
+      "bytes": 13867
+    },
+    "originals/catboost/main/catboost/docs/en/concepts/parameter-tuning.md": {
+      "sha256": "c07a66cb35b2d9885fd332d2bf52441ff74b8de4f47636371615aa32116b5c57",
+      "bytes": 19338
+    },
+    "originals/catboost/main/catboost/docs/en/features/embeddings-features.md": {
+      "sha256": "e5ae39960f4b80eff2f74a6c3b6c32f82e3d8200cd93e6b4fbe0fa8d0513d5ea",
+      "bytes": 1843
+    },
+    "originals/catboost/main/catboost/docs/en/features/text-features.md": {
+      "sha256": "8b4919306ba79df316131eac091b011391c4c30deef747e4fd7f9f21e35f2c42",
+      "bytes": 8795
+    },
+    "originals/catboost/main/catboost/docs/en/features/cross-validation.md": {
+      "sha256": "837f957ca95092dfdb8421ff00d14d9768986b9e2728b53645452a2f6b5cd46b",
+      "bytes": 2974
+    },
+    "originals/catboost/main/catboost/docs/en/features/categorical-features.md": {
+      "sha256": "db7afb35de5b2ee49f599b21863486c722d19051a33be083f0d152b69cc97e5b",
+      "bytes": 2327
+    },
+    "originals/catboost/main/catboost/docs/en/features/eval-metrics.md": {
+      "sha256": "4cf95812b7a974a1cb5073b58bb80841617bd20d1aac44cca0837bca23574db8",
+      "bytes": 1589
+    },
+    "originals/catboost/main/catboost/docs/en/features/training-on-gpu.md": {
+      "sha256": "8e9fc779432655b2b00c5bcf8246c8b9cd53ea8cfd0f10b5c99a0031248372b0",
+      "bytes": 3870
+    },
+    "originals/catboost/main/catboost/docs/en/references/text-processing__feature_calcers.md": {
+      "sha256": "a2d0f178ae5f977d0d183497ecbf04a432ad8846a9f2331f5d0b8028a1189a1a",
+      "bytes": 1149
+    },
+    "originals/catboost/main/catboost/docs/en/references/text-processing__specification-example.md": {
+      "sha256": "9cdc76a9686bdb33687132a20b1cba142036912c550fd72c58d1a1fa9b124e70",
+      "bytes": 1508
+    },
+    "originals/catboost/main/catboost/docs/en/references/text-processing__test-processing__default-value.md": {
+      "sha256": "48e88ec19cb945622b268f91aa35c45adb8950b220903ce9943886e4d51429a8",
+      "bytes": 868
+    },
+    "originals/catboost/main/catboost/docs/en/references/tokenizer_options.md": {
+      "sha256": "94e693d7e7d754f52782dfe899a2368f53f1583752651ecc0d2907ce985409e0",
+      "bytes": 384
+    },
+    "originals/catboost/main/catboost/docs/en/references/dictionaries_options.md": {
+      "sha256": "20c27ac37454c0c9abb231b320b724fb998d82f63cd12449282a95b3db286de2",
+      "bytes": 680
+    },
+    "originals/catboost/main/catboost/docs/en/references/training-parameters/index.md": {
+      "sha256": "9de543d5890cee43d1f3938c352e905b0b4fdbf363005a620b32321aed09eba9",
+      "bytes": 20370
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/concepts/default-value-none.md": {
+      "sha256": "b0ae3b2645c705d71f9f9f28ac324abce5b9a6d9afc2206aa1e83f4b93f266a4",
+      "bytes": 112
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/cli__feature-calcers__desc__div.md": {
+      "sha256": "67cb0954fd1937edc43f84908514862ff0a1c5df4446849552213521a9928298",
+      "bytes": 123
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/cli__tokenizers__desc__div.md": {
+      "sha256": "602d17da69339af9f6a9d2338cda2b844ae9e32ee784e5c4111c3af0e7a62742",
+      "bytes": 115
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/python__cat_features__description__non-catfeatures-text.md": {
+      "sha256": "174bb3bba776ea4dcaeb01fac1596c9967f4550fa4a08e9163b5f111d8f0bfee",
+      "bytes": 578
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/tokenizer-dictionaries-feature-calcers__note_div.md": {
+      "sha256": "eaa8424df7ff7c5db949abe903ce40d30b6cda1198167a8bd53fb819a7ce11c6",
+      "bytes": 197
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/python__group-and-group-weight__restriction.md": {
+      "sha256": "a0b63c2444a3c05a27fd0a210043b9b7e5c468771d955c0403e80a41ee5c5c78",
+      "bytes": 124
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/label--detailed-desc-generic.md": {
+      "sha256": "c048dccd55476be084bba9630fe317d0d1e86f24b042eac3343365c2a6a2188d",
+      "bytes": 1677
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/learn_pairs__where_is_used.md": {
+      "sha256": "518b1270a40fbb08aa7eb7504c6b42bf7acbf2943b758679bb1a972668370787",
+      "bytes": 128
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/cli__dictionaries__desc__div.md": {
+      "sha256": "a5c3349d8a5e4bbb53100d44a74bc1fb9740b10b50babe232640cb7b76a1f966",
+      "bytes": 86
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/python__group-id__basic-short-desc.md": {
+      "sha256": "31e028fd065dcce98702a777cfc1a46a50a94ae662f64135f92b4e12d782c32b",
+      "bytes": 257
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/all-objectives-and-metrics.md": {
+      "sha256": "b1fa8f9d12f5b538f519a7cc7f6409b33fde518a92b5deff164222ac070a1ee6",
+      "bytes": 2164
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage/cli__text-processing__div.md": {
+      "sha256": "3874fef3bcc2c531eaad39ed6f47e16d0b8ec3222644a7c90c1ef86010234d3e",
+      "bytes": 311
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-common-phrases/one-hot-encoding__note.md": {
+      "sha256": "229432e1710c269d4dac9dab5f01e82acb8bed44b1917585f7f48cd339af4e49",
+      "bytes": 150
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-common-phrases/one-hot-encoding-features.md": {
+      "sha256": "14d42e16c7652e7caa3efd4ad8057acece137b849cf364103366b20f7e3374b3",
+      "bytes": 402
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-common-phrases/numerical-and-categorical-features-start.md": {
+      "sha256": "293ac38cdbac286e110146ec1c40236e27f3a38fabb9aac548c067ecf5f4349f",
+      "bytes": 333
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-missing-values/missing-values__categorical-features-values.md": {
+      "sha256": "0cc0a83d9e0fb58375f7a14d8d62ca8d76a5da354183d500bf0ea412b0cdd753",
+      "bytes": 72
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-missing-values/python__mv-processing-mode__list-full.md": {
+      "sha256": "3d7107608f4ae32ed2b566d52f10c6859b3cf5540253d6432d3a75eadbe29c7c",
+      "bytes": 461
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-missing-values/mv-processing-methods.md": {
+      "sha256": "0aa6fd62fc9bb858aac8d20fc3be5176ef2d1060dde3eee21402aaf04420ca19",
+      "bytes": 551
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-attributes/is_empty__short-desc.md": {
+      "sha256": "951da6e64838b2da2abd2c376653610425653fae029e9cc1366fab2fa7df7c2b",
+      "bytes": 42
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-default-values/boosting-type-div.md": {
+      "sha256": "2f51dbf508bd984b1d07fafef9ea7e457022a7f06d4544959a42138090bf51ef",
+      "bytes": 475
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/python__dictionary_class__description.md": {
+      "sha256": "89bde94aa60974b99da90ab9e6ae30d437fa9d4d6fe76c184b2aa977d4db4ed4",
+      "bytes": 135
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_features-desc.md": {
+      "sha256": "9a04917723da6aee644e2a128f1e6ff1bb3c758b7916d7cde26439ad39d681e4",
+      "bytes": 41
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_cat_feature_indices-desc.md": {
+      "sha256": "2251e6a75bdc59bcee248a03498873a06f05d1f3bcfe9d188418517fe4109035",
+      "bytes": 69
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/python__log-params.md": {
+      "sha256": "8df7580e9aa810c76a54649152d5400c7d508e61ebe8ae0d3c172cfb8bb31831",
+      "bytes": 356
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_label-desc.md": {
+      "sha256": "574b9655e5d3939df84c483d6f05a34bb1bbebecdc16c1e14c59f71491939ec7",
+      "bytes": 59
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_text_features_indices__desc.md": {
+      "sha256": "846ecc4fa1031d0ecc82827322190fa3d9bdb4cbbcc3073ecc207b82fb83a082",
+      "bytes": 62
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_embedding_feature_indices-desc.md": {
+      "sha256": "240c579999a6060f8690c642f459e0efdbc5243bf94fc690eeb760a0bee0233d",
+      "bytes": 67
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/python__tokenize_class__description.md": {
+      "sha256": "d4c498941e9ed37925ccce802b1a677114f77c14cd88a8cb178f43c22c3a9b4e",
+      "bytes": 35
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_group_id__desc.md": {
+      "sha256": "42527ee9775ea3603099afa5e217543f8ecf0d490fc828c7044f1d81a369a7f2",
+      "bytes": 55
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/get_baseline-desc.md": {
+      "sha256": "0f06d24e4f532c1045865fd27c4e84bbd5698ca8ae26616b2026d08ca6d2e4e7",
+      "bytes": 48
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-python/cpu-and-gpu.md": {
+      "sha256": "43a255ce5680fe3281899a43e613982db40a761879a6d9d3c1108308912d11d7",
+      "bytes": 51
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-formats/note-restriction-delimiter-separated-format.md": {
+      "sha256": "05f28cbf3b590c7df3bd303b4ee15d321a812c43f07e168c2c75dff01dda1740",
+      "bytes": 157
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-formats/files-internal__desc__full.md": {
+      "sha256": "16ff1ea169e93fc3443d67bbe698be9b2af582ebeca64ad90ad794ed486c3714",
+      "bytes": 584
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-formats/libsvm__desc.md": {
+      "sha256": "9b81f20073caf6a204efa0c4038c335e259610d9604047b04a545d1aa9a642b2",
+      "bytes": 84
+    },
+    "originals/catboost/main/catboost/docs/en/_includes/work_src/reusage-formats/regular-feature-importance-desc.md": {
+      "sha256": "49d4ba2eb2017923f423d847e08010e7c8fca650a9eb8b5a6fe653ae59b8b618",
+      "bytes": 143
+    },
+    "originals/catboost/main/catboost/python-package/catboost/metrics.py": {
+      "sha256": "abaf323686e697ecf06ac76c11e6cdc6576135d73304eab16acbe172d61e69f3",
+      "bytes": 11418
+    },
+    "originals/catboost/main/catboost/python-package/catboost/text_processing.py": {
+      "sha256": "b4c5483250e725a1fcd6056052dd955f2d6499081baf33cae6c9243f880b2ed9",
+      "bytes": 91
+    },
+    "originals/cuda_python/main/LICENSE": {
+      "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+      "bytes": 11436
+    },
+    "originals/cuda_python/main/cuda_core/NOTICE": {
+      "sha256": "735412a5b7a4e33fdd511f346d275fc693cafc373a128dc0e3121aa11075f9c3",
+      "bytes": 1742
+    },
+    "originals/cuda_python/main/cuda_core/LICENSE": {
+      "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+      "bytes": 11436
+    },
+    "originals/cuda_python/main/cuda_bindings_13/LICENSE": {
+      "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+      "bytes": 11436
+    },
+    "originals/cuda_python/main/benchmarks/cuda_core/AGENTS.md": {
+      "sha256": "6b1a521d5c62fdb4c1237bd1f65dfa4d9151badaacf3ca9eb3ed4bed2d9e7fe7",
+      "bytes": 514
+    },
+    "originals/cuda_python/main/cuda_core/tests/test_device.py": {
+      "sha256": "ed55a7699294a402b1d96eeba67a6883d8a95080f75ef3d8640477d37409274f",
+      "bytes": 24233
+    },
+    "originals/cuda_python/main/cuda_core/tests/test_context.py": {
+      "sha256": "363ef34898d7300f0f1d644db6e4bcc563db828918e0e4bde2a54037efc957b6",
+      "bytes": 2697
+    },
+    "originals/cuda_python/main/cuda_core/tests/test_program.py": {
+      "sha256": "0874fd52179f178a30a1edcde3a4f2c98b12961ef6ab5085480d889d4a69c392",
+      "bytes": 60564
+    },
+    "originals/cuda_python/main/cuda_core/tests/test_event.py": {
+      "sha256": "8d9e12163a8ce57f93566fa6fd9a49861108f413c39b477a4c602312fa7c8a7b",
+      "bytes": 13770
+    },
+    "originals/cuda_python/main/cuda_core/tests/test_stream.py": {
+      "sha256": "ea52a5a980a047c64513ce58122c7c4e2d381f2e42feae77e588b81696f2f678",
+      "bytes": 20735
+    },
+    "originals/cuda_python/main/cuda_core/tests/test_launcher.py": {
+      "sha256": "87e04d7060962714864feb0769262d465cb12d43de682b9cdde11aad8b2b82ca",
+      "bytes": 41794
+    },
+    "originals/cuda_python/main/cuda_core/examples/batched_memcpy.py": {
+      "sha256": "49abc4aeae45cf75118d5d3ac0a34952f4e073ed61b7dcffb42172cd0419a048",
+      "bytes": 6485
+    },
+    "originals/cuda_python/main/cuda_core/examples/host_launch.py": {
+      "sha256": "45e36be3d00be18f96081ae5da6bbe4a3496af3a81ac9f59d2a79d4bd280627b",
+      "bytes": 2123
+    },
+    "originals/cuda_python/main/cuda_core/examples/host_copy.py": {
+      "sha256": "25c6069c358f77644dc6a38e8a72f8860faaf44a9f79139db399d45ccd487006",
+      "bytes": 2165
+    },
+    "originals/cuda_python/main/cuda_core/examples/buffer_deallocation_stream.py": {
+      "sha256": "f3a4ab7b194a5a0cab0592704cc189b6f6267f0b8a86a77ee7ba2dd4900fa3f6",
+      "bytes": 2296
+    },
+    "originals/cuda_python/main/cuda_core/tests/memory/test_backward_compatibility.py": {
+      "sha256": "00e37932d155e2e319641bede3637ea61d3a28387675a29ced580e520108003d",
+      "bytes": 1780
+    },
+    "originals/cuda_python/main/cuda_core/tests/helpers/graph_kernels.py": {
+      "sha256": "f34a4209fab606a8a85735718ea10ea8b02e26cb209250dde31c8eac084aaddd",
+      "bytes": 4978
+    },
+    "originals/cuda_python/main/cuda_core/cuda/core/_memory/_synchronous_memory_resource.pyi": {
+      "sha256": "0bf14d6611db31d2de75046dba1993b092a5085ed4e22de37de27a6d1653a585",
+      "bytes": 949
+    },
+    "originals/cuda_python/main/cuda_core/cuda/core/_cpp/rt/error.cpp": {
+      "sha256": "2f3200c6d67456d2ca029b7e225e5e2ecd5fc9f1912d7a0e7ca23c193ec4651f",
+      "bytes": 6782
+    },
+    "originals/cuda_python/main/cuda_core/docs/source/install.rst": {
+      "sha256": "1d0de55de34ca9223aa0c2877b6a572c7a1bb246b717687970f3c9ab8f20741e",
+      "bytes": 7245
+    },
+    "originals/cuda_python/main/cuda_core/docs/source/error_handling.rst": {
+      "sha256": "dba93d69e31b15ae85b510f7a1de50160190d1e2e2644f28576fd1f22ebf0560",
+      "bytes": 7432
+    },
+    "originals/cuda_python/main/cuda_core/docs/source/interoperability.rst": {
+      "sha256": "f5b8664fc19b8cb25bfbfd3057e9e390e108787e2d92595b0b74365633818c42",
+      "bytes": 4784
+    },
+    "originals/cuda_python/main/cuda_bindings_13/tests/test_interoperability.py": {
+      "sha256": "410723f3cdd252eb13a4c0bcc6b4a9c3c2fb17e7a813a63d31f95beb8ceceb8c",
+      "bytes": 4437
+    },
+    "originals/botorch/main/LICENSE": {
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "bytes": 1088
+    },
+    "originals/botorch/main/docs/samplers.md": {
+      "sha256": "0d3196f3bb9e438c6bf69648eec5c4787ca92241779cf5235fcd6d6ab0d69f27",
+      "bytes": 1508
+    },
+    "originals/botorch/main/docs/batching.md": {
+      "sha256": "6f40359c6cc8db0d493abf8a3dbb859e889badc5475cd3c6db86cd01817e4565",
+      "bytes": 9121
+    },
+    "originals/botorch/main/docs/optimization.md": {
+      "sha256": "062bb3f2ae8f4e55c00aa59c7035fdaf6a46ebe996bcf10fde108740c2bfd55b",
+      "bytes": 6149
+    },
+    "originals/botorch/main/docs/multi_objective.md": {
+      "sha256": "f07209da2008059554821c43f241b633ad2295d9b046d978e4e3f1ad10beb702",
+      "bytes": 7935
+    },
+    "originals/botorch/main/docs/posteriors.md": {
+      "sha256": "bff64e008ebd33224cf7b93c3836a57bf204b188b37756ba6e63d575a8128a44",
+      "bytes": 1547
+    },
+    "originals/botorch/main/docs/objectives.md": {
+      "sha256": "f9571bc81d22c47a0af0838c33d73d414b607df2437830db15de56beda1b2bfb",
+      "bytes": 3653
+    },
+    "originals/botorch/main/docs/overview.md": {
+      "sha256": "90d713d00f86115d2f6762ac79e8da8a0469abdcca731e85db1ef75acf9dc9a3",
+      "bytes": 7422
+    },
+    "originals/botorch/main/docs/introduction.md": {
+      "sha256": "101ffdda27a3cc13814c2c2eddbf81c49fa113720b5bb1aee9de2c97a422582e",
+      "bytes": 5614
+    },
+    "originals/botorch/main/docs/models.md": {
+      "sha256": "641f191c08a786a4a3153bd10d6b0e9118c6862b0aaa3ffcb33d671ae2baca85",
+      "bytes": 10955
+    },
+    "originals/botorch/main/docs/botorch_and_ax.md": {
+      "sha256": "96915832264d5b3e694db6e136804e02698c22e516b75fe11212ad2530438754",
+      "bytes": 3331
+    },
+    "originals/botorch/main/docs/acquisition.md": {
+      "sha256": "503d2cfb77cad0eb634d4c81d51c49086bdca94ee45be75732164e05fc963718",
+      "bytes": 8427
+    },
+    "originals/botorch/main/docs/constraints.md": {
+      "sha256": "f2c76ae6b3fb5c76f9d048a1466754dd2047fc0545f5946a15721900dd152ed9",
+      "bytes": 2543
+    },
+    "originals/botorch/main/docs/assets/overview_bayesopt.svg": {
+      "sha256": "32c68d4cd5b32785167708418bfb4b9f9bb42365624f9ca4837183d545aff604",
+      "bytes": 18103
+    },
+    "originals/botorch/main/docs/assets/overview_blackbox.svg": {
+      "sha256": "404e90ebc385eae5dcb726f350d6c72974653a1aed742bea5a961926f658564f",
+      "bytes": 15042
+    },
+    "originals/botorch/main/docs/assets/mc_acq_illustration.svg": {
+      "sha256": "e20b52d40f6264b98397b10bd4bcca89ba31c2b6a94bb2dc954253e14c0fa130",
+      "bytes": 39486
+    },
+    "originals/botorch/main/docs/assets/overview_mcacquisition.svg": {
+      "sha256": "71cfde7f8bbab1e8bb3cf03f8a9fb217aa401944887290771a0179b964902747",
+      "bytes": 28303
+    },
+    "originals/botorch/main/botorch/acquisition/logei.py": {
+      "sha256": "a26beb19e38a5122b6967f90c71aa7e927842f48ec64a26f95ad30612998b5cb",
+      "bytes": 31155
+    },
+    "originals/botorch/main/botorch/acquisition/preference.py": {
+      "sha256": "7a18f9f5723e32c181e2d8852541215648cf070e38331c1fdf149cd5bc0fdf8a",
+      "bytes": 11203
+    },
+    "originals/botorch/main/botorch/utils/constraints.py": {
+      "sha256": "fd3456329779fa69eabe5bceddf36c58bfa4803d28caf89972e2bc7459502d2d",
+      "bytes": 8040
+    },
+    "originals/botorch/main/botorch/utils/objective.py": {
+      "sha256": "7edf10cd9418aa03927a0bf73abec32f3397f6fa5346273256e5fbcebe14d452",
+      "bytes": 11137
+    },
+    "originals/botorch/main/botorch/utils/transforms.py": {
+      "sha256": "3a5811e77e28d773bb46a6801085655620f7879dc535a5061c75492c4cc2e60b",
+      "bytes": 16286
+    },
+    "originals/botorch/main/botorch/utils/feasible_volume.py": {
+      "sha256": "fcbb8f7b26c20fdb7d218f367309f1e6dcbf5e72bd1fb183082779762b16010e",
+      "bytes": 7902
+    },
+    "originals/botorch/main/botorch/utils/multitask.py": {
+      "sha256": "c79a505a5f67fdb31a82ca35d45f0b1fafa53c20a59c4aba68e453d3b50d9e72",
+      "bytes": 1907
+    },
+    "originals/botorch/main/botorch/posteriors/torch.py": {
+      "sha256": "96ec665764938ba1ace5aa70b44b51be0e4a6e9c13a4a1a4539b0d8512645ab6",
+      "bytes": 4267
+    },
+    "originals/botorch/main/botorch/posteriors/base_samples.py": {
+      "sha256": "8744e5ff21ebd12d96bd613d223f32927b8b07844ea24cb40232634b34dcc9f7",
+      "bytes": 1597
+    },
+    "originals/botorch/main/botorch/test_functions/multi_fidelity.py": {
+      "sha256": "cc1f5396cf21455566b221f9a7f56d61220668c7d6099f768b9c209d1458945b",
+      "bytes": 12651
+    },
+    "originals/botorch/main/botorch/models/cost.py": {
+      "sha256": "5556ca19463cd7c5d0c70b74866faa92ed1df003cadb45484f2d9067002b71c0",
+      "bytes": 4290
+    },
+    "originals/botorch/main/botorch/optim/batched_lbfgs_b.py": {
+      "sha256": "3a4811148c64529f7adaf70c23265e20770ae4e86b13bd62b7ce8411d39dc7db",
+      "bytes": 25346
+    },
+    "originals/botorch/main/botorch/sampling/stochastic_samplers.py": {
+      "sha256": "3b8e2ce1dfa062feb8ca6c075e5edff71a2d4f75282c7f9e73026d5678d1f767",
+      "bytes": 2244
+    },
+    "originals/botorch/main/botorch/sampling/__init__.py": {
+      "sha256": "e6c68aaffbbca1a0655bb4afcdccc368153823866849aac80e7a6825f6eec59f",
+      "bytes": 2678
+    },
+    "originals/botorch/main/botorch/sampling/base.py": {
+      "sha256": "c5284ef9ce95caa4ff9e8c70bb42a608beb8511100f3bfe60ad97f27ef5103a0",
+      "bytes": 5222
+    },
+    "originals/botorch/main/botorch/sampling/normal.py": {
+      "sha256": "095e82e7576e8396bf21ef5ca16646a4dede27fba96cafceaace6780b00a2e0f",
+      "bytes": 8756
+    },
+    "originals/botorch/main/botorch/sampling/pairwise_samplers.py": {
+      "sha256": "b2a34e343cde48c9143a3d357d19e7186306c96c1b0634b17e4e2527095459ec",
+      "bytes": 4462
+    },
+    "originals/botorch/main/botorch/sampling/list_sampler.py": {
+      "sha256": "60fffbec853402450c40b47e4f2fda9ea5566992b32fb23c23c09853988d3712",
+      "bytes": 2665
+    },
+    "originals/botorch/main/botorch/sampling/get_sampler.py": {
+      "sha256": "ffd32987fc4f3e9dd17ac0f280dd95d76ca038f9ebed505ceebd415138d6e322",
+      "bytes": 4998
+    },
+    "originals/botorch/main/botorch/sampling/index_sampler.py": {
+      "sha256": "11977083c1e7f6f6bc34d489eb993727d31420aba641d81cd7dd4517223fd917",
+      "bytes": 2439
+    },
+    "originals/botorch/main/botorch/sampling/qmc.py": {
+      "sha256": "b977402c7f8cd9cfe54d414383b9e1b3b8ed554c91a655dd54ea1890799c946c",
+      "bytes": 6764
+    },
+    "originals/botorch/main/botorch/utils/multi_objective/pareto.py": {
+      "sha256": "289f7e5693c7a20ca79801b90de23288eff5d01875f23529c58839e051ee7310",
+      "bytes": 4845
+    },
+    "originals/gensim/main/COPYING": {
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+      "bytes": 26530
+    },
+    "originals/gensim/main/CITATION.cff": {
+      "sha256": "93c16cd2f80f9eb988c62586122045b20c04c334aa442324ce1e400c9092fe88",
+      "bytes": 906
+    },
+    "originals/gensim/main/docs/src/dist_lda.rst": {
+      "sha256": "415061ef3f45b864c6070fe84f2e39809c67ac13a1db0b85b7d71bd6b9f701e0",
+      "bytes": 5503
+    },
+    "originals/gensim/main/docs/src/dist_lsi.rst": {
+      "sha256": "fc1978c4e742634af715d3a6dab61c430b126af37fe91148e1c56dccdf571dd5",
+      "bytes": 9631
+    },
+    "originals/gensim/main/docs/src/corpora/mmcorpus.rst": {
+      "sha256": "066a93da05804dcd4d6550e65cd4028ce2f6c109a509e4ecc20d139d436fbb3e",
+      "bytes": 285
+    },
+    "originals/gensim/main/docs/src/corpora/dictionary.rst": {
+      "sha256": "ab9e5e1a0474851e48e080fe5c91fe885a285bef633b5d33428fb5ac7277e899",
+      "bytes": 285
+    },
+    "originals/gensim/main/docs/src/models/tfidfmodel.rst": {
+      "sha256": "f8c1a67538a4d328bb3234ecd09b4d2a054f5e7f6a7dffb62a8fadf5ac29ab09",
+      "bytes": 267
+    },
+    "originals/gensim/main/docs/src/models/coherencemodel.rst": {
+      "sha256": "9974e3ba483c82deedb5c2dc9d12ca1736d8dab5d20585d527b205c6e974b214",
+      "bytes": 281
+    },
+    "originals/gensim/main/docs/src/models/fasttext.rst": {
+      "sha256": "164ee7cf0e16ea6c1fa7b3e1ea3e19c48596e14574c440df0a3556594e812100",
+      "bytes": 281
+    },
+    "originals/gensim/main/docs/src/models/word2vec.rst": {
+      "sha256": "d2943b7a7c8e2753ee8f1184fc868d588660e94ca0bc2f83a576b336ef610d05",
+      "bytes": 248
+    },
+    "originals/gensim/main/docs/src/models/doc2vec.rst": {
+      "sha256": "cdaefab118fcd3f63aba1de64a2b72b59db0a0acee2234adf696260eb78b5b71",
+      "bytes": 306
+    },
+    "originals/gensim/main/docs/src/gallery/core/run_similarity_queries.py": {
+      "sha256": "7d0c58913ecc515fd166fc19e9669b8c0347285a2a193a9db649d86b93de3c4c",
+      "bytes": 9565
+    },
+    "originals/gensim/main/gensim/corpora/dictionary.py": {
+      "sha256": "10ba5c1fc1c757eb664ab438be404c9ab126e8baba7f89f088c1834e8b0c6ed7",
+      "bytes": 30256
+    },
+    "originals/gensim/main/gensim/corpora/mmcorpus.py": {
+      "sha256": "7f7d59e9220a515bba593aa355e8672e7a53501782e681be5e75acae38c7452a",
+      "bytes": 4260
+    },
+    "originals/gensim/main/gensim/models/doc2vec.py": {
+      "sha256": "6b2d1cdc984b1f22ca9ffedb95c452f43a89a355997ed6e60e6ce6bbce20c6c8",
+      "bytes": 54757
+    },
+    "originals/gensim/main/gensim/models/fasttext.py": {
+      "sha256": "65ee6cce1fdd3a3ef1790d47fca3658029b42fbdab78d379cb2720365d95450b",
+      "bytes": 55109
+    },
+    "originals/gensim/main/gensim/models/tfidfmodel.py": {
+      "sha256": "f2fc9c5fab26197e5d40e3330162f494bfde22ceb84bc9a63bd5bcc3a0cc03ff",
+      "bytes": 21476
+    },
+    "originals/gensim/main/gensim/models/lsimodel.py": {
+      "sha256": "81f51fd130a1a3ed438024dd6ee14fc187954d48c8ba94591d79906d5b585e1e",
+      "bytes": 45230
+    },
+    "originals/gensim/main/gensim/models/coherencemodel.py": {
+      "sha256": "3be59c6ad9397b854978240ddbb34536950957d1707c64579cfb5900e8deee36",
+      "bytes": 26161
+    },
+    "originals/gensim/main/gensim/test/test_similarity_metrics.py": {
+      "sha256": "325e9f96e8f462e670e52cae90162c2f3ceb429253747be2b780ba9bcd6e8530",
+      "bytes": 8690
+    },
+    "originals/gensim/main/gensim/examples/dmlcz/sources.py": {
+      "sha256": "7bcdf4aa97b7db7375e5d52d056781d24c6347f55e052710b7f7a4617a459270",
+      "bytes": 12864
+    },
+    "originals/gensim/main/gensim/examples/dmlcz/gensim_genmodel.py": {
+      "sha256": "4a680d436e4e0056b14d90f9414338f0bc400fe1a035c6f9260b4a3d9a693ace",
+      "bytes": 2946
+    },
+    "originals/gensim/main/gensim/examples/dmlcz/dmlcorpus.py": {
+      "sha256": "da0198e443619449102290768a6412fd79c9e8007d270e0869a4bd41d612097d",
+      "bytes": 8459
+    },
+    "originals/gensim/main/gensim/examples/dmlcz/gensim_build.py": {
+      "sha256": "56a96c1bbbb8dfd0e5e1b3d128b6ceb1e702bc9aad9a09aa92be0ea35bfd602a",
+      "bytes": 2297
+    },
+    "originals/gensim/main/gensim/examples/dmlcz/gensim_xml.py": {
+      "sha256": "738caf80008418a33b728f1b47fc1357a465a7c63ad579d30db780b36e531f84",
+      "bytes": 4709
+    },
+    "originals/mmdetection/main/docs/en/dataset_zoo.md": {
+      "sha256": "a7b2ae5527299637b46c6e7322eef5cdaa892c8807e70c207a8d19dc7c78fd77",
+      "bytes": 14
+    },
+    "originals/mmdetection/main/docs/en/advanced_guides/evaluation.md": {
+      "sha256": "da9a21f494aa2197a3b9a27271357f9f316e3ad0ee878d8a770148d088884ac9",
+      "bytes": 13
+    },
+    "originals/albumentationsx/main/THIRD_PARTY_NOTICES.md": {
+      "sha256": "2b625cd4b967bf83b6b2ab6519c556ff02175a936b75c693c74b5dcba3bffe9d",
+      "bytes": 1249
+    },
+    "originals/albumentationsx/main/LICENSE_POLICY.md": {
+      "sha256": "76dd5f3859523aa53beb60d28ece036b36d8b392fd8ecd82de5de9f41eb36daa",
+      "bytes": 3857
+    },
+    "originals/albumentationsx/main/LICENSE": {
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    "originals/albumentationsx/main/LICENSING.md": {
+      "sha256": "3d0611cdd08065e1eccd49e9f902b7f6bdec03cdbc67b131cda9f93982b73eab",
+      "bytes": 5869
+    },
+    "originals/albumentationsx/main/.codex/rules/testing-conventions.md": {
+      "sha256": "9aba5c9902f9458bcdc9edca8e8c81d3404f2abd46d29603ec871cb6e7579ada",
+      "bytes": 2378
+    },
+    "originals/albumentationsx/main/.codex/rules/benchmarking.md": {
+      "sha256": "7910617f339df39e530448ed2ef90a1521aef968f1716367c4f6849f232520b9",
+      "bytes": 1202
+    },
+    "originals/albumentationsx/main/docs/maintaining/performance-coverage.md": {
+      "sha256": "4efdb88003cd5b9ac42bd134fcf2a7699421248420818ebb1a577915b8251fea",
+      "bytes": 6727
+    },
+    "originals/albumentationsx/main/docs/contributing/coding_guidelines.md": {
+      "sha256": "67bdba6592fa397bb09afe846ba8581073e9aa54174b45a6e49b15f88e52be64",
+      "bytes": 33506
+    },
+    "originals/albumentationsx/main/docs/design/numpy-tensor-routing.md": {
+      "sha256": "31350a9fa581561e71c5fc276e10cac0b336276b559420362be4fe7654e12c9e",
+      "bytes": 13418
+    },
+    "originals/albumentationsx/main/docs/design/compose-greenfield-architecture.md": {
+      "sha256": "34274103923ff5f74a4a5dac59283d5ce85415c09cde86004a5c4fe3dd6f67ca",
+      "bytes": 10608
+    },
+    "originals/albumentationsx/main/docs/design/target-specific-parameter-sampling.md": {
+      "sha256": "60cf4dfa21a19177507ec8959feaadb615032e458109a0d03095580c6845452e",
+      "bytes": 43874
+    },
+    "originals/albumentationsx/main/docs/design/target-specific-parameter-sampling-inventory.md": {
+      "sha256": "f9b430455563860c07ad0dda8012c3f377644ed133969c07b7a625bfe6af4283",
+      "bytes": 9090
+    },
+    "originals/albumentationsx/main/docs/design/compose-serialization-and-tracing.md": {
+      "sha256": "1449d6fb1a78ead95ca074235d5eeb01551170df35cd1f16abf97db1f456a214",
+      "bytes": 7988
+    },
+    "originals/albumentationsx/main/docs/design/transform-target-contracts.md": {
+      "sha256": "e84f76c9e1023ae855dc5066097d119ddc1ba318fcb694ad2ae7b2e475477d7a",
+      "bytes": 13671
+    },
+    "originals/albumentationsx/main/docs/design/instance_binding.md": {
+      "sha256": "b770ab86d48256c7a3b41d31e0173b4cabf4490d2218345cac3cf6971a2c76c5",
+      "bytes": 17813
+    },
+    "originals/albumentationsx/main/docs/design/applied-config-replay-contracts.md": {
+      "sha256": "d8487cc357fba81cc16de3f606f43859e1d25810ead720c3fb002a493f5fdbb5",
+      "bytes": 15684
+    },
+    "originals/albumentationsx/main/albumentations/batch/normalization.py": {
+      "sha256": "38090858a52a3a41ef8f722e669433540de5d646a30623b5410c0be8a6e04908",
+      "bytes": 8307
+    },
+    "originals/albumentationsx/main/albumentations/core/tensor.py": {
+      "sha256": "e75523be36965ce2375f1102df4fbec0161dd158e9e654f7472767af12f86183",
+      "bytes": 7681
+    },
+    "originals/albumentationsx/main/albumentations/core/transform_params.py": {
+      "sha256": "141a19f90fe6397daf024a24f6fad470c0d95a971357794e9d56acac66c6b4e0",
+      "bytes": 23452
+    },
+    "originals/albumentationsx/main/albumentations/core/bbox_utils.py": {
+      "sha256": "c3c0f68dff95ee919470882a773a5f8da446b6ccf3f9c84a416917845f7b504b",
+      "bytes": 61996
+    },
+    "originals/albumentationsx/main/albumentations/core/keypoints_utils.py": {
+      "sha256": "9744c3456a286394fd1b3597aff2555996ff337e3cd67886dc9fb570456a6e35",
+      "bytes": 31476
+    },
+    "originals/albumentationsx/main/albumentations/core/serialization.py": {
+      "sha256": "8c3f83d4c78242e3193e8cfe13c3cf5d0af1a4d75bfe5ede3b5ee5984b913ce3",
+      "bytes": 18376
+    },
+    "originals/albumentationsx/main/albumentations/augmentations/dropout/grid_mask.py": {
+      "sha256": "c10bcdc372582cf2ce57d4efe9944b3a1a6cc5900abbbd6db8bee463f21f3f5f",
+      "bytes": 4668
+    },
+    "originals/albumentationsx/main/albumentations/augmentations/geometric/pad.py": {
+      "sha256": "315a421e14f5afe42483f86801e0883d534ec624c7c538861a50cd6add22194c",
+      "bytes": 23437
+    },
+    "originals/albumentationsx/main/albumentations/augmentations/crops/base.py": {
+      "sha256": "b2df07507487c60fed3b9372db42f4774fa195b311948eef89e7fc72a28eb653",
+      "bytes": 34835
+    },
+    "originals/imbalanced_learn/main/examples/pipeline/README.txt": {
+      "sha256": "3f872e323d1d4ef6ca3f9ce6853267f2f5958728d60ab5b00a5e7476e67867d8",
+      "bytes": 156
+    },
+    "originals/cupy/main/CITATION.bib": {
+      "sha256": "4c97a184781a2775e99086006f6dab8550a6cbdd6cf0e9ee1ed6a8986c0b8c1f",
+      "bytes": 502
+    },
+    "originals/cupy/main/LICENSE": {
+      "sha256": "231c4efc36295f733f4d278eb254f592cf9d1955a7503971fc47af4136c7442b",
+      "bytes": 1118
+    },
+    "originals/cupy/main/docs/source/index.rst": {
+      "sha256": "5acb20a7fcf2da536549042425ba0d6ba456e1fdd4a4fa1e4bb9b334dbf4069f",
+      "bytes": 412
+    },
+    "originals/cupy/main/docs/source/user_guide/memory.rst": {
+      "sha256": "b0b11c4e228ebe21da577d5d8d8997cfce67b9577cc85b997f728e92eaa27c76",
+      "bytes": 11282
+    },
+    "originals/cupy/main/docs/source/reference/fft.rst": {
+      "sha256": "5d5a1561b846fc21f9e9fc141959e4b220b476ceebf7055323f95d2042d31d18",
+      "bytes": 3227
+    },
+    "originals/cupy/main/docs/source/reference/random.rst": {
+      "sha256": "a3beee28e6444eebabcb38da0937c3901c6bcb8e71c74a6507a68d998f8a05c5",
+      "bytes": 2962
+    },
+    "originals/cupy/main/docs/source/reference/linalg.rst": {
+      "sha256": "a06158888b7e6e3e2961edc17f14b58e41bcbe1c043a5833d8a52511f17f12bb",
+      "bytes": 1949
+    },
+    "originals/cupy/main/docs/source/reference/sparse.rst": {
+      "sha256": "7b9d7d512e15ec619448a964ace0f9fe3237a8ea8111246e755700b48f7577ab",
+      "bytes": 63
+    },
+    "originals/cupy/main/docs/source/reference/ndarray.rst": {
+      "sha256": "c12922f6b8c1568c927b2f79d0886f0fe36839b3024c98b697f0aaf8108d3467",
+      "bytes": 1988
+    },
+    "originals/cupy/main/cupy/fft/_fft.py": {
+      "sha256": "83eb75ab486464acd8c55ae8e5c9a71b5f5a760a294616ad2f85bbc78459a5a6",
+      "bytes": 42401
+    },
+    "originals/cupy/main/cupy/random/_permutations.py": {
+      "sha256": "5ab8692245ef3fdf23769cfaa3c38c1d6b325de8483969016d329b949c2131e0",
+      "bytes": 752
+    },
+    "originals/cupy/main/cupy/random/_kernels.py": {
+      "sha256": "785aadb55077973d2f3351e6eb70df647e37a71ec18569ed6ab9cb7ad44316cf",
+      "bytes": 31137
+    },
+    "originals/cupy/main/cupy/random/__init__.py": {
+      "sha256": "a8bb74b691cdd6ac3af9e4975689f8ae7263bf6d1d0361fa388dce97c710313c",
+      "bytes": 5516
+    },
+    "originals/cupy/main/cupy/random/_generator_api.pyx": {
+      "sha256": "5fba4ab0a897ab76a0b9ff9c972824ab67002d2f7d59a6e948e8cc505102d51c",
+      "bytes": 45483
+    },
+    "originals/cupy/main/cupy/random/_generator.py": {
+      "sha256": "f058cd63901314600dd1711f410abca27f8f7f222f28ca55dfd16111b32f9508",
+      "bytes": 49439
+    },
+    "originals/cupy/main/cupy/random/_distributions.py": {
+      "sha256": "de411eaf53fcc8d808ad20fbcc79c60c24fd775c69521c5a3e7a8c84f0bdb058",
+      "bytes": 32848
+    },
+    "originals/cupy/main/cupy/random/_sample.py": {
+      "sha256": "5a439f4db999e83bc3391dcf6da51f1ae6b7ed54a4d489cf61bbd3f94e393861",
+      "bytes": 8021
+    },
+    "originals/cupy/main/cupy/random/_bit_generator.pyx": {
+      "sha256": "9641e5427395edac2b1fe9ca918c334d5f95b336b2b1f85840944e4353ab18dc",
+      "bytes": 7069
+    },
+    "originals/cupy/main/cupy/random/cupy_distributions.cuh": {
+      "sha256": "24e96ea4989882e39588d7be43089ab3d0f183fb00938c261cb19d11a1a8ec5e",
+      "bytes": 3657
+    },
+    "originals/cupy/main/cupy/random/cupy_distributions.cu": {
+      "sha256": "9e652ef411c43f7455e6195534722bc273474f612f18a5d1f4eb1b35da03fd6a",
+      "bytes": 30156
+    },
+    "originals/cupy/main/cupy/linalg/_util.py": {
+      "sha256": "b5418d8d243fc5dff7ffc58d58dfc0457ce3763ac7a4642bc2ad0c9d738b6545",
+      "bytes": 5665
+    },
+    "originals/cupy/main/cupy/cuda/memory.pxd": {
+      "sha256": "4af038d0d72aa430ca8956cc9db4ee890aecff36cc09ca53ba0bc4c3ae57439f",
+      "bytes": 2996
+    },
+    "originals/cupy/main/cupy/cuda/stream.pxd": {
+      "sha256": "d3dd124eb4c5690f579e4a87273f2189893bc65d933f36aff145d09e81d2fcd5",
+      "bytes": 128
+    },
+    "originals/cupy/main/cupy/_indexing/insert.py": {
+      "sha256": "69320cfbbb2c964b7d602f3a7ef52ce8e5b015a3e979862da52b380c522cec74",
+      "bytes": 7944
+    },
+    "originals/cupy/main/cupy/_binary/elementwise.py": {
+      "sha256": "1b666e16de49f51b9fe0c3705a0a33f5df9d48e14e6dc81a76a581b9b6b3b6e7",
+      "bytes": 316
+    },
+    "originals/cupy/main/cupy/_core/_reduction.pxd": {
+      "sha256": "8d2173650540a4218aa7ddaf111a7b15bacc4a538a4e96ab1d20a26e1168ead1",
+      "bytes": 2328
+    },
+    "originals/cupy/main/cupy/_core/fusion.pyx": {
+      "sha256": "dceea44820cd5ea3e1ab2ea6f853746a688d68069d68dbb7f734251e1655ba64",
+      "bytes": 33782
+    },
+    "originals/cupy/main/cupy/_core/_carray.pxd": {
+      "sha256": "a2da163206c6f975de47956e8557ac000b53aa9ac55ffaeff673f40d3a26d923",
+      "bytes": 1404
+    },
+    "originals/cupy/main/cupy/_core/dlpack.pxd": {
+      "sha256": "406feb06d311fe05606cf5247304920fec1ed9eec075685ba6e3993f9fb01649",
+      "bytes": 2357
+    },
+    "originals/cupy/main/examples/stream/cusolver.py": {
+      "sha256": "b6a8da7395a2da27b2e3a59cf13d74c7f65b19659356765e71bb2930ac1af087",
+      "bytes": 662
+    },
+    "originals/cupy/main/examples/stream/cufft.py": {
+      "sha256": "7532f6eb921658811caed6665e39855313cc674411c6a520173bcad695ca3b21",
+      "bytes": 505
+    },
+    "originals/cupy/main/examples/stream/thrust.py": {
+      "sha256": "067fcab6d5730cb8f765f580af44b8bacee504ee8d68b89ccbd88a70fd4de3c9",
+      "bytes": 448
+    },
+    "originals/cupy/main/examples/stream/cupy_event.py": {
+      "sha256": "bfb9baa7111cc1254f35e64c3995489daea4a477670a6b4a51b6290ef14e6bdc",
+      "bytes": 802
+    },
+    "originals/cupy/main/examples/stream/map_reduce.py": {
+      "sha256": "2baa5a5b1f6b19bccaabca2af8e2b9ce54e13cf194a51ffdf363faeb9849bddd",
+      "bytes": 1305
+    },
+    "originals/cupy/main/examples/stream/curand.py": {
+      "sha256": "a5a9cb448cde2dee83bd4b7f385a55a91454cc3a1c1666837b33bbdba797d7ae",
+      "bytes": 308
+    },
+    "originals/cupy/main/examples/stream/cusparse.py": {
+      "sha256": "091b84fc260cf2b64d06a9b26466b74f03b802b3b177c7bc64ab8c0371ff9068",
+      "bytes": 802
+    },
+    "originals/cupy/main/examples/stream/cupy_kernel.py": {
+      "sha256": "a8e250c59cff6ad51a21c5af8e12a9cfcececd42b1f329777ff048e318d4a773",
+      "bytes": 486
+    },
+    "originals/cupy/main/examples/stream/cublas.py": {
+      "sha256": "e9d93daa214f1a2329e6a245adf9cb2c6b6c7b886cbeab43167e6fe68c0d6e01",
+      "bytes": 507
+    },
+    "originals/cupy/main/examples/stream/cupy_memcpy.py": {
+      "sha256": "e9f533d55f4aeda8723c070acbf11ea3a3be0f12f50e03d5892461544317cebb",
+      "bytes": 1498
+    },
+    "originals/cupy/main/examples/cutensor/contraction.py": {
+      "sha256": "5698b45e157ecc858cabebf5aff417dbcf518f594b9af71f3c4646ca093f30e0",
+      "bytes": 953
+    },
+    "originals/cupy/main/examples/cutensor/reduction.py": {
+      "sha256": "663135d5c2604aac84bb91f16ab49a0fe72f09d6ad4d315950841e31f79b84f7",
+      "bytes": 879
+    },
+    "originals/cupy/main/examples/cutensor/elementwise_binary.py": {
+      "sha256": "784294be7abad3514bf824c86e9fd15d44531b9c73a286cfb82dedf32a377eac",
+      "bytes": 955
+    },
+    "originals/cupy/main/examples/cutensor/elementwise_trinary.py": {
+      "sha256": "c9ccf09d0f9a82b6402d993bfea818d6402b024b70dc0088f23f7c9d5f77b7c8",
+      "bytes": 1166
+    },
+    "originals/gpytorch/main/docs/source/settings.rst": {
+      "sha256": "7837c8d2ae5d9fab0c75755956b5257f3b69eb028b9137ef5ab9e443c73428f9",
+      "bytes": 185
+    },
+    "originals/gpytorch/main/gpytorch/kernels/keops/__init__.py": {
+      "sha256": "0b13efc18c47d570d4b1599967573b0774e84616d57dc3d3ea7bf9cb9a53c546",
+      "bytes": 266
+    },
+    "originals/gpytorch/main/examples/03_Multitask_Exact_GPs/index.rst": {
+      "sha256": "e2c36ad28a79d710a357192aa6c265ae65b0e264e6060a26775a3f1fdf594277",
+      "bytes": 1603
+    },
+    "originals/gpytorch/main/examples/04_Variational_and_Approximate_GPs/index.rst": {
+      "sha256": "7bb4180d25deb1794466248c31405a11ebf0a7487726be2d7f03835a61e70c8e",
+      "bytes": 3490
+    },
+    "originals/openvino/main/.github/dockerfiles/docker_tag": {
+      "sha256": "0fa9b91fe974731ead930f56d7d95ba73c7878d060023a14e7f7ee86b493cd71",
+      "bytes": 9
+    }
+  },
+  "collections": {
+    "albumentationsx": {
+      "path": "sources/ml-gpu/albumentationsx.txt",
+      "sha256": "57b1456a8a3698ab18e8a9fb7c6c4df5890cbd0aa79210cb68023305bc765475",
+      "bytes": 614819,
+      "lines": 13643
+    },
+    "botorch": {
+      "path": "sources/ml-gpu/botorch.txt",
+      "sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "bytes": 505204,
+      "lines": 12153
+    },
+    "catboost": {
+      "path": "sources/ml-gpu/catboost.txt",
+      "sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "bytes": 506868,
+      "lines": 14188
+    },
+    "cuda_python": {
+      "path": "sources/ml-gpu/cuda_python.txt",
+      "sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "bytes": 363227,
+      "lines": 9625
+    },
+    "cupy": {
+      "path": "sources/ml-gpu/cupy.txt",
+      "sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "bytes": 464518,
+      "lines": 13524
+    },
+    "gensim": {
+      "path": "sources/ml-gpu/gensim.txt",
+      "sha256": "e3ca95b2609e0b26578e4520ce962fc7b33cc0ac51627d969542685471eca696",
+      "bytes": 494814,
+      "lines": 11601
+    },
+    "gpytorch": {
+      "path": "sources/ml-gpu/gpytorch.txt",
+      "sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "bytes": 615133,
+      "lines": 15647
+    },
+    "gymnasium": {
+      "path": "sources/ml-gpu/gymnasium.txt",
+      "sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "bytes": 687584,
+      "lines": 16927
+    },
+    "imbalanced_learn": {
+      "path": "sources/ml-gpu/imbalanced_learn.txt",
+      "sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "bytes": 247859,
+      "lines": 6898
+    },
+    "kornia": {
+      "path": "sources/ml-gpu/kornia.txt",
+      "sha256": "d47a0a6c0ef92e78031ee51cf22a27be5c8378d41ed1c57c8b934ecf0d4bcb21",
+      "bytes": 1900555,
+      "lines": 38540
+    },
+    "mmdetection": {
+      "path": "sources/ml-gpu/mmdetection.txt",
+      "sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "bytes": 921804,
+      "lines": 22226
+    },
+    "numba": {
+      "path": "sources/ml-gpu/numba.txt",
+      "sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "bytes": 888809,
+      "lines": 25817
+    },
+    "numpyro": {
+      "path": "sources/ml-gpu/numpyro.txt",
+      "sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "bytes": 1487184,
+      "lines": 39511
+    },
+    "openvino": {
+      "path": "sources/ml-gpu/openvino.txt",
+      "sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "bytes": 401481,
+      "lines": 10440
+    },
+    "pyro": {
+      "path": "sources/ml-gpu/pyro.txt",
+      "sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "bytes": 953757,
+      "lines": 25858
+    },
+    "rllib": {
+      "path": "sources/ml-gpu/rllib.txt",
+      "sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "bytes": 373797,
+      "lines": 8850
+    },
+    "sktime": {
+      "path": "sources/ml-gpu/sktime.txt",
+      "sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "bytes": 1594744,
+      "lines": 30913
+    },
+    "spacy": {
+      "path": "sources/ml-gpu/spacy.txt",
+      "sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "bytes": 511249,
+      "lines": 10745
+    },
+    "stable_baselines3": {
+      "path": "sources/ml-gpu/stable_baselines3.txt",
+      "sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "bytes": 595942,
+      "lines": 14765
+    },
+    "torchrl": {
+      "path": "sources/ml-gpu/torchrl.txt",
+      "sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "bytes": 1645430,
+      "lines": 40952
+    }
+  },
+  "authored_skill_compendium": "sources/ml-gpu/SpontAlign-Autoresearch-ML-GPU-Skills.txt"
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-verify-economic-accounting",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pymrio-0001",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 27,
+      "end_line": 50,
+      "url": "https://github.com/IndEcol/pymrio/blob/ed4084d4de78ac741aca38179375fe4d1033ae94/CITATION",
+      "file": "pymrio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "url": "https://github.com/PSLmodels/Tax-Calculator/blob/3ae49a2216b0bbb1ec1be388623d272f9c7fc7ae/docs/api/calculator.md",
+      "file": "tax_calculator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tax_calculator-0005",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1097,
+      "end_line": 1309,
+      "url": "https://github.com/PSLmodels/Tax-Calculator/blob/3ae49a2216b0bbb1ec1be388623d272f9c7fc7ae/docs/api/records.md",
+      "file": "tax_calculator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quantecon-0003",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 140,
+      "end_line": 235,
+      "url": "https://github.com/QuantEcon/QuantEcon.py/blob/8c85f1b2bdb8410b50093cc9ed0bc2c2155334e9/README.md",
+      "file": "quantecon.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

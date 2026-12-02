@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify CSV, JSONL, Parquet and Arrow interchange"
+  short_description: "Verify CSV, JSONL, Parquet and Arrow interchange"
+  default_prompt: "Use $sa-dgv-verify-data-interchange to test whether serialization preserves the research data contract."

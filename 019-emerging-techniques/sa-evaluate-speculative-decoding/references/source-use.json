@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evaluate-speculative-decoding",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "lookahead.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "6a5b9dd88eb83023948fb4d5cb07d114c7072fe93b40d47d022d752df385b5e9"
+    },
+    {
+      "resource": "medusa.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0c4ebba2e16d9d863d5b8f8f2c7ed1eb383d1a1dd4d3ef759b8d14c7e41cffba"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c5b325946c1b8f0f850a9ddcd8ffbb977dcaafea1fc6c024c5100b2f8c09d3a1"
+    }
+  ]
+}

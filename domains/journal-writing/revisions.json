@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "version": "2.19.0",
+  "snapshot": "sources/journal-writing/guidance-before-v2.19.0.zip",
+  "snapshot_sha256": "ca81bc8afc6cf49c18de680cf5ca5c2ec3f84478f0cf021ff459ea62a21983f1",
+  "files": {
+    ".claude-plugin/marketplace.json": {
+      "before_sha256": "19270e357738a2c575d4d89a98ddd23aba7300ebc373423cd8a69c5a40e591e7",
+      "after_sha256": "80aea639cf9112d51af654d005e0ee3dd3f5938d2caf6c147b6fe64b73068e6c"
+    },
+    ".gitattributes": {
+      "before_sha256": "66691151f74b408e0110b3e68cba60e7199f401a3d05f38064ccdb4a4f444465",
+      "after_sha256": "7f146c7385d662a30ddb883aada521b4ec9ee644b9e2344d2aa9d2dda2757c11"
+    },
+    ".github/workflows/validate.yml": {
+      "before_sha256": "d6e93475fc37a0fe0cebb21ca8e759a1ae7b244d7a48005417127037ec6bfc91",
+      "after_sha256": "c16999d8d5d5935f3878498d0e7ebf30a5d79b04eb3c76dc6a7d928044719077"
+    },
+    "0-autoresearch-skill/sa-lead-research/SKILL.md": {
+      "before_sha256": "e42e45eb48b39bb6607116243a34a04dfcbb0c492be5b92f729495d51401c555",
+      "after_sha256": "0708d5ee812f302cd64c8dee59cfa624319ec94c097128eee93d62e531e6c94b"
+    },
+    "20-ml-paper-writing/sa-prepare-research-submissions/SKILL.md": {
+      "before_sha256": "abdcdea810fb3ebaa87a7f74f7f08ee76f48b6f1c0f805e97695ace54b99c3f5",
+      "after_sha256": "a99b55b87769fe07ecb6d326babdf8d829eae8a63e97546a0cf0e47ba16cc113"
+    },
+    "20-ml-paper-writing/sa-write-evidence-manuscripts/SKILL.md": {
+      "before_sha256": "1241d1c4ba16d1c9cdb1118d491fbaa36d50f257ae06884bf8c1267a38493127",
+      "after_sha256": "95f6c187678446f3aeacc7e42f951316691643fc267f35c7b95f7f1074fb2da4"
+    },
+    "CITATION.cff": {
+      "before_sha256": "5c0ddbc3f43b9613d15e2ac4de5cbee429aa2b23498977a67db54a54279e5f3a",
+      "after_sha256": "06525d2eebbb5e28ce80fdf7da9aa4f4cf94c30cd1942861ca318558006bd300"
+    },
+    "CLAUDE.md": {
+      "before_sha256": "9366eaa2ddb56f4e7b8d306e644d6a76a7de63e5fc6a1f94ff1d43134a3f9824",
+      "after_sha256": "743d3b33a5f952cde35372eb182a0d7358dc309535bc2d6a3bfc24dddc4a7d41"
+    },
+    "README.md": {
+      "before_sha256": "13ed1ef368bed88489a94651fd7d95c585169effc4b3066f10f7fe9905af73ca",
+      "after_sha256": "72fa4bd70de94caa3815e479a0544bd29e70fce00d73781e09b8067b8eef0061"
+    },
+    "catalog.json": {
+      "before_sha256": "a60c7f484f8794e1820a9ed35ecd4fd9439d690370b177ddbec5f22dcf650a2c",
+      "after_sha256": "20ee9bebed1700f363e300faf15dab79341daa50677c2b3725abb3feebf6498f"
+    },
+    "docs/SKILL_INDEX.md": {
+      "before_sha256": "9f4e5cb61b6b8f7ceb5788288d0cfd770b9172e273e1a4281aab7561576cbbfc",
+      "after_sha256": "284900d7cfded55ff617ff33ff345e677b837733c3482b66daedf110be7ebb4f"
+    },
+    "docs/VALIDATION.md": {
+      "before_sha256": "34a003a4b55015b0ecf4ad3380659f04c2d4207bc3cb6938282fb51ccfd2e5d1",
+      "after_sha256": "43b1b08f1b1c451d3a3d0a1254d3e37117202a225ae920cc7b6d4d8b918d54ad"
+    },
+    "docs/build-summary.json": {
+      "before_sha256": "a1f64b465243f99194fc884d49f45ca79c53f0602f7cd952908afaef8bcc8d0f",
+      "after_sha256": "bc0f544a6dac9097f4c4e14951d81268cf65da2a0dea473a405546a69ef8470b"
+    },
+    "docs/installer-test-results.txt": {
+      "before_sha256": "c01339d42bb2df2107507ea0dc13c830ef7e0f1813921db2fb745fbee295ece1",
+      "after_sha256": "0033e8a04d4cfc3b47da8141158b51ddbf83a811b3e2f617c9d50bd623adbca0"
+    },
+    "docs/release-validation.json": {
+      "before_sha256": "7b656a1aa27b3c7c1d4dbd026dcd8dc9cb53cc20a638702a1c6431a3bf9fbd59",
+      "after_sha256": "c0df31df0c2f97e4590f3dee5dd28cd7d3e09b7fe302329c57310051dfd33a55"
+    },
+    "domains/release-counts.json": {
+      "before_sha256": "3241c83dc9b4cd374ffb03d6b577ca572797b914c7efbf39070e6492555a94f9",
+      "after_sha256": "e2d05508bcdc0c6b5d632ea46b315452fc02583fe9b8731c8b35ac50b34b9b79"
+    },
+    "domains/release-review.json": {
+      "before_sha256": "7b656a1aa27b3c7c1d4dbd026dcd8dc9cb53cc20a638702a1c6431a3bf9fbd59",
+      "after_sha256": "c0df31df0c2f97e4590f3dee5dd28cd7d3e09b7fe302329c57310051dfd33a55"
+    },
+    "migration.json": {
+      "before_sha256": "82ad8a1441d67023235d6c5fa38ade9fb850792efbe9d9f3f7bed59e60f53b88",
+      "after_sha256": "7ee45fa8b9d34b5f90a4d71b6276491513cc8873fb143fea38fd8919802a5c77"
+    },
+    "package.json": {
+      "before_sha256": "53fd022b65225d1f993c85521d17c9437c4edb06df8b554025d1fee05ab307b5",
+      "after_sha256": "7f2e18c9aecb99ba5f4b30d1b8779ceed86bf9266ea33e576203184d693fcba7"
+    },
+    "packages/spontalign-autoresearch/package.json": {
+      "before_sha256": "cead14d8463cebea05e023d53279ede10e5ff4297f4824e2e366c07a6d22641d",
+      "after_sha256": "99d5750bb5d6d9a84fda33b1b6ff6b50e92c01dd90c70317c6296ac277e290cb"
+    },
+    "scripts/revision_records.py": {
+      "before_sha256": "0d069a701e14ef7021875c1e813914d761f8814d798e20b4362c7b45609657d5",
+      "after_sha256": "8b89387348f2df23267a9d61e84e5fa8c4b0d27821ed9f41f72b594139bfd9c5"
+    },
+    "scripts/validate_agent_security_module.py": {
+      "before_sha256": "52518ffe91a73f83e0c1484628e0483d5da141de8a20e5ca60b63a503f881563",
+      "after_sha256": "95a8a9daa1a7588f280f6d58f138a14193b0b884042f71835d6b5771143dddb3"
+    },
+    "sources/SpontAlign-Agent-Security-ML-Skills.txt": {
+      "before_sha256": "18c4ce416d0921a2e18f0f65705d1e60fc66dfc252716d3c64a0bbc6c8fec672",
+      "after_sha256": "cdfb461723d560142f3c4e73c1fdd59788615c6eecc5cb09bc249dd083015d38"
+    },
+    "sources/SpontAlign-Autoresearch-Skills.txt": {
+      "before_sha256": "2497ec14abc3d556c56a1557efec0a0c1014e1b206d30a5393be48785ecf7103",
+      "after_sha256": "c7afcd1de0d8ece09c10543cff823918acbb5960c94a6b48c10768e38cbe1abc"
+    },
+    "sources/ml-gpu/SpontAlign-Autoresearch-ML-GPU-Skills.txt": {
+      "before_sha256": "273c04aa08f3c2ede56b83cb253d1f4365780841131c2f9d11e5ddd89828b458",
+      "after_sha256": "cdb74442dadedcbc4fef35704c84e8059b2437bcd60d794769c3aee7a467a062"
+    },
+    "tests/installer.test.js": {
+      "before_sha256": "7eaec6524a406e63edaad1c541b6c7c27c15297b83515d744baf8d58057de9c6",
+      "after_sha256": "959258c25875f95b2271f452c8b94c6df5544893ad8ce2eaa00a31824d0b1855"
+    }
+  }
+}

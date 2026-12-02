@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandas-0009",
+      "file": "pandas.txt",
+      "source_path": "doc/source/user_guide/io.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1/doc/source/user_guide/io.rst",
+      "reported_payload_sha256": "b03dc8322d7e7e9286f1b8ed939e87d7d06de4cb34db1dafdae728da7fe28cf7",
+      "start_line": 5348,
+      "end_line": 12092,
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pandas-dev/pandas",
+        "ref": "v3.1.1",
+        "commit": "3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1",
+        "version_identity": "v3.1.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 5348,
+      "excerpt_end_line": 5397,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandas-0011",
+      "file": "pandas.txt",
+      "source_path": "doc/source/user_guide/missing_data.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1/doc/source/user_guide/missing_data.rst",
+      "reported_payload_sha256": "95b4776a244742c008106833cdb5f14eb55088bd120d790e6e2781efa686ab45",
+      "start_line": 13208,
+      "end_line": 13961,
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pandas-dev/pandas",
+        "ref": "v3.1.1",
+        "commit": "3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1",
+        "version_identity": "v3.1.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 13208,
+      "excerpt_end_line": 13257,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0003",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "start_line": 226,
+      "end_line": 439,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 226,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0008",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/expressions/missing-data.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/expressions/missing-data.md",
+      "reported_payload_sha256": "0c3dfd0ccdcbb7542289eae9b739a1e473fd171a9f5014f66901d70637b992f2",
+      "start_line": 984,
+      "end_line": 1172,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 984,
+      "excerpt_end_line": 1033,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyarrow-0005",
+      "file": "pyarrow.txt",
+      "source_path": "docs/source/python/data.rst",
+      "url": "https://github.com/apache/arrow/blob/9e5d6978e9acf372cc989aaaf94e863fe8582c90/docs/source/python/data.rst",
+      "reported_payload_sha256": "ee4095a2b4d3101e9459f5101d8d9ead887115068850714a86bb964ec5d84597",
+      "start_line": 3075,
+      "end_line": 4068,
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "source_pin": {
+        "kind": "git",
+        "repository": "apache/arrow",
+        "ref": "apache-arrow-26.0.1",
+        "commit": "9e5d6978e9acf372cc989aaaf94e863fe8582c90",
+        "version_identity": "apache-arrow-26.0.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 3075,
+      "excerpt_end_line": 3124,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyarrow-0006",
+      "file": "pyarrow.txt",
+      "source_path": "docs/source/python/dataset.rst",
+      "url": "https://github.com/apache/arrow/blob/9e5d6978e9acf372cc989aaaf94e863fe8582c90/docs/source/python/dataset.rst",
+      "reported_payload_sha256": "02e45ee05b5f1d0feafa96031002304fe555505b9afdbb1efb32a02d6fa031f2",
+      "start_line": 4078,
+      "end_line": 4944,
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "source_pin": {
+        "kind": "git",
+        "repository": "apache/arrow",
+        "ref": "apache-arrow-26.0.1",
+        "commit": "9e5d6978e9acf372cc989aaaf94e863fe8582c90",
+        "version_identity": "apache-arrow-26.0.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 4078,
+      "excerpt_end_line": 4127,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

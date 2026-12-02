@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-design-evaluation-protocols",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "stable_baselines3:27",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 10993,
+      "end_line": 11144,
+      "source_label": "stable_baselines3/common/evaluation.py",
+      "excerpt_sha256": "2e3be61a4edb606bebc275fb6d6310544d8e5e2df8c292bbff237ac25fe65428",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sktime:13",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 20616,
+      "end_line": 20967,
+      "source_label": "examples/forecasting/window_splitters.ipynb",
+      "excerpt_sha256": "ca5b8a3d133991bba39543db71e2350ff2e5513b23207afd9c5d5b895f425574",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gpytorch:2",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/gpytorch.txt",
+      "source_sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "start_line": 2026,
+      "end_line": 2324,
+      "source_label": "examples/01_Exact_GPs/Simple_GP_Regression.ipynb",
+      "excerpt_sha256": "bac4e38bfdb96294addee98448b0ae9d263ee8a040e509708bd59c1a4e9c9612",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

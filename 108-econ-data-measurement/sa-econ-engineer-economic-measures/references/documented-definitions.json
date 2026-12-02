@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-engineer-economic-measures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "marginaleffects-0009",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 2370,
+      "end_line": 3186,
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "file": "marginaleffects.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tsibble-0004",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 316,
+      "end_line": 368,
+      "url": "https://cran.r-project.org/src/contrib/tsibble_1.2.0.tar.gz#man/has_gaps.Rd",
+      "file": "tsibble.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels-0015",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 3658,
+      "end_line": 3870,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/examples/python/stationarity_detrending_adf_kpss.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-form-data-hypotheses",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pandera-0001",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 21,
+      "end_line": 335,
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/checks.md",
+      "title": "docs/source/checks.md",
+      "file": "pandera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "polars-0001",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 21,
+      "end_line": 237,
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "title": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "file": "polars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

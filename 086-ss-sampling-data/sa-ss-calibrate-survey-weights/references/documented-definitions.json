@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-calibrate-survey-weights",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "survey-0004",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 128,
+      "end_line": 487,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/calibrate.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0008",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cobalt-0004",
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "start_line": 394,
+      "end_line": 576,
+      "url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz#man/bal.tab.Rd",
+      "file": "cobalt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cobalt-0007",
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "start_line": 889,
+      "end_line": 1268,
+      "url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz#vignettes/love.plot.Rmd",
+      "file": "cobalt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

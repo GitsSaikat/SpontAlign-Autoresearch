@@ -1,0 +1,52 @@
+{
+  "source_pins": {
+    "adversarial_robustness_toolbox": [
+      {
+        "component": "main",
+        "repository": "https://github.com/Trusted-AI/adversarial-robustness-toolbox.git",
+        "commit": "3011c66d1c0010de802f77a1b3e20f6bab2faaa6",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:41.594677+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/3011c66d1c0010de802f77a1b3e20f6bab2faaa6/pyproject.toml",
+            "component": "main",
+            "sha256": "4f66e1a97c5ea5f3dd40c0d66e3a99e0e930889ad31c80930da27634291bb764",
+            "git_object_id": "7425ce54f8ad3e28c539b4a12480b9203a0e481c",
+            "retrieved_at": "2026-11-06T20:26:42.555415+00:00",
+            "original": "originals/adversarial_robustness_toolbox/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "adversarial_robustness_toolbox": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/3011c66d1c0010de802f77a1b3e20f6bab2faaa6/LICENSE",
+        "component": "main",
+        "sha256": "5c9c7727ba609f7287927f597481c2f69cbf645b170c67198085503f7d18edff",
+        "git_object_id": "874092c1e1fb7fd9ce3165598a1bfb3356f1f3e3",
+        "retrieved_at": "2026-11-06T20:26:42.529618+00:00",
+        "original": "originals/adversarial_robustness_toolbox/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "adversarial_robustness_toolbox:4",
+    "adversarial_robustness_toolbox:34",
+    "adversarial_robustness_toolbox:50",
+    "adversarial_robustness_toolbox:71"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

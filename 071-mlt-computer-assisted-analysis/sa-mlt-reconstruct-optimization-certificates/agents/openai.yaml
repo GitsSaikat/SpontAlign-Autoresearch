@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconstruct optimization proof certificates"
+  short_description: "Reconstruct optimization proof certificates"
+  default_prompt: "Use $sa-mlt-reconstruct-optimization-certificates to turn numerical dual evidence into a checkable exact optimization argument when possible."

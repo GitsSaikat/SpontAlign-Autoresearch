@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-design-wave-optics-sampling",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "waveprop:2",
+      "role": "definition",
+      "use_for": "design wave-optics sampling and propagation",
+      "source_file": "sources/photonics/waveprop.txt",
+      "source_sha256": "e000b8ff997b93925ae65d0a72e2bdc3e192e64c5720355a2b228af835638548",
+      "start_line": 1,
+      "end_line": 81,
+      "source_label": "bandlimiting_angular_spectrum.py",
+      "excerpt_sha256": "9c4aff1a49285ac264a59c0d43067b6027059dab2cbfc82678610cb07fbf5a9b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "waveprop:3",
+      "role": "definition",
+      "use_for": "design wave-optics sampling and propagation",
+      "source_file": "sources/photonics/waveprop.txt",
+      "source_sha256": "e000b8ff997b93925ae65d0a72e2bdc3e192e64c5720355a2b228af835638548",
+      "start_line": 82,
+      "end_line": 187,
+      "source_label": "off_axis.py",
+      "excerpt_sha256": "abb66ca6dfb95040ba7dd88a38b4511ad0ebd9ccc81d9a0506e2e3e4aa250945",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "poppy:2",
+      "role": "definition",
+      "use_for": "design wave-optics sampling and propagation",
+      "source_file": "sources/photonics/poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "start_line": 272,
+      "end_line": 401,
+      "source_label": "Fresnel Propagation — poppy vdev",
+      "excerpt_sha256": "7f83a54e2f99b2ef8c9fbccac4150860c6d116557954c8378c731c77abdac890",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "aotools:4",
+      "role": "definition",
+      "use_for": "design wave-optics sampling and propagation",
+      "source_file": "sources/photonics/aotools.txt",
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "start_line": 1,
+      "end_line": 83,
+      "source_label": "Normalised Fourier Transforms — AOtools 1.0.6+34.gb8324e1.dirty documentation",
+      "excerpt_sha256": "819c54cf479e29ce072342c073b5f7e99f69fb7f2050236a51ee224009bd0d06",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

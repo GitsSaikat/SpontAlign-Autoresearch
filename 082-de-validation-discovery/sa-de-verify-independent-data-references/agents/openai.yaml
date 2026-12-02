@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify pipelines against independent references"
+  short_description: "Verify pipelines against independent references"
+  default_prompt: "Use $sa-de-verify-independent-data-references to check scientific transformations through a small implementation with different failure modes."

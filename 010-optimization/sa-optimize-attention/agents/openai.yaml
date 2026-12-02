@@ -1,0 +1,4 @@
+interface:
+  display_name: "Optimize attention kernels"
+  short_description: "Optimize attention kernels"
+  default_prompt: "Use $sa-optimize-attention to Select and benchmark a compatible fused or native attention implementation."

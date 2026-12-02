@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-sequence-space-equilibria",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sequence_jacobian-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sequence_jacobian.txt",
+      "source_sha256": "11fc79dea8168cac32fc8f660015edb68f205f1d48a08d68bab747c09ff9be92",
+      "start_line": 336,
+      "end_line": 548,
+      "source_label": "rbc.py",
+      "excerpt_sha256": "854e75c7334b25d078b626391a0b72eef69e324ae01af9b38c97d605e55163cd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence_jacobian-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sequence_jacobian.txt",
+      "source_sha256": "11fc79dea8168cac32fc8f660015edb68f205f1d48a08d68bab747c09ff9be92",
+      "start_line": 142,
+      "end_line": 196,
+      "source_label": "block.py",
+      "excerpt_sha256": "a3682de6cf3118a8af6b41720066db2092804d12dbbe57fe07175580541d00fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "source_label": "ConsumptionSavingModels.pdf",
+      "excerpt_sha256": "089808d1d2d8ec773540bfceb624af3a42afce72635850b52a2518f547e3d3f7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 1765,
+      "end_line": 2401,
+      "source_label": "Simulation-Intro.ipynb",
+      "excerpt_sha256": "a4980933e321f498a19468f1a717f7e5656c5ea827951df8892d4f183dce2eed",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

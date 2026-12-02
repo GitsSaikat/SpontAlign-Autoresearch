@@ -1,0 +1,3 @@
+# Scientific decision card: Identity and conventions
+
+Define chemical entities beyond formula: charge, spin, stereochemistry, protonation, tautomer, conformer, phase, solvent and aggregation. Test round-trip atom mapping, bond perception and units on tiny examples. Preserve raw sample/structure records, batch and calibration lineage. Energy per particle, mole, formula unit and cell require explicit normalization; electronic, thermal and free energies differ. Concentrations and activities require standard states. Unit conversion alone cannot reconcile a different physical system or reference electrode.

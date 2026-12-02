@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-evaluate-plasma-regimes",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "plasmapy:12",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 3294,
+      "end_line": 3585,
+      "url": "https://github.com/PlasmaPy/PlasmaPy/blob/584813aaa176b94f110e5bff20dacabe4778f646/src/plasmapy/dispersion/analytical/stix_.py",
+      "file": "plasmapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "plasmapy:15",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 3586,
+      "end_line": 4607,
+      "url": "https://github.com/PlasmaPy/PlasmaPy/blob/584813aaa176b94f110e5bff20dacabe4778f646/src/plasmapy/diagnostics/thomson.py",
+      "file": "plasmapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pint:13",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 517,
+      "end_line": 618,
+      "url": "https://github.com/hgrecco/pint/blob/5eba2c87f340e1fad53bfbeb554c9d07e17d1917/docs/user/angular_frequency.rst",
+      "file": "pint.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pint:4",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "url": "https://github.com/hgrecco/pint/blob/5eba2c87f340e1fad53bfbeb554c9d07e17d1917/docs/user/quantity-to.rst",
+      "file": "pint.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "astropy:34",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3021,
+      "end_line": 3257,
+      "url": "https://github.com/astropy/astropy/blob/d9643fbb5686a3f509a3486aaefdcd56b9382ecc/docs/modeling/units.rst",
+      "file": "astropy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

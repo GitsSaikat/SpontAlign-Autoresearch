@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-validate-optical-gradients",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "tidy3d:3",
+      "role": "definition",
+      "use_for": "validate optical sensitivities and adjoints",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 340,
+      "end_line": 1197,
+      "source_label": "Inverse design optimization of a mode converter — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "f6ae48a93ba9766203d76fb7f35014060e554e4d31c9ea5271d9a79a031140ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidy3d:4",
+      "role": "definition",
+      "use_for": "validate optical sensitivities and adjoints",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 1198,
+      "end_line": 2032,
+      "source_label": "Inverse design optimization of a waveguide taper — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "6c66ce47ab51e1abe2bef442b2ecddd215778bad028a6abe3de0aebd850b6ae1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ceviche:6",
+      "role": "definition",
+      "use_for": "validate optical sensitivities and adjoints",
+      "source_file": "sources/photonics/ceviche.txt",
+      "source_sha256": "4e4b8150b43efad2d2969d1e07918de53657dd533d473544288a5b059d126e10",
+      "start_line": 467,
+      "end_line": 557,
+      "source_label": "autograd_fft.py",
+      "excerpt_sha256": "785fd5122fc4c8b84d80b5946cb2e4a17486b211f08b2a4bf154b13ecc8e1b97",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ceviche:7",
+      "role": "definition",
+      "use_for": "validate optical sensitivities and adjoints",
+      "source_file": "sources/photonics/ceviche.txt",
+      "source_sha256": "4e4b8150b43efad2d2969d1e07918de53657dd533d473544288a5b059d126e10",
+      "start_line": 558,
+      "end_line": 750,
+      "source_label": "optimize_1_3.py",
+      "excerpt_sha256": "69efa84ad56a50710599886eaaf6d0b2de9e8de656d21f80eec22f8f6726a1f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "torcwa:5",
+      "role": "definition",
+      "use_for": "validate optical sensitivities and adjoints",
+      "source_file": "sources/photonics/torcwa.txt",
+      "source_sha256": "520c0978b1d4473dab56b52d8eead69b5596ea55004a4b91139ed73b644b7bf4",
+      "start_line": 1,
+      "end_line": 112,
+      "source_label": "Example3.ipynb",
+      "excerpt_sha256": "e6c4b147b2022730f99e231df6a42a567225e7e8533fd074e4d3d06a537dd339",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-model-key-routing",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qkdnetsim-0044",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1134,
+      "end_line": 1198,
+      "url": "https://github.com/QKDNetSim/qkdnetsim/blob/54d9978d90bc44b6e2e5f2b80932729de311ed09/doc/figures/pdfs/sim-key-relay.pdf",
+      "title": "doc/figures/pdfs/sim-key-relay.pdf",
+      "file": "qkdnetsim.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence-0414",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 8028,
+      "end_line": 8042,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/sequence/entanglement_management/purification/bbpssw_bds.py",
+      "title": "BBPSSW_BDS.purification_res(self) -> tuple[float, npt.NDArray]",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

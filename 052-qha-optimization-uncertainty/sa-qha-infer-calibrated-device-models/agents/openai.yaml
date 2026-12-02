@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infer calibrated device models"
+  short_description: "Infer calibrated device models"
+  default_prompt: "Use $sa-qha-infer-calibrated-device-models to fit device parameters while accounting for uncertainty and model discrepancy."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish datasets with explicit commit boundaries"
+  short_description: "Publish datasets with explicit commit boundaries"
+  default_prompt: "Use $sa-de-publish-datasets-atomically to avoid exposing partial multi-file outputs or advancing state before publication succeeds."

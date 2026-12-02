@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-confirm-physical-discoveries",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scipy:12",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:21",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/sparse.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "emcee:4",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 170,
+      "end_line": 892,
+      "url": "https://github.com/dfm/emcee/blob/bf4dbcfbfc4d5bee8047673369cb7f55309dad57/src/emcee/ensemble.py",
+      "file": "emcee.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "root:67",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 5442,
+      "end_line": 5544,
+      "url": "https://github.com/root-project/root/blob/9365bf37a4b7c5a0386d4e214f8f09da6115b8fa/roofit/roostats/inc/RooStats/TestStatSampler.h",
+      "file": "root.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

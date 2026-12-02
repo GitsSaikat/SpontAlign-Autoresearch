@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-functional-enrichment",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "clusterProfiler:8",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 206,
+      "end_line": 286,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/clusterProfiler_4.20.3.tar.gz#man/enrichGO.Rd",
+      "file": "clusterProfiler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "clusterProfiler:11",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 121,
+      "end_line": 205,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/clusterProfiler_4.20.3.tar.gz#man/GSEA.Rd",
+      "file": "clusterProfiler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gseapy:8",
+      "source_sha256": "9b93ae88de9123c8647c36a84ff11d54e7ae87f1ca65d7935c62096d7c7b4aab",
+      "start_line": 364,
+      "end_line": 2059,
+      "url": "https://github.com/zqfang/GSEApy/blob/fedb6015200adc21ed06cb2ca143ca272373a240/docs/gseapy_example.ipynb",
+      "file": "gseapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gseapy:7",
+      "source_sha256": "9b93ae88de9123c8647c36a84ff11d54e7ae87f1ca65d7935c62096d7c7b4aab",
+      "start_line": 2060,
+      "end_line": 2463,
+      "url": "https://github.com/zqfang/GSEApy/blob/fedb6015200adc21ed06cb2ca143ca272373a240/docs/gseapy_tutorial.rst",
+      "file": "gseapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

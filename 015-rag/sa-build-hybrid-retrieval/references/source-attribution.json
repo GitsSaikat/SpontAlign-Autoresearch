@@ -1,0 +1,79 @@
+{
+  "source_pins": {
+    "gensim": [
+      {
+        "component": "main",
+        "repository": "https://github.com/piskvorky/gensim.git",
+        "commit": "37f90ec121eb7cd401448a947e80953e0c53ccdc",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:40.311318+00:00"
+      }
+    ],
+    "spacy": [
+      {
+        "component": "main",
+        "repository": "https://github.com/explosion/spaCy.git",
+        "commit": "7ff14d4da84817f84c32b980882178ddacc066a1",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:37.830432+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "gensim": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/piskvorky/gensim/blob/37f90ec121eb7cd401448a947e80953e0c53ccdc/CITATION.cff",
+        "component": "main",
+        "sha256": "93c16cd2f80f9eb988c62586122045b20c04c334aa442324ce1e400c9092fe88",
+        "git_object_id": "ed3be503f02732c7123781d67e952450da968677",
+        "retrieved_at": "2026-11-06T02:17:41.255789+00:00",
+        "original": "originals/gensim/main/CITATION.cff"
+      },
+      {
+        "path": "COPYING",
+        "url": "https://github.com/piskvorky/gensim/blob/37f90ec121eb7cd401448a947e80953e0c53ccdc/COPYING",
+        "component": "main",
+        "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+        "git_object_id": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
+        "retrieved_at": "2026-11-06T02:17:41.258990+00:00",
+        "original": "originals/gensim/main/COPYING"
+      }
+    ],
+    "spacy": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/explosion/spaCy/blob/7ff14d4da84817f84c32b980882178ddacc066a1/CITATION.cff",
+        "component": "main",
+        "sha256": "faa2329751b8e28a1d12ea59545c3101fa778fd4d7784d53a13ce502fdec2472",
+        "git_object_id": "88c05b2a3e3188851348fd3931a86380b759b58f",
+        "retrieved_at": "2026-11-06T02:17:38.566354+00:00",
+        "original": "originals/spacy/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/explosion/spaCy/blob/7ff14d4da84817f84c32b980882178ddacc066a1/LICENSE",
+        "component": "main",
+        "sha256": "3f4378e67708fecacd3e27651c8bc0f977cf20789e19da0d81a2840e7cf573a2",
+        "git_object_id": "6cb7810c6ee4ca32c79e68b9f39fbbce2183243a",
+        "retrieved_at": "2026-11-06T02:17:38.570531+00:00",
+        "original": "originals/spacy/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

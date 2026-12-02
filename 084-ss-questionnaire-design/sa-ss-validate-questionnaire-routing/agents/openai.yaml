@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate questionnaire routing and codebooks"
+  short_description: "Validate questionnaire routing and codebooks"
+  default_prompt: "Use $sa-ss-validate-questionnaire-routing to verify eligibility, skip logic and variable semantics before fielding an instrument."

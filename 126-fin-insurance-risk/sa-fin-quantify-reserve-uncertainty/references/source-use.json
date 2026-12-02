@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-quantify-reserve-uncertainty",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "chainladder_python:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/chainladder_python.txt",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 8659,
+      "end_line": 8719,
+      "source_label": "docs/gallery/plot_bootstrap_comparison.ipynb",
+      "excerpt_sha256": "9bcba1d6aa0f10a100f8fb811fc8737937ff112a3e5c373c1030c1e054d66c0c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chainladder_python:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/chainladder_python.txt",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 7968,
+      "end_line": 8485,
+      "source_label": "chainladder/methods/mack.py",
+      "excerpt_sha256": "f9cfdde4a2ac60b74924e8bf379be2a5a9fd605c50c484bc3e8f7939dada0b05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "actuar:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/actuar.txt",
+      "source_sha256": "ac4a5aa20279a52f0aca164f8eba8da74c669c01dc77d59fa76897fb6a06d6bf",
+      "start_line": 112,
+      "end_line": 2108,
+      "source_label": "inst/doc/distributions.Rnw",
+      "excerpt_sha256": "109e5c8b20deecc0f820ad950501e1e58a8398929a3de58183c3309ece66055e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "actuar:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/actuar.txt",
+      "source_sha256": "ac4a5aa20279a52f0aca164f8eba8da74c669c01dc77d59fa76897fb6a06d6bf",
+      "start_line": 2121,
+      "end_line": 3302,
+      "source_label": "inst/doc/distributions.pdf",
+      "excerpt_sha256": "4f7309df9243071103a7b77644e63c6db2e2002136c1db84e41752264861471e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

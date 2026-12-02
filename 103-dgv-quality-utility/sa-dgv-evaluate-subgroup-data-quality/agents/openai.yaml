@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate subgroup and conditional data quality"
+  short_description: "Evaluate subgroup and conditional data quality"
+  default_prompt: "Use $sa-dgv-evaluate-subgroup-data-quality to test whether aggregate quality hides harmful or scientifically important subgroup errors."

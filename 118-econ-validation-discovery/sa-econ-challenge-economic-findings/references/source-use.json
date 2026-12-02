@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-challenge-economic-findings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sensemakr-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 521,
+      "end_line": 765,
+      "source_label": "man/ovb_contour_plot.Rd",
+      "excerpt_sha256": "85171e84a67994aa45eb7240eabb9c951f0efea697f7435ab215da0077790396",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 771,
+      "end_line": 877,
+      "source_label": "man/partial_r2.Rd",
+      "excerpt_sha256": "b3366a73e4b1c6986afa1d40f50644b34d3336c0c55dac8c6ed71bcb9131c178",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/HonestDiD.txt",
+      "source_sha256": "f28a5acf7187d84c3ec5db5cb8c4be42df4ed5e456555fc7febf4b8a9dbbc2be",
+      "start_line": 152,
+      "end_line": 215,
+      "source_label": "man/createSensitivityPlot.Rd",
+      "excerpt_sha256": "b1ab0047e179af13ce1bb68a98c33c76f68437df3c98e5b87cee9a8a211f105a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/HonestDiD.txt",
+      "source_sha256": "f28a5acf7187d84c3ec5db5cb8c4be42df4ed5e456555fc7febf4b8a9dbbc2be",
+      "start_line": 221,
+      "end_line": 320,
+      "source_label": "man/createSensitivityResults.Rd",
+      "excerpt_sha256": "8c979840063c59b14df5fee1ff403e3c7d011034a429d233a915a6617912c3f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/arch.txt",
+      "source_sha256": "f204f27fd423686e4246a3f80e838f64f50d924ff3df38553c2824b49c4f2fb2",
+      "start_line": 377,
+      "end_line": 407,
+      "source_label": "bootstrap.rst",
+      "excerpt_sha256": "41cf6ef9d1764268e5d1c302caf173bb82ee1d311c44ad2c47deb084cc7d182f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/arch.txt",
+      "source_sha256": "f204f27fd423686e4246a3f80e838f64f50d924ff3df38553c2824b49c4f2fb2",
+      "start_line": 944,
+      "end_line": 1175,
+      "source_label": "bootstrap_examples.ipynb",
+      "excerpt_sha256": "3d004522eac182c5784588a84892e339781a464aeccc456f097f13d5374e38da",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-simulate-electromagnetic-devices",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "palace-0216",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5949,
+      "end_line": 5956,
+      "source_label": "[Ports and surface currents](#Ports-and-surface-currents)",
+      "excerpt_sha256": "b098c55417255035ea40f1d0c5bb0313a66d69f32c1a6cc958c8d8bf5ab72e7b"
+    },
+    {
+      "source_id": "palace-0016",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 336,
+      "end_line": 366,
+      "source_label": "[Materials](#config-domains-materials)",
+      "excerpt_sha256": "9c28b7d97a7bfb4aff71d958b0ed0aeef42eaac9d116118f52c0393ec3fc7e77",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0521",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 31271,
+      "end_line": 31276,
+      "source_label": "5.5. Setting up the device and finding the Maxwell eigenmodes",
+      "excerpt_sha256": "611e58e3f92c943273a9a572d3842224bb2eeaf3078965cf56407e68c4c02e6e"
+    },
+    {
+      "source_id": "qtcad-0524",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 31389,
+      "end_line": 31414,
+      "source_label": "5.5.3. Creating and running the Maxwell eigenmode solver",
+      "excerpt_sha256": "de61d7f392ea99c3d3b4d35117908eab48e6102b9cbf8ad71926176fab691107"
+    },
+    {
+      "source_id": "meep-0582",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 27224,
+      "end_line": 27259,
+      "source_label": "eigenmode-source",
+      "excerpt_sha256": "ba52a803c1caa75b64d1dad1bab137674c0e719757ed3d399b7c38325d29f11f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0443",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 19789,
+      "end_line": 19950,
+      "source_label": "EigenModeSource",
+      "excerpt_sha256": "61071010bdd7818455981f1c029966bee18abd62c5da51645cc604505b303cee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0356",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15246,
+      "end_line": 15265,
+      "source_label": "Eigenmode",
+      "excerpt_sha256": "ec283bd8576070e21a4ae625404a99a88a12c3e89ddede4ec2c6d6d6be737a73",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

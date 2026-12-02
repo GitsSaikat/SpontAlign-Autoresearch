@@ -1,0 +1,51 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "lean-0001",
+      "file": "lean.txt",
+      "title": "Recursive definitions and termination",
+      "url": "https://lean-lang.org/doc/reference/latest/Definitions/Recursive-Definitions/",
+      "upstream_payload_sha256": "f5d8cd13688946ac57de894cadbb6fb68488777a38943f53a3e459bad077f427",
+      "collected": "2026-11-04T15:07:45.829726+00:00",
+      "start_line": 19,
+      "end_line": 4718,
+      "source_sha256": "b61477cba68b6c1572b0b6ecb99ac634063392d2f62849e12a902138fde6a5c5",
+      "excerpt_start_line": 35,
+      "excerpt_end_line": 70,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mathlib-0001",
+      "file": "mathlib.txt",
+      "title": "Big-O, little-o and Theta definitions",
+      "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Asymptotics/Defs.html",
+      "upstream_payload_sha256": "e4423d9abcaee847c0be9642900b0e279906689c724d1d43e413e5e646fd1f2c",
+      "collected": "2026-11-04T15:07:45.832065+00:00",
+      "start_line": 19,
+      "end_line": 416,
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "excerpt_start_line": 50,
+      "excerpt_end_line": 85,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "coq_complexity-0004",
+      "file": "coq_complexity.txt",
+      "title": "theories/Complexity/Definitions.v",
+      "url": "https://github.com/uds-psl/coq-library-complexity/blob/14b5f413d2fb7adecde79c5451b483f9a1af59a8/theories/Complexity/Definitions.v",
+      "upstream_payload_sha256": "1277489f82ef8568cb30a7a93621ba2d977b2a9cc90e8343f1ef6be886e5dddd",
+      "collected": "2026-11-04T15:07:45.832486+00:00",
+      "start_line": 691,
+      "end_line": 878,
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "excerpt_start_line": 701,
+      "excerpt_end_line": 736,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

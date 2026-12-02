@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-construct-open-system-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qutip-0376",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 24080,
+      "end_line": 24216,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html",
+      "title": "The Lindblad Master equation",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0377",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 24217,
+      "end_line": 24257,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html",
+      "title": "Matrix-form Lindblad solver",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0074",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 1563,
+      "end_line": 1568,
+      "url": "https://meep.readthedocs.io/en/master/Eigensolver_Math/",
+      "title": "Frequency-Domain Eigensolver",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0197",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2932,
+      "end_line": 2953,
+      "url": "https://meep.readthedocs.io/en/master/Introduction/",
+      "title": "Maxwell's Equations",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0335",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 24040,
+      "end_line": 24061,
+      "url": "https://docs.nanoacademic.com/qtcad/theory_spin_fem/control/",
+      "title": "Time-dependent Schr\u00f6dinger\u2019s equation",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gdsfactory-0090",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 2360,
+      "end_line": 2407,
+      "url": "https://gdsfactory.github.io/gdsfactory/api/",
+      "title": "euler",
+      "file": "gdsfactory.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-analyze-stability-generalization",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 2411,
+      "end_line": 2814,
+      "source_label": "Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "excerpt_sha256": "4a3227368a66a76b4954c3de3da734b18755ab8ae76805701e503e45041ba56a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pepit-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 3414,
+      "end_line": 3551,
+      "source_label": "PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "excerpt_sha256": "3f34a9311e1bc9b7e98c8e792adb48a7366ccc8f4d601d30dc648c723e14defc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

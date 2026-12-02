@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-periodic-diffraction",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "s4:2",
+      "role": "definition",
+      "use_for": "study periodic diffraction and metasurfaces",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2437,
+      "end_line": 2559,
+      "source_label": "Tutorial — S4 1.1 documentation",
+      "excerpt_sha256": "b133f8521036f36031c7034b6be2f8b713fcae1e5eaa6ab8f3ea22fd34b0630c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "s4:4",
+      "role": "definition",
+      "use_for": "study periodic diffraction and metasurfaces",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 1,
+      "end_line": 825,
+      "source_label": "Python API reference — S4 1.1 documentation",
+      "excerpt_sha256": "db2915f8e858e69dd702650637cba2943e81751ce3049e583b9679f1587b4baf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "s4:6",
+      "role": "definition",
+      "use_for": "study periodic diffraction and metasurfaces",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2403,
+      "end_line": 2436,
+      "source_label": "Units & Coordinates — S4 1.1 documentation",
+      "excerpt_sha256": "cdefe6d7a22f8653c3312e9ec7318e30a0662388f93102a79fa27910668407ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "grcwa:2",
+      "role": "definition",
+      "use_for": "study periodic diffraction and metasurfaces",
+      "source_file": "sources/photonics/grcwa.txt",
+      "source_sha256": "74b4afd6590ac60ce3bb15f67e8275b54f5e074be081e0128c963e1fc0e520f3",
+      "start_line": 13,
+      "end_line": 120,
+      "source_label": "Tutorial — grcwa 0.1.2 documentation",
+      "excerpt_sha256": "fc4064d4b1aa7676f2e43c72363a5e21c35fe70f843931418722ab18c7802100",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "grcwa:3",
+      "role": "definition",
+      "use_for": "study periodic diffraction and metasurfaces",
+      "source_file": "sources/photonics/grcwa.txt",
+      "source_sha256": "74b4afd6590ac60ce3bb15f67e8275b54f5e074be081e0128c963e1fc0e520f3",
+      "start_line": 1,
+      "end_line": 12,
+      "source_label": "Convention — grcwa 0.1.2 documentation",
+      "excerpt_sha256": "0c969b80b049f084228912bd9c2d69b2b6a918f7bdaa4568cbab2bdf360da6d9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "torcwa:8",
+      "role": "definition",
+      "use_for": "study periodic diffraction and metasurfaces",
+      "source_file": "sources/photonics/torcwa.txt",
+      "source_sha256": "520c0978b1d4473dab56b52d8eead69b5596ea55004a4b91139ed73b644b7bf4",
+      "start_line": 506,
+      "end_line": 725,
+      "source_label": "Example1.ipynb",
+      "excerpt_sha256": "a3c92f42a576130fa5bc93f60d00819c9af76eb6ac73240181feee86e4c30a12",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

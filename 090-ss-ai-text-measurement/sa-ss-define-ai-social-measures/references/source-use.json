@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-define-ai-social-measures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quanteda-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.txt",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 401,
+      "end_line": 569,
+      "source_label": "man/corpus.Rd",
+      "excerpt_sha256": "dc9ea469e88ac256a0ab5bfd4789ff3bf743eeed3e8e106909caa9128837a813",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.txt",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 862,
+      "end_line": 1278,
+      "source_label": "man/tokens.Rd",
+      "excerpt_sha256": "ba1d5958b97cf554634c43da9fe7bacd53d32880099e39fa07b8e1a22015bd44",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textmodels-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.textmodels.txt",
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "start_line": 357,
+      "end_line": 599,
+      "source_label": "man/textmodel_wordfish.Rd",
+      "excerpt_sha256": "34607c807cd21c865c55426f6168c57e66edca5faa9e3c9c69b745acfea54696",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textmodels-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.textmodels.txt",
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "start_line": 212,
+      "end_line": 347,
+      "source_label": "man/textmodel_nb.Rd",
+      "excerpt_sha256": "7523b77ccd43844c7d4a84cb9a10df3995998ca9ea4420fe59e0aaf19a2500ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lavaan-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/lavaan.txt",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 1760,
+      "end_line": 2464,
+      "source_label": "man/model.syntax.Rd",
+      "excerpt_sha256": "bea794e17e38983dba3a4b1b483cec2a06c280067031832194b1662574bbf7ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lavaan-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/lavaan.txt",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 645,
+      "end_line": 1750,
+      "source_label": "man/lavOptions.Rd",
+      "excerpt_sha256": "05c54b6f64839489d41b5eafceb30fba9f45288b03878497e473705da8beda27",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

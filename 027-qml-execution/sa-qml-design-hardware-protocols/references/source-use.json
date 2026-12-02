@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-design-hardware-protocols",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0022",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10526,
+      "end_line": 10682,
+      "source_label": "Calibration — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "e55c366383acdae42d65fda9a7afc0b7fdaa15d7febeff7c7cd2b327e948f01e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0104",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 23144,
+      "end_line": 23494,
+      "source_label": "ZNE with Qiskit: Layerwise folding — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "50c6fb916fc9404eb8bf013d5add1b473ee939980c66e05fc2dbf0badd4fd180",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0097",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 21095,
+      "end_line": 21375,
+      "source_label": "Error mitigation with Cirq on IBMQ backends — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "c168f74543c84b33f02803b007feb67b47aa3776fd7d4f57a510d1b52b0b0e86",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0031",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 848,
+      "end_line": 855,
+      "source_label": "Device Backend Noise Model",
+      "excerpt_sha256": "74fa60f54849e9e80cb2b4273915072bcdaf2f3c9c3a7a3548be9987725d83c8"
+    },
+    {
+      "source_id": "mitiq-0019",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 9816,
+      "end_line": 9907,
+      "source_label": "Frontends and Backends — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "52eb44a2379c439b02ad72d9fa57b22b8a92f916e1f109402581cae6d5db029b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0033",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 864,
+      "end_line": 875,
+      "source_label": "Create a noisy simulator from a device backend",
+      "excerpt_sha256": "39e58766518009571faa5c6d1f0103cbd3bc50c09653231e2389fc010673726d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

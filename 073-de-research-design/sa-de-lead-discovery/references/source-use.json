@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-lead-discovery",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dagster-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 730,
+      "end_line": 817,
+      "source_label": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+      "excerpt_sha256": "5592b11a456af28e307a2052aa53fe5f647f1e368a6cfb23fca99b4cd8abf91d"
+    },
+    {
+      "source_id": "pandera-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 2476,
+      "end_line": 2572,
+      "source_label": "docs/source/lazy_validation.md",
+      "excerpt_sha256": "34b51c48398d5d55f16ec71137bd65e26dd4b1b75a9d25b1d1f3dfbb6b37cdf7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openlineage-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/openlineage.txt",
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "start_line": 2928,
+      "end_line": 3046,
+      "source_label": "website/docs/spec/object-model.md",
+      "excerpt_sha256": "6db5e26866cc56193eeda2e0126bea53e40af942be2e9ed6b88dda7bbbb036d2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

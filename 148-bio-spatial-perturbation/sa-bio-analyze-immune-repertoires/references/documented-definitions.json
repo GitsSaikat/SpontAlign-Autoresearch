@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-immune-repertoires",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scirpy:11",
+      "source_sha256": "151db211b9dd8de0432b1ed47e7783d506f93918a9034329058804d94f39904d",
+      "start_line": 881,
+      "end_line": 1041,
+      "url": "https://github.com/scverse/scirpy/blob/8496483d777ee439d02290ec5ad9210944f3f1f0/src/scirpy/tl/_diversity.py",
+      "file": "scirpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scirpy:8",
+      "source_sha256": "151db211b9dd8de0432b1ed47e7783d506f93918a9034329058804d94f39904d",
+      "start_line": 2349,
+      "end_line": 3066,
+      "url": "https://github.com/scverse/scirpy/blob/8496483d777ee439d02290ec5ad9210944f3f1f0/src/scirpy/tl/_clonotypes.py",
+      "file": "scirpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anndata:24",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 1544,
+      "end_line": 1689,
+      "url": "https://github.com/scverse/anndata/blob/63e1117c58cd8bb428b1568878393c899f46c2b5/docs/tutorials/zarr-v3.md",
+      "file": "anndata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:6",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/stats/probability_distributions.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

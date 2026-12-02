@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "version": "2.20.0",
+  "base_release": "2.19.0",
+  "base_archive_sha256": "281df285640a3e1837b565b71a74602a6b19e48b76b5c51298d36cf936e5514f",
+  "regenerated_exports": [
+    "sources/SpontAlign-Agent-Security-ML-Skills.txt",
+    "sources/SpontAlign-Autoresearch-Skills.txt",
+    "sources/SpontAlign-Journal-Manuscript-Writing-Skills.txt"
+  ],
+  "snapshot": "sources/peer-review/guidance-before-v2.20.0.zip",
+  "snapshot_sha256": "d40973bda644c076814fe944d5802231f510adc804a29e9fb49bf12bd4c2062a",
+  "files": {
+    ".claude-plugin/marketplace.json": {
+      "before_sha256": "80aea639cf9112d51af654d005e0ee3dd3f5938d2caf6c147b6fe64b73068e6c",
+      "after_sha256": "5ed027b74b21953f9c54073b2ddf492f6b1e2488e383a73b0e2a74fb1fe00bf4"
+    },
+    ".gitattributes": {
+      "before_sha256": "b0e1d870143dac5e5413cdb785fe6dd6aee15a912a26776877b35714e5d28fb4",
+      "after_sha256": "7f146c7385d662a30ddb883aada521b4ec9ee644b9e2344d2aa9d2dda2757c11"
+    },
+    ".github/workflows/validate.yml": {
+      "before_sha256": "c16999d8d5d5935f3878498d0e7ebf30a5d79b04eb3c76dc6a7d928044719077",
+      "after_sha256": "a7226b26a2d467f4b7c04ecf9ddc88d47a91a640b9a346a6af9f07c0095d457a"
+    },
+    "0-autoresearch-skill/sa-lead-research/SKILL.md": {
+      "before_sha256": "0708d5ee812f302cd64c8dee59cfa624319ec94c097128eee93d62e531e6c94b",
+      "after_sha256": "7f50fa2463b4ed51526b5be56753bc5b27ff5ca1ac5d35b355e28ab512a28bce"
+    },
+    "174-journal-manuscript-writing/sa-plan-journal-manuscripts/SKILL.md": {
+      "before_sha256": "c8cc2f4e488db0f7f40bd3f85c451d0a7263e68a52098bfd73cda2aa44a7dd34",
+      "after_sha256": "c0c720b27a59869e51242a68894c69e8a3e8809c51159344fa248c799f367e7e"
+    },
+    "174-journal-manuscript-writing/sa-revise-journal-manuscripts/SKILL.md": {
+      "before_sha256": "09b154747ac09289fd5eea4c2182b65e28a4f12cb990b33a0274cee4260058c6",
+      "after_sha256": "d4e493dc9cd17c6de7148b0a46f42aafdfd5dc425d14c86af9c2ad1a029b19b8"
+    },
+    "22-agent-native-research-artifact/sa-review-research-rigor/SKILL.md": {
+      "before_sha256": "0efac17e5f19a784a5667e4b60e008dddc00c655aed1231e7de952d8adc8ffc2",
+      "after_sha256": "5acf6352cc29b9ccd14a1114ba8395f6b11e5aa3d91e7a863417f2461be851c6"
+    },
+    "CITATION.cff": {
+      "before_sha256": "06525d2eebbb5e28ce80fdf7da9aa4f4cf94c30cd1942861ca318558006bd300",
+      "after_sha256": "d8386fbc8a639ed73e5ad7a052e8dc155a5a485ebf67ef7cff109b18d494b5c8"
+    },
+    "CLAUDE.md": {
+      "before_sha256": "743d3b33a5f952cde35372eb182a0d7358dc309535bc2d6a3bfc24dddc4a7d41",
+      "after_sha256": "22329bdd4777b464a0a702a41576ec0c2b47706eb1aa13b94ac13a08078ba7aa"
+    },
+    "README.md": {
+      "before_sha256": "45f6ce985d364635ce946d09efcb73b43c8bb7dfb0991e48447948ed4907ce93",
+      "after_sha256": "72fa4bd70de94caa3815e479a0544bd29e70fce00d73781e09b8067b8eef0061"
+    },
+    "catalog.json": {
+      "before_sha256": "20ee9bebed1700f363e300faf15dab79341daa50677c2b3725abb3feebf6498f",
+      "after_sha256": "3c7477b72f8c3f7c2a805815957ce48c9ee7447eb4acb47035c953e962152875"
+    },
+    "docs/SKILL_INDEX.md": {
+      "before_sha256": "284900d7cfded55ff617ff33ff345e677b837733c3482b66daedf110be7ebb4f",
+      "after_sha256": "08b61e52aa77038f26b4f00d45ee274dd1907f3fb1463d9785e602ca33138265"
+    },
+    "docs/VALIDATION.md": {
+      "before_sha256": "43b1b08f1b1c451d3a3d0a1254d3e37117202a225ae920cc7b6d4d8b918d54ad",
+      "after_sha256": "2842231663567592b1401888d3a04e505d30e5e3ab87d17171cc208463a6fee5"
+    },
+    "docs/build-summary.json": {
+      "before_sha256": "bc0f544a6dac9097f4c4e14951d81268cf65da2a0dea473a405546a69ef8470b",
+      "after_sha256": "9636d13338112472a27fbf0c0fab8ee3a365dab33d2c271023a45804018d2082"
+    },
+    "docs/installer-test-results.txt": {
+      "before_sha256": "0033e8a04d4cfc3b47da8141158b51ddbf83a811b3e2f617c9d50bd623adbca0",
+      "after_sha256": "207e7ae541ca3202a0b6a9ff756b5ad553338b672bf447c5661f84640806890c"
+    },
+    "docs/release-validation.json": {
+      "before_sha256": "c0df31df0c2f97e4590f3dee5dd28cd7d3e09b7fe302329c57310051dfd33a55",
+      "after_sha256": "3457ad327e1964f1656019731e72b48a1bdbbeeeb8c5f0a698a48e2b57c3718e"
+    },
+    "domains/release-counts.json": {
+      "before_sha256": "e2d05508bcdc0c6b5d632ea46b315452fc02583fe9b8731c8b35ac50b34b9b79",
+      "after_sha256": "58b0eefd9452adda4bb55717510a279a141b2d8344bf9006344490deb6c19e69"
+    },
+    "domains/release-review.json": {
+      "before_sha256": "c0df31df0c2f97e4590f3dee5dd28cd7d3e09b7fe302329c57310051dfd33a55",
+      "after_sha256": "3457ad327e1964f1656019731e72b48a1bdbbeeeb8c5f0a698a48e2b57c3718e"
+    },
+    "migration.json": {
+      "before_sha256": "7ee45fa8b9d34b5f90a4d71b6276491513cc8873fb143fea38fd8919802a5c77",
+      "after_sha256": "9496e3b76ed0046132c43ec1699dd05775398598735d99aa901c718c652518c1"
+    },
+    "package.json": {
+      "before_sha256": "7f2e18c9aecb99ba5f4b30d1b8779ceed86bf9266ea33e576203184d693fcba7",
+      "after_sha256": "4ad7ba45fe0c97ce9a9a7bbbc7d4491aaab43f06699caf6d697dcfa48bd985dd"
+    },
+    "packages/spontalign-autoresearch/package.json": {
+      "before_sha256": "99d5750bb5d6d9a84fda33b1b6ff6b50e92c01dd90c70317c6296ac277e290cb",
+      "after_sha256": "60e4f7620fbff38b666e994e668edaf18b4d0db123ec9b67bdbdba0c775a4f9a"
+    },
+    "scripts/revision_records.py": {
+      "before_sha256": "8b89387348f2df23267a9d61e84e5fa8c4b0d27821ed9f41f72b594139bfd9c5",
+      "after_sha256": "511e84d8241640a5686df429fa14f30f81f1cae54650275d039917cce68f99d0"
+    },
+    "sources/SpontAlign-Agent-Security-ML-Skills.txt": {
+      "before_sha256": "cdfb461723d560142f3c4e73c1fdd59788615c6eecc5cb09bc249dd083015d38",
+      "after_sha256": "0e65be6dfe979d4d98f18b6497d9f2cd3169aae0007f50fff7d4e0bb791fc07e"
+    },
+    "sources/SpontAlign-Autoresearch-Skills.txt": {
+      "before_sha256": "c7afcd1de0d8ece09c10543cff823918acbb5960c94a6b48c10768e38cbe1abc",
+      "after_sha256": "65f0845e75f4b8ab83e666862f421ccea4408498122a4b62b98bd621423e661b"
+    },
+    "sources/SpontAlign-Journal-Manuscript-Writing-Skills.txt": {
+      "before_sha256": "36369862f2ba5aaba64a01f6770aa49d184efede2f621393cc5e65520c9a2b88",
+      "after_sha256": "3eed8ece0b2e5bb93de4dbd905064847ea8dbc3d237e45859bed9d355302940b"
+    },
+    "sources/ml-gpu/SpontAlign-Autoresearch-ML-GPU-Skills.txt": {
+      "before_sha256": "cdb74442dadedcbc4fef35704c84e8059b2437bcd60d794769c3aee7a467a062",
+      "after_sha256": "b579d8f4009c008e684f3f322be6beb15f393eada765642b6ecf21b63847684d"
+    },
+    "tests/installer.test.js": {
+      "before_sha256": "959258c25875f95b2271f452c8b94c6df5544893ad8ce2eaa00a31824d0b1855",
+      "after_sha256": "5ee90130ae4b42d949de1656078c822aa744b52c5b7b1e26fe90c949055c98a6"
+    }
+  }
+}

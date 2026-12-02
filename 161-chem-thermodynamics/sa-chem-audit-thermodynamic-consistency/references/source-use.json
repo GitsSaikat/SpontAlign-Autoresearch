@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-thermodynamic-consistency",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "thermo:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 5922,
+      "end_line": 16787,
+      "source_label": "thermo/eos.py",
+      "excerpt_sha256": "0a39d0e88bcd63a4d881009cf38361be1bd459884e0c04ca674614c7b093e60f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 1110,
+      "end_line": 2503,
+      "source_label": "thermo/activity.py",
+      "excerpt_sha256": "16c39264d3c2b3bb37f6bc803e52982d3be0391a1e6b61f7a1c67ef44f7c67b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cantera:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 4578,
+      "end_line": 7333,
+      "source_label": "interfaces/cython/cantera/thermo.py",
+      "excerpt_sha256": "7475857eb7de7ecaabcbf7a46c77055dea740dee3d041afa4311b8607bbdcc59",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cantera:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 496,
+      "end_line": 1424,
+      "source_label": "doc/sphinx/yaml/reactions.md",
+      "excerpt_sha256": "9a6c8cf276b9870ece42dbda69173e25393043fdef4e988d2ae27bcbb19ffc67",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-preserve-ragged-event-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "uproot:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/uproot.txt",
+      "source_sha256": "43890af2e98277fd61e35aba6fdd4edcb78737fbb1ba42f3e9923067e362fc88",
+      "start_line": 4393,
+      "end_line": 5271,
+      "source_label": "src/uproot/models/TBranch.py",
+      "excerpt_sha256": "6cc88689024a2df9d30cc97f40ebf10a98fdc19f3a0f47932eb72510629fea08",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "uproot:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/uproot.txt",
+      "source_sha256": "43890af2e98277fd61e35aba6fdd4edcb78737fbb1ba42f3e9923067e362fc88",
+      "start_line": 341,
+      "end_line": 1317,
+      "source_label": "src/uproot/models/TTree.py",
+      "excerpt_sha256": "f0c8db1519fe520864a4d3457465386f7b68faeb6b697a7bec016d2e6b9446c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "awkward:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/awkward.txt",
+      "source_sha256": "dfa06f5898402d4ae76573d363fb986d49c5b47a22ac0c9b54d799737c349b4c",
+      "start_line": 2311,
+      "end_line": 2767,
+      "source_label": "docs/user-guide/how-to-create-arraybuilder.md",
+      "excerpt_sha256": "cc95199b4ea5b11bca38d1b2f1c6b166a14e58ece1d28ca85249ae75678a67ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "awkward:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/awkward.txt",
+      "source_sha256": "dfa06f5898402d4ae76573d363fb986d49c5b47a22ac0c9b54d799737c349b4c",
+      "start_line": 1884,
+      "end_line": 2310,
+      "source_label": "docs/user-guide/how-to-create-records.md",
+      "excerpt_sha256": "6b2b4a1a1a2aa038917178056a5f71d9563c6be75f2071999acc3dd369543919",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "root:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 1608,
+      "end_line": 1732,
+      "source_label": "tree/ntuple/doc/SoA.md",
+      "excerpt_sha256": "5463c242bcd608044948d5074510cce76a6b1e6de4072a57d6759c2b1757b197"
+    },
+    {
+      "source_id": "root:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 945,
+      "end_line": 1069,
+      "source_label": "tutorials/analysis/dataframe/df001_introduction.py",
+      "excerpt_sha256": "7e7ea59222a3f15b26c3dee88fe0b3f1713d74476ba8a2b2f837f441cdfe9bf6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

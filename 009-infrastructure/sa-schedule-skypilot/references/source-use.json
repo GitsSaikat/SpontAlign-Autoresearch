@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-schedule-skypilot",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d489c7e0b0cf9c837a3ae45637d263d4823cfcf2d10ec4cd5e43b8aca5725805"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "effb4b3cc3b0e96ef9bcde9ef93fd0e3c181e2298dc0c7b91a5629d978ba9045"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d841f499ee9ebd629d4bba456881e3dbe846962a6e50353821af1c1995b42e5b"
+    }
+  ]
+}

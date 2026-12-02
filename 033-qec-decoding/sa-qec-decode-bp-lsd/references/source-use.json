@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-decode-bp-lsd",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ldpc-0027",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 688,
+      "end_line": 735,
+      "source_label": "Belief propagation + localized statistics decoding (BP+LSD)",
+      "excerpt_sha256": "8c553619669bc2f8fb33f133b911ab1ae5799c448cb95c2891bba2f31fd169df",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 19,
+      "end_line": 58,
+      "source_label": "Welcome to LDPC’s documentation!",
+      "excerpt_sha256": "323400102729c254904e90ea4cf7a58ecfca8cdb7fb0d4e37b0d6dda27720241"
+    },
+    {
+      "source_id": "ldpc-0042",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 2297,
+      "end_line": 2628,
+      "source_label": "BP+LSD Decoder",
+      "excerpt_sha256": "bf27a3165e8cb3fe32ce1bde3565cd96449563fc4f11f9c6d89a9825d47ff48a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

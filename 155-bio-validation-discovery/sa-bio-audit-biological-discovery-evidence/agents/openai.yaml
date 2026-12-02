@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit biological discovery evidence"
+  short_description: "Audit biological discovery evidence"
+  default_prompt: "Use $sa-bio-audit-biological-discovery-evidence to investigate this biological question. Recover state, derive rival predictions, run a bounded informative study, challenge findings and preserve biological-unit evidence."

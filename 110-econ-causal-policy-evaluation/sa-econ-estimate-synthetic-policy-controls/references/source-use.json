@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-estimate-synthetic-policy-controls",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "synthdid-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/synthdid.txt",
+      "source_sha256": "5093073c7e2933a803d0f5d3f9e7117de35255a70e63cd8e4ab41b5c7ef9ba0f",
+      "start_line": 144,
+      "end_line": 202,
+      "source_label": "panel.matrices.Rd",
+      "excerpt_sha256": "5c7f44af8719a61449a7afed68f9df51b72c145bb2343876eb9afcac06f60316",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthdid-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/synthdid.txt",
+      "source_sha256": "5093073c7e2933a803d0f5d3f9e7117de35255a70e63cd8e4ab41b5c7ef9ba0f",
+      "start_line": 479,
+      "end_line": 760,
+      "source_label": "synthdid.Rmd",
+      "excerpt_sha256": "dbf8d94940b154a0d902d33fabd31fe92bbfe9850c2256f62a0f375dd0997a03",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/did.txt",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 644,
+      "end_line": 1060,
+      "source_label": "man/att_gt.Rd",
+      "excerpt_sha256": "1afa95cc1bf216c380513bb6add88211c09b125987944268d1f2dc7629f2a379",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/did.txt",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 1066,
+      "end_line": 1536,
+      "source_label": "vignettes/did-basics.Rmd",
+      "excerpt_sha256": "c315b193a94dcef13a541ef64a3f91442b45c47909319734ed930503920d1c0a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

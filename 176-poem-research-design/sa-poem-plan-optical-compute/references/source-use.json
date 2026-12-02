@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-plan-optical-compute",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "poppy:7",
+      "role": "definition",
+      "use_for": "plan optical compute and measurement budgets",
+      "source_file": "sources/photonics/poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "start_line": 197,
+      "end_line": 271,
+      "source_label": "GPU Accelerated Optical Calculations — poppy vdev",
+      "excerpt_sha256": "d47c5af3783cfc07066313484bea6b17b8ebafe483da45c1e1e7d01ee3786de7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gplugins:2",
+      "role": "definition",
+      "use_for": "plan optical compute and measurement budgets",
+      "source_file": "sources/photonics/gplugins.txt",
+      "source_sha256": "19c076ea490b299f05490fc53e35e93ef166d825ac4f35e0ddd74b29fcd1d68f",
+      "start_line": 108,
+      "end_line": 231,
+      "source_label": "Particle Swarm optimization - GDSFactory Plugins",
+      "excerpt_sha256": "cced12b6fdc7f65ae2b29731a38a9ee2ee7f81dfc1bf3bf47e83650dc0ddd201",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mpb:2",
+      "role": "definition",
+      "use_for": "plan optical compute and measurement budgets",
+      "source_file": "sources/photonics/mpb.txt",
+      "source_sha256": "1210ea9e86a0a3e53773813aeb04338df333ccc2756dec83c8383c530897072c",
+      "start_line": 606,
+      "end_line": 1007,
+      "source_label": "Tutorial - MPB Documentation",
+      "excerpt_sha256": "8dc22102f3372b21e52c7b8159bb06abad0661630ee860071af1b38aea1abbee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyvisa:5",
+      "role": "definition",
+      "use_for": "plan optical compute and measurement budgets",
+      "source_file": "sources/photonics/pyvisa.txt",
+      "source_sha256": "8835302e00ce6e933f004f49a456b05b825f6f5968ba071f3b5b11ee25273390",
+      "start_line": 172,
+      "end_line": 254,
+      "source_label": "A more complex example — PyVISA 1.16.3.dev20+ga5b56ab85 documentation",
+      "excerpt_sha256": "c868b4f9d8c0c28b40a43fb99d184377a73b680d0f559bda1d28e117ed3011de",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

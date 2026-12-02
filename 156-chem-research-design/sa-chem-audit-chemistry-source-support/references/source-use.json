@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-chemistry-source-support",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatgen:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 879,
+      "end_line": 1251,
+      "source_label": "src/pymatgen/analysis/interfaces/zsl.py",
+      "excerpt_sha256": "6efa84b7ab4deaa3d6b70181617ab76722176f3bbabf753810412819012ced38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 746,
+      "end_line": 878,
+      "source_label": "src/pymatgen/cli/pmg_structure.py",
+      "excerpt_sha256": "28685284fab3d8683f15bf9c070a0d9a943a0772d119bd0dc622f2cd1691eb05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spglib:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/spglib.txt",
+      "source_sha256": "e4f1443f9ba534db82858ea4b06ee3ee1776fd499da024e5bae07b15618d8440",
+      "start_line": 85,
+      "end_line": 208,
+      "source_label": "docs/magnetic_dataset.md",
+      "excerpt_sha256": "e4829646921e634766242a79689a82fb73aaa553d1fe1722de2e5d4621ced8c3"
+    },
+    {
+      "source_id": "spglib:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/spglib.txt",
+      "source_sha256": "e4f1443f9ba534db82858ea4b06ee3ee1776fd499da024e5bae07b15618d8440",
+      "start_line": 209,
+      "end_line": 301,
+      "source_label": "docs/development/magnetic_symmetry_flags.md",
+      "excerpt_sha256": "1bc90bed844c6ae3db0a0d48772a24bc5e1426be064bcfa87992b1045c3716d4"
+    },
+    {
+      "source_id": "cclib:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cclib.txt",
+      "source_sha256": "6d58d99b02d06853b6fd968ceb19c0efd76e600a29b746fc719261840093d936",
+      "start_line": 154,
+      "end_line": 214,
+      "source_label": "cclib/method/orbitals.py",
+      "excerpt_sha256": "51260c7ade213746144ebf1d5cd0ff2e36d9975d2032e0ea98a0eb91559e1e11",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cclib:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cclib.txt",
+      "source_sha256": "6d58d99b02d06853b6fd968ceb19c0efd76e600a29b746fc719261840093d936",
+      "start_line": 42,
+      "end_line": 153,
+      "source_label": "doc/sphinx/attributes.py",
+      "excerpt_sha256": "36a8b37f5c09c6079a90eeb8a1ebf555ec2c81ed41db911832f62bee54fb135b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

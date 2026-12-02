@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-evaluate-threshold-policies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "rdrobust-0002",
+      "source_sha256": "e7329ae8a948452a326090956004b750c6872b1c2e073bdcabf6802107f19776",
+      "start_line": 75,
+      "end_line": 234,
+      "url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz#man/rdbwselect.Rd",
+      "file": "rdrobust.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdrobust-0004",
+      "source_sha256": "e7329ae8a948452a326090956004b750c6872b1c2e073bdcabf6802107f19776",
+      "start_line": 393,
+      "end_line": 697,
+      "url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz#man/rdrobust.Rd",
+      "file": "rdrobust.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rddensity-0003",
+      "source_sha256": "d64556df5741d66ed402660ecd0345929e9f291a3a4f1d8ba37cb892131a2a40",
+      "start_line": 176,
+      "end_line": 380,
+      "url": "https://cran.r-project.org/src/contrib/rddensity_3.0.tar.gz#man/rddensity.Rd",
+      "file": "rddensity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rddensity-0004",
+      "source_sha256": "d64556df5741d66ed402660ecd0345929e9f291a3a4f1d8ba37cb892131a2a40",
+      "start_line": 390,
+      "end_line": 702,
+      "url": "https://cran.r-project.org/src/contrib/rddensity_3.0.tar.gz#man/rdplotdensity.Rd",
+      "file": "rddensity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdpower-0002",
+      "source_sha256": "a9a1d25c99ca0a6f56c76066ba11ae8a70d0580e76de397f1452478038b88d5a",
+      "start_line": 69,
+      "end_line": 223,
+      "url": "https://cran.r-project.org/src/contrib/rdpower_3.0.tar.gz#man/rdmde.Rd",
+      "file": "rdpower.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdpower-0003",
+      "source_sha256": "a9a1d25c99ca0a6f56c76066ba11ae8a70d0580e76de397f1452478038b88d5a",
+      "start_line": 233,
+      "end_line": 393,
+      "url": "https://cran.r-project.org/src/contrib/rdpower_3.0.tar.gz#man/rdpower.Rd",
+      "file": "rdpower.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdlocrand-0002",
+      "source_sha256": "b443a66c4f12e89aea57741714b9ccee1756a75082a1d62cf850db9f7e7635c2",
+      "start_line": 69,
+      "end_line": 254,
+      "url": "https://cran.r-project.org/src/contrib/rdlocrand_3.0.tar.gz#man/rdrandinf.Rd",
+      "file": "rdlocrand.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdlocrand-0005",
+      "source_sha256": "b443a66c4f12e89aea57741714b9ccee1756a75082a1d62cf850db9f7e7635c2",
+      "start_line": 509,
+      "end_line": 738,
+      "url": "https://cran.r-project.org/src/contrib/rdlocrand_3.0.tar.gz#man/rdwinselect.Rd",
+      "file": "rdlocrand.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdmulti-0002",
+      "source_sha256": "f5fadad0ad0c1cec96eb99ea8ad8cf821aacbbff5ee23b822d9b0667a8a33a83",
+      "start_line": 68,
+      "end_line": 250,
+      "url": "https://cran.r-project.org/src/contrib/rdmulti_2.0.0.tar.gz#man/rdmc.Rd",
+      "file": "rdmulti.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdmulti-0004",
+      "source_sha256": "f5fadad0ad0c1cec96eb99ea8ad8cf821aacbbff5ee23b822d9b0667a8a33a83",
+      "start_line": 423,
+      "end_line": 675,
+      "url": "https://cran.r-project.org/src/contrib/rdmulti_2.0.0.tar.gz#man/rdms.Rd",
+      "file": "rdmulti.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-process-molecular-features",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyopenms:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pyopenms.txt",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1410,
+      "end_line": 1580,
+      "source_label": "docs/source/user_guide/feature_linking.rst",
+      "excerpt_sha256": "11c685455eb60b46ccae9da9e8efe0b1a8a9eb978b6fb888413b1bc290f6c5da",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pyopenms.txt",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1198,
+      "end_line": 1297,
+      "source_label": "docs/source/user_guide/PSM_to_features.rst",
+      "excerpt_sha256": "e61087fdce2c7540f85eb2fc133b43c17c4a96b20d05f9303925fddc06a74add",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 2769,
+      "end_line": 2808,
+      "source_label": "doc/source/tutorial/stats/hypothesis_tests.rst",
+      "excerpt_sha256": "c07fba80cfda3ccbd0205f243431613f2d1e3a1f538e9104fb313729304bec9d"
+    },
+    {
+      "source_id": "scipy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "source_label": "doc/source/tutorial/stats/probability_distributions.rst",
+      "excerpt_sha256": "e0ddce80965cb19ffcad9c86a9f0706f4910b0f2447be85df55a6064a448792f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "source_pins": {
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "sax": {
+      "requested_url": "https://gdsfactory.github.io/sax/",
+      "resolved_url": "https://gdsfactory.github.io/sax/",
+      "scope": "https://gdsfactory.github.io/sax/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:33.934968+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "sax": [
+      "https://github.com/gdsfactory/sax/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:5",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Resonant_Modes_and_Transmission_in_a_Waveguide_Cavity/",
+      "original_sha256": "09f317079b8c720b45aca0ecd7b3afe18cc4192bd1b04c3d54b07e82a5538b80"
+    },
+    {
+      "id": "meep:6",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Eigenmode_Source/",
+      "original_sha256": "273954985cbecfb81dd2624d22af4eb8328e058261d71df5f897d172e57acf4c"
+    },
+    {
+      "id": "sax:5",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/02_all_pass_filter/",
+      "original_sha256": "d40e0cc9818af68fbca6be2094f962b01783ad786af8dc0864418baf0978bfbb"
+    }
+  ]
+}

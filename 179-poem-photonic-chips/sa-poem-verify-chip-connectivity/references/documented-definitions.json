@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "gdsfactory:2",
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/01_references/",
+      "file": "gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gdsfactory:3",
+      "url": "https://gdsfactory.github.io/gdsfactory/api_routing/",
+      "file": "gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "klayout_python_api:7",
+      "url": "https://www.klayout.de/doc/about/drc_ref_netter.html",
+      "file": "klayout_python_api.txt",
+      "source_sha256": "8d5aa0e350ef812522f0aba1a12b5776f488a7cc7065a9c21067537c1aeed76c",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "siepic_tools:1",
+      "url": "https://github.com/SiEPIC/SiEPIC-Tools/blob/2fe876ae8748289b48db628aece3a6bd759de059/Examples/GSiP/RingModTransceiver/GSiP_Transceiver_Tutorial.md",
+      "file": "siepic_tools.txt",
+      "source_sha256": "508d1e9410ce2f2b9d4dd531bb3c1a0cc58f0c930c385ef84a033caa9eefa624",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-design-text-generation-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "distilabel-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1190,
+      "end_line": 1414,
+      "source_label": "src/distilabel/steps/formatting/dpo.py",
+      "excerpt_sha256": "54248c010f6150cbf5f71b8c564a10fadbf72dbe5572f646bc3744b49ab5e03e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 654,
+      "end_line": 881,
+      "source_label": "docs/sections/how_to_guides/advanced/structured_generation.md",
+      "excerpt_sha256": "2d6394202633052235ffdb03197b3cc32330e28a5278bfebbcb61ef29bf85a9e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "transformers-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/transformers.txt",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 1752,
+      "end_line": 2083,
+      "source_label": "docs/source/en/generation_strategies.md",
+      "excerpt_sha256": "03d79ab637fe915fc6bbff68a61ac0a4f3b061e5b21698039643d5b80b6a0494",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "transformers-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/transformers.txt",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 1661,
+      "end_line": 1742,
+      "source_label": "docs/source/en/generation_features.md",
+      "excerpt_sha256": "b3cced26e685f4b5bf7732bf53949749bccf1c440b628e68a2ad569dd3a5c8df",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

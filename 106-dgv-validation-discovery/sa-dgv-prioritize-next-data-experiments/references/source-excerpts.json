@@ -1,0 +1,136 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "simstudy-0010",
+      "file": "simstudy.txt",
+      "source_path": "vignettes/simstudy.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz#vignettes/simstudy.Rmd",
+      "reported_payload_sha256": "cb84f87d222e0ae6bf9b6def242664bcf15e332205a91510e839cfcfe7d1a4fd",
+      "start_line": 607,
+      "end_line": 1125,
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "source_pin": {
+        "kind": "cran",
+        "package": "simstudy",
+        "version": "0.9.2",
+        "source_url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz",
+        "archive_sha256": "63d0bd4757ad242208c54646f5dbe74abad84da9111848577e150fbd27c5f005"
+      },
+      "excerpt_start_line": 607,
+      "excerpt_end_line": 656,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "simstudy-0006",
+      "file": "simstudy.txt",
+      "source_path": "man/genCorGen.Rd",
+      "url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz#man/genCorGen.Rd",
+      "reported_payload_sha256": "d768288b57500ff7d738f9f29ba34a1a28a93c6950fe191cd37126953b1ec1cd",
+      "start_line": 315,
+      "end_line": 406,
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "source_pin": {
+        "kind": "cran",
+        "package": "simstudy",
+        "version": "0.9.2",
+        "source_url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz",
+        "archive_sha256": "63d0bd4757ad242208c54646f5dbe74abad84da9111848577e150fbd27c5f005"
+      },
+      "excerpt_start_line": 315,
+      "excerpt_end_line": 364,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthcity-0015",
+      "file": "synthcity.txt",
+      "source_path": "tutorials/tutorial5_differential_privacy.ipynb",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "reported_payload_sha256": "c5d8de69ba9808799454095f29ad7791942ad8476a1f2b9670d62dc51efc721c",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2117,
+      "excerpt_end_line": 2166,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthcity-0006",
+      "file": "synthcity.txt",
+      "source_path": "src/synthcity/metrics/eval_privacy.py",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/src/synthcity/metrics/eval_privacy.py",
+      "reported_payload_sha256": "dfcf74fdf3cf0ed6dab2bc32f3efc7fa6ed535bf52a8495478d990f2331be2b4",
+      "start_line": 874,
+      "end_line": 1001,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 874,
+      "excerpt_end_line": 923,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdmetrics-0010",
+      "file": "sdmetrics.txt",
+      "source_path": "sdmetrics/timeseries/detection.py",
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/timeseries/detection.py",
+      "reported_payload_sha256": "72529362d7f9d575d50942b68beb926a40db2bb792209baed239cbb35279ec91",
+      "start_line": 946,
+      "end_line": 1203,
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 946,
+      "excerpt_end_line": 995,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdmetrics-0009",
+      "file": "sdmetrics.txt",
+      "source_path": "sdmetrics/single_table/multi_column_pairs.py",
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/single_table/multi_column_pairs.py",
+      "reported_payload_sha256": "7ab3f312069e97db056e06fa35db67d1eeeb12f00a4ec949203175912f352613",
+      "start_line": 750,
+      "end_line": 936,
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 750,
+      "excerpt_end_line": 799,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

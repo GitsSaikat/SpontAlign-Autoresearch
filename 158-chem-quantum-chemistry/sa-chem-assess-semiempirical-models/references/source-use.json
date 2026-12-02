@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-assess-semiempirical-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "xtb:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/xtb.txt",
+      "source_sha256": "6a0c3fc3bfa50488f082361524ef1ae6ce2dcb81f5b2b9c38aaadbd13fa04ed5",
+      "start_line": 2182,
+      "end_line": 2689,
+      "source_label": "src/freq/io.f90",
+      "excerpt_sha256": "fb22ed340bdb2364d60ca4daec843515c44b05b58dd58e13449a9069ff29ae52",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "xtb:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/xtb.txt",
+      "source_sha256": "6a0c3fc3bfa50488f082361524ef1ae6ce2dcb81f5b2b9c38aaadbd13fa04ed5",
+      "start_line": 1298,
+      "end_line": 1683,
+      "source_label": "source/optimization.rst",
+      "excerpt_sha256": "a396822b13a3af8348f44d451ed26deb683085244041440b3c87dbbebceb8e32"
+    },
+    {
+      "source_id": "tblite:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/tblite.txt",
+      "source_sha256": "f8a5d0f0231568044d54e0b4296464035e0584eda2ec771e82b8ddb81a2c4102",
+      "start_line": 861,
+      "end_line": 1266,
+      "source_label": "doc/spec/parameter.rst",
+      "excerpt_sha256": "bef8ec23879d4b0a32ad2c17d8bc4a9f462a53b3383e80ffe54bf2a858915352",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tblite:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/tblite.txt",
+      "source_sha256": "f8a5d0f0231568044d54e0b4296464035e0584eda2ec771e82b8ddb81a2c4102",
+      "start_line": 1563,
+      "end_line": 1693,
+      "source_label": "doc/spec/hamiltonian.rst",
+      "excerpt_sha256": "356a845d21fc453e46ea2909bcb52e859c74c157484b6dfec732f4706b620519"
+    },
+    {
+      "source_id": "ase:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 884,
+      "end_line": 1519,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "c83d4abad6186d436a389aa1c4aefc0f1e2adc0f91061095b99ce702f91f06d2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1520,
+      "end_line": 1824,
+      "source_label": "doc/ase/neb.rst",
+      "excerpt_sha256": "647fff41267884999ebd662832e70f12bac85cf153cbad1e8286be2100c44ef6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

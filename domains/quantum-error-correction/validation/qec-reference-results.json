@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "code_audit": {
+    "n": 7,
+    "stabilizer_rank": 6,
+    "k": 1,
+    "exact_pauli_distance": 3,
+    "single_pauli_errors_checked": 21,
+    "single_pauli_logical_failures": 0,
+    "logicals_commute_with_stabilizers": true,
+    "logical_commutation_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "phase_limit": "Binary audit assumes the specified positive independent Steane generators; arbitrary signed redundant generators need a separate minus-identity audit."
+  },
+  "syndrome_zero_can_be_logical_failure": true,
+  "zero_failures_1000_fixed_shots_95pct_upper": 0.002991249545095296,
+  "x_only_code_capacity_logical_failure_p_005": 0.04148633749999997,
+  "scope": "Exact tiny-code checks under declared conventions; not a new code, threshold result, hardware validation, or general distance proof."
+}

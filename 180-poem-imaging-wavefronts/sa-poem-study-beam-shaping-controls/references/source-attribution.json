@@ -1,0 +1,76 @@
+{
+  "source_pins": {
+    "diffractio": {
+      "requested_url": "https://diffractio.readthedocs.io/en/latest/",
+      "resolved_url": "https://diffractio.readthedocs.io/en/latest/",
+      "scope": "https://diffractio.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:16.447738+00:00",
+      "reported_versions": [
+        "1.0.0"
+      ]
+    },
+    "diffractsim": {
+      "repository": "rafael-fuente/diffractsim",
+      "commit": "fbe7c93919b0c0b71e9307a04d92acf00606d569",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:29.294218+00:00"
+    },
+    "lightpipes": {
+      "requested_url": "https://opticspy.github.io/lightpipes/",
+      "resolved_url": "https://opticspy.github.io/lightpipes/",
+      "scope": "https://opticspy.github.io/lightpipes/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:16.617322+00:00",
+      "reported_versions": [
+        "2.1.5"
+      ]
+    }
+  },
+  "rights_references": {
+    "diffractio": [],
+    "diffractsim": [
+      "https://github.com/rafael-fuente/diffractsim/blob/fbe7c93919b0c0b71e9307a04d92acf00606d569/CITATION.cff",
+      "https://github.com/rafael-fuente/diffractsim/blob/fbe7c93919b0c0b71e9307a04d92acf00606d569/LICENSE"
+    ],
+    "lightpipes": []
+  },
+  "selected_sources": [
+    {
+      "id": "lightpipes:2",
+      "url": "https://opticspy.github.io/lightpipes/command-reference.html",
+      "original_sha256": "7f144e892ccf1d3275f4317ffb9552b109a75254bb262aeef07adba4bf7ea8f0"
+    },
+    {
+      "id": "lightpipes:5",
+      "url": "https://opticspy.github.io/lightpipes/2DAiryBeam.html",
+      "original_sha256": "9084a5e2b846c902c8fb96b9cdb0c25875e6d5d0628326e2971fe197530f6991"
+    },
+    {
+      "id": "lightpipes:8",
+      "url": "https://opticspy.github.io/lightpipes/BesselBeamWithAxicon.html",
+      "original_sha256": "2a147432643c251039c948a83901835d308cc446d37ee61fb2184730ea8c6c2c"
+    },
+    {
+      "id": "diffractio:5",
+      "url": "https://diffractio.readthedocs.io/en/latest/source/tutorial_scalar/scalar_XY/sources_xy.html",
+      "original_sha256": "b6d552f6062ada34ff35d4bd57d5d3f7b7d6118969f586957ab647726069c77d"
+    },
+    {
+      "id": "diffractio:6",
+      "url": "https://diffractio.readthedocs.io/en/latest/source/tutorial_scalar/scalar_XY/masks_xy.html",
+      "original_sha256": "578b3949e3933ee2ffd5cdf8e815116d72aa58ccc1d30948c48b8f5d44784ee2"
+    },
+    {
+      "id": "diffractsim:2",
+      "url": "https://github.com/rafael-fuente/diffractsim/blob/fbe7c93919b0c0b71e9307a04d92acf00606d569/Simulations%20with%20lenses.md",
+      "original_sha256": "c05b51f188e60320e07b566e3cb6e3729efeb6fe0f239aa2046300dca10ab2e8"
+    }
+  ]
+}

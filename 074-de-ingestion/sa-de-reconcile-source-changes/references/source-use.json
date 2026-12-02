@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-reconcile-source-changes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dlt-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dlt.txt",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 199,
+      "end_line": 1421,
+      "source_label": "docs/website/docs/general-usage/merge-loading.md",
+      "excerpt_sha256": "fe5c11b6bec2ab5724e59efe7cc5e8138eb085e11eb8eadae6797bee18d4ac3d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "delta_rs-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/delta_rs.txt",
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "start_line": 634,
+      "end_line": 1401,
+      "source_label": "docs/usage/merging-tables.md",
+      "excerpt_sha256": "fbdcdc5c88b7c54abff4b57502ffe54931ff44eb905d3dc592bd0fc70704f1b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dbt-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dbt.txt",
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "start_line": 446,
+      "end_line": 506,
+      "source_label": "website/docs/docs/build/incremental-models-overview.md",
+      "excerpt_sha256": "e8208640fdea5ecbf473b1de63a539152930f1814ed8cde228bc585f02885562",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

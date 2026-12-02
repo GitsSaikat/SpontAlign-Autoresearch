@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-measure-text-diversity-and-coverage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sentence_transformers-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 645,
+      "end_line": 806,
+      "source_label": "docs/cross_encoder/pretrained_models.md",
+      "excerpt_sha256": "937ca35873c07a941fc7d03779423f0b59338b9622cc95655f2155c94a0c9cad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sentence_transformers-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 2146,
+      "end_line": 2181,
+      "source_label": "examples/sparse_encoder/evaluation/sparse_mse_evaluator.py",
+      "excerpt_sha256": "519316275bb809f86bc42fb96cde9ddcf5037c21230003b71cbead335f928e58"
+    },
+    {
+      "source_id": "quanteda.textstats-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/quanteda.textstats.txt",
+      "source_sha256": "4ea8b1deb4c83a2ea49deffce36e45fc5574ce6b0724a1f895a2ce9d014ab8f3",
+      "start_line": 177,
+      "end_line": 313,
+      "source_label": "man/textstat_collocations.Rd",
+      "excerpt_sha256": "fd1609de327fe055e732f9bf202b809377148cf0727a21d04b86b8d4a17062fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textstats-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/quanteda.textstats.txt",
+      "source_sha256": "4ea8b1deb4c83a2ea49deffce36e45fc5574ce6b0724a1f895a2ce9d014ab8f3",
+      "start_line": 443,
+      "end_line": 688,
+      "source_label": "man/textstat_simil.Rd",
+      "excerpt_sha256": "9ecf23eef17d2e233db3ca83a242af92cb9804edc956dd37978af3b673c0ff88",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 490,
+      "end_line": 2513,
+      "source_label": "website/docs/usage/linguistic-features.mdx",
+      "excerpt_sha256": "144fbfb2e1ffb1c5458fc12ceea74c7d5cd5c3b9890b9ebd23843a74aaad7eeb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "source_label": "website/docs/usage/training.mdx",
+      "excerpt_sha256": "911147eb424d4525ce40a47f2fbb0b317e875000b86517b8d9934c7a57a40813",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

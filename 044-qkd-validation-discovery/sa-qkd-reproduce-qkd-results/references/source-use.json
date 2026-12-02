@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-reproduce-qkd-results",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-0879",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 14982,
+      "end_line": 14985,
+      "source_label": "Using qosst-alice",
+      "excerpt_sha256": "950d225b862d59ffb2aa859e4e5c80b6cc96e1f5aebbc421d015ba6620ea9075"
+    },
+    {
+      "source_id": "qkdnetsim-0021",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 576,
+      "end_line": 584,
+      "source_label": "5. Apply QKDNetSim patches",
+      "excerpt_sha256": "7317a33564c51006e92b6de8dafd7aa2518a8205520b675c11fb9606df73b777",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0163",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2156,
+      "end_line": 2172,
+      "source_label": "BB84FullyAsymptoticKeyRateEstimate.optimize_rate(self, *, attenuation: float, x0: ArrayLike | None=None, bounds: list[tuple[float, float]] | None=None) -> tuple[dict[str, NDArray[np.float64]], float]",
+      "excerpt_sha256": "d9cd9d6314746fd45197c9119fc83cf5d3b1a844d1106bc1e9bd241e2bb3936a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 338,
+      "end_line": 358,
+      "source_label": "2.2.1 MainIteration",
+      "excerpt_sha256": "713f91a8446effda03378c0b3a91f295225f3fd13683ca79de04dc685d9886eb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0995",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 17228,
+      "end_line": 17231,
+      "source_label": "qosst-bob-tools",
+      "excerpt_sha256": "559cc03bc6c919c885a7b5753d31410a912dff7c945eb92a364641f50303c6a9"
+    },
+    {
+      "source_id": "qosst-1032",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 18160,
+      "end_line": 18163,
+      "source_label": "Using qosst-bob",
+      "excerpt_sha256": "25f2835a3e9950fcb7f0540e4377f438d57ab19e75354f218820191a6a131479"
+    },
+    {
+      "source_id": "qkdnetsim-0019",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 555,
+      "end_line": 564,
+      "source_label": "3. Download QKDNetSim",
+      "excerpt_sha256": "ce5ffaa57bfe11661c0c1ccc80f4fce24de657710296855c84df8065e88f821a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

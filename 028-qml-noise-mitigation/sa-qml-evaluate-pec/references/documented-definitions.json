@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-evaluate-pec",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mitiq-0024",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/resource-requirements.html",
+      "title": "Resource Requirements \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mitiq-0035",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 13436,
+      "end_line": 13694,
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-4-low-level.html",
+      "title": "What happens when I use PEC? \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mitiq-0034",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 12722,
+      "end_line": 13435,
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-3-options.html",
+      "title": "What additional options are available in PEC? \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0125",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3228,
+      "end_line": 3240,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_tape.rst",
+      "title": "CODE EXAMPLE: Inspect the unprocessed queue of a QuantumTape",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

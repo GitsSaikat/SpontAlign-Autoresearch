@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-compare-chemical-structure-hypotheses",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "rdkit:20",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 1703,
+      "end_line": 1882,
+      "url": "https://github.com/rdkit/rdkit/blob/4d1e2824988b95688de222fd96f71b75a3e7ac80/Code/GraphMol/FMCS/SubstructureCache.h",
+      "file": "rdkit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nmrglue:5",
+      "source_sha256": "05979da7aa745746bd8f2732d58a1a532d5dc4ab4832d114a401dab9fb8e7e50",
+      "start_line": 228,
+      "end_line": 269,
+      "url": "https://github.com/jjhelmus/nmrglue/blob/cd0c2c9d1cac4f1125a89dbe6ecdcd8ca194b59d/doc/source/examples/peakpick.rst",
+      "file": "nmrglue.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nmrglue:11",
+      "source_sha256": "05979da7aa745746bd8f2732d58a1a532d5dc4ab4832d114a401dab9fb8e7e50",
+      "start_line": 51,
+      "end_line": 124,
+      "url": "https://github.com/jjhelmus/nmrglue/blob/cd0c2c9d1cac4f1125a89dbe6ecdcd8ca194b59d/doc/source/examples/fitting_t1_data.rst",
+      "file": "nmrglue.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "matchms:4",
+      "source_sha256": "b24622fcdebe6780ab2e8ca5daa61ff9cd147260ae1d14d93628221677a6a82f",
+      "start_line": 998,
+      "end_line": 1329,
+      "url": "https://github.com/matchms/matchms/blob/5125f28ed2e5923ad06fe6b56e1a763ddea380a0/matchms/Spectrum.py",
+      "file": "matchms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "matchms:9",
+      "source_sha256": "b24622fcdebe6780ab2e8ca5daa61ff9cd147260ae1d14d93628221677a6a82f",
+      "start_line": 447,
+      "end_line": 997,
+      "url": "https://github.com/matchms/matchms/blob/5125f28ed2e5923ad06fe6b56e1a763ddea380a0/matchms/similarity/BlinkCosine.py",
+      "file": "matchms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

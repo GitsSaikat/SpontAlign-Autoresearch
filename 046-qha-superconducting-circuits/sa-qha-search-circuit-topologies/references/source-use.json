@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-search-circuit-topologies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sqcircuit-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 95,
+      "end_line": 497,
+      "source_label": "Circuit",
+      "excerpt_sha256": "2c693db53a9338debea0595bb3b9292282de6e776909854ba91ba6f3c713fc45",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0299",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 28549,
+      "end_line": 28557,
+      "source_label": "scqubits.core.circuit\\_noise",
+      "excerpt_sha256": "3600c1dcfb17a750da6921921acbdd3106ee511b38a327827fe1b35b1275d42c"
+    },
+    {
+      "source_id": "scqubits-0158",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17754,
+      "end_line": 17811,
+      "source_label": "Calculating and plotting the “effective” noise effects",
+      "excerpt_sha256": "887075ac92d7263b19a7202f91aec7f53236d7c6cf737714e98dd7ff9a8c85d7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0243",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 3773,
+      "end_line": 3780,
+      "source_label": "Optimization Studies of Parallel Simulations",
+      "excerpt_sha256": "1414f9939c6e2d50a8d04e57cebb9890aa4f75f8573a474fd733e384ce91b3aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0066",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 2908,
+      "end_line": 2975,
+      "source_label": "kqcircuits.elements.smooth\\_capacitor",
+      "excerpt_sha256": "a14f85a53ff58f29900f8745c5be77cae27dcc06364fa80019057a20f9650436",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0192",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5511,
+      "end_line": 5630,
+      "source_label": "[Running the Transmon Model with Circuit Synthesis](#Running-the-Transmon-Model-with-Circuit-Synthesis)",
+      "excerpt_sha256": "a1a2d8a7eaeace5efcf13c5c5400bee160337daf51ee7e9ec4e54068efeb7c88",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0382",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16449,
+      "end_line": 16720,
+      "source_label": "kqcircuits.simulations.export.elmer.elmer\\_solution",
+      "excerpt_sha256": "1e40923eafb4ad8d01883f3c49e784880bd8160cf67d8c6424928273150f453d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

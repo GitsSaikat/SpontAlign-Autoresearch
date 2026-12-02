@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulate peer review"
+  short_description: "Simulate review with independent evidence checks"
+  default_prompt: "Use $sa-simulate-peer-review for an evidence-grounded, clearly labeled peer-review rehearsal that preserves the research record."

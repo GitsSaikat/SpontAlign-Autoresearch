@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-pretest-question-comprehension",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "survey-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_label": "man/calibrate.Rd",
+      "excerpt_sha256": "30a473af9bc05f4fbad593a9d925ba135b17ece7d94f0620b99aedc8ea44126e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 839,
+      "end_line": 1054,
+      "source_label": "man/svyby.Rd",
+      "excerpt_sha256": "2561af04c079bf14a47aff63a575b3e9086710eda4a920aab9021bb862e2cade",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psych-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/psych.txt",
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "start_line": 420,
+      "end_line": 831,
+      "source_label": "man/fa.Rd",
+      "excerpt_sha256": "5b2bf4e6f9c67c9bed4c308fe97a5970cfe5a4ef36ad03fa074b83dfedccfa5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psych-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/psych.txt",
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "start_line": 226,
+      "end_line": 410,
+      "source_label": "man/alpha.Rd",
+      "excerpt_sha256": "2d44261178c3eff84f5be02335c97b3f2a962b1d4a05bbc554184b51812a7f8b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

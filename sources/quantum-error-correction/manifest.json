@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "stim.txt",
+      "path": "sources/quantum-error-correction/stim.txt",
+      "library_file_id": "libfile_0a35cb7b3e0c8191b329e3dc24b3b8be",
+      "bytes": 1085787,
+      "lines": 28598,
+      "sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "limitations": "Commit-pinned Stim development snapshot; may contain unreleased APIs."
+    },
+    {
+      "file": "pymatching.txt",
+      "path": "sources/quantum-error-correction/pymatching.txt",
+      "library_file_id": "libfile_c106554d50e48191a73dfbdbb76c0a4a",
+      "bytes": 120613,
+      "lines": 2223,
+      "sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "limitations": "Scoped stable documentation crawl; header identifies version 2.1.0."
+    },
+    {
+      "file": "sinter.txt",
+      "path": "sources/quantum-error-correction/sinter.txt",
+      "library_file_id": "libfile_5635f02c16388191b1260eb79cac6226",
+      "bytes": 126823,
+      "lines": 2911,
+      "sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "limitations": "Commit-pinned Stim/Sinter development snapshot; stable signatures may differ."
+    },
+    {
+      "file": "ldpc.txt",
+      "path": "sources/quantum-error-correction/ldpc.txt",
+      "library_file_id": "libfile_0423c5f74a148191ad9a73bf7975bbbe",
+      "bytes": 100492,
+      "lines": 3151,
+      "sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "limitations": "Scoped documentation crawl; incomplete paper identifier and version-dependent examples remain."
+    }
+  ],
+  "scope": "Exact user-supplied originals; scoped collections, not proof of complete or current coverage.",
+  "authored_skill_compendium": "sources/quantum-error-correction/SpontAlign-Autoresearch-QEC-Skills.txt"
+}

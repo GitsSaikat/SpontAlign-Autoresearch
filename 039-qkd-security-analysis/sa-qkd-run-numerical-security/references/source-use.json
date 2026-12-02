@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-run-numerical-security",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openqkdsecurity-0021",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1131,
+      "end_line": 1175,
+      "source_label": "3.2.5 Description Modules",
+      "excerpt_sha256": "d509352631a2de62877a5134e8bb422930fd6205c0689581afacdb5ecdd62902",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 338,
+      "end_line": 358,
+      "source_label": "2.2.1 MainIteration",
+      "excerpt_sha256": "713f91a8446effda03378c0b3a91f295225f3fd13683ca79de04dc685d9886eb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0024",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1419,
+      "end_line": 1544,
+      "source_label": "3.2.8 Math Solver Modules",
+      "excerpt_sha256": "8bad092f6655936ef85513e64e1eb4efda74ef2f5f48344b22a430fbfa099e2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0698",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12312,
+      "end_line": 12320,
+      "source_label": "Function Descriptions",
+      "excerpt_sha256": "7849958e7f0d8f63764cab8fe15b09d70e065ea651753bf86e133589af78c441"
+    },
+    {
+      "source_id": "qosst-0326",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 6580,
+      "end_line": 6583,
+      "source_label": "UNKNOWN_COMMAND",
+      "excerpt_sha256": "65027393d6ddb484d9d932750c554c273f7a64f6bab7c025302b9b942f09cf86"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0136",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1752,
+      "end_line": 1758,
+      "source_label": "Detector.customise(self, name: str | None=None, jitter_source: float | None=None, jitter_detector: float | None=None, dead_time: float | None=None, detection_window: float | None=None, efficiency_system: float | None=None, polarization_drift: float | None=None, error_detector: float | None=None, dark_count_frequency: float | None=None, dark_count_rate: float | None=None, detection_frequency: float | None=None, interval: float | None=None, efficiency_detector: float | None=None, efficiency_party: float | None=None) -> Detector",
+      "excerpt_sha256": "b9b947253b89715fc38405b3032d68110e727c192d0f60aaafdb3ee15c77f252"
+    },
+    {
+      "source_id": "sequence-0640",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 11351,
+      "end_line": 11359,
+      "source_label": "class DBDPayload",
+      "excerpt_sha256": "0d593545e6143b34731c2992eea9f98cc2d357c33ab27fce78c140a3bbf2044d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

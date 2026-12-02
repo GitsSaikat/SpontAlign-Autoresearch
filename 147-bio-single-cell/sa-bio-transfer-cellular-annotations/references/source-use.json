@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-transfer-cellular-annotations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "seurat:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "source_label": "vignettes/integration_rpca.Rmd",
+      "excerpt_sha256": "bbf0643d8ba9b81aad35bb4f1f6f3168cb054191c390c48c601f69bc8242e7b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "seurat:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "source_label": "vignettes/multimodal_vignette.Rmd",
+      "excerpt_sha256": "a8485819dd37e519cb82cd723dad4bedd0d53348ff7af91e2ac2a0d693866d46",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 318,
+      "end_line": 549,
+      "source_label": "docs/user_guide/background/differential_expression.md",
+      "excerpt_sha256": "85660d272f033335e3e875aa97416ead4ece61df620ca2464340dea08f2dc808",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 46,
+      "end_line": 90,
+      "source_label": "docs/user_guide/use_case/scvi_criticism.md",
+      "excerpt_sha256": "502b81e9371159f117ecd30726a73d8d905aa6bec9ebda06d3dab39a0fa3c6ab",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anndata:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/anndata.txt",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 8590,
+      "end_line": 9267,
+      "source_label": "src/anndata/_core/aligned_mapping.py",
+      "excerpt_sha256": "d08ef58f7438da47de44550eb9a9f4d236ca831ef859a2a17481fd2c005ae02f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anndata:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/anndata.txt",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 2177,
+      "end_line": 2481,
+      "source_label": "docs/tutorials/concatenation.rst",
+      "excerpt_sha256": "9d2e2b7d6e28047718dc649907c8e06af52c9acdd0e2167b0ad3c7615d7fde00",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

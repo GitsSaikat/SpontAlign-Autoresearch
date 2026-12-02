@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-serve-sglang",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "deployment.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "95ea735509c23e1da60a0f57239fb0b99783248616a2f877f24e5f97e4cee3f7"
+    },
+    {
+      "resource": "radix-attention.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "b9021431061e0e2d143580fcee502a3b2d09a6016b87752c094ff3f03b6e0c56"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "da51393dfe98f09e2bac2bd390f952527246d6fd060e6adb35501935ecd3e90b"
+    },
+    {
+      "resource": "structured-generation.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "217d489261fbb54ce01f6945fcacd1a05ca8fa5339c858d061e41d098ed09918"
+    }
+  ]
+}

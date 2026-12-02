@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-prepare-classical-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0032",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 788,
+      "end_line": 799,
+      "source_label": "DOCUMENTATION: Release 0.20.0",
+      "excerpt_sha256": "d331697cf49d5ab3edcff478e0aed1b144e18a0cd174ae8a2984a7a5eefd0916",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0082",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2166,
+      "end_line": 2177,
+      "source_label": "DOCUMENTATION: qp.kernels > Overview",
+      "excerpt_sha256": "c599484a2f4aa1be71cb74f8c2460168db62517646c56db947f2d5d5080c3dd8"
+    },
+    {
+      "source_id": "pennylane-0026",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 645,
+      "end_line": 674,
+      "source_label": "CODE EXAMPLE: Merge Amplitude Embedding Transform Example",
+      "excerpt_sha256": "5c0ff92872f053d095ce01a805449c30ad7c33f1324cf182203ad1f3dba61c53",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0033",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 800,
+      "end_line": 831,
+      "source_label": "CODE EXAMPLE: Quantum kernel circuit and kernel matrices using qml.kernels",
+      "excerpt_sha256": "acf2278589b47bbc3867e24ff750cb5e15117cead219ad1efe18f267d86b5103",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

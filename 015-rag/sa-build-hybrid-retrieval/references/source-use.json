@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-build-hybrid-retrieval",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "gensim:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/gensim.txt",
+      "source_sha256": "e3ca95b2609e0b26578e4520ce962fc7b33cc0ac51627d969542685471eca696",
+      "start_line": 1,
+      "end_line": 202,
+      "source_label": "docs/src/gallery/core/run_similarity_queries.py",
+      "excerpt_sha256": "f86c0325441ac113ec5c55dad35f20f0b4766ddacb58f5c6f63bf8174b3c8233",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gensim:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/gensim.txt",
+      "source_sha256": "e3ca95b2609e0b26578e4520ce962fc7b33cc0ac51627d969542685471eca696",
+      "start_line": 10136,
+      "end_line": 10687,
+      "source_label": "gensim/models/tfidfmodel.py",
+      "excerpt_sha256": "d42dae99ba098c4ea2c64764604a72a88ee7820c8010d7d21b2b590d94aeebf0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 5246,
+      "end_line": 5523,
+      "source_label": "website/docs/api/matcher.mdx",
+      "excerpt_sha256": "913f277ba70662e4d815aebbb136e1227f37269b772e05e0718bf9b54bc87ca4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-test-physical-signal-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "root:41",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 5354,
+      "end_line": 5441,
+      "source_label": "roofit/roostats/inc/RooStats/ProfileLikelihoodCalculator.h",
+      "excerpt_sha256": "63d725a1d890335fe45027fbdf0359749e9b43b2db7911da91df34379cb9495b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "root:62",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 6351,
+      "end_line": 6474,
+      "source_label": "roofit/roostats/inc/RooStats/LikelihoodInterval.h",
+      "excerpt_sha256": "e415c17b0630f521487f6929cf7f18891bf71284fc1a72be3856b38a021c8e49",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "iminuit:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/iminuit.txt",
+      "source_sha256": "d63738eda136ee56d241c94923cf87612fba2983220e542140241d72182877dd",
+      "start_line": 3989,
+      "end_line": 6634,
+      "source_label": "src/iminuit/cost.py",
+      "excerpt_sha256": "dfc8c7e3d14577dce971aa3503e2f6b55ccb3db2bf4af85057a139ffa8bccbd8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "iminuit:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/iminuit.txt",
+      "source_sha256": "d63738eda136ee56d241c94923cf87612fba2983220e542140241d72182877dd",
+      "start_line": 1763,
+      "end_line": 1784,
+      "source_label": "doc/plots/mnprofile.py",
+      "excerpt_sha256": "c074192f160cdf340579a69a88d9b585ea05fd0556ea89882d29397f099c2355",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "b83a3cf2f3749fb19523ed5da1e055edeee496a3445e88ee46118a6a4665c724",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:54",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2866,
+      "end_line": 2905,
+      "source_label": "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py",
+      "excerpt_sha256": "6eb6c540df3651e93d47afa7f51401ab70e26762ff0a76c00f7699041b9f52ee"
+    }
+  ]
+}

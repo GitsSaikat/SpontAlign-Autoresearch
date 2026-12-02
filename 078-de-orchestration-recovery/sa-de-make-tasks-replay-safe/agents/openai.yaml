@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make data tasks replay-safe"
+  short_description: "Make data tasks replay-safe"
+  default_prompt: "Use $sa-de-make-tasks-replay-safe to ensure retries and repeated runs do not duplicate lose or silently change research records."

@@ -1,0 +1,86 @@
+{
+  "source_pins": {
+    "miepython": {
+      "requested_url": "https://miepython.readthedocs.io/en/latest/",
+      "resolved_url": "https://miepython.readthedocs.io/en/latest/",
+      "scope": "https://miepython.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.823192+00:00",
+      "reported_versions": [
+        "3.3.1"
+      ]
+    },
+    "mpb": {
+      "requested_url": "https://mpb.readthedocs.io/en/latest/",
+      "resolved_url": "https://mpb.readthedocs.io/en/latest/",
+      "scope": "https://mpb.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.333917+00:00",
+      "reported_versions": []
+    },
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "s4": {
+      "requested_url": "https://web.stanford.edu/group/fan/S4/",
+      "resolved_url": "https://web.stanford.edu/group/fan/S4/",
+      "scope": "https://web.stanford.edu/group/fan/S4/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:08.322505+00:00",
+      "reported_versions": [
+        "1.1"
+      ]
+    }
+  },
+  "rights_references": {
+    "miepython": [
+      "https://github.com/scottprahl/miepython/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/miepython"
+    ],
+    "mpb": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://mpb.readthedocs.io/en/latest/License_and_Copyright/"
+    ],
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "s4": [
+      "https://web.stanford.edu/group/fan/S4/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "s4:6",
+      "url": "https://web.stanford.edu/group/fan/S4/units.html",
+      "original_sha256": "2cc425e7aa480e8bde7995a6b65ee73dbb010565361c0fd37e5af7789ee259ad"
+    },
+    {
+      "id": "mpb:2",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Tutorial/",
+      "original_sha256": "258946644e1a484065db432d84305a2f405c7ea9e88e936485a1e28604c0a9ce"
+    },
+    {
+      "id": "miepython:4",
+      "url": "https://miepython.readthedocs.io/en/latest/14_boundary_conditions.html",
+      "original_sha256": "f0625c4494bfbd63fca429c97ac727ac11d9771ace5f8cce5033ffc25e0959fc"
+    },
+    {
+      "id": "pyelli:5",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_03_custom_fitting.html",
+      "original_sha256": "0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78"
+    }
+  ]
+}

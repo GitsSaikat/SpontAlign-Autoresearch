@@ -1,0 +1,75 @@
+{
+  "source_pins": {
+    "gdstk": {
+      "requested_url": "https://heitzmann.github.io/gdstk/",
+      "resolved_url": "https://heitzmann.github.io/gdstk/",
+      "scope": "https://heitzmann.github.io/gdstk/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:02.914276+00:00",
+      "reported_versions": [
+        "1.0.2"
+      ]
+    },
+    "klayout_python_api": {
+      "requested_url": "https://www.klayout.de/doc/",
+      "resolved_url": "https://www.klayout.de/doc/",
+      "scope": "https://www.klayout.de/doc/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:59.146256+00:00",
+      "reported_versions": []
+    },
+    "phidl": {
+      "requested_url": "https://phidl.readthedocs.io/en/latest/",
+      "resolved_url": "https://phidl.readthedocs.io/en/latest/",
+      "scope": "https://phidl.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:03.024372+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    }
+  },
+  "rights_references": {
+    "gdstk": [],
+    "klayout_python_api": [],
+    "phidl": []
+  },
+  "selected_sources": [
+    {
+      "id": "gdstk:6",
+      "url": "https://heitzmann.github.io/gdstk/geometry/gdstk.boolean.html",
+      "original_sha256": "384e7347426d358f3066324a6b2df55447bc6e1d300ff4a8f924c0c35b34ab79"
+    },
+    {
+      "id": "gdstk:7",
+      "url": "https://heitzmann.github.io/gdstk/library/gdstk.gds_units.html",
+      "original_sha256": "33046b22c5432f96f401e3f06e0632d5b2dec04cfe451cc256f5bd670cde3295"
+    },
+    {
+      "id": "gdstk:8",
+      "url": "https://heitzmann.github.io/gdstk/library/gdstk.oas_precision.html",
+      "original_sha256": "e9dae035865bcb067192a178435a803bb2f91225cd78c3cb6907fc7b04c3465e"
+    },
+    {
+      "id": "phidl:5",
+      "url": "https://phidl.readthedocs.io/en/latest/tutorials/references.html",
+      "original_sha256": "e3572d1a975fcc692d0cd8358432f24fa9c9f95385bfcc92e3b8075f7bcb1c79"
+    },
+    {
+      "id": "klayout_python_api:3",
+      "url": "https://www.klayout.de/doc/manual/drc.html",
+      "original_sha256": "153067ad2a8ca093783961ab44af3319944a183678a9b33aab82bffe3927e843"
+    },
+    {
+      "id": "klayout_python_api:5",
+      "url": "https://www.klayout.de/doc/about/drc_ref_drc.html",
+      "original_sha256": "ee9a6eb09a7b46f354007e0f47e4e117052d73fd69079c0c14b3cce09d9c412a"
+    }
+  ]
+}

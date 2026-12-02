@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-curate-nemo",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "deduplication.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "06d395005309de45c4b2cd035c939f6f9f3e21e45f8d444c0e7cad9d9e607790"
+    },
+    {
+      "resource": "filtering.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e31929d8628c41bb58d547841dbecaa80da086f7c7eeb67629aa0989ccc95f87"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "612743abee7598d7a3cf5a3edf66cb08ad93dbf9c1a22cb614f26c6ed99d9f7d"
+    }
+  ]
+}

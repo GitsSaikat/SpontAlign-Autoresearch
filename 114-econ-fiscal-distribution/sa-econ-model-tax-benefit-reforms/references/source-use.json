@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-model-tax-benefit-reforms",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfisca-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 981,
+      "end_line": 1009,
+      "source_label": "periods_instants.md",
+      "excerpt_sha256": "906bb8f82f0e05f02167b68ef5df1daf336c9907cfea959e6a3e2702616b921a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfisca-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1015,
+      "end_line": 1037,
+      "source_label": "reforms.md",
+      "excerpt_sha256": "ed2a3ff1b994df99d57bad7d71915735cba9f1ab2c58df7e5e0c3aa8062b9129"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "9bf96f3c4a2226c2b92a6e4b6f049c34c5aaec61c6b8644f2c68907efd815a28",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 987,
+      "end_line": 1091,
+      "source_label": "policy.md",
+      "excerpt_sha256": "c5b78b9c3e42be18a91d6de9209cdc6f32b4d23088e0770438571500d62a4643",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "policyengine_us-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 737,
+      "end_line": 880,
+      "source_label": "tax_unit_id.py",
+      "excerpt_sha256": "ae970f11fe231ecfe9b410fa78861adf7769d2b8a27a47d6d10e5f67adce5acb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "policyengine_us-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 716,
+      "end_line": 731,
+      "source_label": "household_size.py",
+      "excerpt_sha256": "1bd63e7aef9855738bc0f66d97a9d85af9668126747977511cef8e8b6a488e22",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

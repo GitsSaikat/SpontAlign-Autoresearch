@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "name": "biology",
+  "version": "1.0.0",
+  "entry_skill": "sa-bio-lead-discovery",
+  "skills": 76,
+  "categories": [
+    {
+      "path": "143-bio-research-design",
+      "title": "Biological inquiry, ideation and competing mechanisms",
+      "skills": [
+        "sa-bio-lead-discovery",
+        "sa-bio-generate-research-ideas",
+        "sa-bio-build-biological-mechanisms",
+        "sa-bio-map-biological-evidence",
+        "sa-bio-select-discriminating-readouts",
+        "sa-bio-audit-biological-source-support"
+      ]
+    },
+    {
+      "path": "144-bio-experimental-design",
+      "title": "Biological study design, measurement and statistical inference",
+      "skills": [
+        "sa-bio-design-biological-studies",
+        "sa-bio-resolve-biological-replication",
+        "sa-bio-audit-batch-and-confounding",
+        "sa-bio-model-biological-measurements",
+        "sa-bio-perform-biological-inference",
+        "sa-bio-design-next-biological-experiments"
+      ]
+    },
+    {
+      "path": "145-bio-sequence-genomics",
+      "title": "Sequence interpretation, variants and genomic coordinates",
+      "skills": [
+        "sa-bio-validate-biological-sequences",
+        "sa-bio-audit-genomic-coordinates",
+        "sa-bio-audit-sequencing-evidence",
+        "sa-bio-interpret-genotype-data",
+        "sa-bio-compare-sequences-and-annotations"
+      ]
+    },
+    {
+      "path": "146-bio-bulk-omics",
+      "title": "Bulk expression, contrasts and functional interpretation",
+      "skills": [
+        "sa-bio-construct-omics-study-objects",
+        "sa-bio-estimate-differential-expression",
+        "sa-bio-design-omics-contrasts",
+        "sa-bio-challenge-omics-normalization",
+        "sa-bio-test-functional-enrichment",
+        "sa-bio-infer-molecular-activities"
+      ]
+    },
+    {
+      "path": "147-bio-single-cell",
+      "title": "Single-cell states, integration and population inference",
+      "skills": [
+        "sa-bio-audit-single-cell-quality",
+        "sa-bio-model-single-cell-variation",
+        "sa-bio-identify-cell-states",
+        "sa-bio-integrate-cellular-datasets",
+        "sa-bio-estimate-cell-population-effects",
+        "sa-bio-challenge-cellular-trajectories",
+        "sa-bio-transfer-cellular-annotations"
+      ]
+    },
+    {
+      "path": "148-bio-spatial-perturbation",
+      "title": "Spatial, multimodal and perturbational evidence",
+      "skills": [
+        "sa-bio-align-spatial-biological-data",
+        "sa-bio-test-spatial-organization",
+        "sa-bio-integrate-biological-modalities",
+        "sa-bio-analyze-perturbation-responses",
+        "sa-bio-analyze-chromatin-accessibility",
+        "sa-bio-analyze-immune-repertoires"
+      ]
+    },
+    {
+      "path": "149-bio-microbiome",
+      "title": "Microbiome composition, diversity and ecological interpretation",
+      "skills": [
+        "sa-bio-infer-amplicon-features",
+        "sa-bio-audit-microbial-contamination",
+        "sa-bio-analyze-microbial-composition",
+        "sa-bio-compare-community-diversity",
+        "sa-bio-test-microbial-interactions"
+      ]
+    },
+    {
+      "path": "150-bio-imaging",
+      "title": "Biological imaging, segmentation and phenotypic measurement",
+      "skills": [
+        "sa-bio-calibrate-biological-images",
+        "sa-bio-segment-biological-objects",
+        "sa-bio-measure-cellular-phenotypes",
+        "sa-bio-analyze-biological-image-dynamics",
+        "sa-bio-challenge-image-based-discoveries"
+      ]
+    },
+    {
+      "path": "151-bio-molecular-biophysics",
+      "title": "Molecular representations, simulations and predictive models",
+      "skills": [
+        "sa-bio-standardize-molecular-representations",
+        "sa-bio-design-biomolecular-simulations",
+        "sa-bio-analyze-biomolecular-dynamics",
+        "sa-bio-test-molecular-interactions",
+        "sa-bio-evaluate-molecular-predictors",
+        "sa-bio-challenge-molecular-simulation-claims"
+      ]
+    },
+    {
+      "path": "152-bio-proteomics",
+      "title": "Proteomic and metabolomic measurement and inference",
+      "skills": [
+        "sa-bio-audit-mass-spectrometry-data",
+        "sa-bio-process-molecular-features",
+        "sa-bio-audit-protein-identification",
+        "sa-bio-estimate-protein-abundance-effects",
+        "sa-bio-integrate-proteomic-evidence"
+      ]
+    },
+    {
+      "path": "153-bio-systems-biology",
+      "title": "Mechanistic systems biology and metabolic models",
+      "skills": [
+        "sa-bio-construct-biochemical-models",
+        "sa-bio-infer-biochemical-parameters",
+        "sa-bio-analyze-biochemical-dynamics",
+        "sa-bio-construct-metabolic-models",
+        "sa-bio-analyze-metabolic-fluxes",
+        "sa-bio-test-biological-network-explanations"
+      ]
+    },
+    {
+      "path": "154-bio-evolution",
+      "title": "Evolutionary inference and population-genetic simulation",
+      "skills": [
+        "sa-bio-define-evolutionary-sampling",
+        "sa-bio-compare-phylogenetic-hypotheses",
+        "sa-bio-design-population-genetic-simulations",
+        "sa-bio-audit-tree-sequence-records",
+        "sa-bio-test-evolutionary-explanations",
+        "sa-bio-evaluate-evolutionary-transfer"
+      ]
+    },
+    {
+      "path": "155-bio-validation-discovery",
+      "title": "Biological validation, replication and discovery decisions",
+      "skills": [
+        "sa-bio-verify-biological-reference-cases",
+        "sa-bio-challenge-biological-findings",
+        "sa-bio-design-orthogonal-validation",
+        "sa-bio-replicate-biological-studies",
+        "sa-bio-confirm-biological-discoveries",
+        "sa-bio-audit-biological-discovery-evidence",
+        "sa-bio-prioritize-biological-learning"
+      ]
+    }
+  ],
+  "source_manifest": "sources/biology/manifest.json",
+  "purpose": "Autonomous biological inquiry through rival mechanisms, explicit experimental units, validated measurement, discriminating studies and independent confirmation."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-hf-tokenizer",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "algorithms.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "51bcbc82f2a35991ec372bfadc9cefc13d5fee826459fef330de861d81f64aa3"
+    },
+    {
+      "resource": "integration.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3777e506db4f723b03bea5dd5cec219efeef79e946a9588454a9b5c061517808"
+    },
+    {
+      "resource": "pipeline.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "f48987f10d6c750f88b619932e8aae662fa69de4f2ca3fb9453396538cb9b9d0"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "04dcb7379d54114f47f8c55678ab702502d61e6f1a0c0a81e2b1f810edaa124d"
+    },
+    {
+      "resource": "training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "cc1a94864d78811640ccffaae611cf51d0c3d3be8d08cfc759d0e70735fe217e"
+    }
+  ]
+}

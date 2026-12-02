@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-build-hybrid-networks",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0059",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1482,
+      "end_line": 1491,
+      "source_label": "DOCUMENTATION: PyTorch interface",
+      "excerpt_sha256": "a5ece8875f2f25e12707f221de2ffe77905ec7dce9a3e1c5d5f6fd665706acbf"
+    },
+    {
+      "source_id": "pennylane-0017",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 378,
+      "end_line": 391,
+      "source_label": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "excerpt_sha256": "d4cc06c52d3e96e8255b4ff7c657ffa266708753c38cc9a4f5cbe5bc87e247ee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0066",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1701,
+      "end_line": 1730,
+      "source_label": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "excerpt_sha256": "6fd986fd092be428218bcb51c3ad83caf2c116b18ef401dbc278ce37a67d4a4c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0072",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1866,
+      "end_line": 1901,
+      "source_label": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "excerpt_sha256": "48faeaba4fd599bb43badde6cdc04e69f3b246a62149ee72eb9d12742542f926",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0009",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 6345,
+      "end_line": 8843,
+      "source_label": "Changelog — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "a8246f2977ff6a8094c319dd43eec958b34fbea0b58268b0c1bad447eff792fa"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "reviewer": "primary agent",
+  "numerical_application": {
+    "status": "passed bounded reasoning review",
+    "observed": [
+      "Separated residual from eigenpair/continuum error",
+      "Handled common-mode cancellation rather than treating 5% shifts as a statistical bound",
+      "Required subspace tracking and actual eigenvalue/frequency conventions",
+      "Derived normalized-gap sensitivity and bounded conditional protocol",
+      "Did not claim physical attribution, novelty or experiment execution"
+    ]
+  },
+  "experimental_application": {
+    "status": "passed bounded reasoning review",
+    "observed": [
+      "Kept 500 correlated frames separate from independent-device replication",
+      "Did not equate 2% calibration drift with a known standard error",
+      "Provided rival drift/heating/contact/memory models without invented novelty",
+      "Treated parameter correlation as an identification issue",
+      "Specified fresh-device fixed-window design, calibrated contrasts and stop/refute/inconclusive criteria"
+    ]
+  },
+  "revision_from_application": "Replaced weak generic keyword selections for SciPy, SymPy and other general-purpose collections with task-aware paths; added explicit support_scope and applicability prerequisites. Added common-mode/differential uncertainty nuance to the discovery method card. Raw responses remain unedited.",
+  "evidence_scope": "Task reasoning and standard-library synthetic arithmetic only; no physics package, cavity solve, device calibration, actual experiment or independent discovery confirmation."
+}

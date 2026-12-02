@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-calibrated-physical-measurements",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyvisa:9",
+      "source_sha256": "2c84522d74d62d0aabc281aafc59a260d95a2e75dd6cbf19e6bc939704f72943",
+      "start_line": 128,
+      "end_line": 339,
+      "url": "https://github.com/pyvisa/pyvisa/blob/a5b56ab857115e44e59f240f99207b305f77c459/docs/source/advanced/backends.rst",
+      "file": "pyvisa.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pint:4",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "url": "https://github.com/hgrecco/pint/blob/5eba2c87f340e1fad53bfbeb554c9d07e17d1917/docs/user/quantity-to.rst",
+      "file": "pint.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lmfit:10",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 1350,
+      "end_line": 2768,
+      "url": "https://github.com/lmfit/lmfit-py/blob/d92d54543764e5ba4006efb13894381d6a8b5174/doc/model.rst",
+      "file": "lmfit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lmfit:8",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 1124,
+      "end_line": 1349,
+      "url": "https://github.com/lmfit/lmfit-py/blob/d92d54543764e5ba4006efb13894381d6a8b5174/doc/constraints.rst",
+      "file": "lmfit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

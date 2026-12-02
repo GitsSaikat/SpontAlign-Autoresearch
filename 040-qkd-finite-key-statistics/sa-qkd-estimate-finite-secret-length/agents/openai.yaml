@@ -1,0 +1,4 @@
+interface:
+  display_name: "Estimate finite QKD secret length"
+  short_description: "Estimate finite QKD secret length"
+  default_prompt: "Use $sa-qkd-estimate-finite-secret-length to derive an accepted finite-block key length from an applicable entropy bound and public leakage."

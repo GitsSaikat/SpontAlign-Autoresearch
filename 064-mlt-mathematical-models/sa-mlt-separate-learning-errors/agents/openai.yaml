@@ -1,0 +1,4 @@
+interface:
+  display_name: "Separate estimation optimization and approximation"
+  short_description: "Separate estimation optimization and approximation"
+  default_prompt: "Use $sa-mlt-separate-learning-errors to derive a risk decomposition that identifies which mechanism a proposed method changes."

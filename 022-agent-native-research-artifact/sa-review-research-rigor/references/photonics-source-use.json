@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-review-research-rigor",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "s4:6",
+      "role": "definition",
+      "use_for": "Assess whether research claims are supported by their evidence and methods",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2403,
+      "end_line": 2436,
+      "source_label": "Units & Coordinates — S4 1.1 documentation",
+      "excerpt_sha256": "cdefe6d7a22f8653c3312e9ec7318e30a0662388f93102a79fa27910668407ae",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "mpb:2",
+      "role": "definition",
+      "use_for": "Assess whether research claims are supported by their evidence and methods",
+      "source_file": "sources/photonics/mpb.txt",
+      "source_sha256": "1210ea9e86a0a3e53773813aeb04338df333ccc2756dec83c8383c530897072c",
+      "start_line": 606,
+      "end_line": 1007,
+      "source_label": "Tutorial - MPB Documentation",
+      "excerpt_sha256": "8dc22102f3372b21e52c7b8159bb06abad0661630ee860071af1b38aea1abbee",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "miepython:4",
+      "role": "definition",
+      "use_for": "Assess whether research claims are supported by their evidence and methods",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 665,
+      "end_line": 1034,
+      "source_label": "Boundary Conditions at a Spherical Interface — miepython 3.3.1 documentation",
+      "excerpt_sha256": "ef89bad611baf78d95bb90b2b38ab670cec189539834d5bafb85ea644500db84",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:5",
+      "role": "definition",
+      "use_for": "Assess whether research claims are supported by their evidence and methods",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 82,
+      "end_line": 280,
+      "source_label": "Custom fitting example — pyElli latest documentation",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

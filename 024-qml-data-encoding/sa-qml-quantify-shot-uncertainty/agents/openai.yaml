@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quantify finite-shot uncertainty"
+  short_description: "Quantify finite-shot uncertainty"
+  default_prompt: "Use $sa-qml-quantify-shot-uncertainty to Assess sampling error and allocate measurement repetitions in QML."

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "excerpts": [
+    {
+      "id": "solcore:6",
+      "file": "solcore.txt",
+      "source_path": "Comparison of Solcore\u2019s optical models \u2014 Solcore 5.10.1 documentation",
+      "url": "https://docs.solcore.solar/en/latest/Examples/example_optics_comparison.html",
+      "start_line": 68,
+      "end_line": 200,
+      "source_sha256": "6d098c04f550cbede2413c0d0fa3e47a354ff2c305a09e3f644e36c916d4136f",
+      "original_sha256": "c94041702d0d2959305cc4406286a5c1ad1405201e66f638a3bbe4bbce729e09",
+      "original_file": "originals/solcore/c94041702d0d2959305cc4406286a5c1ad1405201e66f638a3bbe4bbce729e09.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "f861c67425f75a435462366394386a865bb4e87526e3b89db0ba9bc540366b16",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "rayflare:4",
+      "file": "rayflare.txt",
+      "source_path": "RayFlare :: Comparison of TMM and RCWA methods",
+      "url": "https://rayflare.readthedocs.io/en/latest/Examples/rcwa_tmm_validation.html",
+      "start_line": 1,
+      "end_line": 149,
+      "source_sha256": "6cf65707b280342543259ce90923aa08545becc3afece3e32f361fcd9a9fc21e",
+      "original_sha256": "18ce265b79447edb42a0242521b0e3f189af861afd8f4e84773985a2b8e356e2",
+      "original_file": "originals/rayflare/18ce265b79447edb42a0242521b0e3f189af861afd8f4e84773985a2b8e356e2.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "15bbd083c3daf70ae3db5033c7cd26f2796ee7cae3f8f35b3b30f996730e0203",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "tmm:3",
+      "file": "tmm.txt",
+      "source_path": "examples.py",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "start_line": 1,
+      "end_line": 266,
+      "source_sha256": "2af8b8b4b86b6db98e4a952f0f0089b72865726d20c7d2f56ea60cb32a408f61",
+      "original_sha256": "a8bdd61e913c826e1ca39b4714c5d828c5a7e6ae7120e686ecff37ad7292598f",
+      "original_file": "originals/tmm/a8bdd61e913c826e1ca39b4714c5d828c5a7e6ae7120e686ecff37ad7292598f.py",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "f4969f11fc1989cb850173cc0e9341abc4ec9c0af64e0cf3ef8d221ed3e521bf",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "meep:8",
+      "file": "meep.txt",
+      "source_path": "Tutorial/Mode Decomposition - MEEP Documentation",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "start_line": 742,
+      "end_line": 2078,
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6",
+      "original_file": "originals/meep/9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "ff698a1bcd16c1de4c3aef463f9f319287418b062c4feedb4ed8ab252d2179d6",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-backtest-leakage",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "skfolio:34",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/src/skfolio/model_selection/_validation.py",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:13",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 3261,
+      "end_line": 6526,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/docs/user_guide/factor_models.rst",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgartools:39",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 17980,
+      "end_line": 18264,
+      "url": "https://github.com/dgunning/edgartools/blob/d1fe07091f05f1c9fc094f99b82b251f0359fc5d/docs/examples/feat004_demo_enhanced_validation.py",
+      "file": "edgartools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "exchange_calendars:5",
+      "source_sha256": "66fdf60e98a5831a835adb951f071b9725ff9f134068ce75853b0a6f0a12d501",
+      "start_line": 792,
+      "end_line": 1059,
+      "url": "https://github.com/gerrymanoim/exchange_calendars/blob/bbda29fed902374bdb75acab008f421fbd567823/docs/tutorials/sessions.ipynb",
+      "file": "exchange_calendars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "exchange_calendars:6",
+      "source_sha256": "66fdf60e98a5831a835adb951f071b9725ff9f134068ce75853b0a6f0a12d501",
+      "start_line": 1072,
+      "end_line": 1449,
+      "url": "https://github.com/gerrymanoim/exchange_calendars/blob/bbda29fed902374bdb75acab008f421fbd567823/exchange_calendars/us_holidays.py",
+      "file": "exchange_calendars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

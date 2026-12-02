@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-torchforge",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "api-reference.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "502ac80fec18a2972ab6893aa98df4336b2a39bf4953ff9d65404207dd7dd3f1"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0703324772f8ec0157a7280a70030ae0a990fbf48828adbcf39ff3fb46d65cbb"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "dfba5e46dccbacff1afd7125100f453558ff75a3f4715ef2b10da868562e7178"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-insurance-institutions",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "actuar:17",
+      "source_sha256": "ac4a5aa20279a52f0aca164f8eba8da74c669c01dc77d59fa76897fb6a06d6bf",
+      "start_line": 9529,
+      "end_line": 10364,
+      "url": "https://cran.r-project.org/src/contrib/actuar_3.3-7.tar.gz#inst/doc/risk.Rnw",
+      "file": "actuar.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chainladder_python:17",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 7968,
+      "end_line": 8485,
+      "url": "https://github.com/casact/chainladder-python/blob/7157b3fa158a5346ab0c8aa76c37cc725e1a60d2/chainladder/methods/mack.py",
+      "file": "chainladder_python.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chainladder_python:8",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 4747,
+      "end_line": 6228,
+      "url": "https://github.com/casact/chainladder-python/blob/7157b3fa158a5346ab0c8aa76c37cc725e1a60d2/docs/user_guide/development.ipynb",
+      "file": "chainladder_python.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:42",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:35",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

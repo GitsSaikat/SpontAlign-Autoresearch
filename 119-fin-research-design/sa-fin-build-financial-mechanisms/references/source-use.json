@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-build-financial-mechanisms",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hark:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 576,
+      "end_line": 1061,
+      "source_label": "docs/ConsumptionSavingModels.pdf",
+      "excerpt_sha256": "a612e8b72eab66bf50d1f7d31df56c137c6b8720b040fc4d5c6ea21b30ab0542",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 1114,
+      "end_line": 1755,
+      "source_label": "examples/ConsHabitModel/HabitConsumerType.ipynb",
+      "excerpt_sha256": "0304c4bbab9d7dbeb3ab1844b2401ef083abd73626aa694c1585688a77684479",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dynare:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/dynare.txt",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 257,
+      "end_line": 17362,
+      "source_label": "/manual/the-model-file.html",
+      "excerpt_sha256": "53bb0fcdf4a8d46593212681f07e81585849510df6f2cf0ccbe5f7255d712fb8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dynare:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/dynare.txt",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 17375,
+      "end_line": 17539,
+      "source_label": "/manual/examples.html",
+      "excerpt_sha256": "33605f108fc4687a61369e7d5eacc83aa024cf6472e9fe53973a4832dd3c78c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "networkx:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/networkx.txt",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 7643,
+      "end_line": 8246,
+      "source_label": "networkx/algorithms/bipartite/generators.py",
+      "excerpt_sha256": "804b4447d0ce47285f3852c563c5f26881fcbb2c0027130358a003236f95f1b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "networkx:22",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/networkx.txt",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 7247,
+      "end_line": 7630,
+      "source_label": "doc/reference/generators.rst",
+      "excerpt_sha256": "ac7bc4232ed62c2a8da4149fef6511899cc920af3280faa40702d50623a48dfd"
+    },
+    {
+      "source_id": "dsge_jl:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/dsge_jl.txt",
+      "source_sha256": "110ccf432098cd3559978d685f6bfe8ec909b4fe5cc4289565b3f98f5dc09dce",
+      "start_line": 264,
+      "end_line": 309,
+      "source_label": "docs/src/model_design.md",
+      "excerpt_sha256": "dff4aca2a12d1f4341651dcb33c61c2031e820d2715d9858edb1fbdc9d13b9b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dsge_jl:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/dsge_jl.txt",
+      "source_sha256": "110ccf432098cd3559978d685f6bfe8ec909b4fe5cc4289565b3f98f5dc09dce",
+      "start_line": 493,
+      "end_line": 625,
+      "source_label": "docs/src/running_existing_model.md",
+      "excerpt_sha256": "44c9344cc1234e46ab56085559650bd5ee8561acbfa2fcc5e5ab7367ad9a43d5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

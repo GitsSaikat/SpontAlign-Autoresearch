@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate aggregations and analytical windows"
+  short_description: "Validate aggregations and analytical windows"
+  default_prompt: "Use $sa-de-validate-aggregations-and-windows to derive aggregates and windowed features with correct denominators boundaries and weighting."

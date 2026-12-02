@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-build-economic-panels",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "plm-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/plm.txt",
+      "source_sha256": "1dcf3285099101622a8f1b641d38bdcc9edef9667854f918797583c2c192aca8",
+      "start_line": 552,
+      "end_line": 728,
+      "source_label": "man/pcdtest.Rd",
+      "excerpt_sha256": "e77293b55fd778f0fc53b7527b5973383703e840ccec8f86a01ad2a1873d8d43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "plm-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/plm.txt",
+      "source_sha256": "1dcf3285099101622a8f1b641d38bdcc9edef9667854f918797583c2c192aca8",
+      "start_line": 734,
+      "end_line": 925,
+      "source_label": "man/pdata.frame.Rd",
+      "excerpt_sha256": "168564f349365cd0883fbd1c58fbb429d07b42c5a3b49d71ad03791dd5b54ff1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tsibble-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/tsibble.txt",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 650,
+      "end_line": 898,
+      "source_label": "vignettes/intro-tsibble.Rmd",
+      "excerpt_sha256": "aedd79c4b9a742b03a461ed903eab2c2f10cb598a4fc2811cbbd6be88c9649bd"
+    },
+    {
+      "source_id": "tsibble-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tsibble.txt",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 316,
+      "end_line": 368,
+      "source_label": "man/has_gaps.Rd",
+      "excerpt_sha256": "f0e48fdca134aa0b00ca0fc706852d00edfeda14759d72c4fa64ecb182af494a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 563,
+      "end_line": 611,
+      "source_label": "man/eurotime2num.Rd",
+      "excerpt_sha256": "c2e449fb5074701a093b24fa6770db99027598f62a0c936b41fbb766438b22e5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 617,
+      "end_line": 1029,
+      "source_label": "man/get_eurostat.Rd",
+      "excerpt_sha256": "fb8a801f091a34410f20870a74c6d796b4a549ad9b3e8fa779e31caed318087f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

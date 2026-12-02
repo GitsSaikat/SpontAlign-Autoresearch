@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-fit-bayesian-social-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "brms-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/brms.txt",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 2135,
+      "end_line": 2562,
+      "source_label": "man/set_prior.Rd",
+      "excerpt_sha256": "da89e678491ab6e16b3bb03ffe854aa6da00660e290323675ae0fd4ed15336e3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "brms-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/brms.txt",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 1872,
+      "end_line": 2011,
+      "source_label": "man/posterior_predict.brmsfit.Rd",
+      "excerpt_sha256": "888559d41e58be0dba4f7f23baab87476dd6464ee903b905583a0b5ff13b2f19",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stan-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/stan.txt",
+      "source_sha256": "581e9677fd7c2cb9db8a3dd4ab81a3a8267de1440b1cd6354acdbe6e46a1081e",
+      "start_line": 467,
+      "end_line": 1049,
+      "source_label": "src/stan-users-guide/posterior-predictive-checks.Rmd",
+      "excerpt_sha256": "b8fb4dd496a5743b7dd9a9581fb262ac57031f4c26dafafa524a64f8cb347bf2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stan-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/stan.txt",
+      "source_sha256": "581e9677fd7c2cb9db8a3dd4ab81a3a8267de1440b1cd6354acdbe6e46a1081e",
+      "start_line": 1059,
+      "end_line": 3049,
+      "source_label": "src/stan-users-guide/regression.Rmd",
+      "excerpt_sha256": "e0820e9b1ecc2cb083331eca52fc8f1392aaba53d6df7f20d33a7c766ebc099a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

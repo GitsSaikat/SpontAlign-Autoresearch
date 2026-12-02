@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study correlated faults and drift"
+  short_description: "Study correlated faults and drift"
+  default_prompt: "Use $sa-qec-study-correlations-drift to Investigate decoder sensitivity to correlations, bias changes, leakage approximations, or calibration drift."

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-define-disclosure-threat-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "anonymeter-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 732,
+      "end_line": 1012,
+      "source_label": "src/anonymeter/evaluators/singling_out_evaluator.py",
+      "excerpt_sha256": "fc32343ca1da8ee68ea51c05b4608072c7ccf1d1a3732b23f72fcfbf39246ed5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anonymeter-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 380,
+      "end_line": 545,
+      "source_label": "src/anonymeter/evaluators/inference_evaluator.py",
+      "excerpt_sha256": "e5e4d23e8874ac7e54a401be08b52eba6b5f1f83b7f9a7f20ff4d59aa45ccb2e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "presidio-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/presidio.txt",
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "start_line": 345,
+      "end_line": 476,
+      "source_label": "docs/analyzer/customizing_nlp_models.md",
+      "excerpt_sha256": "925fdaa7f3e87d386a2f39a0994bf15a435eb9c0bec371ef72c184f4086b6f66",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "presidio-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/presidio.txt",
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "start_line": 57,
+      "end_line": 335,
+      "source_label": "docs/analyzer/adding_recognizers.md",
+      "excerpt_sha256": "d2879f831d4311369fa725d6f7903cbaafbafa761ee8f8414e5cc0c71d0396e6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

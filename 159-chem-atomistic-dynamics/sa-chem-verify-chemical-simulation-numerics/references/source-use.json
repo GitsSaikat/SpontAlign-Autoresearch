@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-verify-chemical-simulation-numerics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openmm:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openmm.txt",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 2968,
+      "end_line": 3094,
+      "source_label": "wrappers/python/tests/validateConstraints.py",
+      "excerpt_sha256": "510b83ba3b28baa603fd312a8dc856cb6f0b5977c351a4ecc3b2884776e30c0b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openmm:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openmm.txt",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 4,
+      "end_line": 108,
+      "source_label": "docs-source/api-c++/integrators.rst",
+      "excerpt_sha256": "71b1868054b155af8e0832a5c86d18cd2c89f3a878470b848e3a245001cce1c1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lammps:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lammps.txt",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 1584,
+      "end_line": 1840,
+      "source_label": "doc/src/units.rst",
+      "excerpt_sha256": "3ec58a3e1888710d6032bcecd8c2dce031d46ddfb341ad38b62e41cfb072fb43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lammps:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lammps.txt",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 455,
+      "end_line": 983,
+      "source_label": "doc/src/atom_style.rst",
+      "excerpt_sha256": "1d6f8d62993e15fa217408977c2c3d0ad9a52efb3d3f6499fadcbce008aaecc0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 2038,
+      "end_line": 2463,
+      "source_label": "doc/ase/constraints.rst",
+      "excerpt_sha256": "2c43d71eb235f1273c59b4b9b6c1272a767addc324ba93d5bde1c2315b5078f1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 7647,
+      "end_line": 7688,
+      "source_label": "ase/gui/constraints.py",
+      "excerpt_sha256": "0c8eaaf51db433991e4fc315f5e63e405ad5be56c40a1aea3eef4a241c7143c2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

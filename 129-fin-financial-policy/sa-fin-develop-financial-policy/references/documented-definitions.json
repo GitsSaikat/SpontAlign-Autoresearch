@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-develop-financial-policy",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hark:42",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:35",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ore:12",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 21764,
+      "end_line": 31163,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/Examples/XvaRisk/Input/marketdata.csv",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ore:4",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/Docs/userguide.pdf",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

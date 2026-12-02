@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-solve-dynamic-economic-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hark-0003",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "url": "https://github.com/econ-ark/HARK/blob/269085077b84cb50feb49d0cd54bbf4da5fa3199/docs/ConsumptionSavingModels.pdf",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark-0004",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 1000,
+      "end_line": 1206,
+      "url": "https://github.com/econ-ark/HARK/blob/269085077b84cb50feb49d0cd54bbf4da5fa3199/docs/guides/simulation.md",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

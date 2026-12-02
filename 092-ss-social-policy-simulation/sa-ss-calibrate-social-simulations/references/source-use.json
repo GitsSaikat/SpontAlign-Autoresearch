@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-calibrate-social-simulations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mesa-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/mesa.txt",
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "start_line": 389,
+      "end_line": 442,
+      "source_label": "docs/getting_started.md",
+      "excerpt_sha256": "cd6f7c8178e8862edcdbba1be8b1ae18dda6ff67bcd5875ed8a959aa7ec86bbe"
+    },
+    {
+      "source_id": "mesa-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mesa.txt",
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "start_line": 458,
+      "end_line": 550,
+      "source_label": "mesa/examples/basic/schelling/app.py",
+      "excerpt_sha256": "6433fbf96597eb52924220162d3224b7712d4dca7fceef76c5d171ef0695db7e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 296,
+      "end_line": 378,
+      "source_label": "man/fabricate.Rd",
+      "excerpt_sha256": "eae1893b89c46084bb9e39ae900c4043efbcb0cacb252ee2357e04003933c61d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 145,
+      "end_line": 179,
+      "source_label": "man/add_level.Rd",
+      "excerpt_sha256": "23db189dc4a58863580c9032378421954a17bb14bb44682ced02c2993f27a192",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 375,
+      "end_line": 476,
+      "source_label": "man/declare_inquiry.Rd",
+      "excerpt_sha256": "e0eb07e7eedf5111113927cc39220600fa55345fe6096b35ed3e212c8358d7e5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

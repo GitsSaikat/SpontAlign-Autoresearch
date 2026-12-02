@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-test-photon-loss-and-distinguishability",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "perceval:4",
+      "role": "definition",
+      "use_for": "test photon loss and distinguishability models",
+      "source_file": "sources/photonics/perceval.txt",
+      "source_sha256": "c062d157d3a397fcb35bb686c2591efd231c1a2737bf20fb26d223dbd1833499",
+      "start_line": 1,
+      "end_line": 287,
+      "source_label": "NoisySamplingSimulator — perceval v1.3 documentation",
+      "excerpt_sha256": "4c560cfe74b4a523ace42b1e7bcea7547105cee32e000bc9a8a389dd843616f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "perceval:7",
+      "role": "definition",
+      "use_for": "test photon loss and distinguishability models",
+      "source_file": "sources/photonics/perceval.txt",
+      "source_sha256": "c062d157d3a397fcb35bb686c2591efd231c1a2737bf20fb26d223dbd1833499",
+      "start_line": 392,
+      "end_line": 486,
+      "source_label": "FFSimulator — perceval v1.3 documentation",
+      "excerpt_sha256": "63e5d603e9768ad8e74c981b526c86f3f8ad0769cdfa606afe1d3d2ea806a689",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "perceval:8",
+      "role": "definition",
+      "use_for": "test photon loss and distinguishability models",
+      "source_file": "sources/photonics/perceval.txt",
+      "source_sha256": "c062d157d3a397fcb35bb686c2591efd231c1a2737bf20fb26d223dbd1833499",
+      "start_line": 487,
+      "end_line": 635,
+      "source_label": "Stepper Simulator — perceval v1.3 documentation",
+      "excerpt_sha256": "e24012716a51e7b755fdec269383f5478f3e46f495e15f3a522fa4db8744dfb5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "piquasso:2",
+      "role": "definition",
+      "use_for": "test photon loss and distinguishability models",
+      "source_file": "sources/photonics/piquasso.txt",
+      "source_sha256": "af491ea35f5d267788675d59e5ffd0c7356cdd6bd06c3e8384ed17c7f193e915",
+      "start_line": 353,
+      "end_line": 595,
+      "source_label": "Gaussian Boson Sampling - Piquasso documentation",
+      "excerpt_sha256": "5be76d29d7a421ecf0fb0798fb9b45cec258f9c688b1ac2503de77fee83ccb53",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

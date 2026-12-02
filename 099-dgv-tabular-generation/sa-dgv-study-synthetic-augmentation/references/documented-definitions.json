@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-study-synthetic-augmentation",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "synthcity-0015",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "file": "synthcity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthcity-0010",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 1238,
+      "end_line": 1514,
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/src/synthcity/plugins/core/plugin.py",
+      "file": "synthcity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ctgan-0004",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 369,
+      "end_line": 454,
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/data_transformer.py",
+      "file": "ctgan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ctgan-0006",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 482,
+      "end_line": 657,
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/synthesizers/ctgan.py",
+      "file": "ctgan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn-0009",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 4402,
+      "end_line": 5427,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/cross_validation.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn-0006",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1178,
+      "end_line": 1536,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/calibration.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

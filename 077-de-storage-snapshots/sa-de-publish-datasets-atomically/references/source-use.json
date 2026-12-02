@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-publish-datasets-atomically",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "fsspec-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/fsspec.txt",
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "start_line": 21,
+      "end_line": 493,
+      "source_label": "docs/source/features.rst",
+      "excerpt_sha256": "3eb96da9d04ceb6f6094f8cd2636787f3d12d5eb3ac51376f714a80c1c64a730",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqlalchemy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlalchemy.txt",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_label": "doc/build/core/connections.rst",
+      "excerpt_sha256": "5aa9f939bb24ce0cc098656262a050c8336c5683ea11648481e0767eac453082",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyiceberg-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyiceberg.txt",
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "start_line": 21,
+      "end_line": 2400,
+      "source_label": "mkdocs/docs/api.md",
+      "excerpt_sha256": "2407369869349531376cd6a4466eb8ff5cde0d1ffeeef0f6370f84e5d570b028",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

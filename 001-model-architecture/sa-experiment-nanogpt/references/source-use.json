@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-experiment-nanogpt",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "architecture.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "efedc948de5c265f7f05b8f87342dd01f4d8f376ef2f06794479bcc3173c7d5e"
+    },
+    {
+      "resource": "data.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e3649242c64959f5992d633b6857e2f77432b5f2241373d2556ddaeb646855ce"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "cad45d0acfe6167926e1537995ab6a11b285a314f1d31795001f9233497a6679"
+    },
+    {
+      "resource": "training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3958db3b2370617952b0446341e1a89ee83d1b082039d958a270115f247f4b53"
+    }
+  ]
+}

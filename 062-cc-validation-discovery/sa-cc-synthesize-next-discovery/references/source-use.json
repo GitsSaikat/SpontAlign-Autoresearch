@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-synthesize-next-discovery",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "coq_complexity-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 1172,
+      "end_line": 1451,
+      "source_label": "theories/Complexity/NP.v",
+      "excerpt_sha256": "8eff4a5ea05241ec33c465f280566fc96d1cdf388a4071978a9f370c41fa8a9d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/mathlib.txt",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 19,
+      "end_line": 416,
+      "source_label": "Big-O, little-o and Theta definitions",
+      "excerpt_sha256": "504c0a1e69afc14278032caca650d005db8f013c20c5361d129e218b78c346db",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "isabelle_hol-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/isabelle_hol.txt",
+      "source_sha256": "1170a22ad84c889df1a90689cff4c91e0fc6b1befe615f625c41cdb5cfd3353e",
+      "start_line": 1610,
+      "end_line": 1673,
+      "source_label": "Amortized complexity overview",
+      "excerpt_sha256": "e5a4d4d5d54ac2373a45c52c69f8c3e9a700cac4532f8e9fb98ecc3c6ab18575",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

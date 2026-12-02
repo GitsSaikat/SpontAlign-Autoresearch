@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design DSGE studies"
+  short_description: "Design DSGE studies for research"
+  default_prompt: "Use $sa-econ-design-dsge-model-studies to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

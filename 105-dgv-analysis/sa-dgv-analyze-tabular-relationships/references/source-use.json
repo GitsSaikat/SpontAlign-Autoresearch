@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-analyze-tabular-relationships",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 168,
+      "end_line": 205,
+      "source_label": "doc/source/tutorial/stats.rst",
+      "excerpt_sha256": "740777246b57e36f6a395b238ab441cd0d6ccf9b9cbc3872dbbbb1a07ebe53d9"
+    },
+    {
+      "source_id": "statsmodels-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 2176,
+      "end_line": 2342,
+      "source_label": "examples/python/regression_diagnostics.py",
+      "excerpt_sha256": "d76cc50b72b5579acf54f367f806fdeb61deab65b608f51ad2f3c697275b042b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 3142,
+      "end_line": 3634,
+      "source_label": "statsmodels/stats/multitest.py",
+      "excerpt_sha256": "43c2b10409f20658d9fb45da7490650db627cc312b0da9f6dc6aec1398836cfb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 449,
+      "end_line": 677,
+      "source_label": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "excerpt_sha256": "532504e43d62efc100450eb242a0b30e18caafac6c3e7102459567e91018c738",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

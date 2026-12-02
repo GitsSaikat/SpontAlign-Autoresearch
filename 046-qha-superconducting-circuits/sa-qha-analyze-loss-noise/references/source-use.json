@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-analyze-loss-noise",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0199",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19137,
+      "end_line": 19156,
+      "source_label": "1/f flux noise",
+      "excerpt_sha256": "014e4a06ab1a40aedd96d9142efdc8e0d7e4fd6612cd805c6af1e48212f9767d"
+    },
+    {
+      "source_id": "scqubits-0207",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19381,
+      "end_line": 19424,
+      "source_label": "Flux-bias line noise",
+      "excerpt_sha256": "520b0d1d590b8d4286317b14559314b6c358ddca7133b49834ca62a0486d57d5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0204",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11441,
+      "end_line": 11444,
+      "source_label": "Tutorial 6: EPR without HFSS — Purely Numerical Workflow — Welcome to pyEPR! — Energy-Participation-Ratio Framework",
+      "excerpt_sha256": "f413af0ca1f8b29ad9f047426de414e0bfe3cdec9005fdb4cd55524d595224ad"
+    },
+    {
+      "source_id": "pyepr-0144",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10272,
+      "end_line": 10277,
+      "source_label": "Tutorial 2: Dissipative Participation Ratios and Dielectric Loss",
+      "excerpt_sha256": "a76f5b39a0af42469d3dd27719d61e6334f674038b495f66da9f9357c9de95ec"
+    },
+    {
+      "source_id": "kqcircuits-0357",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15266,
+      "end_line": 15282,
+      "source_label": "Energy integrals and participation ratio",
+      "excerpt_sha256": "8944a6012749826f107ecac0e3ef8dcf2ed5d9cc5074d91939ec3630cdf7bfe4"
+    },
+    {
+      "source_id": "qtcad-0247",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 19655,
+      "end_line": 19671,
+      "source_label": "5. Energy-participation-ratio method",
+      "excerpt_sha256": "7e384c75719ce3a45c9eebf2835de628f5b45c28844a1d9d6951737723af60d2"
+    },
+    {
+      "source_id": "palace-0271",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 7646,
+      "end_line": 7672,
+      "source_label": "[Energy-participation ratios](#Energy-participation-ratios)",
+      "excerpt_sha256": "2bbc6d018946f695568700ae90bbbe8a63f8c25abc71161e5b8ed29df7508418",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-identification",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dowhy-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 2038,
+      "end_line": 2053,
+      "source_label": "instrumental_variable.rst",
+      "excerpt_sha256": "7c6cdf98ea7cf13994d643332407828057ac45042a36aca03398309afea49794",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 779,
+      "end_line": 961,
+      "source_label": "dowhy_estimation_methods.ipynb",
+      "excerpt_sha256": "66aca0651c17083b3d1930ca0556b5759cbc33337c0c67ed6c9d0db3c525bf9d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ivreg-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/ivreg.txt",
+      "source_sha256": "4df9def549dba146d1b44029a0668dced29d27b8dac0c59560032079c79177e8",
+      "start_line": 109,
+      "end_line": 310,
+      "source_label": "man/ivreg.Rd",
+      "excerpt_sha256": "2f722cf0b5b42b6df91fb8f33d901e75f3e745ebfa0919f274c9cdd1e2f4f267",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ivreg-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/ivreg.txt",
+      "source_sha256": "4df9def549dba146d1b44029a0668dced29d27b8dac0c59560032079c79177e8",
+      "start_line": 468,
+      "end_line": 750,
+      "source_label": "vignettes/ivreg.Rmd",
+      "excerpt_sha256": "402376bc48035fdbd3e9ed62809f9dd3cebd9f21314767b16de804479837222c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/did.txt",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 418,
+      "end_line": 638,
+      "source_label": "man/aggte.Rd",
+      "excerpt_sha256": "a20df3293a5ade1ad7572f4a4896f4469dfcca349d43c7bd06a20ccb384f55eb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/did.txt",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 644,
+      "end_line": 1060,
+      "source_label": "man/att_gt.Rd",
+      "excerpt_sha256": "76709724a344cec8c522819a56a47f24500116aeb3276426806b5487ab4a56e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdrobust-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdrobust.txt",
+      "source_sha256": "1f4eb567aac02018e7e1f4175941a1c65e8039ef0edcd860be1886e17491357c",
+      "start_line": 76,
+      "end_line": 240,
+      "source_label": "man/rdbwselect.Rd",
+      "excerpt_sha256": "b215d395b8b1e6152570f56a4b5bc4b5cb485041fdf40b91fe954db85513c4a1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdrobust-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdrobust.txt",
+      "source_sha256": "1f4eb567aac02018e7e1f4175941a1c65e8039ef0edcd860be1886e17491357c",
+      "start_line": 396,
+      "end_line": 703,
+      "source_label": "man/rdrobust.Rd",
+      "excerpt_sha256": "ef9ec12687e616727d56aa19ff8cf46588ed81bef5a45995a8460b6f9efb8e31",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

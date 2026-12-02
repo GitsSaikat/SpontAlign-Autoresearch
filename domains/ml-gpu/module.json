@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "name": "ml-gpu",
+  "version": "1.0.0",
+  "skills": 20,
+  "categories": [
+    {
+      "name": "168-ml-gpu-kernels",
+      "skills": [
+        "sa-develop-cuda-python-kernels",
+        "sa-accelerate-array-computations",
+        "sa-compile-numerical-python",
+        "sa-deploy-openvino-models"
+      ]
+    },
+    {
+      "name": "169-ml-tabular-time-series",
+      "skills": [
+        "sa-model-tabular-data-catboost",
+        "sa-study-class-imbalance",
+        "sa-forecast-with-sktime"
+      ]
+    },
+    {
+      "name": "170-ml-vision-processing",
+      "skills": [
+        "sa-augment-visual-evidence",
+        "sa-study-differentiable-vision",
+        "sa-train-detection-models"
+      ]
+    },
+    {
+      "name": "171-ml-language-modeling",
+      "skills": [
+        "sa-extract-linguistic-evidence",
+        "sa-study-semantic-corpora"
+      ]
+    },
+    {
+      "name": "172-ml-control-learning",
+      "skills": [
+        "sa-specify-gymnasium-experiments",
+        "sa-study-control-baselines",
+        "sa-build-torchrl-learning-loops",
+        "sa-scale-rllib-experiments"
+      ]
+    },
+    {
+      "name": "173-ml-probabilistic-design",
+      "skills": [
+        "sa-model-probability-pyro",
+        "sa-model-probability-numpyro",
+        "sa-study-gaussian-processes",
+        "sa-design-bayesian-experiments"
+      ]
+    }
+  ],
+  "updated_skills": [
+    "sa-lead-research",
+    "sa-profile-research-workloads",
+    "sa-plan-efficient-search",
+    "sa-benchmark-inference",
+    "sa-validate-inference-contracts",
+    "sa-validate-multimodal-alignment",
+    "sa-audit-splits-leakage",
+    "sa-validate-rollout-consistency",
+    "sa-design-evaluation-protocols",
+    "sa-assess-uncertainty-robustness",
+    "sa-build-hybrid-retrieval",
+    "sa-verify-distributed-equivalence",
+    "sa-form-research-hypotheses"
+  ],
+  "source_manifest": "sources/ml-gpu/module-manifest.json",
+  "purpose": "Scientific ML and GPU research through exact documented operations, hypothesis tests and independent confirmation."
+}

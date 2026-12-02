@@ -1,0 +1,49 @@
+{
+  "release": "2.5.0",
+  "domain": "computational-complexity",
+  "skills_added": 40,
+  "categories_added": 8,
+  "total_skills": 337,
+  "total_categories": 63,
+  "previous_skill_entries_unchanged": 297,
+  "source_files_unchanged": 6,
+  "source_sections": 25,
+  "exact_excerpts": 69,
+  "checks": {
+    "all_six_module_validators": "passed",
+    "installer_node_tests": {
+      "passed": 13,
+      "failed": 0,
+      "includes": "install/update/uninstall of every registered bundle"
+    },
+    "complexity_reference_tests": {
+      "passed": 6,
+      "failed": 0
+    },
+    "finite_record_checker_cli": "executed: correctly reports the template violation without claiming asymptotic refutation"
+  },
+  "forward_tasks": [
+    {
+      "request": "Assess an O(N) algorithm on binary N and a proposed B-to-SAT hardness argument.",
+      "outcome": "Detected encoding-dependent exponential iteration family, separated upper/lower bound reasoning, corrected hardness direction and distinguished many-one from oracle reductions.",
+      "skill_changes_needed": false
+    },
+    {
+      "request": "Assess recursive Com_2 certification, an AProVE YES result, a KoAT timeout and claimed independent tight polynomial bound.",
+      "outcome": "Detected unsupported recursion, goal-dependent YES semantics, inconclusive timeout, shared backends and lack of matching lower bound; gave a conditional example analysis without calling it a certificate.",
+      "skill_changes_needed": false
+    }
+  ],
+  "external_execution": {
+    "Lean": "not installed/not executed",
+    "Coq/Rocq": "not installed/not executed",
+    "Isabelle": "not installed/not executed",
+    "KoAT": "not installed/not executed",
+    "AProVE": "not executed"
+  },
+  "limits": [
+    "Structural, provenance, installer and local-helper validation do not certify scientific theorems.",
+    "Forward tasks tested evidence distinctions, not full external software execution.",
+    "ChatGPT Project Sources panel cannot be updated by these tools; TXT is prepared for manual attachment."
+  ]
+}

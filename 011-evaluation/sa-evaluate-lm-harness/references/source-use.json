@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evaluate-lm-harness",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "api-evaluation.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "55f8de3d940f22d705e1a1758d87eb2e0cafba41a87394fad02a583d3542151c"
+    },
+    {
+      "resource": "benchmark-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d994575bbe905e114d595c262a8fc5ab6d2e998e84cb8383a43671ba01402f66"
+    },
+    {
+      "resource": "custom-tasks.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "394bd51d42e27026c6f9b47baf77d9b6a37cc80759887c5426ff0a3fe213c3d0"
+    },
+    {
+      "resource": "distributed-eval.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "479f73c548a9377c08fd80bc22a3dd92162861ad139676694dc570467bd9b095"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d370b7c3faaaae58592f821fbb7bb0c365638b3dacad46a98682aa650e329936"
+    }
+  ]
+}

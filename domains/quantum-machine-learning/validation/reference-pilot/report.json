@@ -1,0 +1,58 @@
+{
+  "status": "reference_checks_passed",
+  "checks": {
+    "statevector_formula": true,
+    "loss_gradient_max_error": 1.7543233532535396e-10,
+    "classical_function_equivalence": true
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "selected_parameters": [
+        0.23680978611538336,
+        0.7064655312725495,
+        0.10708920780811557
+      ],
+      "selected_development_mse": 0.0034892066870215164,
+      "test_mse": {
+        "quantum_exact": 0.002587266656728931,
+        "classically_identical_parameters": 0.0025872666567289264,
+        "matched_features_fitted_classically": 0.0021431265627027954,
+        "linear_input": 0.3487100642799062,
+        "constant": 0.33112564486176715,
+        "quantum_synthetic_readout_shots": 0.003661527557591144
+      },
+      "parity_max_error": 2.220446049250313e-16,
+      "reference_exact_circuit_evaluations": 3984,
+      "synthetic_measurement_shots": 12288,
+      "note": "Analytic training plus synthetic readout evaluation; no Mitiq, PennyLane, Aer, or QPU execution."
+    },
+    {
+      "seed": 1,
+      "selected_parameters": [
+        0.167087365101093,
+        0.7123547850883815,
+        0.09035360324384356
+      ],
+      "selected_development_mse": 0.005709539302362471,
+      "test_mse": {
+        "quantum_exact": 0.009482060082777364,
+        "classically_identical_parameters": 0.009482060082777376,
+        "matched_features_fitted_classically": 0.0024321026029842014,
+        "linear_input": 0.21578405598776285,
+        "constant": 0.2688895656979729,
+        "quantum_synthetic_readout_shots": 0.012929561455765801
+      },
+      "parity_max_error": 2.220446049250313e-16,
+      "reference_exact_circuit_evaluations": 3984,
+      "synthetic_measurement_shots": 12288,
+      "note": "Analytic training plus synthetic readout evaluation; no Mitiq, PennyLane, Aer, or QPU execution."
+    }
+  ],
+  "python": "3.12.14",
+  "numpy": "2.2.6",
+  "wall_seconds": 0.10076371100058168,
+  "protocol_sha256": "7e804a525f0abf2ed0be77753b4afd2a2e5dcfc411f368837b1d9620bf99cda7",
+  "finding": "The one-qubit function is exactly representable by a small classical feature model; this pilot establishes no quantum advantage.",
+  "scope": "Small synthetic implementation/lifecycle demonstration; not broad scientific validation."
+}

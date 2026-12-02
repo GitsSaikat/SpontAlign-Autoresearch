@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-model-default-and-prepayment-time",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lifelines:18",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 5055,
+      "end_line": 5317,
+      "source_label": "docs/Time varying survival regression.rst",
+      "excerpt_sha256": "3c7078d4161bd797b25b649c96ed549f79aa4bd224708997a701c69287a34657"
+    },
+    {
+      "source_id": "lifelines:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 6212,
+      "end_line": 6843,
+      "source_label": "docs/jupyter_notebooks/Proportional hazard assumption.ipynb",
+      "excerpt_sha256": "dd7e85bb1eb4e2a92e635befa2a1cf82581894879abb59f48914436b883685b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_survival:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_survival.txt",
+      "source_sha256": "96cc459839a97c2080ea92294ade15c140f97bb28cfa3953451d054adef0dc41",
+      "start_line": 1805,
+      "end_line": 2568,
+      "source_label": "doc/user_guide/evaluating-survival-models.ipynb",
+      "excerpt_sha256": "14f646a8db86355c7b68941e09a953963f490e7b72db34ef9b8bbaf3eee8263f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_survival:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_survival.txt",
+      "source_sha256": "96cc459839a97c2080ea92294ade15c140f97bb28cfa3953451d054adef0dc41",
+      "start_line": 1165,
+      "end_line": 1518,
+      "source_label": "doc/user_guide/survival-svm.ipynb",
+      "excerpt_sha256": "b35a09c8c5508aac67129b2c523166c13da07b323324e0381ea88a1a89076ee4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

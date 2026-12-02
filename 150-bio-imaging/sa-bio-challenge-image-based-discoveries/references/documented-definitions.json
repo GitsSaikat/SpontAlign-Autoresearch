@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-challenge-image-based-discoveries",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "cellpose:3",
+      "source_sha256": "522a02f359cfb4f523453857c0f6b198b0bdf48ebc36662ed6582c4ad4f74c5a",
+      "start_line": 24,
+      "end_line": 127,
+      "url": "https://github.com/MouseLand/cellpose/blob/a54cb48849b7e225a81e8e43dcb042d42427f543/docs/models.rst",
+      "file": "cellpose.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_image:12",
+      "source_sha256": "f3147d6ffc2784e17ed9477e655504c928483708d491f8d1d7a1ecbf69841972",
+      "start_line": 1583,
+      "end_line": 1661,
+      "url": "https://github.com/scikit-image/scikit-image/blob/e098ebbb684788df60b42e3bde112c014d0d9517/doc/examples/segmentation/plot_thresholding.py",
+      "file": "scikit_image.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "napari:10",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 3912,
+      "end_line": 4399,
+      "url": "https://github.com/napari/docs/blob/a5a5310be00089fe61c7eefaed93a9c33429f4dd/docs/tutorials/annotate_segmentation.md",
+      "file": "napari.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

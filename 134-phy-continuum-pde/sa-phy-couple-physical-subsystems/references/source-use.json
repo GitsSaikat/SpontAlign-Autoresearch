@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-couple-physical-subsystems",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dolfinx:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 3559,
+      "end_line": 4370,
+      "source_label": "python/demo/demo_scattering-boundary-conditions.py",
+      "excerpt_sha256": "2c9b117878410705a50d01f630bf3b1e1588380c3fcfefc592b79ff4d46bc84b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "source_label": "cpp/demo/mixed_poisson/main.cpp",
+      "excerpt_sha256": "f923c705a104a8b3ff05db6eafb15d2ddaadb2a58d14ddce68357af3ddd6540e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mfem:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/mfem.txt",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 165,
+      "end_line": 517,
+      "source_label": "examples/ex1p.cpp",
+      "excerpt_sha256": "6861cf1ba183adb18ab179fc9254e1f44ccd5c182f76b2b1aa5f847b7d1829a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mfem:29",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/mfem.txt",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 518,
+      "end_line": 1005,
+      "source_label": "miniapps/autodiff/seq_example.cpp",
+      "excerpt_sha256": "3f8cf6fcbaf5e24791cf1d1afcda8f4bdc4ccf817afa6b5787cdaa89494c1d77",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fipy:22",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/fipy.txt",
+      "source_sha256": "a85d811c4028a921c54e644a5ea7a6104eb81aed5ab447051b76ac7233e69587",
+      "start_line": 5475,
+      "end_line": 5575,
+      "source_label": "fipy/boundaryConditions/fixedFlux.py",
+      "excerpt_sha256": "bf0412be2489c7172f1e2c884af6406c11607c6641c31d8e6aa99f1320d642c1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fipy:19",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/fipy.txt",
+      "source_sha256": "a85d811c4028a921c54e644a5ea7a6104eb81aed5ab447051b76ac7233e69587",
+      "start_line": 658,
+      "end_line": 685,
+      "source_label": "docs/source/figures/examples/phase/binary/coupled-stationary.pdf",
+      "excerpt_sha256": "87684792e7862498d9809079ffac04c4a72e3eb2114c2b0eaf45c2bdfc3a5ac9"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-generate-research-ideas",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "linearmodels:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2054,
+      "end_line": 2109,
+      "source_label": "doc/source/asset-pricing/reference.rst",
+      "excerpt_sha256": "dcf41feff2939c6f132cb6cdd9914e066467a1c09d6bfc944ad44316d6cc7ccb"
+    },
+    {
+      "source_id": "linearmodels:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2122,
+      "end_line": 2198,
+      "source_label": "doc/source/asset-pricing/introduction.rst",
+      "excerpt_sha256": "b8ef90aaebc4feaa1ffeccc9bd40fa569652c485ab8160bfa626f1792e73960b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "highfrequency:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/highfrequency.txt",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5464,
+      "end_line": 5703,
+      "source_label": "man/getLiquidityMeasures.Rd",
+      "excerpt_sha256": "eb84ea58362bc93a4fe9d8f3e9549d9c6e93ff31f404bd5e33390c72d7a9950f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "highfrequency:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/highfrequency.txt",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5716,
+      "end_line": 6139,
+      "source_label": "R/liquidityMeasures.R",
+      "excerpt_sha256": "aac9ded1263f721a289c26e7f3367ccfa5dbb68bcdbcee1a9ce495d0981e2b34",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "source_label": "examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "excerpt_sha256": "1ff9eab337c3e25571278b29242c61405b5a91ebdebe19105b96ce909201f866",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:40",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 16882,
+      "end_line": 17121,
+      "source_label": "examples/SequenceSpaceJacobians/SSJ_explanation.ipynb",
+      "excerpt_sha256": "8592f233829e8e904626494790cefbb6ef4c9e9b174126a0e200145d1e5cca10",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-define-credit-outcomes",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "lifelines:19",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 5330,
+      "end_line": 6199,
+      "url": "https://github.com/CamDavidsonPilon/lifelines/blob/7a8fc34a013ecd79fa405017b89e1697c1cc6e17/lifelines/fitters/cox_time_varying_fitter.py",
+      "file": "lifelines.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_survival:7",
+      "source_sha256": "96cc459839a97c2080ea92294ade15c140f97bb28cfa3953451d054adef0dc41",
+      "start_line": 2581,
+      "end_line": 3866,
+      "url": "https://github.com/sebp/scikit-survival/blob/859fb9c2bf68d4446a82b151f0300f6655b690ca/sksurv/svm/survival_svm.py",
+      "file": "scikit_survival.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_survival:6",
+      "source_sha256": "96cc459839a97c2080ea92294ade15c140f97bb28cfa3953451d054adef0dc41",
+      "start_line": 1805,
+      "end_line": 2568,
+      "url": "https://github.com/sebp/scikit-survival/blob/859fb9c2bf68d4446a82b151f0300f6655b690ca/doc/user_guide/evaluating-survival-models.ipynb",
+      "file": "scikit_survival.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgartools:20",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 9743,
+      "end_line": 11182,
+      "url": "https://github.com/dgunning/edgartools/blob/d1fe07091f05f1c9fc094f99b82b251f0359fc5d/edgar/financials.py",
+      "file": "edgartools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

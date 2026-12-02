@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-biological-image-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "napari:11",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/biology/napari.txt",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 2028,
+      "end_line": 2406,
+      "source_label": "docs/howtos/layers/tracks.md",
+      "excerpt_sha256": "3a6fbe9feb7e08e0332cbeed5fbb4e5cab033faa15492f37983bcf473ad104f3"
+    },
+    {
+      "source_id": "napari:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/napari.txt",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 3572,
+      "end_line": 3911,
+      "source_label": "docs/tutorials/cell_tracking.md",
+      "excerpt_sha256": "2bd4d9b21dc47555139a4189f92a60e3e3b6db01a6413178a6e7d910b3c4bf49",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_image:68",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_image.txt",
+      "source_sha256": "f3147d6ffc2784e17ed9477e655504c928483708d491f8d1d7a1ecbf69841972",
+      "start_line": 10154,
+      "end_line": 10452,
+      "source_label": "doc/examples/registration/plot_register_rotation.py",
+      "excerpt_sha256": "046101caea7a99443897e1d35c902915a4eac0761a8e72c39ed8ad5eead78906",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_image:69",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_image.txt",
+      "source_sha256": "f3147d6ffc2784e17ed9477e655504c928483708d491f8d1d7a1ecbf69841972",
+      "start_line": 2749,
+      "end_line": 2849,
+      "source_label": "doc/examples/registration/plot_register_translation.py",
+      "excerpt_sha256": "8dac1c3885ef22dc7840a0daa72bff5831478b44d1a92a2dfae994dbbadbbfc8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "source_label": "doc/source/tutorial/optimize.rst",
+      "excerpt_sha256": "77c764582b38b25529b56b2d92a82aa3e42beb72f3923342a1d80316c688e021",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "43adae12ef1c5a9f71dea8a657e1dff78cb8cb7fadf113049d2bf85c1c9e8585",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

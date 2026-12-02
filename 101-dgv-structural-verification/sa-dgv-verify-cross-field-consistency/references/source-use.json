@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-cross-field-consistency",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 213,
+      "end_line": 524,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "35374b457e7154805a67d5a12a0936f0081451c5713332c848790da910963651",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 1486,
+      "end_line": 2356,
+      "source_label": "docs/source/dataframe_schemas.md",
+      "excerpt_sha256": "983ec1b18cefcbd53baa3b20848db4d12bad3ce250e1f6695628fb32cb408e2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 1825,
+      "end_line": 2237,
+      "source_label": "docs/stable/sql/introduction.md",
+      "excerpt_sha256": "1c7590c3d65e391d28c8ae0f7f0c259f917b0ba5eecaacc573a32f22b5d7dcee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 2247,
+      "end_line": 2823,
+      "source_label": "docs/stable/sql/query_syntax/from.md",
+      "excerpt_sha256": "1e8fc9862f30e1829a441222aa7f0b4325c407c7b3fc63b722df915bc344213c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_label": "docs/concepts/models.md",
+      "excerpt_sha256": "99b8c33de0937c0ee31684d8d50ef79d2238d93529fd6b579b30bb6d748706ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 4133,
+      "end_line": 5051,
+      "source_label": "docs/concepts/validators.md",
+      "excerpt_sha256": "8f7f6020a15559c3796b218aa62557c8b5b2067a8dbfc1bbc993ffeb88a7bc3e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

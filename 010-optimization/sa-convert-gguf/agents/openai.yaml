@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convert and quantize GGUF models"
+  short_description: "Convert and quantize GGUF models"
+  default_prompt: "Use $sa-convert-gguf to Convert a supported model to GGUF and assess quantization variants."

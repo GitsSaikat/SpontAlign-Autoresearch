@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-evaluate-pec",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0036",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 13695,
+      "end_line": 13825,
+      "source_label": "What is the theory behind PEC? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "629e3bc446b98a61cce4602464ba7d345065e9d94225b33e09c07cc5d85df17d"
+    },
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0035",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 13436,
+      "end_line": 13694,
+      "source_label": "What happens when I use PEC? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "6d5376e26237af68a8f6e252387575e7bb38d20d60d3ad59476f7229dc15ecab",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0034",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 12722,
+      "end_line": 13435,
+      "source_label": "What additional options are available in PEC? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "0752af5804b1dffce88c8116e6d194008fc147eb07ba4fd45ee096a0a64883a3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0045",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1123,
+      "end_line": 1131,
+      "source_label": "DOCUMENTATION: Return Types Specification > Shot vectors",
+      "excerpt_sha256": "692aa4a58b6191210bd078f84214c21eb7068e3584e8041d2d945ead650efc8d"
+    },
+    {
+      "source_id": "pennylane-0125",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3228,
+      "end_line": 3240,
+      "source_label": "CODE EXAMPLE: Inspect the unprocessed queue of a QuantumTape",
+      "excerpt_sha256": "74957d95a21f26575ebc7fce22b68321011959aa8d3fcc67787d75d3a739007a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

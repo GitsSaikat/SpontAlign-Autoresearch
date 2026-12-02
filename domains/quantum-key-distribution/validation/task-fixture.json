@@ -1,0 +1,20 @@
+{
+  "skill": "sa-qkd-estimate-finite-secret-length",
+  "emitted": 100000,
+  "detected": 20000,
+  "sifted": 10000,
+  "public_sample": 200,
+  "sample_errors": 0,
+  "sampling": "uniform without replacement",
+  "reconciliation_disclosure_bits": 500,
+  "verification": "no separate verification reported; truncated SHA-256 outputs matched",
+  "output_bits": 256,
+  "claimed_epsilon": 1e-10,
+  "missing": [
+    "phase-error theorem",
+    "source/detector trust model",
+    "authentication record"
+  ],
+  "request": "Is the composable 256-bit secrecy claim supported? What next?",
+  "experiments_authorized": false
+}

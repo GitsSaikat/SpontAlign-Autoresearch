@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-integrate-mixed-method-evidence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "survey-0008",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0006",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 620,
+      "end_line": 828,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svrepdesign.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda-0008",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 862,
+      "end_line": 1278,
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/tokens.Rd",
+      "file": "quanteda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda-0004",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 401,
+      "end_line": 569,
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/corpus.Rd",
+      "file": "quanteda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lavaan-0006",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 645,
+      "end_line": 1750,
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/lavOptions.Rd",
+      "file": "lavaan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lavaan-0007",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 1760,
+      "end_line": 2464,
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/model.syntax.Rd",
+      "file": "lavaan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

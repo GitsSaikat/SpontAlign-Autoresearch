@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-measure-scattering-and-resonances",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep:20",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 2174,
+      "end_line": 2315,
+      "source_label": "python/examples/bend-flux.py",
+      "excerpt_sha256": "3a3d3d6ff5a9f0aadc4858b8acb790d39f475e1dc28b18f6cb64eb1c3561a4ee"
+    },
+    {
+      "source_id": "meep:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 3605,
+      "end_line": 3816,
+      "source_label": "doc/docs/Python_Tutorials/Material_Dispersion.md",
+      "excerpt_sha256": "b21f6bb78f3319bbf50d056a6fc9f9b264487bc671b49e1225ec49a8983b46f3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scuff_em:69",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/scuff_em.txt",
+      "source_sha256": "a0fa483288cc2c166e9377ead76c04818f4ad918264f3f09409704213adfc2c4",
+      "start_line": 2544,
+      "end_line": 2620,
+      "source_label": "doc/docs/examples/SiO2Spheres/Plotter.gp",
+      "excerpt_sha256": "89aca42fa9019f2407fdac79db8f270d17e71a8d17be06881eeb1185cc2c6143"
+    },
+    {
+      "source_id": "scuff_em:74",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scuff_em.txt",
+      "source_sha256": "a0fa483288cc2c166e9377ead76c04818f4ad918264f3f09409704213adfc2c4",
+      "start_line": 2770,
+      "end_line": 2946,
+      "source_label": "doc/docs/examples/SiO2Spheres/SiO2Spheres.md",
+      "excerpt_sha256": "b513807e5fa4ec814ad6724c5d4387e7f0bf40fa746a881d6a172dcd89e8b030",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "1218c77c3e13a6898737a8474acb6720cf4dfb1dcabee5ac2b66fa060391f9c7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:54",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2866,
+      "end_line": 2905,
+      "source_label": "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py",
+      "excerpt_sha256": "6eb6c540df3651e93d47afa7f51401ab70e26762ff0a76c00f7699041b9f52ee"
+    }
+  ]
+}

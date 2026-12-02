@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-define-crystalline-chemical-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatgen:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 746,
+      "end_line": 878,
+      "source_label": "src/pymatgen/cli/pmg_structure.py",
+      "excerpt_sha256": "445cd4389f4d55122395011fac636129c1d0be3d54b24172bae8825c897eed18",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 879,
+      "end_line": 1251,
+      "source_label": "src/pymatgen/analysis/interfaces/zsl.py",
+      "excerpt_sha256": "9d7f6ad4cdab643dbe84d27a5849bfba8436a4be1cc20c46dd58384a9d9465a3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spglib:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/spglib.txt",
+      "source_sha256": "e4f1443f9ba534db82858ea4b06ee3ee1776fd499da024e5bae07b15618d8440",
+      "start_line": 209,
+      "end_line": 301,
+      "source_label": "docs/development/magnetic_symmetry_flags.md",
+      "excerpt_sha256": "1bc90bed844c6ae3db0a0d48772a24bc5e1426be064bcfa87992b1045c3716d4"
+    },
+    {
+      "source_id": "spglib:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/spglib.txt",
+      "source_sha256": "e4f1443f9ba534db82858ea4b06ee3ee1776fd499da024e5bae07b15618d8440",
+      "start_line": 85,
+      "end_line": 208,
+      "source_label": "docs/magnetic_dataset.md",
+      "excerpt_sha256": "db8495f2bb1b80486fe0b66ddd737d427bf6788355e5a4a1c61e5c2f9aa67703"
+    },
+    {
+      "source_id": "ase:19",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1825,
+      "end_line": 1889,
+      "source_label": "doc/ase/fix_symmetry_example.py",
+      "excerpt_sha256": "0608ae465106447d5c45d8d20a20363f5d0c71bbefc6198cb4db0550d85f1f67"
+    },
+    {
+      "source_id": "ase:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 884,
+      "end_line": 1519,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "1b4235caa2d6162c5a282dcde46fd4a54116e3b9f6214d92677f0640d6835c41",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

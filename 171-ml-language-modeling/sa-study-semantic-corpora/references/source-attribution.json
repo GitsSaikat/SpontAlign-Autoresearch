@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "gensim": [
+      {
+        "component": "main",
+        "repository": "https://github.com/piskvorky/gensim.git",
+        "commit": "37f90ec121eb7cd401448a947e80953e0c53ccdc",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:40.311318+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "gensim": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/piskvorky/gensim/blob/37f90ec121eb7cd401448a947e80953e0c53ccdc/CITATION.cff",
+        "component": "main",
+        "sha256": "93c16cd2f80f9eb988c62586122045b20c04c334aa442324ce1e400c9092fe88",
+        "git_object_id": "ed3be503f02732c7123781d67e952450da968677",
+        "retrieved_at": "2026-11-06T02:17:41.255789+00:00",
+        "original": "originals/gensim/main/CITATION.cff"
+      },
+      {
+        "path": "COPYING",
+        "url": "https://github.com/piskvorky/gensim/blob/37f90ec121eb7cd401448a947e80953e0c53ccdc/COPYING",
+        "component": "main",
+        "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+        "git_object_id": "4362b49151d7b34ef83b3067a8f9c9f877d72a0e",
+        "retrieved_at": "2026-11-06T02:17:41.258990+00:00",
+        "original": "originals/gensim/main/COPYING"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

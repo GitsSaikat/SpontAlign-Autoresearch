@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "duckdb-0013",
+      "file": "duckdb.txt",
+      "source_path": "docs/stable/sql/query_syntax/from.md",
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/sql/query_syntax/from.md",
+      "reported_payload_sha256": "566cae541b7315ed9c6a3e5d998591435bc0b813eced2e0579653902dad14c17",
+      "start_line": 2247,
+      "end_line": 2823,
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2247,
+      "excerpt_end_line": 2296,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "duckdb-0012",
+      "file": "duckdb.txt",
+      "source_path": "docs/stable/sql/introduction.md",
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/sql/introduction.md",
+      "reported_payload_sha256": "fcb6935e9102110893e2efe944a68e2f494b1b1105c1a330f24ac3e1043a5828",
+      "start_line": 1825,
+      "end_line": 2237,
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1825,
+      "excerpt_end_line": 1874,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0007",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/splits.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/splits.py",
+      "reported_payload_sha256": "73a700891bf9e328347105cd4bc725f8d2d733a43db512a2a770e5ff1d80e5de",
+      "start_line": 1739,
+      "end_line": 2052,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1739,
+      "excerpt_end_line": 1788,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0005",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/features/features.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/features/features.py",
+      "reported_payload_sha256": "1dfadc8657f0968d38079b5e1a3e13a4a1580eaeba2325e02cc24271e20e6e17",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 741,
+      "excerpt_end_line": 790,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0004",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "reported_payload_sha256": "92f79e4bddc0caa779376af8d3efd3f9b3f5e43b16b2f28244d61eac9845f5d5",
+      "start_line": 449,
+      "end_line": 677,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 449,
+      "excerpt_end_line": 498,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0003",
+      "file": "polars.txt",
+      "source_path": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/7f902bd3ffd27ff82d14278a09a295ff2f7aed92/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "start_line": 226,
+      "end_line": 439,
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 226,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

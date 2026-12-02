@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-prioritize-social-discovery-experiments",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "DeclareDesign-0012",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "file": "DeclareDesign.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "DeclareDesign-0010",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 620,
+      "end_line": 709,
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/redesign.Rd",
+      "file": "DeclareDesign.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fabricatr-0008",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 388,
+      "end_line": 567,
+      "url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz#man/potential_outcomes.Rd",
+      "file": "fabricatr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fabricatr-0007",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 296,
+      "end_line": 378,
+      "url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz#man/fabricate.Rd",
+      "file": "fabricatr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mesa-0009",
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "start_line": 458,
+      "end_line": 550,
+      "url": "https://github.com/projectmesa/mesa/blob/15746252faefbfd80cd4c19dca59c6adb91b37b0/mesa/examples/basic/schelling/app.py",
+      "file": "mesa.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

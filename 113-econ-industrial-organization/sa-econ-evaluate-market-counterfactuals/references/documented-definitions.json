@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-evaluate-market-counterfactuals",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyblp-0004",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 606,
+      "end_line": 1353,
+      "url": "https://github.com/jeffgortmaker/pyblp/blob/16536807004b16c24fb40b931531b45b33884e00/docs/notebooks/tutorial/post_estimation.ipynb",
+      "file": "pyblp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyblp-0003",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 219,
+      "end_line": 600,
+      "url": "https://github.com/jeffgortmaker/pyblp/blob/16536807004b16c24fb40b931531b45b33884e00/docs/background.rst",
+      "file": "pyblp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "biogeme-0004",
+      "source_sha256": "b6ee8b01cfc8606056df3c68013a7195cf93ab96b8ed7f50252d421683229657",
+      "start_line": 121,
+      "end_line": 844,
+      "url": "https://github.com/michelbierlaire/biogeme/blob/bab4050ea9bb79de925fa03b5e589c01c6bdf1e0/docs/source/examples/hybrid_choice_specs/plot_b00_normalization.py",
+      "file": "biogeme.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "biogeme-0005",
+      "source_sha256": "b6ee8b01cfc8606056df3c68013a7195cf93ab96b8ed7f50252d421683229657",
+      "start_line": 850,
+      "end_line": 929,
+      "url": "https://github.com/michelbierlaire/biogeme/blob/bab4050ea9bb79de925fa03b5e589c01c6bdf1e0/docs/source/examples/indicators/plot_b02estimation.py",
+      "file": "biogeme.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

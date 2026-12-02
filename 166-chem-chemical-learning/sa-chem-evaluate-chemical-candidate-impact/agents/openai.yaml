@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate chemical candidate impact"
+  short_description: "Evaluate chemical candidate impact"
+  default_prompt: "Use $sa-chem-evaluate-chemical-candidate-impact to investigate this chemical question. Recover state and conventions, derive rival predictions, execute a bounded informative study, challenge findings and preserve evidence."

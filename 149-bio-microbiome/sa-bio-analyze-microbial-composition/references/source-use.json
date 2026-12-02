@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-microbial-composition",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "phyloseq:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 29,
+      "end_line": 556,
+      "source_label": "vignettes/phyloseq-analysis.Rmd",
+      "excerpt_sha256": "66265b4592e5c76f91a64feeef5f18ea30957f8013384a7da6a49935f71ec58b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phyloseq:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 1736,
+      "end_line": 2336,
+      "source_label": "vignettes/phyloseq-FAQ.Rmd",
+      "excerpt_sha256": "b79c052ff752c28bbd3ffdd9a8290a6ed2dd69f58df517e3909c595f56672f01",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_bio:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 6691,
+      "end_line": 8466,
+      "source_label": "skbio/stats/composition/_base.py",
+      "excerpt_sha256": "dbdc0c4f1bd2ef82d610372acd008436b0b0b53dde2bf65609f9501cc3551239",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_bio:18",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 2395,
+      "end_line": 2773,
+      "source_label": "skbio/stats/composition/_lme.py",
+      "excerpt_sha256": "7e0ae7eb1dfd3112fc682be21a5da31f902d8e3027c2ce412e908cde62be2b3a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 2769,
+      "end_line": 2808,
+      "source_label": "doc/source/tutorial/stats/hypothesis_tests.rst",
+      "excerpt_sha256": "c07fba80cfda3ccbd0205f243431613f2d1e3a1f538e9104fb313729304bec9d"
+    },
+    {
+      "source_id": "scipy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "source_label": "doc/source/tutorial/stats/probability_distributions.rst",
+      "excerpt_sha256": "7822cba72fdd9ba6389b29d9c0746c750f0490a86be552ca40fded7c023b01d9",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-coordinate-transactions-and-concurrency",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sqlalchemy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlalchemy.txt",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_label": "doc/build/core/connections.rst",
+      "excerpt_sha256": "a94423cb9727896d8a701866c3396e480eb1eea9a325566e5b38995e43b489aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyiceberg-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyiceberg.txt",
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "start_line": 21,
+      "end_line": 2400,
+      "source_label": "mkdocs/docs/api.md",
+      "excerpt_sha256": "8b6e667b4bc71ed4402e3bab4a9d28db24811f10b12c7c47d5ab6a48b10ae62b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "delta_rs-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/delta_rs.txt",
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "start_line": 108,
+      "end_line": 239,
+      "source_label": "docs/usage/appending-overwriting-delta-lake-table.md",
+      "excerpt_sha256": "20f39da78b78610564325e0a4c53953fa29eaabfbe90c86d1de001e149797401",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

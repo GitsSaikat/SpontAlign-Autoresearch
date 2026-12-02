@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-estimate-free-energy-differences",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "alchemlyb:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/alchemlyb.txt",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 984,
+      "end_line": 1259,
+      "source_label": "src/alchemlyb/estimators/mbar_.py",
+      "excerpt_sha256": "18442f538177222418300d1c11baacb24c5dc10b59e3dfffca0b45193d5fdab6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "alchemlyb:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/alchemlyb.txt",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 451,
+      "end_line": 473,
+      "source_label": "docs/estimators/alchemlyb.estimators.MBAR.rst",
+      "excerpt_sha256": "81c87448c6373eef030a2adb8a7c9b63819932a6222166df02806d92a6a6cd0f"
+    },
+    {
+      "source_id": "pymbar:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 1223,
+      "end_line": 3708,
+      "source_label": "pymbar/fes.py",
+      "excerpt_sha256": "0d828d3c6832b5f92e423cab85b7827d849b53ecd122e0b35f7b09200f1726c9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymbar:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 39,
+      "end_line": 56,
+      "source_label": "docs/mbar.rst",
+      "excerpt_sha256": "fa8ccebaf3544e35011beeddf4d70357f9b30b59628f9f8f6e4751826f9cc1d6"
+    }
+  ]
+}

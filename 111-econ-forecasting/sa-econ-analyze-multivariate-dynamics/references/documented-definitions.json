@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-multivariate-dynamics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "statsmodels-0008",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 1051,
+      "end_line": 1960,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/docs/source/statespace.rst",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dsge_jl-0012",
+      "source_sha256": "32b4f616ae76e8e674e7b505101a11c817608390557a77703a7ac2334455700e",
+      "start_line": 2262,
+      "end_line": 2388,
+      "url": "https://github.com/FRBNY-DSGE/DSGE.jl/blob/45c26624ec225d6d355219cde71638f6171694ad/src/estimate/var/dsgevar_likelihood.jl",
+      "file": "dsge_jl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dsge_jl-0009",
+      "source_sha256": "32b4f616ae76e8e674e7b505101a11c817608390557a77703a7ac2334455700e",
+      "start_line": 1670,
+      "end_line": 1994,
+      "url": "https://github.com/FRBNY-DSGE/DSGE.jl/blob/45c26624ec225d6d355219cde71638f6171694ad/docs/src/forecast.md",
+      "file": "dsge_jl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

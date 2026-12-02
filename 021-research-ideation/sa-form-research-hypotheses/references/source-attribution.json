@@ -1,0 +1,61 @@
+{
+  "source_pins": {
+    "botorch": [
+      {
+        "component": "main",
+        "repository": "https://github.com/meta-pytorch/botorch.git",
+        "commit": "77ea79169616c285938cd86fa2942b6f251bb120",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:50.612706+00:00"
+      }
+    ],
+    "gpytorch": [
+      {
+        "component": "main",
+        "repository": "https://github.com/cornellius-gp/gpytorch.git",
+        "commit": "e1302d24cbd334649ada70608cbe98e903a47a83",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:30.944970+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "botorch": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/meta-pytorch/botorch/blob/77ea79169616c285938cd86fa2942b6f251bb120/LICENSE",
+        "component": "main",
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "git_object_id": "b93be90515ccd0b9daedaa589e42bf5929693f1f",
+        "retrieved_at": "2026-11-06T02:18:51.451464+00:00",
+        "original": "originals/botorch/main/LICENSE"
+      }
+    ],
+    "gpytorch": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/cornellius-gp/gpytorch/blob/e1302d24cbd334649ada70608cbe98e903a47a83/LICENSE",
+        "component": "main",
+        "sha256": "56de43b0c207a90111c081397829a0ff00c941b79395e250fe56108267dc2cf3",
+        "git_object_id": "e0942c5e70f41b3f636f9292c2390bc35e1d15eb",
+        "retrieved_at": "2026-11-06T02:18:31.636129+00:00",
+        "original": "originals/gpytorch/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

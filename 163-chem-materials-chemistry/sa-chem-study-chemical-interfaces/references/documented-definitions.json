@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-chemical-interfaces",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "ase:13",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 2038,
+      "end_line": 2463,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/constraints.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:14",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 7647,
+      "end_line": 7688,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/ase/gui/constraints.py",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymatgen:5",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 879,
+      "end_line": 1251,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/src/pymatgen/analysis/interfaces/zsl.py",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymatgen:4",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 746,
+      "end_line": 878,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/src/pymatgen/cli/pmg_structure.py",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cp2k:21",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 1075,
+      "end_line": 1607,
+      "url": "https://github.com/cp2k/cp2k/blob/bc428196533ec1afec9844324d6ed8d98daaa661/docs/methods/optimization/geometry_and_cell_opt.md",
+      "file": "cp2k.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cp2k:19",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 7367,
+      "end_line": 7556,
+      "url": "https://github.com/cp2k/cp2k/blob/bc428196533ec1afec9844324d6ed8d98daaa661/docs/getting-started/foreword-and-faq.md",
+      "file": "cp2k.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

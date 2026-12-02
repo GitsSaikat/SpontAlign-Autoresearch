@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-match-and-weight-observational-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "MatchIt-0011",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/MatchIt.txt",
+      "source_sha256": "190c69429589890efc059a120bd0e8a3e82188284c5f23181cd8403e0d2e9ae6",
+      "start_line": 2510,
+      "end_line": 3391,
+      "source_label": "vignettes/estimating-effects.Rmd",
+      "excerpt_sha256": "a0f50885ebe0169b1185f042230b25fad9ee97f94250a6cb3f9a36566ecf4f87",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "MatchIt-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/MatchIt.txt",
+      "source_sha256": "190c69429589890efc059a120bd0e8a3e82188284c5f23181cd8403e0d2e9ae6",
+      "start_line": 2192,
+      "end_line": 2500,
+      "source_label": "vignettes/assessing-balance.Rmd",
+      "excerpt_sha256": "b1409197e5515f4bff18d6cdd3d0b8252f0ad043e04ed5204700706c40325e54",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WeightIt-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/WeightIt.txt",
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "start_line": 537,
+      "end_line": 868,
+      "source_label": "man/method_glm.Rd",
+      "excerpt_sha256": "6435013cb9b061efba400294e060257b158dfbbb1c74adc357739da1db6457e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WeightIt-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/WeightIt.txt",
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "start_line": 944,
+      "end_line": 1250,
+      "source_label": "man/weightit.Rd",
+      "excerpt_sha256": "297eedc16dabf4e12a2870990943c239d46400c73dab9084ea91f5311dd98717",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cobalt-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/cobalt.txt",
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "start_line": 394,
+      "end_line": 576,
+      "source_label": "man/bal.tab.Rd",
+      "excerpt_sha256": "6e9f0c57aba23195731bf4cb82204bc237e05e58568f45ff456a6660858af5d4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cobalt-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/cobalt.txt",
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "start_line": 889,
+      "end_line": 1268,
+      "source_label": "vignettes/love.plot.Rmd",
+      "excerpt_sha256": "95b6cdad8bbb26d0f41b368652817b87321c0e5bbd974054c6123688177f31b7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

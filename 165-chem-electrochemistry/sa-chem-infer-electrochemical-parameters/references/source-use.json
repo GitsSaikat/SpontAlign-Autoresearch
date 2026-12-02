@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-infer-electrochemical-parameters",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pybamm:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pybamm.txt",
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "start_line": 594,
+      "end_line": 606,
+      "source_label": "docs/source/api/parameters/thermal_parameters.rst",
+      "excerpt_sha256": "03bdabda9f9b68bf264ba57bf75e87bf1956bf337f0b63a81f1d6b132e1f8432",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pybamm:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pybamm.txt",
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "start_line": 622,
+      "end_line": 645,
+      "source_label": "docs/source/api/parameters/index.rst",
+      "excerpt_sha256": "e924b3fdf9e247884194c9d8d087c0e5c826229cf71f5d7438d6704776108bc8"
+    },
+    {
+      "source_id": "impedance:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/impedance.txt",
+      "source_sha256": "b5cda624420e23af0dfc33045c5e395d2487ed95a5e75d957c89d003351c29e8",
+      "start_line": 69,
+      "end_line": 93,
+      "source_label": "docs/source/validation.rst",
+      "excerpt_sha256": "72d0d4502b87d5080bab7b7c5b2a030b330d2945237b7a76f38d0dca8df7947b"
+    },
+    {
+      "source_id": "impedance:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/impedance.txt",
+      "source_sha256": "b5cda624420e23af0dfc33045c5e395d2487ed95a5e75d957c89d003351c29e8",
+      "start_line": 94,
+      "end_line": 107,
+      "source_label": "docs/source/fitting.rst",
+      "excerpt_sha256": "48f67faf7c568be1bccabe5b4313fd70c10439489db710bd7dedc2af955c46f9"
+    },
+    {
+      "source_id": "pymc:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymc.txt",
+      "source_sha256": "44bf030d3fb17d9e8b84608b42d6abecc16701f18fb1f52916b0d50df9dedce7",
+      "start_line": 7409,
+      "end_line": 7644,
+      "source_label": "examples/case_studies/hierarchical_partial_pooling.ipynb",
+      "excerpt_sha256": "08492447b28c07e49f08504cfdfbbaa5d251da7799594441d65b613800377ad3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymc.txt",
+      "source_sha256": "44bf030d3fb17d9e8b84608b42d6abecc16701f18fb1f52916b0d50df9dedce7",
+      "start_line": 1789,
+      "end_line": 2399,
+      "source_label": "docs/source/learn/core_notebooks/posterior_predictive.ipynb",
+      "excerpt_sha256": "59b79632c1a55c1e278eff24e7293198e85499997bb2b941102a430e1c58e046",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

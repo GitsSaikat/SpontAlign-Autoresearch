@@ -1,0 +1,4 @@
+interface:
+  display_name: "Freeze reproducible research snapshots"
+  short_description: "Freeze reproducible research snapshots"
+  default_prompt: "Use $sa-de-freeze-research-snapshots to create identifiable dataset versions that can be replayed without consulting mutable latest state."

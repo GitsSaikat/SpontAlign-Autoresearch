@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-measure-financial-performance",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "performanceanalytics:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 986,
+      "end_line": 1051,
+      "source_label": "man/SharpeRatio.annualized.Rd",
+      "excerpt_sha256": "fd6695d967bc0fcb2efa5f7a3c91d78dbf9056485074766eb3a44a6e4eecc986",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:12",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 1201,
+      "end_line": 1339,
+      "source_label": "man/SharpeRatio.Rd",
+      "excerpt_sha256": "d9b2e11babdeefba5f1f03f6cc6995a657390869bf5ac3950025e3c6f49d14b0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 10845,
+      "end_line": 11117,
+      "source_label": "examples/bootstrap_examples.ipynb",
+      "excerpt_sha256": "5695584fcd357b2ef6711e9867e4c952f83dc10b2a908837ee9b1363740d7f2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:32",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 16619,
+      "end_line": 16690,
+      "source_label": "doc/source/bootstrap/parameter-covariance-estimation.rst",
+      "excerpt_sha256": "16f20ebe5d6c357249eb1394d518db7daafb01d81c4909837d2d1856893cb3a5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

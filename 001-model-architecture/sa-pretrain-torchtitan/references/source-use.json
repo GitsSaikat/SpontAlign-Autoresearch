@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-pretrain-torchtitan",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "checkpoint.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "b656e3b599228b0b0a0e147a0ef8e23d3471bb450ed80f3ec69447c9cd2aef51"
+    },
+    {
+      "resource": "custom-models.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "608547c6448694dd7b3e0ecf8d474ae0705ef0493beddcb07f985d556e3508f5"
+    },
+    {
+      "resource": "float8.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e4d147d28db280efa870854cfdd60b1c357436d7cff4e49f108daf2833ca13ef"
+    },
+    {
+      "resource": "fsdp.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "94ac3e2c6bd0b60fe4ff457c07d73eb3e1813d3c74a92635e05ac5a53537d647"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "60a80b47b62bffc75f8e1fbcddf67da6820633a6501ed01214cdf57940e84f8f"
+    }
+  ]
+}

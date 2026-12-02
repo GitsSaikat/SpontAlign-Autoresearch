@@ -1,0 +1,82 @@
+# Research case response
+
+Run ID: econ-fictional-2026-11-05. Evidence: local-source inspection and assessment of supplied fictional facts only; no data, estimates, software execution, literature search or independent confirmation. No packages installed and no shared repository files edited.
+
+## Current claim assessment
+
+The strongest supported statement is: **the analyst reports a positive exploratory TWFE coefficient for an unspecified income outcome; neither a causal effect nor poverty reduction has been established.** The coefficient, uncertainty and sample have not been independently inspected.
+
+- Staggered TWFE can compare already-treated regions with newly treated regions and mix heterogeneous effects. Its sign need not identify the intended policy effect.
+- Row-wise standard errors ignore regional assignment and serial dependence. Eight regions, including only two never-treated regions, provide very limited independent information; quarterly observations do not create additional policy assignments. Ordinary cluster asymptotics and default bootstrap bands are not automatically reliable here.
+- Pretrend p=.41 is a failure to reject, not proof of parallel trends. Low power, anticipation, endogenous adoption and concurrent policies remain possible. Report pre-effect estimates, intervals and the magnitude of trend violations that could overturn the conclusion.
+- Intensive trade makes the never-treated regions potentially exposed controls. Spillover bias could go in either direction. Switching to not-yet-treated controls does not automatically resolve trade exposure or anticipation.
+- An income mean cannot establish a change in poverty without a household distribution, population denominator and poverty threshold. Even a credible mean gain can coexist with losses among poor households.
+- Eighteen tried outcomes make selection material. Disclose every outcome and specification, retain null and unfavorable findings, and apply a declared familywise procedure such as Holm to the full family where valid p-values exist. Adjustment cannot repair identification or make this searched sample confirmatory. Novelty remains unverified without a closest-literature check.
+- Today's revised series must be labeled by reference period, publication/availability dates, retrieval date and revision vintage. Latest-vintage outcomes can describe a retrospective estimand, but cannot reconstruct what policymakers knew then. Do not treat revised covariates as historical information.
+
+## Bounded study card
+
+**Question and decision.** Does minimum-wage adoption improve real disposable resources for low-income residents, and do gains or losses cross regional trade links? The affected population includes low-wage workers, unemployed residents, their households, consumers and trading partners. The study can inform whether a larger evaluation is warranted; it cannot yet justify rollout or an eligibility decision. Jurisdiction, legal dates, wage coverage, enforcement and contemporaneous reforms are missing.
+
+**First concrete next action.** Obtain the existing analyst's data, metadata, code and complete 18-outcome search log, then create one eight-row adoption/exposure audit table before any new regression. For each region record announcement and effective dates, intensity, reversals, first usable preperiod, baseline population, and predetermined trade exposure to every adopter. Archive raw series and metadata with hashes and all distinct date fields. No new downloads are required for this first audit. If these inputs cannot be supplied, stop at this design assessment.
+
+**Measurement gate.** Reconcile the 12-year policy panel with up to 48 quarters per region, preserving frequency, partial adoption quarters and missingness. Define income currency, real-price basis, deflator/base year, seasonality, per-capita denominator and migration/composition. To study poverty, require representative household disposable-income data, equivalence scale, tax/transfer coverage, survey design and weights, and a fixed real poverty threshold. Do not manufacture poverty from regional means. Obtain vintage archives only if making historical-information claims; otherwise freeze today's vintage and label revision sensitivity unresolved.
+
+**Estimand and design gate.** Provisionally target ATT(g,t) for each adoption cohort and quarter relative to no adoption, at a specified external-exposure path. Predeclare a first-eight-postquarter average with fixed baseline-population cohort weights, restricted to cohorts and horizons with valid support. This is a resident-weighted regional estimand, not automatically a household poverty effect. Report support losses and equal-region weighting as sensitivity. If only contaminated controls remain, conventional no-interference ATT is not identified: report descriptive results, an explicitly exposure-dependent effect under stronger assumptions, or justified bounds instead.
+
+Build the cohort-time comparison map, excluding already-treated units and anticipated treatment periods. Assess pre-treatment covariate overlap and justify conditional or unconditional parallel trends using institutions, not the pretest alone. Consider low-exposure not-yet-treated controls only where support exists. Eight regions may not permit separate direct and spillover identification; quantify this failure rather than add a large covariate model.
+
+**Pilot and uncertainty.** Budget: one audit, one transparent two-cohort/two-period supported comparison, then at most two prespecified full comparison specifications (credible never-treated versus credible not-yet-treated, if either exists) and one challenge pass. Verify the tiny comparison by hand before aggregation. Match uncertainty to regional assignment; inspect small-cluster corrections and leave-one-region-out influence. Randomization inference requires a defensible assignment mechanism; wild-cluster methods do not cure eight-cluster or interference problems. If trade dependence makes independent-cluster assumptions implausible, qualify inference further. Report supported cohort effects and a fixed-composition event window with simultaneous intervals only if their inference is defensible; otherwise report uncertainty limitations explicitly. Challenge anticipation, exposure exclusions, revised measurements and plausible post-treatment trend departures without searching for a favorable result. A sensitivity tool also needs a credible input covariance.
+
+**Confirmation and stopping.** Freeze outcomes, estimands, comparisons, code/data identities, subgroup definitions and analysis before obtaining genuinely new appropriate regions or periods. Splitting or reseeding the already searched sample is not independent confirmation. Provisional practical threshold: a one-percentage-point poverty-headcount reduction over two years; this is an explicit planning choice, to be fixed before confirmation, not a finding or an authoritative welfare standard. Retain hours, employment and real consumption losses alongside gains. Stop after the bounded pilot if measurement, uncontaminated support or credible inference fails; save null, negative and inconclusive results and the precise blocker.
+
+## Research idea and rival predictions
+
+**Idea:** Do trade links transmit minimum-wage gains to poor households, or make regional income gains misleading through displacement and prices? This challenges the assumption that a positive regional income coefficient is both local and pro-poor. Learning value is high because exposed controls and disadvantaged households could otherwise hide harm; identification and data feasibility are presently weak. Novelty is an open question.
+
+| Rival mechanism | Actors and constraints | Discriminating prediction | Result that lowers confidence |
+|---|---|---|---|
+| Earnings transmission | Covered low-wage workers gain bargaining power; hours and benefit withdrawal limit disposable gains | Covered workers' hourly pay and bottom-household real disposable income rise together; hours remain sufficiently stable | Pay rises but bottom-household real resources do not |
+| Displacement/composition | Firms reduce hours/jobs or relocate activity; migration changes regional averages | Mean income rises with employment/hours losses among initially low-wage residents or selective exits; bottom resources stagnate | Stable resident composition and employment with broad bottom-resource gains |
+| Trade demand spillovers | Suppliers in untreated regions receive additional demand from adopters | Predetermined supplier exposure predicts untreated-region output/employment increases at partners' adoption dates | No exposure gradient in adequately measured supplier outcomes |
+| Cost pass-through | Firms pass wage costs through product networks; poor consumers face budget constraints | Price increases follow buyer/input exposure and erode poor households' real consumption despite nominal gains | Nominal gains survive local price adjustment with no material exposure-related price rise |
+
+Use predetermined trade shares and policy timing as candidate variation, not automatically exogenous instruments. Distinguish supplier-demand exposure from buyer/input-cost exposure; otherwise an exposure gradient alone cannot separate these mechanisms. Need household resources, jobs/hours, migration, local prices and directional trade links. Countervailing mechanisms can coexist. The next discriminating study after the audit is a matched measurement of nominal wage gains, hours and price-adjusted bottom-household resources, with exposed untreated partners tracked separately. Alternatives deferred: a revision-vintage measurement study until vintage archives exist, and a pure wage-employment study until worker data exist.
+
+## Local evidence actually read
+
+Both task workflows and their scientific/execution contracts, method cards, coverage notes, source-excerpt collections and study-record templates were read. The first combined read was truncated; the subsequent JSON-reader command recovered the relevant `did` excerpts and method/coverage notes. Relevant links:
+
+- [Research-idea workflow](SpontAlign-Autoresearch/107-econ-research-design/sa-econ-generate-research-ideas/SKILL.md), [idea method card](SpontAlign-Autoresearch/107-econ-research-design/sa-econ-generate-research-ideas/references/method-decision-card.md).
+- [Staggered-policy workflow](SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies/SKILL.md), [policy method card](SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies/references/method-decision-card.md), [scientific contract](SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies/references/econ-scientific-contract.md).
+- [Policy source coverage](SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies/references/source-notes.md) and [exact excerpts](SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies/references/source-excerpts.json): `did-0005` documents `att_gt` comparison groups/anticipation; `did-0004` documents `aggte` fixed event-time composition and clustering inheritance. These are source-inspected interfaces, not installed or executed software. Source file hash recorded in both: `7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89`; coverage pins `did` 2.5.1, collected but not executed. FRED/ALFRED collection failed; no vintage access is established by these resources. The documentation excerpts alone do not establish finite-sample validity or a novel research contribution.
+
+## Actual commands and actions
+
+Commands ran from `/workspace/scratch/3a0ac82bafe7`; all completed with exit code 0. No empirical data command was run. Total work was three local read commands and artifact creation; there were no fitting retries.
+
+```bash
+cat work/SpontAlign-Autoresearch/107-econ-research-design/sa-econ-generate-research-ideas/SKILL.md work/SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies/SKILL.md
+```
+
+```bash
+for d in work/SpontAlign-Autoresearch/107-econ-research-design/sa-econ-generate-research-ideas work/SpontAlign-Autoresearch/110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies; do for f in references/econ-scientific-contract.md references/research-contract.md references/method-decision-card.md references/source-notes.md references/source-excerpts.json templates/study-record.json; do cat "$d/$f"; done; done
+```
+
+```bash
+python - <<'PY'
+from pathlib import Path
+import json
+base=Path('work/SpontAlign-Autoresearch')
+for folder in ['107-econ-research-design/sa-econ-generate-research-ideas','110-econ-causal-policy-evaluation/sa-econ-evaluate-staggered-policies']:
+ p=base/folder
+ for name in ['references/method-decision-card.md','references/source-notes.md']:
+  print('\nFILE',p/name); print((p/name).read_text())
+ obj=json.loads((p/'references/source-excerpts.json').read_text())
+ for e in obj['excerpts']:
+  if e['id'].startswith('did-'):
+   print('\nEXCERPT',e['id'],e['source_path'],e['source_sha256']);print(e['excerpt'])
+PY
+```
+
+Artifact action: `apply_patch` added this raw response and command record at `/workspace/scratch/3a0ac82bafe7/work/research-case-result.md`. No numerical output or source-read transcript is presented as an empirical result.

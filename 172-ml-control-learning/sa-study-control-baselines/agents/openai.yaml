@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study control baselines"
+  short_description: "Compare documented RL baselines with Stable-Baselines3"
+  default_prompt: "Use $sa-study-control-baselines to compare documented RL baselines with Stable-Baselines3; select retained definitions, test a tiny case and record the scientific evidence."

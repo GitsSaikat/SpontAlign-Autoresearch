@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-quantum-transport",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "kwant:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/kwant.txt",
+      "source_sha256": "2f93783651348ee77f600b5be073475ce6e54b63ab686e7d237ebbf2ec150d28",
+      "start_line": 950,
+      "end_line": 1290,
+      "source_label": "doc/source/tutorial/graphene.rst",
+      "excerpt_sha256": "55113a425aac110be31e8a14c07da8463652e0e20839701b0594bd61bc23121c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kwant:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/kwant.txt",
+      "source_sha256": "2f93783651348ee77f600b5be073475ce6e54b63ab686e7d237ebbf2ec150d28",
+      "start_line": 3561,
+      "end_line": 4284,
+      "source_label": "doc/source/tutorial/spin_potential_shape.rst",
+      "excerpt_sha256": "1b223269c5982651c27c11ae6747e6782422d88015a85f0d9607b2febf92b132",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

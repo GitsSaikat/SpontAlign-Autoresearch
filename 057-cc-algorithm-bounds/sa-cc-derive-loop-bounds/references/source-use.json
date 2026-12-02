@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-derive-loop-bounds",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "koat-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/koat.txt",
+      "source_sha256": "ae641cd791ed0593ad2848877087cf4acfa2f4653c77a67f1c776c0f72f09d48",
+      "start_line": 19,
+      "end_line": 123,
+      "source_label": "README.md",
+      "excerpt_sha256": "17c300390d41e3cdf3860cc87bf16ac121d1328db2b1421bece897bec76e55e1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/mathlib.txt",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 19,
+      "end_line": 416,
+      "source_label": "Big-O, little-o and Theta definitions",
+      "excerpt_sha256": "504c0a1e69afc14278032caca650d005db8f013c20c5361d129e218b78c346db",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

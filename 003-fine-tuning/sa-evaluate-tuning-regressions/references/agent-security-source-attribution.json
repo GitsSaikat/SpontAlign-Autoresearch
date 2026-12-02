@@ -1,0 +1,62 @@
+{
+  "source_pins": {
+    "promptfoo": [
+      {
+        "component": "main",
+        "repository": "https://github.com/promptfoo/promptfoo.git",
+        "commit": "53f1dfc44d2c112b71a36884e91d38e90bfb4801",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.125.1",
+        "declared_versions": {
+          "package.json": "0.125.1"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:25.640572+00:00",
+        "package_metadata": {
+          "package.json": {
+            "path": "package.json",
+            "url": "https://github.com/promptfoo/promptfoo/blob/53f1dfc44d2c112b71a36884e91d38e90bfb4801/package.json",
+            "component": "main",
+            "sha256": "79919f82b5518a1264820d0599eab2422f211d3fd36b888ab20e4ab136fb1ca7",
+            "git_object_id": "b398cbce57fa4c2f4e390c8f93e04c26803b862a",
+            "retrieved_at": "2026-11-06T20:26:27.369797+00:00",
+            "original": "originals/promptfoo/main/package.json",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "promptfoo": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/promptfoo/promptfoo/blob/53f1dfc44d2c112b71a36884e91d38e90bfb4801/CITATION.cff",
+        "component": "main",
+        "sha256": "cd1fe6d31658066b2140d322454cdc10492564378c9eb08e41aaa5a19e75d3ed",
+        "git_object_id": "d55c0203a2cebbe9893703b703cadc459a181748",
+        "retrieved_at": "2026-11-06T20:26:27.294908+00:00",
+        "original": "originals/promptfoo/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/promptfoo/promptfoo/blob/53f1dfc44d2c112b71a36884e91d38e90bfb4801/LICENSE",
+        "component": "main",
+        "sha256": "bf813686553f451e1b833fbd827488aee49b60b189626915bf3108d10b754e44",
+        "git_object_id": "af3fa111d9303b3041d225fb851534e50a4bbec2",
+        "retrieved_at": "2026-11-06T20:26:27.324831+00:00",
+        "original": "originals/promptfoo/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "promptfoo:4",
+    "promptfoo:28",
+    "promptfoo:29",
+    "promptfoo:30",
+    "promptfoo:31"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

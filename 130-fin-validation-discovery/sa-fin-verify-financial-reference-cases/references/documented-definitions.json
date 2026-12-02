@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-verify-financial-reference-cases",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quantlib:19",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 12201,
+      "end_line": 13475,
+      "url": "https://github.com/lballabio/QuantLib/blob/07f3ea1c1dc0ed294fa1e30a4a64369371f0b38e/test-suite/cashflows.cpp",
+      "file": "quantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "financepy:47",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 17609,
+      "end_line": 18858,
+      "url": "https://github.com/domokane/FinancePy/blob/bcf606cc90c54bf3d846f40293c0c16871d05756/financepy/models/bk_tree.py",
+      "file": "financepy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "performanceanalytics:6",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 383,
+      "end_line": 660,
+      "url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz#vignettes/portfolio_returns.Rnw",
+      "file": "performanceanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "performanceanalytics:7",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 673,
+      "end_line": 821,
+      "url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz#inst/doc/portfolio_returns.R",
+      "file": "performanceanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

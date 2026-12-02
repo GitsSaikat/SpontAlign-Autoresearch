@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate cutoff-based policies"
+  short_description: "Evaluate cutoff-based policies"
+  default_prompt: "Use $sa-econ-evaluate-cutoff-policies to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-build-data-task-baselines",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_learn-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_label": "doc/modules/model_evaluation.rst",
+      "excerpt_sha256": "64bf054cced7be3330003e59fe9c9f130af244d1eda58752d40a1b8feeed1182",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0017",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 12871,
+      "end_line": 14201,
+      "source_label": "sklearn/dummy.py",
+      "excerpt_sha256": "7486ac95694d9fcf1c029e0ddb4052e6ea5678a6f865c74aca587bfcf36dc00e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textmodels-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/quanteda.textmodels.txt",
+      "source_sha256": "c5b94d7ee07efa6a0176884641d607921e3d2b0c9328c1ff1522c1b1b0d57100",
+      "start_line": 246,
+      "end_line": 381,
+      "source_label": "man/textmodel_nb.Rd",
+      "excerpt_sha256": "7523b77ccd43844c7d4a84cb9a10df3995998ca9ea4420fe59e0aaf19a2500ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textmodels-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/quanteda.textmodels.txt",
+      "source_sha256": "c5b94d7ee07efa6a0176884641d607921e3d2b0c9328c1ff1522c1b1b0d57100",
+      "start_line": 391,
+      "end_line": 629,
+      "source_label": "man/textmodel_wordfish.Rd",
+      "excerpt_sha256": "34607c807cd21c865c55426f6168c57e66edca5faa9e3c9c69b745acfea54696",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

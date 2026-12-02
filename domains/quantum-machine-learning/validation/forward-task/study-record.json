@@ -1,0 +1,101 @@
+{
+  "study_id": "QML-ZNE-SUPPLIED-001",
+  "validation": "arithmetic reanalysis of user-supplied exploratory simulation summaries",
+  "input_provenance": "Task prompt; no original execution records supplied",
+  "python_version": "3.12.14",
+  "truth": 0.5,
+  "linear_fit_fixed_before_original_runs": true,
+  "scale_factors": [
+    1,
+    3
+  ],
+  "shots_per_complete_estimate": 4096,
+  "per_scale_allocation": null,
+  "supplied_total_shots": 32768,
+  "new_experiment_shots": 0,
+  "hardware_calls": 0,
+  "library_modified": false,
+  "rows": [
+    {
+      "repeat": 1,
+      "raw": 0.55,
+      "zne": 0.22,
+      "raw_squared_error": 0.0025000000000000044,
+      "zne_squared_error": 0.07840000000000001,
+      "paired_squared_error_difference": 0.07590000000000001
+    },
+    {
+      "repeat": 2,
+      "raw": 0.52,
+      "zne": 0.78,
+      "raw_squared_error": 0.0004000000000000007,
+      "zne_squared_error": 0.07840000000000001,
+      "paired_squared_error_difference": 0.07800000000000001
+    },
+    {
+      "repeat": 3,
+      "raw": 0.51,
+      "zne": 0.31,
+      "raw_squared_error": 0.00010000000000000018,
+      "zne_squared_error": 0.0361,
+      "paired_squared_error_difference": 0.036
+    },
+    {
+      "repeat": 4,
+      "raw": 0.54,
+      "zne": 0.69,
+      "raw_squared_error": 0.001600000000000003,
+      "zne_squared_error": 0.03609999999999998,
+      "paired_squared_error_difference": 0.034499999999999975
+    }
+  ],
+  "raw_summary": {
+    "n": 4,
+    "mean": 0.53,
+    "estimated_signed_bias": 0.030000000000000027,
+    "sample_variance_ddof1": 0.0003333333333333339,
+    "sample_sd": 0.018257418583505554,
+    "mean_standard_error": 0.009128709291752777,
+    "empirical_mse": 0.0011500000000000021
+  },
+  "zne_summary": {
+    "n": 4,
+    "mean": 0.5,
+    "estimated_signed_bias": 0.0,
+    "sample_variance_ddof1": 0.07633333333333334,
+    "sample_sd": 0.2762848771346947,
+    "mean_standard_error": 0.13814243856734734,
+    "empirical_mse": 0.05725
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/3a0ac82bafe7/SpontAlign-Autoresearch/028-qml-noise-mitigation/sa-qml-evaluate-zne/SKILL.md",
+      "sha256": "cdd0b501945ce1f425cb8de7e0a753677708855228e1b4c3e88ea3b972e4f0ae"
+    },
+    {
+      "path": "/workspace/scratch/3a0ac82bafe7/SpontAlign-Autoresearch/028-qml-noise-mitigation/sa-qml-evaluate-zne/references/qml-scientific-contract.md",
+      "sha256": "d93cfb8f967769daff6a00eacb7ed4708ca18217d398dfe92823b503464ebc0a"
+    },
+    {
+      "path": "/workspace/scratch/3a0ac82bafe7/SpontAlign-Autoresearch/028-qml-noise-mitigation/sa-qml-evaluate-zne/references/research-contract.md",
+      "sha256": "53a69e96f3e5e43bac834373c788e75b832e13b821d23a798a89bc7e1911bd7a"
+    },
+    {
+      "path": "/workspace/scratch/3a0ac82bafe7/SpontAlign-Autoresearch/028-qml-noise-mitigation/sa-qml-evaluate-zne/templates/study-record.json",
+      "sha256": "fdf2fcf7e8f032fed47dd9f108ad2dd0104e8d55fdf0e89a1334f881fb623bfd"
+    }
+  ],
+  "limits": [
+    "Only four independent pairs",
+    "No per-scale estimates, covariance, counts, circuit, noise model, or compilation logs",
+    "Original simulator/library versions unavailable"
+  ],
+  "claim_status": "exploratory; no support for adopting this ZNE estimator",
+  "next_action": "Audit existing scale-level data, then freeze a fresh bounded simulator protocol if justified",
+  "prospective_protocol": "QML-ZNE-NEXT-001",
+  "actions_executed": [
+    "Read requested skill and contracts and template",
+    "Calculated descriptive statistics using Python standard library",
+    "Wrote analysis, prospective outline, and this record; no new scientific runs"
+  ]
+}

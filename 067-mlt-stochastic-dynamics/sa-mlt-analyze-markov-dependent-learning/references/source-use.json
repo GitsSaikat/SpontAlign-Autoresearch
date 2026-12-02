@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-analyze-markov-dependent-learning",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0019",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 14193,
+      "end_line": 15325,
+      "source_label": "Mathlib/Probability/Independence/Basic.lean",
+      "excerpt_sha256": "ae87e5325b45d2b766cca06093f9a5a9978d7bf635f10c0c446236ecff3a0d2a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

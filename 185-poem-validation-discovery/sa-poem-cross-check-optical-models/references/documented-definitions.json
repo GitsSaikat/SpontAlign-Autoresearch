@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "tmm:3",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "file": "tmm.txt",
+      "source_sha256": "2af8b8b4b86b6db98e4a952f0f0089b72865726d20c7d2f56ea60cb32a408f61",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "miepython:4",
+      "url": "https://miepython.readthedocs.io/en/latest/14_boundary_conditions.html",
+      "file": "miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rayflare:4",
+      "url": "https://rayflare.readthedocs.io/en/latest/Examples/rcwa_tmm_validation.html",
+      "file": "rayflare.txt",
+      "source_sha256": "6cf65707b280342543259ce90923aa08545becc3afece3e32f361fcd9a9fc21e",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mpb:2",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Tutorial/",
+      "file": "mpb.txt",
+      "source_sha256": "1210ea9e86a0a3e53773813aeb04338df333ccc2756dec83c8383c530897072c",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

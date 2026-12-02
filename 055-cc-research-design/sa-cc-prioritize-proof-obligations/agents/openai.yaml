@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prioritize informative proof obligations"
+  short_description: "Prioritize informative proof obligations"
+  default_prompt: "Use $sa-cc-prioritize-proof-obligations to choose the next lemma, counterexample search, or experiment that most reduces scientific uncertainty."

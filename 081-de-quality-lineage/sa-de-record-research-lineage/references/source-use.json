@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-record-research-lineage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openlineage-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/openlineage.txt",
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "start_line": 2750,
+      "end_line": 2759,
+      "source_label": "website/docs/integrations/spark/configuration/transport.md",
+      "excerpt_sha256": "227bf09902777c6f6d6716b6dc4d449b38dfe31e87c55a3655a4572afa5c0121"
+    },
+    {
+      "source_id": "dagster-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 21,
+      "end_line": 73,
+      "source_label": "docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+      "excerpt_sha256": "e9cf82631ad84caa71eda9cc7bfe2149b4303c7d7af2e95790822d4e5bd23dd3"
+    }
+  ]
+}

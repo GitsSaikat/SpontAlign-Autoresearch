@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-validate-differentiable-specifications",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scilean-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/scilean.txt",
+      "source_sha256": "03574728e5ad80d7135cc9d2379a21c0c736b980d232ccf2808d6feb9bd3fa45",
+      "start_line": 612,
+      "end_line": 1296,
+      "source_label": "doc/literate/differentiation_in_scilean.lean",
+      "excerpt_sha256": "7addd1999383303a3eaac4f6dea66fac3e9584ac70925e7ab99e82a374298010",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 2411,
+      "end_line": 2814,
+      "source_label": "Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "excerpt_sha256": "4a3227368a66a76b4954c3de3da734b18755ab8ae76805701e503e45041ba56a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

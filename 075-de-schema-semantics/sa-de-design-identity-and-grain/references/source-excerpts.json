@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "polars-0001",
+      "file": "polars.txt",
+      "title": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "exported": "2026-11-04T18:11:14.274030+00:00",
+      "start_line": 21,
+      "end_line": 237,
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "excerpt_start_line": 135,
+      "excerpt_end_line": 170,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandera-0002",
+      "file": "pandera.txt",
+      "title": "docs/source/dataframe_models.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/dataframe_models.md",
+      "reported_payload_sha256": "583addcab7f4ce090cb9bb48449d8bd328b11d2ae7437ff88bd3d47a8a0c0e86",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported": "2026-11-04T18:11:24.906756+00:00",
+      "start_line": 342,
+      "end_line": 1287,
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "excerpt_start_line": 756,
+      "excerpt_end_line": 791,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

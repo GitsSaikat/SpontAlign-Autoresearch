@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "randomizr-0004",
+      "file": "randomizr.txt",
+      "source_path": "man/block_and_cluster_ra.Rd",
+      "url": "https://cran.r-project.org/src/contrib/randomizr_2.0.1.tar.gz#man/block_and_cluster_ra.Rd",
+      "reported_payload_sha256": "b21317e4d6820b9d532c59556406eea85aba887ca08eb5688adbbf5956aec478",
+      "start_line": 123,
+      "end_line": 237,
+      "source_sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "excerpt_start_line": 123,
+      "excerpt_end_line": 172,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "randomizr-0006",
+      "file": "randomizr.txt",
+      "source_path": "man/block_ra_probabilities.Rd",
+      "url": "https://cran.r-project.org/src/contrib/randomizr_2.0.1.tar.gz#man/block_ra_probabilities.Rd",
+      "reported_payload_sha256": "5b0df6d2d70319f771f782e5200abb53112a9323ad6a35f3a1a95b1060795e3b",
+      "start_line": 388,
+      "end_line": 494,
+      "source_sha256": "a0c21595c3f60e8e6f2d0b11e55ee1651b7329be8186d6085c9785943de01e64",
+      "excerpt_start_line": 388,
+      "excerpt_end_line": 437,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0012",
+      "file": "DeclareDesign.txt",
+      "source_path": "vignettes/declaredesign2.0.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "reported_payload_sha256": "ee8cc6a1dfd9bec4c4dce1e50f7a993372f066ee730178bed130aaf91ad159c3",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 770,
+      "excerpt_end_line": 819,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0005",
+      "file": "DeclareDesign.txt",
+      "source_path": "man/declare_assignment.Rd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/declare_assignment.Rd",
+      "reported_payload_sha256": "54e1ff37d4912a901fe89930e1dbc0e94f71c265a9422d4a512da3882bbbd489",
+      "start_line": 220,
+      "end_line": 268,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 220,
+      "excerpt_end_line": 268,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "estimatr-0009",
+      "file": "estimatr.txt",
+      "source_path": "vignettes/mathematical-notes.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/estimatr_2.0.1.tar.gz#vignettes/mathematical-notes.Rmd",
+      "reported_payload_sha256": "ff3837168a995d78fb2beb4e420cc903743e8241f93abc883047f06eb3386498",
+      "start_line": 1007,
+      "end_line": 1863,
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "excerpt_start_line": 1007,
+      "excerpt_end_line": 1056,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "estimatr-0004",
+      "file": "estimatr.txt",
+      "source_path": "man/difference_in_means.Rd",
+      "url": "https://cran.r-project.org/src/contrib/estimatr_2.0.1.tar.gz#man/difference_in_means.Rd",
+      "reported_payload_sha256": "e53b86f9e95f9674f269418aee37e508b13ce7b78860db2c19807971382cb17f",
+      "start_line": 248,
+      "end_line": 391,
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "excerpt_start_line": 248,
+      "excerpt_end_line": 297,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

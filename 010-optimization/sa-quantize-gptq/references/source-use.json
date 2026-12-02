@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-quantize-gptq",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "calibration.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e1fa06a2bb320244ebe4204fecfdfb3f0043f3c23aec4de7d3024922ec366a72"
+    },
+    {
+      "resource": "integration.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "a167db11d339c68bcf91ae826207c3d92b03ecff49d340dc45e28a89bbec63b1"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "32381c1c39e997316685dc5e89ed553c87bb1a3ef403228b6a7bc89dac8e7e77"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ca9eed0dfee5a25ff2dd606882fb2820c4fbf50d71b2f248806672a1b51ceac9"
+    }
+  ]
+}

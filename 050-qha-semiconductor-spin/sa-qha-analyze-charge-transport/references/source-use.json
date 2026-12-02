@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-analyze-charge-transport",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-1042",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 57017,
+      "end_line": 57115,
+      "source_label": "5.6.5. Coulomb peak results",
+      "excerpt_sha256": "2caf895bda5f84acdf8839a7da37d1f741edf7e47f9dff777cf89bc254a64abe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0431",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 28106,
+      "end_line": 28115,
+      "source_label": "10. Transport in the Coulomb blockade regime",
+      "excerpt_sha256": "38ae1c0a5e3e17836d8b1a8ec690872adea4eff25120e92080fe56b1f63b7b8c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0087",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 9058,
+      "end_line": 9069,
+      "source_label": "[Why a gRPC backend](#id1)",
+      "excerpt_sha256": "fc98bf7a050dfff7a1ce1436ca0890cea0cbdd9b29cd689bef1bf63d8e931242"
+    },
+    {
+      "source_id": "pyepr-0126",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 9746,
+      "end_line": 9758,
+      "source_label": "Same physics, no COM",
+      "excerpt_sha256": "7cba0639c1b39714282e95b09fe9300a87b0fe99cab4d7c426371073d9c50f07"
+    },
+    {
+      "source_id": "qutip-0020",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 7419,
+      "end_line": 7602,
+      "source_label": "Superoperators and Liouvillians",
+      "excerpt_sha256": "2d0821748526dc82674f38f4613c10dabf491b34415f7034a422c4460a79a7dc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0296",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 26342,
+      "end_line": 28505,
+      "source_label": "QutipEigenstates",
+      "excerpt_sha256": "fbe66928a6cf55c5a30ec9b0e1674201853be2e30890aa6cd54d5aaec037c07d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0295",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 24098,
+      "end_line": 26335,
+      "source_label": "NamedSlotsNdarray",
+      "excerpt_sha256": "fbe66928a6cf55c5a30ec9b0e1674201853be2e30890aa6cd54d5aaec037c07d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

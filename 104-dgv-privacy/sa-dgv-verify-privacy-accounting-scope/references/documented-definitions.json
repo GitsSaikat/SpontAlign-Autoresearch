@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-privacy-accounting-scope",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "opacus-0006",
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "start_line": 700,
+      "end_line": 967,
+      "url": "https://github.com/pytorch/opacus/blob/ee79782e5478ccf0435154659c08938bdd3ba4ca/opacus/privacy_engine.py",
+      "file": "opacus.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "opacus-0010",
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "start_line": 1275,
+      "end_line": 1616,
+      "url": "https://github.com/pytorch/opacus/blob/ee79782e5478ccf0435154659c08938bdd3ba4ca/tutorials/guide_to_module_validator.ipynb",
+      "file": "opacus.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anonymeter-0007",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 1023,
+      "end_line": 1320,
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/stats/confidence.py",
+      "file": "anonymeter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anonymeter-0004",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 380,
+      "end_line": 545,
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/inference_evaluator.py",
+      "file": "anonymeter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-data-interchange",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyarrow-0006",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 4078,
+      "end_line": 4944,
+      "url": "https://github.com/apache/arrow/blob/9e5d6978e9acf372cc989aaaf94e863fe8582c90/docs/source/python/dataset.rst",
+      "file": "pyarrow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyarrow-0009",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 5974,
+      "end_line": 6578,
+      "url": "https://github.com/apache/arrow/blob/9e5d6978e9acf372cc989aaaf94e863fe8582c90/docs/source/python/parquet/parquet.rst",
+      "file": "pyarrow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas-0009",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 5348,
+      "end_line": 12092,
+      "url": "https://github.com/pandas-dev/pandas/blob/3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1/doc/source/user_guide/io.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pandas-0011",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 13208,
+      "end_line": 13961,
+      "url": "https://github.com/pandas-dev/pandas/blob/3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1/doc/source/user_guide/missing_data.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "duckdb-0005",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 507,
+      "end_line": 728,
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/data/csv/overview.md",
+      "file": "duckdb.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "duckdb-0007",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 878,
+      "end_line": 1191,
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/data/parquet/overview.md",
+      "file": "duckdb.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

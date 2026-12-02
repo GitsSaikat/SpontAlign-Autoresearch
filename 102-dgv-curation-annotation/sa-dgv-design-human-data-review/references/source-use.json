@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-design-human-data-review",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "argilla-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/argilla.txt",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 2936,
+      "end_line": 3637,
+      "source_label": "docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb",
+      "excerpt_sha256": "b757fbd488f1dc2cb790f09fb0998936394d249a7871b76487a2c776c8abe468",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "argilla-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/argilla.txt",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 1510,
+      "end_line": 2007,
+      "source_label": "docs/_source/practical_guides/collect_responses.md",
+      "excerpt_sha256": "81d3eb696f81f2f9fac1c2bf5cc5448c1720712cf81244f4bf80335645686e6a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cleanlab-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "start_line": 650,
+      "end_line": 1204,
+      "source_label": "docs/source/tutorials/datalab/datalab_advanced.ipynb",
+      "excerpt_sha256": "c92fa803e37fe3522ee6785c2659da7454ce4fcf5d9bc350223284b4274a94bd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cleanlab-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "start_line": 1515,
+      "end_line": 1951,
+      "source_label": "docs/source/tutorials/multiannotator.ipynb",
+      "excerpt_sha256": "39c9377eb17862cc186de24029b37a056340f25cc60aa10d12cb2b3fe97fd40b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

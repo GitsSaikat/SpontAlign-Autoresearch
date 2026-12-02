@@ -1,0 +1,3 @@
+# Scientific decision card: Free energies
+
+Define every thermodynamic state and leg, temperature, solvent, standard state and restraints. Reduced potentials use consistent dimensionless normalization: U/(k_B*T) per particle or U_molar/(R*T). Inspect overlap, equilibration and independent effective samples before trusting BAR/MBAR/TI uncertainty. A precise estimator cannot repair unsampled states. Keep raw estimates and restraint, standard-state, charge/finite-size and other required corrections separate with documented signs. A computed equilibrium free energy is not automatically an assay IC50. Use the retained OpenFE mapping and health definitions for mapping inspection; define free-energy estimators through their own retained equations and input conventions.

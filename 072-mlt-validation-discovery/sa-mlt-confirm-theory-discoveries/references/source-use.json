@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-confirm-theory-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lean-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/lean.txt",
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "start_line": 1698,
+      "end_line": 2585,
+      "source_label": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "excerpt_sha256": "bc019b4921db52b081caeed69cc16b4e957c73486a0d01c2a7214f349a4457f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pepit-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 27,
+      "end_line": 734,
+      "source_label": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "excerpt_sha256": "608e7e5bbe97e93c3dd8c447726908b1330072dc3c890803241a5eb6f6af700a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 487,
+      "end_line": 1412,
+      "source_label": "Mathlib/Analysis/Asymptotics/Lemmas.lean",
+      "excerpt_sha256": "c0e6e5e3d1a8068842bbc5f61d0e44dfa4eb931c5d8c60e2c13b9d13a8b2de17",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-particle-transport",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "geant4:52",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/geant4.txt",
+      "source_sha256": "b7af55cfab22dd770dcbaa3854f0135f4c4074763a9868d2e1a20a6c0ecbffb8",
+      "start_line": 4882,
+      "end_line": 5065,
+      "source_label": "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomLogical.html",
+      "excerpt_sha256": "e434193d334b50955492f25f819de7963a1e397b05bd04da985d07907a1c3994",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "geant4:53",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/geant4.txt",
+      "source_sha256": "b7af55cfab22dd770dcbaa3854f0135f4c4074763a9868d2e1a20a6c0ecbffb8",
+      "start_line": 6233,
+      "end_line": 6702,
+      "source_label": "/documentation/pipelines/master/bfad_html/ForApplicationDevelopers/Detector/Geometry/geomNav.html",
+      "excerpt_sha256": "e80129038d84ff7b9c0ef79b19210532aced905eff255e157a33aeb862bd6485",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

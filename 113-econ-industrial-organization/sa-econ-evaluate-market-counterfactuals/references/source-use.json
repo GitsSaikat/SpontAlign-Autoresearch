@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-evaluate-market-counterfactuals",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyblp-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 606,
+      "end_line": 1353,
+      "source_label": "post_estimation.ipynb",
+      "excerpt_sha256": "9e74a91d7750bd3501935206bce4013607ba8d52246e3267719f893ddc1ea4ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyblp-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 219,
+      "end_line": 600,
+      "source_label": "background.rst",
+      "excerpt_sha256": "8fde6c2e55349744be4f5756ca7f3b114fc802072123210c349e95e7f80574ab",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biogeme-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/biogeme.txt",
+      "source_sha256": "b6ee8b01cfc8606056df3c68013a7195cf93ab96b8ed7f50252d421683229657",
+      "start_line": 121,
+      "end_line": 844,
+      "source_label": "plot_b00_normalization.py",
+      "excerpt_sha256": "ce64d01c08ec610a0acc3b9feb8a855d919533f3acab139f2e66b3d994e0aaf3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biogeme-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/biogeme.txt",
+      "source_sha256": "b6ee8b01cfc8606056df3c68013a7195cf93ab96b8ed7f50252d421683229657",
+      "start_line": 850,
+      "end_line": 929,
+      "source_label": "plot_b02estimation.py",
+      "excerpt_sha256": "fe8d586cbaec592fdc051e43629c9db090c8c830d422a3527cd2b20c34ff3a74",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

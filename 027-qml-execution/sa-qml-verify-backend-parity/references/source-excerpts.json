@@ -1,0 +1,84 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pennylane-0010",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Quantum teleportation with qml.measure and qml.cond",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.22.0.md",
+      "start_line": 216,
+      "end_line": 252,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 217,
+      "excerpt_end_line": 252,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0019",
+      "file": "mitiq.txt",
+      "title": "Frontends and Backends \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/frontends-backends.html",
+      "start_line": 9816,
+      "end_line": 9907,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 9818,
+      "excerpt_end_line": 9887,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0017",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "start_line": 378,
+      "end_line": 391,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 378,
+      "excerpt_end_line": 391,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0129",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Parameter Broadcasting: Run QNode on Array of Parameters (Python REPL)",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 3319,
+      "end_line": 3333,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 3325,
+      "excerpt_end_line": 3333,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0038",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: QNode with BasicEntanglerLayers",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "start_line": 940,
+      "end_line": 956,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 943,
+      "excerpt_end_line": 956,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0009",
+      "file": "qiskit_aer.txt",
+      "title": "Density Matrix and Matrix Product State Simulation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 172,
+      "end_line": 190,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 172,
+      "excerpt_end_line": 190,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

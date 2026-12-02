@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-interpret-social-model-contrasts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "marginaleffects-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/marginaleffects.txt",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_label": "man/slopes.Rd",
+      "excerpt_sha256": "694acdcfdddb4c0d38158cb05d4e84db5829554c122659393f1825d2a896f7f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/marginaleffects.txt",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 260,
+      "end_line": 1045,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "2c3e1190dac1f4ecff40f8449a51808d7b92cc7e4d2e5a16ec79fe162e6981b0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 368,
+      "end_line": 1115,
+      "source_label": "man/feglm.Rd",
+      "excerpt_sha256": "abc39170c79541bf81d5c0b7ccab8156d7b3a76f249d6a81f2b555f7d157330e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 1125,
+      "end_line": 1967,
+      "source_label": "man/feols.Rd",
+      "excerpt_sha256": "32263c24e6c0c14d1bb89cd48207c88a4d3f1e7c1cb479504c9210d8fc6f572c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "brms-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/brms.txt",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 964,
+      "end_line": 1647,
+      "source_label": "man/brmsformula.Rd",
+      "excerpt_sha256": "e72fcbf6c685b9c2266e1dd4d750b645f13870ce68610db07b948ff63ffbfb27",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "brms-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/brms.txt",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 1872,
+      "end_line": 2011,
+      "source_label": "man/posterior_predict.brmsfit.Rd",
+      "excerpt_sha256": "888559d41e58be0dba4f7f23baab87476dd6464ee903b905583a0b5ff13b2f19",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

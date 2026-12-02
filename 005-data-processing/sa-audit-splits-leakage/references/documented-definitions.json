@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "skill": "sa-audit-splits-leakage",
+  "definitions": [
+    {
+      "source_id": "imbalanced_learn:20",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 4870,
+      "end_line": 6336,
+      "url": "https://github.com/scikit-learn-contrib/imbalanced-learn/blob/8504e95f0160f61d1b617ca66f779646d2ee609e/imblearn/pipeline.py",
+      "file": "imbalanced_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "imbalanced_learn:33",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 1264,
+      "end_line": 1347,
+      "url": "https://github.com/scikit-learn-contrib/imbalanced-learn/blob/8504e95f0160f61d1b617ca66f779646d2ee609e/examples/pipeline/plot_pipeline_classification.py",
+      "file": "imbalanced_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sktime:13",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 20616,
+      "end_line": 20967,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/examples/forecasting/window_splitters.ipynb",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "catboost:22",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 7955,
+      "end_line": 8055,
+      "url": "https://github.com/catboost/catboost/blob/5686f8c6cc9def4b0df343488d2f887ec5609d1f/catboost/docs/en/features/cross-validation.md",
+      "file": "catboost.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

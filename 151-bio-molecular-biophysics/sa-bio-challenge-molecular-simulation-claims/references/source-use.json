@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-challenge-molecular-simulation-claims",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openmm:23",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/openmm.txt",
+      "source_sha256": "847ba598426c2caeea6a7986d9bf569a1d5b421819759f9eaf33c47ae51f45ad",
+      "start_line": 261,
+      "end_line": 1942,
+      "source_label": "docs-source/usersguide/application/02_running_sims.rst",
+      "excerpt_sha256": "e059246a8e0f6d814664265747343d6d6753470bfbe68efe3af99e5e476f663d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openmm:27",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/openmm.txt",
+      "source_sha256": "847ba598426c2caeea6a7986d9bf569a1d5b421819759f9eaf33c47ae51f45ad",
+      "start_line": 3764,
+      "end_line": 3945,
+      "source_label": "docs-source/usersguide/library/07_testing_validation.rst",
+      "excerpt_sha256": "e82d515c171d96b24a80442b28b24280eff716602b87dae2d6e9ccb0419edde6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:44",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdanalysis.txt",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 2640,
+      "end_line": 2769,
+      "source_label": "doc/source/trajectories/transformations.rst",
+      "excerpt_sha256": "c704b77975568bbcc77f5320006bd31dd8f4f95cd5cb754db25372f6bb83e98b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:34",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mdanalysis.txt",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 2770,
+      "end_line": 2783,
+      "source_label": "doc/source/formats/topology.rst",
+      "excerpt_sha256": "1fa27cb9f419b7aecdac4cc15ce5400d5eb6cbf4be7092dd1dcf72c7052e909c"
+    },
+    {
+      "source_id": "deepchem:11",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/deepchem.txt",
+      "source_sha256": "d63b481c66ae5be458a79c26036ea28b21616388573fcc1926eeb4b290099839",
+      "start_line": 160,
+      "end_line": 961,
+      "source_label": "docs/source/api_reference/models.rst",
+      "excerpt_sha256": "9b2e978a8b3f1d1d06484a6c8ad03690582b12aa847678661e81255c2b298658"
+    },
+    {
+      "source_id": "deepchem:37",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/deepchem.txt",
+      "source_sha256": "d63b481c66ae5be458a79c26036ea28b21616388573fcc1926eeb4b290099839",
+      "start_line": 976,
+      "end_line": 1029,
+      "source_label": "docs/source/api_reference/model_cheatsheet.rst",
+      "excerpt_sha256": "2b52c085909b96de15631cf29b5c7e66cb0102af695d54833bc69947c8b398f3"
+    }
+  ]
+}

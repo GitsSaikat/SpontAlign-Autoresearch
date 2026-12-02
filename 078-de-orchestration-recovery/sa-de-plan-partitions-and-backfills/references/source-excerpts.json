@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "airflow-0001",
+      "file": "airflow.txt",
+      "title": "airflow-core/docs/core-concepts/backfill.rst",
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/backfill.rst",
+      "reported_payload_sha256": "0eab81e1e9e9cce3d1e569fd6be80ed755a5ee6596eb38c851679b5648095596",
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "exported": "2026-11-04T18:11:31.123174+00:00",
+      "start_line": 21,
+      "end_line": 143,
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "excerpt_start_line": 31,
+      "excerpt_end_line": 66,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dagster-0004",
+      "file": "dagster.txt",
+      "title": "docs/docs/examples/best-practices/partition-backfill-strategies.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/examples/best-practices/partition-backfill-strategies.md",
+      "reported_payload_sha256": "ccd6038c2766e4ad4481026a396f82307794c146205ff2b96a076ccda4494dc2",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 240,
+      "end_line": 377,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 240,
+      "excerpt_end_line": 275,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

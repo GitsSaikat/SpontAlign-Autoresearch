@@ -1,0 +1,61 @@
+{
+  "source_pins": {
+    "rayflare": {
+      "requested_url": "https://rayflare.readthedocs.io/en/latest/",
+      "resolved_url": "https://rayflare.readthedocs.io/en/latest/",
+      "scope": "https://rayflare.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:41.813596+00:00",
+      "reported_versions": []
+    },
+    "tmm": {
+      "repository": "sbyrnes321/tmm",
+      "commit": "9c265c20e2c5f75b5ac46d63ab466665948eb821",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:36.174098+00:00"
+    },
+    "treams": {
+      "requested_url": "https://tfp-photonics.github.io/treams/",
+      "resolved_url": "https://tfp-photonics.github.io/treams/",
+      "scope": "https://tfp-photonics.github.io/treams/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:36.069166+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "rayflare": [],
+    "tmm": [
+      "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/LICENSE.txt"
+    ],
+    "treams": []
+  },
+  "selected_sources": [
+    {
+      "id": "tmm:3",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "original_sha256": "a8bdd61e913c826e1ca39b4714c5d828c5a7e6ae7120e686ecff37ad7292598f"
+    },
+    {
+      "id": "tmm:2",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/manual.pdf",
+      "original_sha256": "ce2311cbe37272c10469499423a4e1d361ad83e149c3a2f96d12ae2b55a07d64"
+    },
+    {
+      "id": "treams:7",
+      "url": "https://tfp-photonics.github.io/treams/notebooks/slab.html",
+      "original_sha256": "c0536a2a95ff654c84d054a45f109d978e2393bc5992c76f0b7b9b19884f91cc"
+    },
+    {
+      "id": "rayflare:4",
+      "url": "https://rayflare.readthedocs.io/en/latest/Examples/rcwa_tmm_validation.html",
+      "original_sha256": "18ce265b79447edb42a0242521b0e3f189af861afd8f4e84773985a2b8e356e2"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "quanteda-0004",
+      "file": "quanteda.txt",
+      "source_path": "man/corpus.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/corpus.Rd",
+      "reported_payload_sha256": "1f8dc81c941b18e1e04935b15b79777a201040f30a7fa3fb2cf1cc549cd3d80a",
+      "start_line": 401,
+      "end_line": 569,
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "excerpt_start_line": 401,
+      "excerpt_end_line": 450,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda-0008",
+      "file": "quanteda.txt",
+      "source_path": "man/tokens.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/tokens.Rd",
+      "reported_payload_sha256": "70127c428ce529a297c9156a7e0d1579e1ebe710621974b01e671af316ca088a",
+      "start_line": 862,
+      "end_line": 1278,
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "excerpt_start_line": 862,
+      "excerpt_end_line": 911,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda.textmodels-0005",
+      "file": "quanteda.textmodels.txt",
+      "source_path": "man/textmodel_wordfish.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz#man/textmodel_wordfish.Rd",
+      "reported_payload_sha256": "6fa67894be0ec61bf158da21a9be697c7b4046aa4945d2ec10873c6dcde69fbc",
+      "start_line": 357,
+      "end_line": 599,
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "excerpt_start_line": 357,
+      "excerpt_end_line": 406,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda.textmodels-0004",
+      "file": "quanteda.textmodels.txt",
+      "source_path": "man/textmodel_nb.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz#man/textmodel_nb.Rd",
+      "reported_payload_sha256": "9112481448c1f3d8cfcdeec3e04b7d01c843b4f12074ec51675a2fee9bf62dd1",
+      "start_line": 212,
+      "end_line": 347,
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "excerpt_start_line": 212,
+      "excerpt_end_line": 261,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0008",
+      "file": "targets.txt",
+      "source_path": "man/tar_target.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_target.Rd",
+      "reported_payload_sha256": "6a1fc440f0a7839e7b708655e9a7da9933eefa3edb56e0a6db99ba0bdd1c3d2d",
+      "start_line": 1318,
+      "end_line": 1837,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 1318,
+      "excerpt_end_line": 1367,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0007",
+      "file": "targets.txt",
+      "source_path": "man/tar_option_set.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_option_set.Rd",
+      "reported_payload_sha256": "9a2b6952878cefabb3e018f5a8bdd639f4fe2ff6abf4339af1d89ca4b6e811ac",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 729,
+      "excerpt_end_line": 778,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

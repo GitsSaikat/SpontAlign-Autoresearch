@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-symmetries-and-conservation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sympy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "source_label": "doc/src/guides/assumptions.rst",
+      "excerpt_sha256": "de9259c9f52dcd0d7c6b7894ab007b4042a3ef7c5e01c880b7aacb269f6bfab0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 3114,
+      "end_line": 3559,
+      "source_label": "doc/src/tutorials/intro-tutorial/calculus.rst",
+      "excerpt_sha256": "d690474dac682bd89ad15a638557124164cab419e3624fb0ed48ffd9b33637a1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quspin:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 491,
+      "end_line": 3855,
+      "source_label": "docs/modules/quspin/operators/hamiltonian_core.html",
+      "excerpt_sha256": "1ebe59615bb0f7bc80b330de822ec2c238f2d299321f78531dadf0a3a3d132a7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quspin:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 162,
+      "end_line": 443,
+      "source_label": "docs/examples/user-basis_example0.html",
+      "excerpt_sha256": "2e76267f7b320e59c3c8aaf4b9c6a3d512173957dc72564a58bed56448f62ae7"
+    },
+    {
+      "source_id": "qutip:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 111,
+      "end_line": 469,
+      "source_label": "doc/guide/dynamics/dynamics-master.rst",
+      "excerpt_sha256": "392ded50a71108d267c58594ce8bfeca87edbd0e64939557fced1cd6cced84f9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 470,
+      "end_line": 2154,
+      "source_label": "doc/guide/guide-states.rst",
+      "excerpt_sha256": "51919cdfda94def3767f30fa526c683fa1eb9c305aa7786acbbb66cd9d26a308",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify QKD implementations independently"
+  short_description: "Verify QKD implementations independently"
+  default_prompt: "Use $sa-qkd-verify-independent-references to cross-check QKD conventions and calculations using exact tiny references."

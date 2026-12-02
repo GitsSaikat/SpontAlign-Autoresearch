@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-financial-inclusion-policy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hark:41",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 17134,
+      "end_line": 18940,
+      "source_label": "examples/SequenceSpaceJacobians/Transition_Matrix_Example.ipynb",
+      "excerpt_sha256": "9f0fa6f646f1cce79d3d94d32d4923292381aad5a68d057f51ac01a1ff2acde5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "source_label": "examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "excerpt_sha256": "d57a9b10077469dfa7ee9fd23fb24d30ef7584a05195015b8adf11c9a3320ba0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lifelines:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 127,
+      "end_line": 176,
+      "source_label": "examples/left_censoring_experiments.py",
+      "excerpt_sha256": "14e1d61ec7314b7552fb28c83d47ddf92a61ca01ed38f6a32f6bf4c7421b82b7"
+    },
+    {
+      "source_id": "lifelines:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 189,
+      "end_line": 315,
+      "source_label": "examples/Solving a mixture of exponentials and binning using interval censoring.ipynb",
+      "excerpt_sha256": "8e9ac8ce2ba775823bc6644a9c65252a31c353740280d5bf8dfa501ad64cb141",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 4171,
+      "end_line": 5912,
+      "source_label": "doc/modules/ensemble.rst",
+      "excerpt_sha256": "975c224d519fb2f23ed39a035cfeea40651f61946c701ed5436886da43103c8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 842,
+      "end_line": 948,
+      "source_label": "examples/linear_model/plot_logistic_path.py",
+      "excerpt_sha256": "b6ecc031fa4dd1495eeddffb32717ee28c2e0ee7c8c0315924331ef41e3deacf"
+    }
+  ]
+}

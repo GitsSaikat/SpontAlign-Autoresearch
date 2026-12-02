@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-ingest-files-and-objects",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "fsspec-0001",
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "start_line": 21,
+      "end_line": 493,
+      "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/docs/source/features.rst",
+      "title": "docs/source/features.rst",
+      "file": "fsspec.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyarrow-0003",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 1590,
+      "end_line": 2460,
+      "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/dataset.rst",
+      "title": "docs/source/python/dataset.rst",
+      "file": "pyarrow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

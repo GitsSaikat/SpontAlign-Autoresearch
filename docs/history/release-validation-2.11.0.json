@@ -1,0 +1,33 @@
+{
+  "release": "SpontAlign-Autoresearch 2.11.0",
+  "date": "2026-11-05",
+  "skills": 665,
+  "categories": 119,
+  "economics_skills": 66,
+  "economics_categories": 12,
+  "previous_entry_documents_unchanged": 599,
+  "source_collections_preserved": 48,
+  "source_sections": 436,
+  "exact_excerpts": 361,
+  "usable_collections_routed": 47,
+  "structural_and_domain_validators": {
+    "passed": 11,
+    "failed": 0
+  },
+  "installer_tests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "helper_tests": {
+    "run": 75,
+    "passed": 74,
+    "skipped": 1,
+    "failed": 0
+  },
+  "task_applications": {
+    "policy_incidence": "passed bounded task review",
+    "research_design_ideation": "passed bounded task review"
+  },
+  "evidence_scope": "Source, structure, integrity, selectors, local installer lifecycle, existing helper regressions and two bounded task applications. No economics package or live policy execution. No independent empirical discovery validation. Cross-platform CI configured but not run remotely.",
+  "project_sources": "TXT copies saved inside repository sources/. ChatGPT Project Sources panel not modified by these tools."
+}

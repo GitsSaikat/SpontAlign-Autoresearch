@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-formulate-economic-planning",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyomo-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 743,
+      "end_line": 786,
+      "source_label": "constraints.rst",
+      "excerpt_sha256": "0b0cefc17315e6279c5588d9eabbb2598b83896f84edb40600f3751da8efb4e8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyomo-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 792,
+      "end_line": 835,
+      "source_label": "objectives.rst",
+      "excerpt_sha256": "b732a207a0846527f7e61e8c58b8230229d78cb765a7fc6a5918cf9d8313269a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jump-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/jump.txt",
+      "source_sha256": "b574c2e3421f138d39f69a773b2a8e798f1662bced4ac0662e9b3cef5b67f2b1",
+      "start_line": 1628,
+      "end_line": 1977,
+      "source_label": "objective.md",
+      "excerpt_sha256": "07943b0818fa71fca979b2a1ef5cc99a8dc62b3ec432cf5a19dc4aa6e1043882"
+    },
+    {
+      "source_id": "jump-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/jump.txt",
+      "source_sha256": "b574c2e3421f138d39f69a773b2a8e798f1662bced4ac0662e9b3cef5b67f2b1",
+      "start_line": 688,
+      "end_line": 1622,
+      "source_label": "nonlinear.md",
+      "excerpt_sha256": "0449f7775ad9818e927b51caaf6efb5c9d8f2361c4942438ff10cc26860d7e6a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gamspy-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/gamspy.txt",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 59,
+      "end_line": 176,
+      "source_label": "README.md",
+      "excerpt_sha256": "14bc42cbf0cdd72c26485a6088bde9a44c176ad7dd894d8ecc22d2f5974855c2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gamspy-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/gamspy.txt",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 267,
+      "end_line": 632,
+      "source_label": "debugging.rst",
+      "excerpt_sha256": "ee0993192c2ae5c96361d96e4b63890e89fccfb7026bd4da44fa3e2398ada6f4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

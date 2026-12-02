@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-challenge-data-findings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "synthcity-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_label": "tutorials/tutorial5_differential_privacy.ipynb",
+      "excerpt_sha256": "fb6646e871959c497f6dea385588bde501473eafda2031d68c16bdaddc790fca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 1693,
+      "end_line": 1911,
+      "source_label": "tutorials/tutorial3_survival_analysis.ipynb",
+      "excerpt_sha256": "051a70bea5df8771cff08f47282640eed8f987d5b51a91d4c8d7b8e086c57e5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cleanlab-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "start_line": 650,
+      "end_line": 1204,
+      "source_label": "docs/source/tutorials/datalab/datalab_advanced.ipynb",
+      "excerpt_sha256": "c92fa803e37fe3522ee6785c2659da7454ce4fcf5d9bc350223284b4274a94bd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cleanlab-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "source_sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "start_line": 1213,
+      "end_line": 1506,
+      "source_label": "docs/source/tutorials/datalab/text.ipynb",
+      "excerpt_sha256": "0abcad1ccfee381142929dc29baca96eb1bb84757b7ee09b69dd8b71d3f1bb42",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anonymeter-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 380,
+      "end_line": 545,
+      "source_label": "src/anonymeter/evaluators/inference_evaluator.py",
+      "excerpt_sha256": "e5e4d23e8874ac7e54a401be08b52eba6b5f1f83b7f9a7f20ff4d59aa45ccb2e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anonymeter-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 732,
+      "end_line": 1012,
+      "source_label": "src/anonymeter/evaluators/singling_out_evaluator.py",
+      "excerpt_sha256": "fc32343ca1da8ee68ea51c05b4608072c7ccf1d1a3732b23f72fcfbf39246ed5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-derive-moment-tail-bounds",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0023",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 16523,
+      "end_line": 17085,
+      "source_label": "Mathlib/Probability/Moments/Basic.lean",
+      "excerpt_sha256": "b4236a570978414d634b267759d862aa282d00c9cafb4224cc0a82c1d03cbc71",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/sympy.txt",
+      "source_sha256": "6cca0735a4de1cb8203aa02dd8e9b1343a132fbea69416c18051f75e9e25cf37",
+      "start_line": 7812,
+      "end_line": 7841,
+      "source_label": "sympy.stats.variance",
+      "excerpt_sha256": "65e37ff86cc8899cfc02fde1fcb92fdc63c824c6d70b25245cf9f517f89e1cf7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

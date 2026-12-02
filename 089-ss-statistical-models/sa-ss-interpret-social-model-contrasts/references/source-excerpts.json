@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "marginaleffects-0009",
+      "file": "marginaleffects.txt",
+      "source_path": "man/slopes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "reported_payload_sha256": "81458727986eb50579c7a3c921b3177d0ddb6b567be4a1193a715fa53c434119",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 2362,
+      "excerpt_end_line": 2411,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0004",
+      "file": "marginaleffects.txt",
+      "source_path": "man/comparisons.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "reported_payload_sha256": "af966281505182fc8f9de9ee47aaa81fb8db5cc49158f22fd2620bce560c6cb0",
+      "start_line": 260,
+      "end_line": 1045,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 260,
+      "excerpt_end_line": 309,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0005",
+      "file": "fixest.txt",
+      "source_path": "man/feglm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feglm.Rd",
+      "reported_payload_sha256": "8c8b3628b34710f33e81f9686f9e72772c80ae77950829c4a8071dbfffd5da88",
+      "start_line": 368,
+      "end_line": 1115,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 368,
+      "excerpt_end_line": 417,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0006",
+      "file": "fixest.txt",
+      "source_path": "man/feols.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feols.Rd",
+      "reported_payload_sha256": "1f9abce994075a33a0b3c4cbc0462d62c74de1a3f67727f872144fcd2a38da54",
+      "start_line": 1125,
+      "end_line": 1967,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 1125,
+      "excerpt_end_line": 1174,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "brms-0005",
+      "file": "brms.txt",
+      "source_path": "man/brmsformula.Rd",
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/brmsformula.Rd",
+      "reported_payload_sha256": "8e556133cffcc3c5d1457919868d9ac79f6ff898c828a3ccec26f8c86b1b2fdd",
+      "start_line": 964,
+      "end_line": 1647,
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "excerpt_start_line": 964,
+      "excerpt_end_line": 1013,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "brms-0008",
+      "file": "brms.txt",
+      "source_path": "man/posterior_predict.brmsfit.Rd",
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/posterior_predict.brmsfit.Rd",
+      "reported_payload_sha256": "a4b65c950a37f19146740dd84c1724b89ef121b7005a7bee0843da0e18af4858",
+      "start_line": 1872,
+      "end_line": 2011,
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "excerpt_start_line": 1872,
+      "excerpt_end_line": 1921,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

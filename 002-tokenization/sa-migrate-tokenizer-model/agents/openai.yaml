@@ -1,0 +1,4 @@
+interface:
+  display_name: "Migrate tokenizer and model together"
+  short_description: "Migrate tokenizer and model together"
+  default_prompt: "Use $sa-migrate-tokenizer-model to Plan a tokenizer change without silent model incompatibility."

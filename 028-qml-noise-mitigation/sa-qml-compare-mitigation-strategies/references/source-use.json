@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-compare-mitigation-strategies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0005",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 450,
+      "end_line": 554,
+      "source_label": "Users Guide — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "7a08f7d7968b45f3520106e055d950143ffcda9d7b7d5c06c9dbc29151db860b"
+    },
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0071",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 17274,
+      "end_line": 17305,
+      "source_label": "Pauli Twirling — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "11f0ded51dd9f16968200e26eea790bc4fd94e3fee0fcf5265301926169fb854"
+    },
+    {
+      "source_id": "mitiq-0041",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 14167,
+      "end_line": 14200,
+      "source_label": "What happens when I use CDR? — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "a43608b59e6dede47b8f3ef50cffc221d7f6603dbdf74fd59ed88fa01b716060"
+    },
+    {
+      "source_id": "pennylane-0127",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3256,
+      "end_line": 3276,
+      "source_label": "CODE EXAMPLE: Create a QuantumTape and inspect operations and measurements",
+      "excerpt_sha256": "4ec3e775eb314c1ae925bd7d2b10ed879b16f246f9f8cf41db2939526d24f105",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0056",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1402,
+      "end_line": 1426,
+      "source_label": "CODE EXAMPLE: Adjoint with device_vjp for probs measurement",
+      "excerpt_sha256": "9e29ffa8766cacfad47d3eab579e33ff253a828733fe52122799594605395b8b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

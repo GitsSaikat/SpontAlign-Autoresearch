@@ -1,0 +1,52 @@
+{
+  "source_pins": {
+    "poppy": {
+      "requested_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "resolved_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "scope": "https://poppy-optics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:17.189453+00:00",
+      "reported_versions": []
+    },
+    "prysm": {
+      "requested_url": "https://prysm.readthedocs.io/en/latest/",
+      "resolved_url": "https://prysm.readthedocs.io/en/latest/",
+      "scope": "https://prysm.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:23.254796+00:00",
+      "reported_versions": [
+        "0.22"
+      ]
+    }
+  },
+  "rights_references": {
+    "poppy": [],
+    "prysm": []
+  },
+  "selected_sources": [
+    {
+      "id": "prysm:4",
+      "url": "https://prysm.readthedocs.io/en/latest/tutorials/First%20Diffraction%20Model.html",
+      "original_sha256": "07c58e2f81a35acfcb880e3771048af3dbf3ae64aff31ba7a780a7d9d340a9aa"
+    },
+    {
+      "id": "prysm:3",
+      "url": "https://prysm.readthedocs.io/en/latest/api/otf.html",
+      "original_sha256": "225ad60340ca82abf7d65f80135181c602b4e584fb50ac2036dbd01f73561c73"
+    },
+    {
+      "id": "poppy:2",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/fresnel.html",
+      "original_sha256": "386938ecc7e882586e1b545532036fc0e62f3ef561078c3a11852a84dbb6a97a"
+    },
+    {
+      "id": "poppy:3",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/api/poppy.FresnelOpticalSystem.html",
+      "original_sha256": "23e09de574e0eeb6d371c5cf41f6d06352f970133a4fad528724d09c95938eb7"
+    }
+  ]
+}

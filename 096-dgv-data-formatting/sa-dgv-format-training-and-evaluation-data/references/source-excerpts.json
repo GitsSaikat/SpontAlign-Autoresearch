@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "transformers-0004",
+      "file": "transformers.txt",
+      "source_path": "docs/source/en/chat_templating.md",
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/chat_templating.md",
+      "reported_payload_sha256": "9fdbfc07eca7619d7fd7730cd758cb6620d1edfffb23d2cbd522e5967c01c4fa",
+      "start_line": 678,
+      "end_line": 917,
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/transformers",
+        "ref": "v5.22.1",
+        "commit": "446a570e62b04a89ea001604ada7366baac2ea67",
+        "version_identity": "v5.22.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 678,
+      "excerpt_end_line": 727,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "transformers-0006",
+      "file": "transformers.txt",
+      "source_path": "docs/source/en/fast_tokenizers.md",
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/fast_tokenizers.md",
+      "reported_payload_sha256": "f4da43cae344e16d72ec86ed2bc2e0386169725da462fc4e75c778d6c65989f7",
+      "start_line": 1365,
+      "end_line": 1651,
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/transformers",
+        "ref": "v5.22.1",
+        "commit": "446a570e62b04a89ea001604ada7366baac2ea67",
+        "version_identity": "v5.22.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1365,
+      "excerpt_end_line": 1414,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0005",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/features/features.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/features/features.py",
+      "reported_payload_sha256": "1dfadc8657f0968d38079b5e1a3e13a4a1580eaeba2325e02cc24271e20e6e17",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 741,
+      "excerpt_end_line": 790,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0007",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/splits.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/splits.py",
+      "reported_payload_sha256": "73a700891bf9e328347105cd4bc725f8d2d733a43db512a2a770e5ff1d80e5de",
+      "start_line": 1739,
+      "end_line": 2052,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1739,
+      "excerpt_end_line": 1788,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "distilabel-0011",
+      "file": "distilabel.txt",
+      "source_path": "examples/image_generation.py",
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/examples/image_generation.py",
+      "reported_payload_sha256": "527fbf893108b5808d3febcde6f65c82965353ae3dcd67566e40664dd0a50710",
+      "start_line": 891,
+      "end_line": 932,
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 891,
+      "excerpt_end_line": 932,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "distilabel-0014",
+      "file": "distilabel.txt",
+      "source_path": "src/distilabel/steps/formatting/dpo.py",
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/steps/formatting/dpo.py",
+      "reported_payload_sha256": "7ebe10eb87baab85f5b1c825e83b2be00179f5e6a5687918e14ff7501f6ffc5b",
+      "start_line": 1190,
+      "end_line": 1414,
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1190,
+      "excerpt_end_line": 1239,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

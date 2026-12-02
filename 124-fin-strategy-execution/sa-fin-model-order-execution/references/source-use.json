@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-model-order-execution",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hftbacktest:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hftbacktest.txt",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 2171,
+      "end_line": 2921,
+      "source_label": "examples/Queue-Based Market Making in Large Tick Size Assets.ipynb",
+      "excerpt_sha256": "09e4eb90497ada9dbe57487d38d6fb6a2f8626b3a63677b6b7f1b3b66b7ba55e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hftbacktest:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hftbacktest.txt",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 1768,
+      "end_line": 2158,
+      "source_label": "examples/Probability Queue Models.ipynb",
+      "excerpt_sha256": "cca66ad9c900c34c6c71128723d77dec48b803da5c569c5e70ba54edab28a008",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "backtrader:14",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtrader.txt",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 3322,
+      "end_line": 3570,
+      "source_label": "docs/order.rst",
+      "excerpt_sha256": "f1bd496560e1082afb6a25deea30c0a1abe9d9b697297a15b1b7b66e6b4e65a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "backtrader:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/backtrader.txt",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 1970,
+      "end_line": 2141,
+      "source_label": "docs/datafeed-develop-csv.rst",
+      "excerpt_sha256": "9b198d41f43c7ec0a3df18b7ab1286df52c79a5e8f7eb998df1c0667fae9e7ea",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

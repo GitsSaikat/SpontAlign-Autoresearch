@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandera-0003",
+      "file": "pandera.txt",
+      "source_path": "docs/source/checks.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/02b375ab43f39f8c5c5108695c1791fa04f99a26/docs/source/checks.md",
+      "reported_payload_sha256": "c7a81654f5854160db9b2cd2b1078bec786932b1a9c576ebfa63904ed44699f3",
+      "start_line": 213,
+      "end_line": 524,
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "source_pin": {
+        "kind": "git",
+        "repository": "unionai-oss/pandera",
+        "ref": "v0.35.0",
+        "commit": "02b375ab43f39f8c5c5108695c1791fa04f99a26",
+        "version_identity": "v0.35.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 213,
+      "excerpt_end_line": 262,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandera-0005",
+      "file": "pandera.txt",
+      "source_path": "docs/source/dataframe_schemas.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/02b375ab43f39f8c5c5108695c1791fa04f99a26/docs/source/dataframe_schemas.md",
+      "reported_payload_sha256": "67b42fcbf1e66b94a42b15d0b9bfe56b84e5ae668486b992bdbbbe3901bd66d4",
+      "start_line": 1486,
+      "end_line": 2356,
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "source_pin": {
+        "kind": "git",
+        "repository": "unionai-oss/pandera",
+        "ref": "v0.35.0",
+        "commit": "02b375ab43f39f8c5c5108695c1791fa04f99a26",
+        "version_identity": "v0.35.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1486,
+      "excerpt_end_line": 1535,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "duckdb-0012",
+      "file": "duckdb.txt",
+      "source_path": "docs/stable/sql/introduction.md",
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/sql/introduction.md",
+      "reported_payload_sha256": "fcb6935e9102110893e2efe944a68e2f494b1b1105c1a330f24ac3e1043a5828",
+      "start_line": 1825,
+      "end_line": 2237,
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1825,
+      "excerpt_end_line": 1874,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "duckdb-0013",
+      "file": "duckdb.txt",
+      "source_path": "docs/stable/sql/query_syntax/from.md",
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/sql/query_syntax/from.md",
+      "reported_payload_sha256": "566cae541b7315ed9c6a3e5d998591435bc0b813eced2e0579653902dad14c17",
+      "start_line": 2247,
+      "end_line": 2823,
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2247,
+      "excerpt_end_line": 2296,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0007",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/models.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "reported_payload_sha256": "3d8210fe984cec759df225703ef9159c744bcc3063b15e7c8fd5ca74afb1f502",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 472,
+      "excerpt_end_line": 521,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0011",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/validators.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/validators.md",
+      "reported_payload_sha256": "4bb6b1785213d6e26b390bb71cba0c122a407769885f32549c3ead69c8e39ddc",
+      "start_line": 4133,
+      "end_line": 5051,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 4133,
+      "excerpt_end_line": 4182,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

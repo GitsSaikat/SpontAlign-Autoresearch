@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-adapt-model-peft",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "2b482647025c030814c013a54429c25b1bf0d25c39e198ec8b5813cc498cca7e"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "a674aef8b619561d1b0a0a5da0bee8289d29b927f9624c0998da683e445744e0"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "94c77d1d8137cdbb18711c8d27bc3c3220f5e4e4afbf220a074c29e0c3eb8cad"
+    }
+  ]
+}

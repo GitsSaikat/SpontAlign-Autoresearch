@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "litellm:2",
+      "source_sha256": "374bb7dfa79f416f9d8264fa4afbf33638effb4550b1b18b4a6a35bfec418213",
+      "start_line": 1470,
+      "end_line": 1932,
+      "excerpt_sha256": "7f8ef7c376ebe1ef4e31c7b7a3b9b32e98970ea39b5fdd43dddf034e5903e153",
+      "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/litellm/router.py",
+      "file": "litellm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "litellm:3",
+      "source_sha256": "374bb7dfa79f416f9d8264fa4afbf33638effb4550b1b18b4a6a35bfec418213",
+      "start_line": 3283,
+      "end_line": 3507,
+      "excerpt_sha256": "370ad4e179bd8ae42d3d878e4cc21bc22654d10e7b384751b92a4d19bf210ed6",
+      "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/litellm/proxy/auth/fallback_budget.py",
+      "file": "litellm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "litellm:6",
+      "source_sha256": "374bb7dfa79f416f9d8264fa4afbf33638effb4550b1b18b4a6a35bfec418213",
+      "start_line": 1933,
+      "end_line": 3282,
+      "excerpt_sha256": "4ec17957b31cdccf1b87ea043e9dec7a9f73ffe68bd3dc2815e27a78ef9823ae",
+      "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/litellm/proxy/hooks/batch_rate_limiter.py",
+      "file": "litellm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "litellm:8",
+      "source_sha256": "374bb7dfa79f416f9d8264fa4afbf33638effb4550b1b18b4a6a35bfec418213",
+      "start_line": 3508,
+      "end_line": 3589,
+      "excerpt_sha256": "b01fc21e25e715b60135d7c4059f1f5eab475484d01ca46d8f3da93f7fc0c3d4",
+      "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/litellm/litellm_core_utils/get_retry_from_policy.py",
+      "file": "litellm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "litellm:9",
+      "source_sha256": "374bb7dfa79f416f9d8264fa4afbf33638effb4550b1b18b4a6a35bfec418213",
+      "start_line": 62,
+      "end_line": 1469,
+      "excerpt_sha256": "65f8e575643745d24b09b4c70f370aef891448eb249fe1ea7978aeceabe12842",
+      "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/litellm/exceptions.py",
+      "file": "litellm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

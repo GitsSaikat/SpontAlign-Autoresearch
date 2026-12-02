@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit splits and leakage"
+  short_description: "Audit splits and leakage research workflow"
+  default_prompt: "Use $sa-audit-splits-leakage to Check independence and information flow across research data partitions."

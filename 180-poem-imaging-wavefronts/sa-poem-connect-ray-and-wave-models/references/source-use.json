@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-connect-ray-and-wave-models",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "rayoptics:5",
+      "role": "definition",
+      "use_for": "connect ray and wave optical models",
+      "source_file": "sources/photonics/rayoptics.txt",
+      "source_sha256": "753d918004bb4f55278d064c4bd195221cd018f0f312124a8f4e81d1fc37372b",
+      "start_line": 360,
+      "end_line": 671,
+      "source_label": "rayoptics.raytr.trace module — ray-optics 0.0.post1.dev71+ge25bc5791 documentation",
+      "excerpt_sha256": "b4c582d3f8c9879d34912a66ccb46f204f32f71cdc575e9705138eb6b9411c5c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rayoptics:7",
+      "role": "definition",
+      "use_for": "connect ray and wave optical models",
+      "source_file": "sources/photonics/rayoptics.txt",
+      "source_sha256": "753d918004bb4f55278d064c4bd195221cd018f0f312124a8f4e81d1fc37372b",
+      "start_line": 67,
+      "end_line": 312,
+      "source_label": "rayoptics.optical.opticalmodel module — ray-optics 0.0.post1.dev71+ge25bc5791 documentation",
+      "excerpt_sha256": "80d5dd144ad3ca28ee6639d8915dcfff7351feb2677357c530da7f00e5b6bd0a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "poke:2",
+      "role": "definition",
+      "use_for": "connect ray and wave optical models",
+      "source_file": "sources/photonics/poke.txt",
+      "source_sha256": "daa4a9a292faa186d1c4a4080c5428a78d814e653fdd45f7b085d072cc614b9e",
+      "start_line": 1,
+      "end_line": 113,
+      "source_label": "Intro to Poke: The Rayfront — poke v1.0.0 documentation",
+      "excerpt_sha256": "16c38bf54a75dda06e2d908c7a6ad13cd18192e8259d497dc1b0d6eaf8ca9a6b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "poke:4",
+      "role": "definition",
+      "use_for": "connect ray and wave optical models",
+      "source_file": "sources/photonics/poke.txt",
+      "source_sha256": "daa4a9a292faa186d1c4a4080c5428a78d814e653fdd45f7b085d072cc614b9e",
+      "start_line": 296,
+      "end_line": 635,
+      "source_label": "Intro to Poke: Polarization Ray Tracing — poke v1.0.0 documentation",
+      "excerpt_sha256": "7a80d20d93c199c40c3d4fe5324e39e2c0c6c0d77c236a5cb0a86775e0dc8e2f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "raysect:3",
+      "role": "definition",
+      "use_for": "connect ray and wave optical models",
+      "source_file": "sources/photonics/raysect.txt",
+      "source_sha256": "067e178fb48d138ce019e7c4d154b05a992f46a4c7183ab1e779db8f02f23aa6",
+      "start_line": 572,
+      "end_line": 1306,
+      "source_label": "3.2. Observers — Raysect Documentation",
+      "excerpt_sha256": "bea4f73de6119fc216ee20fc78a4de6c535028aade37cdd42620625dee1e8507",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

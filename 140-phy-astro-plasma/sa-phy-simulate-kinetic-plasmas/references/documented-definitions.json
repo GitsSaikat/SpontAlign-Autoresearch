@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-kinetic-plasmas",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "warpx:73",
+      "source_sha256": "88bc91b579d13e4ac8001d5deea679f70b5683c62d80fc9be392152a5c281c3a",
+      "start_line": 5637,
+      "end_line": 5687,
+      "url": "https://github.com/BLAST-WarpX/warpx/blob/f2c086e33e0a93248a4078badfeafc190f95ea19/Source/Particles/Deposition/VarianceAccumulationBuffer.H",
+      "file": "warpx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "plasmapy:5",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 1577,
+      "end_line": 1628,
+      "url": "https://github.com/PlasmaPy/PlasmaPy/blob/584813aaa176b94f110e5bff20dacabe4778f646/docs/particles/nuclear.rst",
+      "file": "plasmapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "plasmapy:6",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 1901,
+      "end_line": 2145,
+      "url": "https://github.com/PlasmaPy/PlasmaPy/blob/584813aaa176b94f110e5bff20dacabe4778f646/docs/notebooks/particles/ace.ipynb",
+      "file": "plasmapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-construct-css-ldpc",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ldpc-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 100,
+      "end_line": 144,
+      "source_label": "Binary Linear Codes",
+      "excerpt_sha256": "7faef5a17a709e495464d5ac43e8c05ce67d7c5450782ea2418c7667a42d5f36",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0030",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 834,
+      "end_line": 928,
+      "source_label": "Codes",
+      "excerpt_sha256": "02726678f538ab57960b32b795549c887ce278efeebf0140673a0022b04d18c9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0032",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 932,
+      "end_line": 1269,
+      "source_label": "Mod2 Linear Algebra",
+      "excerpt_sha256": "b55e5b7156b34e140f72f888504956adbeb0e8340a08b4ae2536d74b2c41dda6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0014",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 232,
+      "end_line": 243,
+      "source_label": "2025",
+      "excerpt_sha256": "f0387b96ab32b414a8f72f56ba6188ea0d393b14911ed8f589ce803a406400bb"
+    },
+    {
+      "source_id": "stim-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 203,
+      "end_line": 216,
+      "source_label": "2023",
+      "excerpt_sha256": "9c30e0aa029a5a6f251879b0ab7e0a32d479e870df814501a66c78a783f89069"
+    },
+    {
+      "source_id": "stim-0013",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 217,
+      "end_line": 231,
+      "source_label": "2024",
+      "excerpt_sha256": "5843c573f2e613b455cc039c04fbbc824b9bc6cde9c1799fcdd1d530184d65a5"
+    },
+    {
+      "source_id": "pymatching-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 19,
+      "end_line": 49,
+      "source_label": "PyMatching 2",
+      "excerpt_sha256": "5083bf2382a27f07d0a622b965a15104075fe026672bc9b8d09f0ec3191bae36",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

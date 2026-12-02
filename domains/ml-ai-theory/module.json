@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "name": "ml-ai-theory",
+  "version": "1.0.0",
+  "entry_skill": "sa-mlt-lead-discovery",
+  "skills": 50,
+  "categories": [
+    {
+      "path": "063-mlt-research-design",
+      "title": "Research questions, conjectures, and scientific strategy",
+      "skills": [
+        "sa-mlt-lead-discovery",
+        "sa-mlt-form-theory-conjectures",
+        "sa-mlt-audit-theory-literature",
+        "sa-mlt-lock-theory-study",
+        "sa-mlt-prioritize-theory-obligations"
+      ]
+    },
+    {
+      "path": "064-mlt-mathematical-models",
+      "title": "Mathematical models, assumptions, and semantics",
+      "skills": [
+        "sa-mlt-specify-learning-model",
+        "sa-mlt-separate-learning-errors",
+        "sa-mlt-audit-analytic-assumptions",
+        "sa-mlt-specify-probability-contract",
+        "sa-mlt-model-linear-operators"
+      ]
+    },
+    {
+      "path": "065-mlt-statistical-learning",
+      "title": "Statistical learning and generalization",
+      "skills": [
+        "sa-mlt-derive-moment-tail-bounds",
+        "sa-mlt-prove-uniform-generalization",
+        "sa-mlt-analyze-stability-generalization",
+        "sa-mlt-evaluate-finite-posterior-risk",
+        "sa-mlt-derive-statistical-lower-bounds"
+      ]
+    },
+    {
+      "path": "066-mlt-optimization-theory",
+      "title": "Optimization rates and algorithm mechanisms",
+      "skills": [
+        "sa-mlt-derive-descent-inequalities",
+        "sa-mlt-design-convergence-potentials",
+        "sa-mlt-prove-optimization-rates",
+        "sa-mlt-analyze-proximal-splitting",
+        "sa-mlt-explain-optimizer-improvements"
+      ]
+    },
+    {
+      "path": "067-mlt-stochastic-dynamics",
+      "title": "Stochastic processes and reinforcement-learning theory",
+      "skills": [
+        "sa-mlt-analyze-stochastic-gradients",
+        "sa-mlt-prove-martingale-learning-lemmas",
+        "sa-mlt-analyze-stochastic-approximation",
+        "sa-mlt-analyze-markov-dependent-learning",
+        "sa-mlt-prove-rl-fixed-point-results"
+      ]
+    },
+    {
+      "path": "068-mlt-representation-theory",
+      "title": "Representation, approximation, and information",
+      "skills": [
+        "sa-mlt-analyze-network-approximation",
+        "sa-mlt-analyze-finite-feature-spaces",
+        "sa-mlt-analyze-identifiability-symmetries",
+        "sa-mlt-study-implicit-bias",
+        "sa-mlt-analyze-finite-probability-models"
+      ]
+    },
+    {
+      "path": "069-mlt-conjectures-counterexamples",
+      "title": "Conjecture exploration and counterexample search",
+      "skills": [
+        "sa-mlt-search-structured-counterexamples",
+        "sa-mlt-use-smt-for-conjectures",
+        "sa-mlt-discover-equational-lemmas",
+        "sa-mlt-generalize-proof-patterns",
+        "sa-mlt-test-assumption-necessity"
+      ]
+    },
+    {
+      "path": "070-mlt-formal-proof-engineering",
+      "title": "Formal proof construction and search",
+      "skills": [
+        "sa-mlt-pin-compatible-proof-tools",
+        "sa-mlt-decompose-formal-theorems",
+        "sa-mlt-retrieve-and-align-lemmas",
+        "sa-mlt-search-lean-proofs",
+        "sa-mlt-trace-proof-dependencies"
+      ]
+    },
+    {
+      "path": "071-mlt-computer-assisted-analysis",
+      "title": "Symbolic and numerical theory assistance",
+      "skills": [
+        "sa-mlt-derive-symbolic-theory-identities",
+        "sa-mlt-explore-performance-estimation",
+        "sa-mlt-reconstruct-optimization-certificates",
+        "sa-mlt-bound-functions-with-enclosures",
+        "sa-mlt-validate-differentiable-specifications"
+      ]
+    },
+    {
+      "path": "072-mlt-validation-discovery",
+      "title": "Proof audit, reproducibility, and discovery synthesis",
+      "skills": [
+        "sa-mlt-audit-theorem-trust",
+        "sa-mlt-reproduce-theory-results",
+        "sa-mlt-design-theory-experiments",
+        "sa-mlt-confirm-theory-discoveries",
+        "sa-mlt-synthesize-theory-discoveries"
+      ]
+    }
+  ],
+  "source_manifest": "sources/ml-ai-theory/manifest.json",
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

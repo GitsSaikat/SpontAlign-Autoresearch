@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "skill": "sa-model-probability-numpyro",
+  "definitions": [
+    {
+      "source_id": "numpyro:2",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 14016,
+      "end_line": 14761,
+      "url": "https://github.com/pyro-ppl/numpyro/blob/bf3b66797a71987193ff4efbf1b1d0d185f287fc/numpyro/primitives.py",
+      "file": "numpyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpyro:18",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 1915,
+      "end_line": 2126,
+      "url": "https://github.com/pyro-ppl/numpyro/blob/bf3b66797a71987193ff4efbf1b1d0d185f287fc/examples/gp.py",
+      "file": "numpyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpyro:12",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 2446,
+      "end_line": 4864,
+      "url": "https://github.com/pyro-ppl/numpyro/blob/bf3b66797a71987193ff4efbf1b1d0d185f287fc/numpyro/infer/autoguide.py",
+      "file": "numpyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpyro:42",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 14762,
+      "end_line": 15676,
+      "url": "https://github.com/pyro-ppl/numpyro/blob/bf3b66797a71987193ff4efbf1b1d0d185f287fc/numpyro/util.py",
+      "file": "numpyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

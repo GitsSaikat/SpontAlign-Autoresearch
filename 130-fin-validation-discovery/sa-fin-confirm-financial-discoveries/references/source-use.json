@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-confirm-financial-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "skfolio:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "source_label": "src/skfolio/model_selection/_validation.py",
+      "excerpt_sha256": "3c2e24b591cf09b7f55f21289ff9b931a5d8841f3e5a5746e8798245ee86c2b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 3261,
+      "end_line": 6526,
+      "source_label": "docs/user_guide/factor_models.rst",
+      "excerpt_sha256": "063677c630b274a022c7cfedefdb8c657d3494ed8837ef5ab90a9ab5e29d267a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 1199,
+      "end_line": 1613,
+      "source_label": "examples/univariate_volatility_modeling.ipynb",
+      "excerpt_sha256": "cbd6c58f6100734b17d94daa8a2fb2a73b3412cfc52ce11b8647fd4c2fcf0a45",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 1879,
+      "end_line": 7409,
+      "source_label": "arch/univariate/volatility.py",
+      "excerpt_sha256": "bfac5610fc0e41c5314b0f3444dff57a084b4a6112fcf926920faf4f92be054b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 874,
+      "end_line": 1592,
+      "source_label": "linearmodels/iv/gmm.py",
+      "excerpt_sha256": "135d1097faff611800b1426fc6197fb748aa4b73e08483eed11807fe056b6b8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2764,
+      "end_line": 4486,
+      "source_label": "linearmodels/asset_pricing/model.py",
+      "excerpt_sha256": "1cf512c3fd7d07ab4d5d9d22485ba7b4ddfe8d1feefd220b7a86bcc5af294b91",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

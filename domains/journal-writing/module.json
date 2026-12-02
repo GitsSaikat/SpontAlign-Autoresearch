@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "name": "journal-writing",
+  "version": "1.0.0",
+  "skills": 15,
+  "categories": [
+    {
+      "name": "174-journal-manuscript-writing",
+      "skills": [
+        "sa-plan-journal-manuscripts",
+        "sa-verify-journal-requirements",
+        "sa-map-manuscript-evidence",
+        "sa-study-journal-writing-style",
+        "sa-write-journal-front-matter",
+        "sa-write-journal-introductions",
+        "sa-write-journal-related-work",
+        "sa-write-journal-methods",
+        "sa-write-journal-results",
+        "sa-write-journal-discussions",
+        "sa-write-journal-conclusions",
+        "sa-prepare-journal-figures-tables",
+        "sa-verify-journal-references",
+        "sa-prepare-journal-submissions",
+        "sa-revise-journal-manuscripts"
+      ]
+    }
+  ],
+  "updated_skills": [
+    "sa-lead-research",
+    "sa-write-evidence-manuscripts",
+    "sa-prepare-research-submissions"
+  ],
+  "source_manifest": "sources/journal-writing/module-manifest.json",
+  "purpose": "Journal-specific editorial work that preserves methods, experiments, numbers and conclusions."
+}

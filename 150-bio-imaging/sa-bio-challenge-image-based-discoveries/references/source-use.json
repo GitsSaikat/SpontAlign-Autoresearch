@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-challenge-image-based-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cellpose:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cellpose.txt",
+      "source_sha256": "522a02f359cfb4f523453857c0f6b198b0bdf48ebc36662ed6582c4ad4f74c5a",
+      "start_line": 24,
+      "end_line": 127,
+      "source_label": "docs/models.rst",
+      "excerpt_sha256": "fada2c7bd0ffd856802d47d699a9e7f4b148dfb7fdadb3a780c7cc5fa6d5326c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cellpose:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/cellpose.txt",
+      "source_sha256": "522a02f359cfb4f523453857c0f6b198b0bdf48ebc36662ed6582c4ad4f74c5a",
+      "start_line": 128,
+      "end_line": 249,
+      "source_label": "docs/train.rst",
+      "excerpt_sha256": "8d1d7b9e368ab7b23567b27e0ef6542b83c2d2e5a906b400ed6f225d22726948"
+    },
+    {
+      "source_id": "scikit_image:18",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scikit_image.txt",
+      "source_sha256": "f3147d6ffc2784e17ed9477e655504c928483708d491f8d1d7a1ecbf69841972",
+      "start_line": 11560,
+      "end_line": 11582,
+      "source_label": "src/skimage/segmentation/_join.py",
+      "excerpt_sha256": "9d362033b6452645eef92e4020a9099e7f3044ea03686172a5d03b400d4faaa5"
+    },
+    {
+      "source_id": "scikit_image:12",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_image.txt",
+      "source_sha256": "f3147d6ffc2784e17ed9477e655504c928483708d491f8d1d7a1ecbf69841972",
+      "start_line": 1583,
+      "end_line": 1661,
+      "source_label": "doc/examples/segmentation/plot_thresholding.py",
+      "excerpt_sha256": "8a76b3a7fffffca62671973aa4fec45c5044e545554dc22afa9eeabc8e0efef7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "napari:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/napari.txt",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 3912,
+      "end_line": 4399,
+      "source_label": "docs/tutorials/annotate_segmentation.md",
+      "excerpt_sha256": "af8c761ffa84105f7181fb2d8812a428102ecfbca4462a71ad1eec6827346c78",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "napari:7",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/biology/napari.txt",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 2407,
+      "end_line": 2936,
+      "source_label": "docs/howtos/layers/image.md",
+      "excerpt_sha256": "525a9b133c0dd986f96a685dd89df0b5aa2c807701209b06b48d6f9f53eec5da"
+    }
+  ]
+}

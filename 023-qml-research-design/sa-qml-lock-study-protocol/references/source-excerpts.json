@@ -1,0 +1,84 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pennylane-0055",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Adjoint with finite shots raises DeviceError",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1375,
+      "end_line": 1401,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1376,
+      "excerpt_end_line": 1401,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0024",
+      "file": "mitiq.txt",
+      "title": "Resource Requirements \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/resource-requirements.html",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 11008,
+      "excerpt_end_line": 11077,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0057",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Adjoint differentiation with expectation value",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1427,
+      "end_line": 1453,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1428,
+      "excerpt_end_line": 1453,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0066",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1701,
+      "end_line": 1730,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1708,
+      "excerpt_end_line": 1730,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0053",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Unsupported gradient configurations > Adjoint differentiation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1288,
+      "end_line": 1358,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1288,
+      "excerpt_end_line": 1357,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0020",
+      "file": "mitiq.txt",
+      "title": "Executors \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/executors.html",
+      "start_line": 9908,
+      "end_line": 10333,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 10069,
+      "excerpt_end_line": 10138,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract quantum models from fields"
+  short_description: "Extract quantum models from fields"
+  default_prompt: "Use $sa-qha-extract-quantum-hamiltonians to convert electromagnetic modes into a validated superconducting Hamiltonian."

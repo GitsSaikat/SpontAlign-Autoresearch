@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-11-03T20:58:26.833202+00:00",
+  "stage": "synthetic implementation pilot",
+  "question": "Does a tiny matched-basis BB84 reference reproduce ideal zero QBER and the known intercept-resend disturbance?",
+  "competing_explanations": [
+    "Expected disturbance arises from Eve choosing an incompatible basis.",
+    "Incorrect basis/bit alignment creates or hides apparent disturbance."
+  ],
+  "configurations": [
+    "ideal single-photon noiseless forwarding",
+    "full intercept-resend with uniform independent Eve basis"
+  ],
+  "pulses_per_configuration": 2000,
+  "seed": 19,
+  "rng": "Python random for synthetic reproducibility only, NOT cryptographic randomness",
+  "model": "Ideal two-basis single-photon measurement; no loss, device imperfections, finite-key security reduction, authenticated exchange, reconciliation, or privacy amplification.",
+  "sampling": "Uniform one-quarter sample of sifted positions without replacement; exact hypergeometric inversion for remaining actual bit errors",
+  "stopping": "Fixed emitted pulses; no outcome-based retries",
+  "security_status": "unassessed; no secret key is generated or certified",
+  "budget": "Two configurations, <=2000 pulses each, one worker, no hardware"
+}

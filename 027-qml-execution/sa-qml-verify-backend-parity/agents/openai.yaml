@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify quantum backend parity"
+  short_description: "Verify quantum backend parity"
+  default_prompt: "Use $sa-qml-verify-backend-parity to Compare circuit behavior across PennyLane, Aer, or an independent reference implementation."

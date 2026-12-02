@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-prove-lean-cost-bounds",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "lean-0002",
+      "source_sha256": "b61477cba68b6c1572b0b6ecb99ac634063392d2f62849e12a902138fde6a5c5",
+      "start_line": 4725,
+      "end_line": 6354,
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Induction-and-Recursion/",
+      "title": "Induction, recursion and well-founded reasoning",
+      "file": "lean.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mathlib-0002",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 423,
+      "end_line": 1272,
+      "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Asymptotics/Lemmas.html",
+      "title": "Asymptotic reasoning lemmas",
+      "file": "mathlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

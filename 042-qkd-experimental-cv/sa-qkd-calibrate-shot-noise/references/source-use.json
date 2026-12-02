@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-calibrate-shot-noise",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1112",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19275,
+      "end_line": 19290,
+      "source_label": "ExcessNoiseResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str) -> None",
+      "excerpt_sha256": "afa81b90cb5c84043989bfaca565451e68196fa93be97d1def5d0c121c1c78cf"
+    },
+    {
+      "source_id": "qosst-1114",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19297,
+      "end_line": 19313,
+      "source_label": "TransmittanceResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str, attenuation_values: np.ndarray) -> None",
+      "excerpt_sha256": "06a9c828b438f7a209d6c3da43ceeb079b46ed081777de05af48657288484a9d"
+    },
+    {
+      "source_id": "qosst-1116",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19320,
+      "end_line": 19337,
+      "source_label": "OptimizationResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str, parameters: Dict) -> None",
+      "excerpt_sha256": "c230cac002c732405326e57588818ae6851346808ff0509d2ad408653b9ff0a6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

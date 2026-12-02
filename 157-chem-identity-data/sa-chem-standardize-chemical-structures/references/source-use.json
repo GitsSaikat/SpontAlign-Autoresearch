@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-standardize-chemical-structures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 42,
+      "end_line": 58,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+      "excerpt_sha256": "5eaf2f92bcf53ac8e2d20ce50914ec3aae45c0ed167ed0e9e4bbfe540adef709"
+    },
+    {
+      "source_id": "rdkit:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 108,
+      "end_line": 123,
+      "source_label": "Docs/Book/source/rdkit.Chem.EnumerateStereoisomers.rst",
+      "excerpt_sha256": "066d18edabe9a7cda32b0b475ff9e1cb227939a340f2220cca23c75a2f0c2d69"
+    },
+    {
+      "source_id": "openbabel:23",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openbabel.txt",
+      "source_sha256": "3d7c86920b91e33a10eed893bc09a639577759042d518b9020dd64527e723a1b",
+      "start_line": 406,
+      "end_line": 603,
+      "source_label": "Stereochemistry/stereo.rst",
+      "excerpt_sha256": "99c8fa8884f4c813bb7032c955bda2dadc4da0806097bbfae7e34d0f0f9813b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openbabel:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openbabel.txt",
+      "source_sha256": "3d7c86920b91e33a10eed893bc09a639577759042d518b9020dd64527e723a1b",
+      "start_line": 10281,
+      "end_line": 11457,
+      "source_label": "include/openbabel/stereo/stereo.h",
+      "excerpt_sha256": "ef30b5a83b7b0ee387e2d510b53339c9d3f98bf497e599ff81f574830aa8d56c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

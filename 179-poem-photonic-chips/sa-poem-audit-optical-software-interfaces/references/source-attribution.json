@@ -1,0 +1,92 @@
+{
+  "source_pins": {
+    "comsol_api_livelink_for_matlab": {
+      "requested_url": "https://www.comsol.com/support/learning-center/article/overview-of-the-comsol-api-107912",
+      "resolved_url": "https://www.comsol.com/support/learning-center/article/overview-of-the-comsol-api-107912",
+      "scope": "https://www.comsol.com/support/learning-center/article/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:41.584469+00:00",
+      "reported_versions": []
+    },
+    "ltapy_lighttools_api": {
+      "repository": "fellobos/ltapy",
+      "commit": "915c64926565120ca9b9544e8a5bd4502175e822",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:09:43.119631+00:00"
+    },
+    "opticstudio_zos_api": {
+      "requested_url": "https://developer.synopsys.com/docs/zemax",
+      "resolved_url": "https://developer.synopsys.com/docs/zemax",
+      "scope": "https://developer.synopsys.com/docs/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:41.304193+00:00",
+      "reported_versions": []
+    },
+    "pylumerical_lumapi_lumopt_family": {
+      "requested_url": "https://lumerical.docs.pyansys.com/",
+      "resolved_url": "https://lumerical.docs.pyansys.com/",
+      "scope": "https://lumerical.docs.pyansys.com/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:34.378417+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "comsol_api_livelink_for_matlab": [
+      "https://www.comsol.com/products/licensing/"
+    ],
+    "ltapy_lighttools_api": [],
+    "opticstudio_zos_api": [
+      "https://developer.synopsys.com/docs/zemax-opticstudio-zos-api-2026-r1/reference/interface_z_o_s_a_p_i_1_1_editors_1_1_l_d_e_1_1_i_surface_nth_even_order_terms.md",
+      "https://developer.synopsys.com/docs/zemax-opticstudio-zos-api-2026-r1/reference/interface_z_o_s_a_p_i_1_1_editors_1_1_l_d_e_1_1_i_surface_nth_order_terms.md",
+      "https://developer.synopsys.com/docs/zemax-opticstudio-zos-api-2026-r1/reference/interface_z_o_s_a_p_i_1_1_tools_1_1_general_1_1_i_compute_r_m_s_spot_size.md",
+      "https://developer.synopsys.com/terms-and-conditions"
+    ],
+    "pylumerical_lumapi_lumopt_family": []
+  },
+  "selected_sources": [
+    {
+      "id": "pylumerical_lumapi_lumopt_family:5",
+      "url": "https://lumerical.docs.pyansys.com/version/stable/examples/Sessions_and_Objects/fdtd_example1_lsf/fdtd_example1_lsf.html",
+      "original_sha256": "28c53872a54a1cf290c31735708e6fa31a6ff0b68ba1c635614265c550dac889"
+    },
+    {
+      "id": "pylumerical_lumapi_lumopt_family:6",
+      "url": "https://lumerical.docs.pyansys.com/version/stable/examples/Sessions_and_Objects/fdtd_example1_pythonic/fdtd_example1_pythonic.html",
+      "original_sha256": "4d170c16d31e80b3e90b9ca5f97ad3fefd0c3a1232ce74fd85b56fb4ab7dbef2"
+    },
+    {
+      "id": "pylumerical_lumapi_lumopt_family:7",
+      "url": "https://lumerical.docs.pyansys.com/version/stable/examples/Single_Solver_Workflows/waveguide_FDE/waveguide_FDE.html",
+      "original_sha256": "95b4dc44ceffe376bea47a43dccf6c14b0d57e45503a2763cd06841ad0107d2e"
+    },
+    {
+      "id": "opticstudio_zos_api:6",
+      "url": "https://developer.synopsys.com/docs/zemax-opticstudio-zos-api-2026-r1/reference/interface_z_o_s_a_p_i_1_1_analysis_1_1_data_1_1_i_a_r___ray_data.md",
+      "original_sha256": "a41d34c693e77748269af5b44cda7bde78f84653e6735f38324df6ff505c8fae"
+    },
+    {
+      "id": "ltapy_lighttools_api:7",
+      "url": "https://github.com/fellobos/ltapy/blob/915c64926565120ca9b9544e8a5bd4502175e822/ltapy/_ltapi.py",
+      "original_sha256": "8aef0c45050233742bc9d8d863d7597bb9b1c221bb48769f47781e325d774b02"
+    },
+    {
+      "id": "ltapy_lighttools_api:5",
+      "url": "https://github.com/fellobos/ltapy/blob/915c64926565120ca9b9544e8a5bd4502175e822/tests/test_ltapi.py",
+      "original_sha256": "6ca38503eeb6e05e1881e81318142f0c1c19ef1c97c939be061f8d30590c43fa"
+    },
+    {
+      "id": "comsol_api_livelink_for_matlab:1",
+      "url": "https://www.comsol.com/support/learning-center/article/overview-of-the-comsol-api-107912",
+      "original_sha256": "40d7117e58caf0270785d964e855ce809816ae8270ab8a8ca7cc365300b683e0"
+    }
+  ]
+}

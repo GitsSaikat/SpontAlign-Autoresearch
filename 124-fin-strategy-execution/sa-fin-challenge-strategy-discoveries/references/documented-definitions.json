@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-challenge-strategy-discoveries",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "arch:38",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 18076,
+      "end_line": 19388,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/arch/bootstrap/multiple_comparison.py",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "arch:36",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 17632,
+      "end_line": 17786,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/doc/source/multiple-comparison/multiple-comparison-reference.rst",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:33",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11586,
+      "end_line": 11811,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/examples/model_selection/plot_1_multiple_randomized_cv.py",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "skfolio:34",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "url": "https://github.com/skfolio/skfolio/blob/0db206ed812622088cbd33af2e34a0f4762fa71e/src/skfolio/model_selection/_validation.py",
+      "file": "skfolio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "vectorbt:2",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 249,
+      "end_line": 657,
+      "url": "https://github.com/polakowo/vectorbt/blob/c923f74c9e4d1e07e626ae9002f7382cd8264833/README.md",
+      "file": "vectorbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "vectorbt:8",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 2426,
+      "end_line": 3131,
+      "url": "https://github.com/polakowo/vectorbt/blob/c923f74c9e4d1e07e626ae9002f7382cd8264833/examples/StopSignals.ipynb",
+      "file": "vectorbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

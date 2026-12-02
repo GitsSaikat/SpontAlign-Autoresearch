@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-design-cv-experiment",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qosst-0177",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 4083,
+      "end_line": 4106,
+      "url": "https://github.com/qosst/qosst-core/blob/f89dc1526ba0b7953daac1f81a9a8b36bfc97ad0/docs/source/understanding/configuration.md",
+      "title": "Parameters in the configuration file",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-0915",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 15586,
+      "end_line": 15597,
+      "url": "https://github.com/qosst/qosst-alice/blob/9dba36d1633cde94ab9f21d46317097389d84eee/qosst_alice/dsp.py",
+      "title": "dsp_alice(config: Configuration) -> Tuple[np.ndarray, np.ndarray, np.ndarray]",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence-0180",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 3191,
+      "end_line": 3351,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/docs/source/tutorial/chapter5/network_manager.md",
+      "title": "Step 1: Create the Network Configuration File",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence-0188",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 3632,
+      "end_line": 3644,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/docs/source/tutorial/sequence3min/three_minute.md",
+      "title": "Step 1: Generate the Two-Node Topology",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

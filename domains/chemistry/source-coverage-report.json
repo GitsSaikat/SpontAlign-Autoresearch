@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "collections": 48,
+  "collections_with_sources": 47,
+  "source_sections": 957,
+  "native_files": 118,
+  "coverage_notes": [
+    "All 48 collection files are preserved; 47 have retained sources. VASP has zero successful sources and cannot support engine-specific execution.",
+    "No collection is certified methodologically complete. Keyword/topic matches and generated API directives are not complete methods.",
+    "Pymatgen retains metadata, a structure CLI and one interface implementation, not a complete phase-analysis manual. Spglib focuses on magnetic datasets/development flags. Cclib is mainly attribute/orbital definitions, not complete parser documentation.",
+    "OpenFE has selected atom-mapping, API-index and simulation-health material; obtain missing protocol details before dependent free-energy implementation.",
+    "ORCA, Gaussian and Q-Chem are selected web captures with unresolved equation/figure fidelity and edition/coverage review. Preserve page-specific snapshot metadata rather than inferring installed engine versions.",
+    "Quantum ESPRESSO historical reference outputs are fixtures, not new runs. Native figures/asset markers and notebook outputs do not establish numerical or experimental verification.",
+    "Missing submodules/includes, unmaterialized symlinks, failed sources and the NMRglue syntax-check failure remain in original collector issues.",
+    "Only flagged native originals are supplied. Original locator paths for omitted files and the external collector cache are not available local evidence.",
+    "Documentation and example repositories can have different commits. Verify task compatibility, installed APIs, exact engine editions and source-specific rights before execution or redistribution.",
+    "Collected examples were not API-executed, numerically verified or experimentally validated by creating these workflows."
+  ],
+  "source_statuses": [
+    {
+      "file": "alchemlyb.txt",
+      "source_count": 16,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "ase.txt",
+      "source_count": 19,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "basis_set_exchange.txt",
+      "source_count": 13,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "botorch.txt",
+      "source_count": 30,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "cantera.txt",
+      "source_count": 32,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "cclib.txt",
+      "source_count": 5,
+      "omitted_source_count": 0,
+      "coverage_status": "narrow_attributes_and_orbitals",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "chemicals.txt",
+      "source_count": 12,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "chemprop.txt",
+      "source_count": 46,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "coolprop.txt",
+      "source_count": 14,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "cp2k.txt",
+      "source_count": 38,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "deepchem.txt",
+      "source_count": 24,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "gaussian.txt",
+      "source_count": 12,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "gromacs.txt",
+      "source_count": 9,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "gsas_ii.txt",
+      "source_count": 10,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "impedance.txt",
+      "source_count": 10,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "uncertainty"
+      ]
+    },
+    {
+      "file": "lammps.txt",
+      "source_count": 12,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "diagnos"
+      ]
+    },
+    {
+      "file": "lmfit.txt",
+      "source_count": 13,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "matchms.txt",
+      "source_count": 10,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "mdanalysis.txt",
+      "source_count": 49,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "mdtraj.txt",
+      "source_count": 12,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "nmrglue.txt",
+      "source_count": 26,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "metadata",
+        "fft",
+        "shift"
+      ]
+    },
+    {
+      "file": "numpy.txt",
+      "source_count": 22,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "openbabel.txt",
+      "source_count": 26,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "openfe.txt",
+      "source_count": 20,
+      "omitted_source_count": 0,
+      "coverage_status": "narrow_mapping_and_health_documentation",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "openff.txt",
+      "source_count": 20,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "openmm.txt",
+      "source_count": 31,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "equilibr"
+      ]
+    },
+    {
+      "file": "orca.txt",
+      "source_count": 14,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "pandas.txt",
+      "source_count": 15,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "metadata"
+      ]
+    },
+    {
+      "file": "phonopy.txt",
+      "source_count": 37,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "psi4.txt",
+      "source_count": 26,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "pybamm.txt",
+      "source_count": 16,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "pyfai.txt",
+      "source_count": 19,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "uncertainty"
+      ]
+    },
+    {
+      "file": "pymatgen.txt",
+      "source_count": 5,
+      "omitted_source_count": 0,
+      "coverage_status": "narrow_cli_and_interface_source",
+      "missing_topic_matches": [
+        "composition",
+        "oxidation",
+        "thermodynamic",
+        "defect",
+        "parser"
+      ]
+    },
+    {
+      "file": "pymbar.txt",
+      "source_count": 12,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "overlap"
+      ]
+    },
+    {
+      "file": "pymc.txt",
+      "source_count": 34,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "pyopenms.txt",
+      "source_count": 8,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "calibrat",
+        "quantification",
+        "false.discovery"
+      ]
+    },
+    {
+      "file": "pyscf.txt",
+      "source_count": 53,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "qchem.txt",
+      "source_count": 14,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "missing_topic_matches": [
+        "diagnos"
+      ]
+    },
+    {
+      "file": "quantum_espresso.txt",
+      "source_count": 18,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "rdkit.txt",
+      "source_count": 20,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "rmg_py.txt",
+      "source_count": 34,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "reduction"
+      ]
+    },
+    {
+      "file": "scikit_learn.txt",
+      "source_count": 45,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "scipy.txt",
+      "source_count": 18,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "bootstrap",
+        "diagnos"
+      ]
+    },
+    {
+      "file": "spglib.txt",
+      "source_count": 5,
+      "omitted_source_count": 0,
+      "coverage_status": "narrow_magnetic_symmetry_material",
+      "missing_topic_matches": [
+        "tolerance",
+        "conventional",
+        "coordinate"
+      ]
+    },
+    {
+      "file": "tblite.txt",
+      "source_count": 7,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "gradient",
+        "converg"
+      ]
+    },
+    {
+      "file": "thermo.txt",
+      "source_count": 12,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": []
+    },
+    {
+      "file": "vasp.txt",
+      "source_count": 0,
+      "omitted_source_count": 0,
+      "coverage_status": "failed_collection",
+      "missing_topic_matches": [
+        "input",
+        "paw",
+        "pseudo",
+        "encut",
+        "kpoint",
+        "smear",
+        "relax",
+        "electronic",
+        "converg"
+      ]
+    },
+    {
+      "file": "xtb.txt",
+      "source_count": 14,
+      "omitted_source_count": 0,
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "missing_topic_matches": [
+        "spin",
+        "constraint"
+      ]
+    }
+  ]
+}

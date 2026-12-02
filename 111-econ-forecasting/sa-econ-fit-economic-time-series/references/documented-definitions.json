@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-fit-economic-time-series",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "statsmodels-0008",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 1051,
+      "end_line": 1960,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/docs/source/statespace.rst",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels-0014",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 3163,
+      "end_line": 3652,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/examples/python/statespace_forecasting.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fable-0003",
+      "source_sha256": "9527f2370b87f95214ad032396f6659cc5822a8799f91844606dcfa5785d267e",
+      "start_line": 192,
+      "end_line": 375,
+      "url": "https://cran.r-project.org/src/contrib/fable_0.5.0.tar.gz#man/ARIMA.Rd",
+      "file": "fable.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fable-0006",
+      "source_sha256": "9527f2370b87f95214ad032396f6659cc5822a8799f91844606dcfa5785d267e",
+      "start_line": 583,
+      "end_line": 757,
+      "url": "https://cran.r-project.org/src/contrib/fable_0.5.0.tar.gz#man/forecast.AR.Rd",
+      "file": "fable.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "feasts-0002",
+      "source_sha256": "15eecf090d6adcd63986250440d5e28ccc4df93c9b965ff7892783f46e6bf8c6",
+      "start_line": 78,
+      "end_line": 280,
+      "url": "https://cran.r-project.org/src/contrib/feasts_0.5.0.tar.gz#README.md",
+      "file": "feasts.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "feasts-0004",
+      "source_sha256": "15eecf090d6adcd63986250440d5e28ccc4df93c9b965ff7892783f46e6bf8c6",
+      "start_line": 407,
+      "end_line": 495,
+      "url": "https://cran.r-project.org/src/contrib/feasts_0.5.0.tar.gz#man/STL.Rd",
+      "file": "feasts.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

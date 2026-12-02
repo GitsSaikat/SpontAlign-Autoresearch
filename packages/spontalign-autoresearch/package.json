@@ -1,0 +1,26 @@
+{
+  "name": "spontalign-autoresearch-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GitsSaikat/SpontAlign-AutoResearch.git",
+    "directory": "packages/spontalign-autoresearch"
+  },
+  "homepage": "https://github.com/GitsSaikat/SpontAlign-AutoResearch#readme",
+  "bugs": {
+    "url": "https://github.com/GitsSaikat/SpontAlign-AutoResearch/issues"
+  },
+  "bin": {
+    "spontalign-autoresearch": "bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test ../../tests/installer.test.js"
+  },
+  "author": "GitsSaikat"
+}

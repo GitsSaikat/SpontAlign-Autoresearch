@@ -1,0 +1,4 @@
+interface:
+  display_name: "Augment visual evidence"
+  short_description: "Test visual augmentation while preserving annotation and scie"
+  default_prompt: "Use $sa-augment-visual-evidence to test visual augmentation while preserving annotation and scientific meaning; select retained definitions, test a tiny case and record the scientific evidence."

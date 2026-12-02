@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan partitions and backfills"
+  short_description: "Plan partitions and backfills"
+  default_prompt: "Use $sa-de-plan-partitions-and-backfills to recompute affected data without corrupting current outputs or leaking future information."

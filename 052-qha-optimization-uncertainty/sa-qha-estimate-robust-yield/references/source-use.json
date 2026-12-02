@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-estimate-robust-yield",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0165",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17946,
+      "end_line": 17956,
+      "source_label": "Symbolic vs. numerical branch parameters:",
+      "excerpt_sha256": "3394846dd3a01e1ad8eaecc7c379de4e18b330383589d84fdcbed968512b81ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0591",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 41968,
+      "end_line": 41982,
+      "source_label": "scqubits.core.noise.convert\\_eV\\_to\\_Hz",
+      "excerpt_sha256": "37d7fa2855a92b15eba2d46609ddf0d6cb9b3fed8e6fae36840b4e090bd7c24c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0176",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10764,
+      "end_line": 10793,
+      "source_label": "Summary: Connecting Circuit Parameters to the EPR Workflow",
+      "excerpt_sha256": "3b1dc615119a8aaaefe460a616ff9c1ee787b85cb0402308bb2d2ae6c1cf4199",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0124",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 13819,
+      "end_line": 13877,
+      "source_label": "qtcad.qubit.noise module",
+      "excerpt_sha256": "02abb0f4f6f719888831fdcf1b9f5e0a2bcb5d483042e03de6df3235fc6878c7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0956",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 52343,
+      "end_line": 52420,
+      "source_label": "2.7. Simulation including noise",
+      "excerpt_sha256": "6023a45518495ff6ffcf5b6a55927a158a2105f7db74751917c61c245632bec8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0122",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2079,
+      "end_line": 2082,
+      "source_label": "How do I compute S-parameters?",
+      "excerpt_sha256": "f3eccc48af960e19ede2d1c7a594f2f401f3dfbfa876363d22e54015e759e379",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0178",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5208,
+      "end_line": 5218,
+      "source_label": "[Tuning parameters](#Tuning-parameters)",
+      "excerpt_sha256": "5013b28390fcf928dfffa634b1cf0edfbc891684d670b597daf07b6a01023df3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

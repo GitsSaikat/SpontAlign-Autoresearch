@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-prioritize-theory-obligations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pantograph-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pantograph.txt",
+      "source_sha256": "64558cf223e995e7002df22c916176320f7b4432f6e6540f56e6e59307926484",
+      "start_line": 138,
+      "end_line": 199,
+      "source_label": "doc/rationale.md",
+      "excerpt_sha256": "4c6fe3cd786983b8c4d144fbd25db67a5ff7397815afde42183eeaecb77cb7c1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "aesop-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/aesop.txt",
+      "source_sha256": "5a106ba44e03e13814fbabe676acd96695c7a5507683a873d1fb984d29338a72",
+      "start_line": 27,
+      "end_line": 993,
+      "source_label": "README.md",
+      "excerpt_sha256": "8be8d826b20fb2c4d7c95590be0e9bb6e2115e6bc84bbf6f1c3edf1dabf7825f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

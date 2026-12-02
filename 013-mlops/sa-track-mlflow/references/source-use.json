@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-track-mlflow",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "deployment.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "154d717f77dd45a74217d687dc5cf05f19f0101f682740516c0c7cfff95dbc34"
+    },
+    {
+      "resource": "model-registry.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c8490d1c8e884c7a578259458364118a8c58b7595d48890e6c7118d8c5eb2ca6"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "1bbf1b449f6f2a84b27151f9453757a96b861eb9d06b9fa0fdb1aa8bd61573c0"
+    },
+    {
+      "resource": "tracking.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3cee4f624d5de182eb90594325889d51f37989719bee0844a29d0a5808b2dabc"
+    }
+  ]
+}

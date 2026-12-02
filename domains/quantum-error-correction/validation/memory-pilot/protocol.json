@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-11-03T15:49:49.100681+00:00",
+  "study": "fixed-shot memory pilot",
+  "stage": "exploratory implementation and comparison",
+  "question": "How does a verified matching decoder compare with a zero-logical-frame baseline on the same generated memory shots?",
+  "competing_explanations": [
+    "Matching uses detector information to predict logical frame.",
+    "An apparent benefit could arise from a frame/order mismatch; tiny exact mapping checks must precede interpretation."
+  ],
+  "code": "surface_code:rotated_memory_x",
+  "distances": [
+    3,
+    5
+  ],
+  "rounds": "equal to distance",
+  "shots_per_task": 1000,
+  "seed": 7,
+  "noise": {
+    "after_clifford_depolarization": 0.005,
+    "before_round_data_depolarization": 0.005,
+    "after_reset_flip_probability": 0.005,
+    "before_measure_flip_probability": 0.005
+  },
+  "comparators": [
+    "PyMatching from graphlike-decomposed DEM",
+    "always predict zero logical frame"
+  ],
+  "decoder_information": "Known generated model and detector events, no true logical outcomes as inference input",
+  "primary_event": "Any predicted logical observable differs from sampled truth, per complete memory shot",
+  "stopping": "fixed shot count; no target-error stopping or postselection",
+  "selection": "none; no tuning or threshold fit",
+  "interpretation": "Different distances have different round counts. These per-block rates are not a per-round scaling or threshold estimate.",
+  "versions": {
+    "stim": "1.16.0",
+    "pymatching": "2.4.0",
+    "numpy": "2.5.4"
+  }
+}

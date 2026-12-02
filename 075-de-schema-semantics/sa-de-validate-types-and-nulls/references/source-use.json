@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-validate-types-and-nulls",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandas-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/pandas.txt",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 21,
+      "end_line": 133,
+      "source_label": "doc/source/user_guide/boolean.rst",
+      "excerpt_sha256": "6a414833d3f60e0f98251229f71473f0d362706c1c6141cd11ac9967dc1da128"
+    },
+    {
+      "source_id": "polars-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/polars.txt",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 21,
+      "end_line": 237,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "d8b59508ab7845095fd71fdb9f44350de17e14c85b375efa41f2a862825b5696",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyarrow.txt",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 21,
+      "end_line": 580,
+      "source_label": "docs/source/python/compute.rst",
+      "excerpt_sha256": "098a0be7cdcc5109de8ee51466135ba56e13253d8f0dbf5473d7cf0c152c278a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

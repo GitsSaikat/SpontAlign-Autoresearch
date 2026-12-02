@@ -1,0 +1,59 @@
+{
+  "source_pins": {
+    "pyvisa": {
+      "requested_url": "https://pyvisa.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyvisa.readthedocs.io/en/latest/",
+      "scope": "https://pyvisa.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:14.849074+00:00",
+      "reported_versions": [
+        "1.16.3.dev20+ga5b56ab85"
+      ]
+    },
+    "qcodes": {
+      "requested_url": "https://microsoft.github.io/Qcodes/",
+      "resolved_url": "https://microsoft.github.io/Qcodes/",
+      "scope": "https://microsoft.github.io/Qcodes/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:20.071383+00:00",
+      "reported_versions": [
+        "0.63.0.dev181"
+      ]
+    }
+  },
+  "rights_references": {
+    "pyvisa": [],
+    "qcodes": []
+  },
+  "selected_sources": [
+    {
+      "id": "pyvisa:2",
+      "url": "https://pyvisa.readthedocs.io/en/latest/api/resourcemanager.html",
+      "original_sha256": "a6db331522358541e7b19a62cf190f07fa9192148f5723e13c5baa7155dd8e8d"
+    },
+    {
+      "id": "pyvisa:5",
+      "url": "https://pyvisa.readthedocs.io/en/latest/introduction/example.html",
+      "original_sha256": "4127455424a2be099353c7deb14d52d961b24f00f3002a9aa5cbea7e1bf802d0"
+    },
+    {
+      "id": "pyvisa:6",
+      "url": "https://pyvisa.readthedocs.io/en/latest/introduction/resources.html",
+      "original_sha256": "950013eca8da481d609352bd88597e1a1adb7a1be0596d4bc3566f73d4f9d3b8"
+    },
+    {
+      "id": "qcodes:3",
+      "url": "https://microsoft.github.io/Qcodes/examples/Parameters/Simple-Example-of-ParameterWithSetpoints.html",
+      "original_sha256": "1c7a09f17ec3ebb53262b0b382be650cc722ca6bf22a986ea08e21c1db010082"
+    },
+    {
+      "id": "qcodes:5",
+      "url": "https://microsoft.github.io/Qcodes/examples/writing_drivers/A-ParameterWithSetpoints-Example-with-Dual-Setpoints.html",
+      "original_sha256": "c7f94770da0f4027f2dd3c11a40e562fe392648522a27d4300440c5b3dbd8828"
+    }
+  ]
+}

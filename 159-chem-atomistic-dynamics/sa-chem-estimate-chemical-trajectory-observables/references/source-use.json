@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-estimate-chemical-trajectory-observables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mdanalysis:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdanalysis.txt",
+      "source_sha256": "227ee622db11f6387640fa2c31e6e19cd40ce35ad3cce33a16a9e635f20eba5d",
+      "start_line": 4196,
+      "end_line": 4363,
+      "source_label": "doc/source/examples/analysis/trajectory_similarity/harmonic_ensemble_similarity.ipynb",
+      "excerpt_sha256": "f96a63c294c73546f2edbb05d978e7bc76608a4256684463eda599a6212d52fd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:31",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdanalysis.txt",
+      "source_sha256": "227ee622db11f6387640fa2c31e6e19cd40ce35ad3cce33a16a9e635f20eba5d",
+      "start_line": 4687,
+      "end_line": 4873,
+      "source_label": "doc/source/examples/analysis/alignment_and_rms/aligning_trajectory_to_frame.ipynb",
+      "excerpt_sha256": "ccaac9f6fabfa5dc025672adca6e7d63b5fb7d6229928c7eeb2ac6d60dc9a6a7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdtraj.txt",
+      "source_sha256": "3f4879bc48a861010102b893ede1bbd934bc8b07639572d0f0e24ca679519bd8",
+      "start_line": 515,
+      "end_line": 888,
+      "source_label": "docs/hdf5_format.rst",
+      "excerpt_sha256": "84a41aa10955e2c79b05606d59b6d3a47dcb9055da6407c6a0b5b7df738edd5b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdtraj.txt",
+      "source_sha256": "3f4879bc48a861010102b893ede1bbd934bc8b07639572d0f0e24ca679519bd8",
+      "start_line": 889,
+      "end_line": 1014,
+      "source_label": "docs/atom_selection.rst",
+      "excerpt_sha256": "77316d689e6b14058e88508598caa1c92bd33d95ca124fd4c0c3f172ce9901aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/numpy.txt",
+      "source_sha256": "01097e42cbde3ff96805f0f3adb6c045c0f90e81c8dd54e31039cb93fca53065",
+      "start_line": 72,
+      "end_line": 270,
+      "source_label": "doc/source/reference/random/c-api.rst",
+      "excerpt_sha256": "2fa77b07e602f37bd5fb5f473445eb91620d765bbe1358bb1dd0de5e03cdbfa6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/numpy.txt",
+      "source_sha256": "01097e42cbde3ff96805f0f3adb6c045c0f90e81c8dd54e31039cb93fca53065",
+      "start_line": 271,
+      "end_line": 593,
+      "source_label": "doc/source/user/basics.broadcasting.rst",
+      "excerpt_sha256": "4ad24d72666b54251c75f725c6d563455a6b006056cd895102ca15f407ea165e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

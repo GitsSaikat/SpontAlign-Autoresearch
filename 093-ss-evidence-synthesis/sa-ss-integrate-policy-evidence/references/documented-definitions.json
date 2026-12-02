@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-integrate-policy-evidence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "metafor-0009",
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "start_line": 1971,
+      "end_line": 2704,
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/rma.uni.Rd",
+      "file": "metafor.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "metafor-0008",
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "start_line": 1660,
+      "end_line": 1961,
+      "url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz#man/rma.mv.Rd",
+      "file": "metafor.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openfisca-0004",
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "start_line": 828,
+      "end_line": 1179,
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/coding-the-legislation/legislation_parameters.md",
+      "file": "openfisca.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openfisca-0008",
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "start_line": 1336,
+      "end_line": 1359,
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/key-concepts/periods_instants.md",
+      "file": "openfisca.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "DeclareDesign-0012",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "file": "DeclareDesign.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "DeclareDesign-0010",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 620,
+      "end_line": 709,
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/redesign.Rd",
+      "file": "DeclareDesign.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

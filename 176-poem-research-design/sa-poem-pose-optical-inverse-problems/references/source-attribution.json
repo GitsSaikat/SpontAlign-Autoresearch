@@ -1,0 +1,67 @@
+{
+  "source_pins": {
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "pymiesim": {
+      "requested_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "resolved_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "scope": "https://martinpdes.github.io/PyMieSim/docs/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.949891+00:00",
+      "reported_versions": [
+        "6.1.6"
+      ]
+    },
+    "tidy3d": {
+      "requested_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "resolved_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "scope": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.487179+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "pymiesim": [],
+    "tidy3d": [
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/api/_autosummary/tidy3d.web.refresh_licenses.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/configuration/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/license.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/third_party_licenses.html",
+      "https://img.shields.io/github/license/flexcompute/tidy3d"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "pyelli:5",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_03_custom_fitting.html",
+      "original_sha256": "0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78"
+    },
+    {
+      "id": "pymiesim:5",
+      "url": "https://martinpdes.github.io/PyMieSim/docs/latest/workflows/inverse_fitting.html",
+      "original_sha256": "3f75caca3ba731545aabe4def664cbccfc8c73a4e2448d3e5d4da00eabd44251"
+    },
+    {
+      "id": "tidy3d:2",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/notebooks/Fitting.html",
+      "original_sha256": "0ad0184a998c5a19acb515fce2c59c3a74deaf942be017b3357353c17160642c"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dagster-0008",
+      "file": "dagster.txt",
+      "title": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+      "reported_payload_sha256": "2e3075bd37fe4d04adc60674bfb15115e6f7eca2dfe682385178e35ba9ba08ac",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 730,
+      "end_line": 817,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 756,
+      "excerpt_end_line": 791,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandera-0005",
+      "file": "pandera.txt",
+      "title": "docs/source/lazy_validation.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/lazy_validation.md",
+      "reported_payload_sha256": "8afea9a183ce4014997c4714272a32d92270be1382fa4dec329aecdd98274a90",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported": "2026-11-04T18:11:24.906756+00:00",
+      "start_line": 2476,
+      "end_line": 2572,
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "excerpt_start_line": 2477,
+      "excerpt_end_line": 2512,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "openlineage-0007",
+      "file": "openlineage.txt",
+      "title": "website/docs/spec/object-model.md",
+      "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/spec/object-model.md",
+      "reported_payload_sha256": "b5142d6e32cef4ee5389cca7a8b2b93bcddc6244881960420045223f2787635e",
+      "commit": "a5fba2187b4d34bd7b8b792b35eacf9089474486",
+      "exported": "2026-11-04T18:11:53.335664+00:00",
+      "start_line": 2928,
+      "end_line": 3046,
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "excerpt_start_line": 2933,
+      "excerpt_end_line": 2968,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

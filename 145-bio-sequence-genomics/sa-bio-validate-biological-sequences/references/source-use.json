@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-validate-biological-sequences",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "biopython:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 7769,
+      "end_line": 8802,
+      "source_label": "Doc/Tutorial/chapter_seq_objects.rst",
+      "excerpt_sha256": "af0e48d61f5f35e2b037da7d975c6ae1f6af568cdfcc3af5cca09ef41f6fdd4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biopython:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 2281,
+      "end_line": 3491,
+      "source_label": "Doc/Tutorial/chapter_seq_annot.rst",
+      "excerpt_sha256": "e2164c62b44c9a36bb45f57143cc6f6d79f8fecee548a9b27544d4848e1df9ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "Biostrings:17",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/Biostrings.txt",
+      "source_sha256": "c9608bf2637962c9ef0fb40d0beb235fb67bd075bbc7a229f4ffd0d65ce08623",
+      "start_line": 989,
+      "end_line": 1157,
+      "source_label": "man/reverseComplement.Rd",
+      "excerpt_sha256": "79485a91b8a2fc6d5b060814cfd5a77b36fc887c969281d5f72c706a2961cde2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "Biostrings:18",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/Biostrings.txt",
+      "source_sha256": "c9608bf2637962c9ef0fb40d0beb235fb67bd075bbc7a229f4ffd0d65ce08623",
+      "start_line": 4222,
+      "end_line": 4357,
+      "source_label": "R/reverseComplement.R",
+      "excerpt_sha256": "00464b6ee034b8bc2c44217c3c64cd42c6db92112871892ad9618286905e62f7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

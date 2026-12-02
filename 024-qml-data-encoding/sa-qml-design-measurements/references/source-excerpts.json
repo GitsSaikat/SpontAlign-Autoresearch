@@ -1,0 +1,84 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mitiq-0121",
+      "file": "mitiq.txt",
+      "title": "Classical Shadows Protocol with Cirq \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/shadows_tutorial.html",
+      "start_line": 29508,
+      "end_line": 29862,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 29509,
+      "excerpt_end_line": 29578,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0041",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Measurements > Combined measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/measurements.rst",
+      "start_line": 1014,
+      "end_line": 1042,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1014,
+      "excerpt_end_line": 1042,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0021",
+      "file": "mitiq.txt",
+      "title": "Observables \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/observables.html",
+      "start_line": 10334,
+      "end_line": 10525,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 10334,
+      "excerpt_end_line": 10403,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0127",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Create a QuantumTape and inspect operations and measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/architecture.rst",
+      "start_line": 3256,
+      "end_line": 3276,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 3262,
+      "excerpt_end_line": 3276,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0040",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/measurements.rst",
+      "start_line": 987,
+      "end_line": 1013,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 988,
+      "excerpt_end_line": 1013,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0113",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Dynamic quantum circuits > Collecting statistics on mid-circuit measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/dynamic_quantum_circuits.rst",
+      "start_line": 2879,
+      "end_line": 2912,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 2899,
+      "excerpt_end_line": 2912,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

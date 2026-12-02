@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-impute-social-observations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mice-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mice.txt",
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "start_line": 670,
+      "end_line": 1173,
+      "source_label": "man/mice.Rd",
+      "excerpt_sha256": "af17796ca8eaee3f909970d9b3cc927defec586ea20d4e3ff17fc4a7cf614e64",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mice-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mice.txt",
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "start_line": 1399,
+      "end_line": 1567,
+      "source_label": "man/pool.Rd",
+      "excerpt_sha256": "a35b6352270f79625f64d73572e56431d82b99720e80ab68e801acca458564e8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_label": "man/calibrate.Rd",
+      "excerpt_sha256": "30a473af9bc05f4fbad593a9d925ba135b17ece7d94f0620b99aedc8ea44126e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "40ddecb5170c62e6bf527f7a574bddc6c33cdb6695d283ed8c0a050ab7404841",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

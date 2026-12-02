@@ -1,0 +1,55 @@
+{
+  "source_pins": {
+    "legume": {
+      "requested_url": "https://legume.readthedocs.io/en/latest/",
+      "resolved_url": "https://legume.readthedocs.io/en/latest/",
+      "scope": "https://legume.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:17.351055+00:00",
+      "reported_versions": [
+        "1.0.3"
+      ]
+    },
+    "mpb": {
+      "requested_url": "https://mpb.readthedocs.io/en/latest/",
+      "resolved_url": "https://mpb.readthedocs.io/en/latest/",
+      "scope": "https://mpb.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.333917+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "legume": [],
+    "mpb": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://mpb.readthedocs.io/en/latest/License_and_Copyright/"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "mpb:2",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Tutorial/",
+      "original_sha256": "258946644e1a484065db432d84305a2f405c7ea9e88e936485a1e28604c0a9ce"
+    },
+    {
+      "id": "mpb:3",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Data_Analysis_Tutorial/",
+      "original_sha256": "92ca32c1708a1c125a88aee1fe057b599829e15fab098bcdba638e493b1bb623"
+    },
+    {
+      "id": "legume:4",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.freqs.html",
+      "original_sha256": "b0ab09de888c2d6d0456a77eba8a35068d107a089a4c693aa06abb0ad62d04c8"
+    },
+    {
+      "id": "legume:5",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.freqs_im.html",
+      "original_sha256": "c993cca344a0a5f4042ae2b49773644da36054dbfcf5a4028ccd46c46d026622"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-prevent-research-data-leakage",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pandas-0005",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 10631,
+      "end_line": 11742,
+      "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/merging.rst",
+      "title": "doc/source/user_guide/merging.rst",
+      "file": "pandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "polars-0009",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 1124,
+      "end_line": 1428,
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/transformations/joins.md",
+      "title": "docs/source/user-guide/transformations/joins.md",
+      "file": "polars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openlineage-0003",
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "start_line": 2321,
+      "end_line": 2743,
+      "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/client/python/usage.md",
+      "title": "website/docs/client/python/usage.md",
+      "file": "openlineage.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

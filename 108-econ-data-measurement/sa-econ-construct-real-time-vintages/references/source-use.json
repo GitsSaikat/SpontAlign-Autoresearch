@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-construct-real-time-vintages",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdmx1-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sdmx1.txt",
+      "source_sha256": "f05eefa622aeb1daaf3913ad680ee6b922169cb635c5337f9ae9793df36da6d6",
+      "start_line": 1257,
+      "end_line": 1793,
+      "source_label": "walkthrough.rst",
+      "excerpt_sha256": "ec0677d83cc921d59d385784ca0215212e9d21fe969630644cfc81b3da2e1b51",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmx1-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sdmx1.txt",
+      "source_sha256": "f05eefa622aeb1daaf3913ad680ee6b922169cb635c5337f9ae9793df36da6d6",
+      "start_line": 540,
+      "end_line": 1251,
+      "source_label": "sources.rst",
+      "excerpt_sha256": "32ef7b6bbcfa525aee1753e9482afedd37ee7fb285b80c32d14dea2f1b19831b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tsibble-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/tsibble.txt",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 100,
+      "end_line": 285,
+      "source_label": "README.md",
+      "excerpt_sha256": "42d854cf5059269d2944c09444327e36ce08a5bff748c9cf91a1f2c98f62def7"
+    },
+    {
+      "source_id": "tsibble-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tsibble.txt",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 494,
+      "end_line": 644,
+      "source_label": "man/tsibble.Rd",
+      "excerpt_sha256": "981741b2050a6b59afb879cc68d320bb3f61e89f6039a3e947bb0c08fb582435",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsforecast-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsforecast.txt",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 1611,
+      "end_line": 1909,
+      "source_label": "MultipleSeasonalities.ipynb",
+      "excerpt_sha256": "38d6a54af16a6971c8cb1843eb4ddda693d40b500eedf8b3c1988eff828bf185",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsforecast-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsforecast.txt",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 1374,
+      "end_line": 1605,
+      "source_label": "IntermittentData.ipynb",
+      "excerpt_sha256": "76a95a007f1430342a1f835d77a93b1492f9789946e5256c7e3deec618cb19b7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

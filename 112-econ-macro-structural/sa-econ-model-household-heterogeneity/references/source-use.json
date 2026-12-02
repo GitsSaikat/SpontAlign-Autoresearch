@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-model-household-heterogeneity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hark-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 1267,
+      "end_line": 1365,
+      "source_label": "Income_calibrations.ipynb",
+      "excerpt_sha256": "2931f2fd24c40aa73291d26d89a18eb9fa175939aee75c41602582c80a2d7264",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "source_label": "ConsumptionSavingModels.pdf",
+      "excerpt_sha256": "3827469273d0b3f346e1df4d4efad533b8efdef38b8e16f759348421d7b94bae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 140,
+      "end_line": 235,
+      "source_label": "README.md",
+      "excerpt_sha256": "2adcfbbe62172937426a32b94d7f918a7a09c3d1a8d709c9f79e6f12bd3c39b6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

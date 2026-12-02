@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-readout-measurement",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyepr-0210",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11605,
+      "end_line": 11662,
+      "source_label": "2 — Transmon coupled to a readout resonator",
+      "excerpt_sha256": "5749d652e1db0dc33dbad7f3948996895ebc5306b63d6e7eea191db4fe7bfa4c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0463",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28403,
+      "end_line": 28471,
+      "source_label": "Performing a basic measurement (Projective)",
+      "excerpt_sha256": "1b7fbcc979f3518161429167cee3a417b0c287f0b6a77b9c0eeb4206c0095801"
+    },
+    {
+      "source_id": "palace-0165",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4820,
+      "end_line": 4829,
+      "source_label": "[Single transmon with read-out resonator from [`DeviceLayout.jl`](https://aws-cqc.github.io/DeviceLayout.jl/)](#Single-transmon-with-read-out-resonator-from-[DeviceLayout.jl](https://aws-cqc.github.io/DeviceLayout.jl/))",
+      "excerpt_sha256": "40b0dfc6e666e84670dc98d6f5d65d36557660be4b09c71a6acac52a112dd771"
+    },
+    {
+      "source_id": "qutip-0465",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28552,
+      "end_line": 28620,
+      "source_label": "Obtaining measurement statistics(Projective)",
+      "excerpt_sha256": "9a26196829e5a854b48bb4eb79ea08d0ac0d9855de3f76b826fa416db523cd75",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0047",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 1052,
+      "end_line": 1055,
+      "source_label": "Example 1: fluxonium coupled to resonator",
+      "excerpt_sha256": "9db52ebb960a26feb0cb2fdeabf8941cd5fff1777c3a2dd495bb8516d82e707e"
+    },
+    {
+      "source_id": "scqubits-0051",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 1163,
+      "end_line": 1166,
+      "source_label": "Example 2: two transmons coupled to a resonator",
+      "excerpt_sha256": "b24231958d1a6e5a352f215c7c11321ba14774bfb4db2ebaacfcb55bd9bf3b1e"
+    },
+    {
+      "source_id": "kqcircuits-0054",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 2318,
+      "end_line": 2358,
+      "source_label": "kqcircuits.elements.hanger\\_resonator",
+      "excerpt_sha256": "28dbd309fd886f4076737feee0fa603fcbce592d5406276f590c6b58982526e0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

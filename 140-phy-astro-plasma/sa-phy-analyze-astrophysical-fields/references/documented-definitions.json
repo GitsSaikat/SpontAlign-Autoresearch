@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-astrophysical-fields",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "yt:8",
+      "source_sha256": "ed0a8e64e1b1fa8b1eb95a11f573b9575ad8bd2aa0b1b789d126c04e1151ef20",
+      "start_line": 2570,
+      "end_line": 3475,
+      "url": "https://github.com/yt-project/yt/blob/bfaa2d5171db362958b6ed5489d49627bcc0ed36/doc/source/analyzing/fields.rst",
+      "file": "yt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "yt:26",
+      "source_sha256": "ed0a8e64e1b1fa8b1eb95a11f573b9575ad8bd2aa0b1b789d126c04e1151ef20",
+      "start_line": 4544,
+      "end_line": 4589,
+      "url": "https://github.com/yt-project/yt/blob/bfaa2d5171db362958b6ed5489d49627bcc0ed36/doc/source/cookbook/derived_field.py",
+      "file": "yt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "xarray:17",
+      "source_sha256": "6728ab5a58fc016b78e7740d26417477f84f8a5dabb4876cca3cfcb39e4f9414",
+      "start_line": 2442,
+      "end_line": 2950,
+      "url": "https://github.com/pydata/xarray/blob/b5b5e7afdab150d0b22928f6007109bd0eb715ec/doc/user-guide/dask.md",
+      "file": "xarray.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "astropy:9",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 2972,
+      "end_line": 3020,
+      "url": "https://github.com/astropy/astropy/blob/d9643fbb5686a3f509a3486aaefdcd56b9382ecc/docs/units/constants_versions.rst",
+      "file": "astropy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "astropy:34",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3021,
+      "end_line": 3257,
+      "url": "https://github.com/astropy/astropy/blob/d9643fbb5686a3f509a3486aaefdcd56b9382ecc/docs/modeling/units.rst",
+      "file": "astropy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

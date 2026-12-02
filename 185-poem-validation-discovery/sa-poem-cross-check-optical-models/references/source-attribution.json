@@ -1,0 +1,80 @@
+{
+  "source_pins": {
+    "miepython": {
+      "requested_url": "https://miepython.readthedocs.io/en/latest/",
+      "resolved_url": "https://miepython.readthedocs.io/en/latest/",
+      "scope": "https://miepython.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.823192+00:00",
+      "reported_versions": [
+        "3.3.1"
+      ]
+    },
+    "mpb": {
+      "requested_url": "https://mpb.readthedocs.io/en/latest/",
+      "resolved_url": "https://mpb.readthedocs.io/en/latest/",
+      "scope": "https://mpb.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.333917+00:00",
+      "reported_versions": []
+    },
+    "rayflare": {
+      "requested_url": "https://rayflare.readthedocs.io/en/latest/",
+      "resolved_url": "https://rayflare.readthedocs.io/en/latest/",
+      "scope": "https://rayflare.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:41.813596+00:00",
+      "reported_versions": []
+    },
+    "tmm": {
+      "repository": "sbyrnes321/tmm",
+      "commit": "9c265c20e2c5f75b5ac46d63ab466665948eb821",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:36.174098+00:00"
+    }
+  },
+  "rights_references": {
+    "miepython": [
+      "https://github.com/scottprahl/miepython/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/miepython"
+    ],
+    "mpb": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://mpb.readthedocs.io/en/latest/License_and_Copyright/"
+    ],
+    "rayflare": [],
+    "tmm": [
+      "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/LICENSE.txt"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "tmm:3",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "original_sha256": "a8bdd61e913c826e1ca39b4714c5d828c5a7e6ae7120e686ecff37ad7292598f"
+    },
+    {
+      "id": "miepython:4",
+      "url": "https://miepython.readthedocs.io/en/latest/14_boundary_conditions.html",
+      "original_sha256": "f0625c4494bfbd63fca429c97ac727ac11d9771ace5f8cce5033ffc25e0959fc"
+    },
+    {
+      "id": "rayflare:4",
+      "url": "https://rayflare.readthedocs.io/en/latest/Examples/rcwa_tmm_validation.html",
+      "original_sha256": "18ce265b79447edb42a0242521b0e3f189af861afd8f4e84773985a2b8e356e2"
+    },
+    {
+      "id": "mpb:2",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Tutorial/",
+      "original_sha256": "258946644e1a484065db432d84305a2f405c7ea9e88e936485a1e28604c0a9ce"
+    }
+  ]
+}

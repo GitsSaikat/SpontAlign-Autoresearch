@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-derive-symbolic-theory-identities",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sympy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/sympy.txt",
+      "source_sha256": "6cca0735a4de1cb8203aa02dd8e9b1343a132fbea69416c18051f75e9e25cf37",
+      "start_line": 27,
+      "end_line": 1409,
+      "source_label": "https://docs.sympy.org/latest/guides/assumptions.html",
+      "excerpt_sha256": "9a32397f569044951b051d824af850b6b07d9ac0e96e58886185ea8c3e5149cf",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

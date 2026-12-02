@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-verify-units-and-conventions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pint:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 517,
+      "end_line": 618,
+      "source_label": "docs/user/angular_frequency.rst",
+      "excerpt_sha256": "ff1ed8de038a35b7e64d2a7cc3d799914a991e820bb85fefc9eca8260db0fd8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "source_label": "docs/user/quantity-to.rst",
+      "excerpt_sha256": "86cb1fd3052a387094e9d1f8d8790e004622abbe0ddb2e8ad04f73d292e37ff8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3021,
+      "end_line": 3257,
+      "source_label": "docs/modeling/units.rst",
+      "excerpt_sha256": "d28b1589a12b6797d20f8d6ef1d1e52b9808d5f3aecf92be783aea5a5ec8d00c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 2972,
+      "end_line": 3020,
+      "source_label": "docs/units/constants_versions.rst",
+      "excerpt_sha256": "42510d03a3c5e82d9a4e4b3c3afd0beae25f5e7179504c5633ae9e5dec6651e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/numpy.txt",
+      "source_sha256": "4af1903c37008177dff5742623070a8433c476027f451c19d9c06fd8662bce26",
+      "start_line": 2501,
+      "end_line": 2824,
+      "source_label": "doc/source/user/basics.broadcasting.rst",
+      "excerpt_sha256": "0b38a1e2cc69c686ae84c2dd2e57bc601c72108219f6cd8060cbb18b60c197f6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/numpy.txt",
+      "source_sha256": "4af1903c37008177dff5742623070a8433c476027f451c19d9c06fd8662bce26",
+      "start_line": 3266,
+      "end_line": 3441,
+      "source_label": "numpy/_core/tests/test_casting_floatingpoint_errors.py",
+      "excerpt_sha256": "b70cffdc833aa6bbe96a6aec422d81450738b31807b09b09385e17910b1f3666",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

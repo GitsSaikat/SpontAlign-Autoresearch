@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-normalize-optical-modes",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "meep:8",
+      "role": "definition",
+      "use_for": "normalize optical modes and ports",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 742,
+      "end_line": 2078,
+      "source_label": "Tutorial/Mode Decomposition - MEEP Documentation",
+      "excerpt_sha256": "ff698a1bcd16c1de4c3aef463f9f319287418b062c4feedb4ed8ab252d2179d6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meow:5",
+      "role": "definition",
+      "use_for": "normalize optical modes and ports",
+      "source_file": "sources/photonics/meow.txt",
+      "source_sha256": "c41c73664b61488e58c137a7bf8d2db32a564727cb089b477380fbf8789b24e9",
+      "start_line": 368,
+      "end_line": 1124,
+      "source_label": "mode.py",
+      "excerpt_sha256": "7c3b5216a443ee1891f6cc59ac779c9fd3e12754f347ca16f6df8ab80061a4d6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "s4:6",
+      "role": "definition",
+      "use_for": "normalize optical modes and ports",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2403,
+      "end_line": 2436,
+      "source_label": "Units & Coordinates — S4 1.1 documentation",
+      "excerpt_sha256": "cdefe6d7a22f8653c3312e9ec7318e30a0662388f93102a79fa27910668407ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sax:7",
+      "role": "definition",
+      "use_for": "normalize optical modes and ports",
+      "source_file": "sources/photonics/sax.txt",
+      "source_sha256": "2970ff3978cba18c1f6ee11d5c2d2ce77439be815f0fae6405cdb4063ba00053",
+      "start_line": 867,
+      "end_line": 1292,
+      "source_label": "multimode - sax",
+      "excerpt_sha256": "9bcd7809bc5d56d0ba2edea23e4ff5d519f65ca14c340877dc49a38cf5296d79",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

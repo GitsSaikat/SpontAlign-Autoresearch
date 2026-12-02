@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-recover-failed-data-runs",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "airflow-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/airflow.txt",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 2750,
+      "end_line": 3186,
+      "source_label": "airflow-core/docs/tutorial/taskflow.rst",
+      "excerpt_sha256": "751eefcf0af86e3674a95398ce63366cc74cbc9132854d2c87d2c946c2f7a5f5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dagster-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 135,
+      "end_line": 233,
+      "source_label": "docs/docs/deployment/execution/run-retries.md",
+      "excerpt_sha256": "c8c85580bc94fbe108a628c51773899447aabc41606f51d07538fa1a6e6b3e09",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dlt-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dlt.txt",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 2755,
+      "end_line": 2921,
+      "source_label": "docs/website/docs/general-usage/state.md",
+      "excerpt_sha256": "9be50e9ebec3f3a9a060a233d28098b945f9e9e1e4ccadfc398a41209f95f278",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

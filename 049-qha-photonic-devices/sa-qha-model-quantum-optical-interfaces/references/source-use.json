@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-quantum-optical-interfaces",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qutip-0367",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 23667,
+      "end_line": 23765,
+      "source_label": "The Floquet-Markov master equation in QuTiP",
+      "excerpt_sha256": "2b1ad6a3ca4d7a3ef231529720f4b866e3a70971b77ca5e72b9b918c785cf1e1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0348",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 22714,
+      "end_line": 22843,
+      "source_label": "Bloch-Redfield master equation in QuTiP",
+      "excerpt_sha256": "24e4486854f7956e1b4cbb4e103489f35ad6e2b0a18ec8c9b85e6e82e15fb08e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0228",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 20385,
+      "end_line": 20388,
+      "source_label": "`photon_number`",
+      "excerpt_sha256": "76e56ef0131d535137207521bfc93a5784bdfc122118c6625c640be2a7e3c378"
+    },
+    {
+      "source_id": "gdsfactory-1289",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 17749,
+      "end_line": 17795,
+      "source_label": "ge\\_detector\\_straight\\_si\\_contacts",
+      "excerpt_sha256": "a760e91a75f91a18034f8215b0c185d80a2f51a46c4347ec09bc476a76fbd70b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0169",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2363,
+      "end_line": 2367,
+      "source_label": "Does Meep support photonics inverse design?",
+      "excerpt_sha256": "0e92c6c355aa04f38d81a6d5bfd4c97c8d1202501f90c9968fca7474768805b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 106,
+      "end_line": 114,
+      "source_label": "Photonics",
+      "excerpt_sha256": "3bd652811748d59d8706fc3e0f88cfa47c428807566768243038c59a75a21c9b"
+    },
+    {
+      "source_id": "scqubits-0334",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 31250,
+      "end_line": 31258,
+      "source_label": "scqubits.io\\_utils.fileio\\_qutip",
+      "excerpt_sha256": "1cd45f332b57d3a736cbe63b2a3b023c7a075931f33ec4c03d52c5eb24cab773"
+    }
+  ]
+}

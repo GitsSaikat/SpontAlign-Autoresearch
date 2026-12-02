@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-align-spatial-biological-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "spatialdata:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/spatialdata.txt",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 2322,
+      "end_line": 2645,
+      "source_label": "src/spatialdata/transformations/ngff/ngff_coordinate_system.py",
+      "excerpt_sha256": "1765ba39d7efb50f1c613a93cc0287d8ff8553e3e3426588064e48a3644f6c3b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spatialdata:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/spatialdata.txt",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 464,
+      "end_line": 488,
+      "source_label": "docs/api/transformations.md",
+      "excerpt_sha256": "b650a38d73da6c949af7cc05e0911ce772a2efe6e5ee1a5ff91a67d30a177e5c"
+    },
+    {
+      "source_id": "squidpy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/squidpy.txt",
+      "source_sha256": "25c3505cdb3fe55c25d84c4e3f32efd9ee88c701ec364b5b10de4d05306b0ef3",
+      "start_line": 1480,
+      "end_line": 1682,
+      "source_label": "src/squidpy/experimental/pl/_qc_image.py",
+      "excerpt_sha256": "ee6a70abf98c0a6ff59c41be2d661c3b60ce95576fcca448cfd32022d925f2cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "squidpy:7",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/biology/squidpy.txt",
+      "source_sha256": "25c3505cdb3fe55c25d84c4e3f32efd9ee88c701ec364b5b10de4d05306b0ef3",
+      "start_line": 1683,
+      "end_line": 2143,
+      "source_label": "src/squidpy/experimental/im/_qc_image.py",
+      "excerpt_sha256": "0983427351ea304bf6fb526e5f8d7339c95a876c7737835d09f627131d569c0e"
+    },
+    {
+      "source_id": "napari:7",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/biology/napari.txt",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 2407,
+      "end_line": 2936,
+      "source_label": "docs/howtos/layers/image.md",
+      "excerpt_sha256": "525a9b133c0dd986f96a685dd89df0b5aa2c807701209b06b48d6f9f53eec5da"
+    },
+    {
+      "source_id": "napari:11",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/biology/napari.txt",
+      "source_sha256": "607b228d4240fda5ccf981ad364fa6600b5ec636d9b305b9e0d923c5d805bb9a",
+      "start_line": 2028,
+      "end_line": 2406,
+      "source_label": "docs/howtos/layers/tracks.md",
+      "excerpt_sha256": "ca257bced5ba5410801464e58e1c3029a715bb973b2b79fa5f0300d4c93383e8"
+    }
+  ]
+}

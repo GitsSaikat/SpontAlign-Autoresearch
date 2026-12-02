@@ -1,0 +1,64 @@
+{
+  "source_pins": {
+    "smuthi": {
+      "requested_url": "https://smuthi.readthedocs.io/en/latest/_source/01%20about/about_smuthi.html",
+      "resolved_url": "https://smuthi.readthedocs.io/en/latest/_source/01%20about/about_smuthi.html",
+      "scope": "https://smuthi.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:32.341900+00:00",
+      "reported_versions": [
+        "2.2.4"
+      ]
+    },
+    "treams": {
+      "requested_url": "https://tfp-photonics.github.io/treams/",
+      "resolved_url": "https://tfp-photonics.github.io/treams/",
+      "scope": "https://tfp-photonics.github.io/treams/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:36.069166+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "smuthi": [
+      "https://en.wikipedia.org/wiki/MIT_License"
+    ],
+    "treams": []
+  },
+  "selected_sources": [
+    {
+      "id": "smuthi:7",
+      "url": "https://smuthi.readthedocs.io/en/latest/_source/04%20examples/08_many_particles/discussion.html",
+      "original_sha256": "c151c56cd7399e5d4b120aa7c9d9582e77104e0b029c88990ed17404465ee1af"
+    },
+    {
+      "id": "smuthi:4",
+      "url": "https://smuthi.readthedocs.io/en/latest/_source/04%20examples/02_plotting_the_near_field/discussion.html",
+      "original_sha256": "38cfcceae3c92c566a7665f59c08e5095fbeb31a745882281de3f70d5950baa8"
+    },
+    {
+      "id": "smuthi:5",
+      "url": "https://smuthi.readthedocs.io/en/latest/_source/04%20examples/03_plotting_the_far_field/discussion.html",
+      "original_sha256": "6fb00d54e97cf056269aca0cb877c2fac4619e6532115038a9e308bd1786d890"
+    },
+    {
+      "id": "smuthi:8",
+      "url": "https://smuthi.readthedocs.io/en/latest/_source/04%20examples/09_multipole_decomposition/discussion.html",
+      "original_sha256": "a66fca309f2d652cfb15f2c11d5544c9a3368d7a2513f6efe80cb73cfbd5603d"
+    },
+    {
+      "id": "treams:5",
+      "url": "https://tfp-photonics.github.io/treams/notebooks/cluster.html",
+      "original_sha256": "af118be319e4debeb0f25ba98c7a4f05930d67c296767e6a3e47bee9114d478c"
+    },
+    {
+      "id": "treams:2",
+      "url": "https://tfp-photonics.github.io/treams/smatrix.html",
+      "original_sha256": "50f68eab12b7416cc46647aa8f367a5753500582ea92820fd96d905451f5bb31"
+    }
+  ]
+}

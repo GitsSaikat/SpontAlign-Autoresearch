@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-identify-causal-effects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dowhy-0017",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/dowhy.txt",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 2102,
+      "end_line": 2129,
+      "source_label": "dowhy/causal_identifier/identified_estimand.py",
+      "excerpt_sha256": "27d67325968a3fde39e31251106401665da6a99f2d6ad2ff3c91271c88ea8abd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/dowhy.txt",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 1979,
+      "end_line": 2008,
+      "source_label": "docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "excerpt_sha256": "e750d551f67ed715562e0608aabd74877f2e1e10e8951448eb1b59a30555eddc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 278,
+      "end_line": 365,
+      "source_label": "man/declare_estimator.Rd",
+      "excerpt_sha256": "3896aed4c5057c1afbe40540ff7b0222732f5c2b6979c50e5af04f2bfc9924fc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

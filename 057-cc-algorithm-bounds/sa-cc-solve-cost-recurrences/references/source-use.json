@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-solve-cost-recurrences",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lean-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/lean.txt",
+      "source_sha256": "b61477cba68b6c1572b0b6ecb99ac634063392d2f62849e12a902138fde6a5c5",
+      "start_line": 4725,
+      "end_line": 6354,
+      "source_label": "Induction, recursion and well-founded reasoning",
+      "excerpt_sha256": "691c8b30f8bdac47b455b42b81fe6ac501b3e268f9876bd0688de1e510ed1077",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/mathlib.txt",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 423,
+      "end_line": 1272,
+      "source_label": "Asymptotic reasoning lemmas",
+      "excerpt_sha256": "0b474936a3cfd8c3f0eb69d6f49c3c9d5d3602e2ba337e605277e03c18d975da",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-lead-research",
+  "definitions": [
+    {
+      "source_id": "botorch:7",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 893,
+      "end_line": 1079,
+      "url": "https://github.com/meta-pytorch/botorch/blob/77ea79169616c285938cd86fa2942b6f251bb120/docs/acquisition.md",
+      "file": "botorch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gymnasium:1",
+      "source_sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "start_line": 2225,
+      "end_line": 2310,
+      "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/docs/api/env.md",
+      "file": "gymnasium.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cuda_python:11",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 479,
+      "end_line": 549,
+      "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/examples/host_launch.py",
+      "file": "cuda_python.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

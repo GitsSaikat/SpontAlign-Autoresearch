@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-lock-design-study",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0164",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17920,
+      "end_line": 17945,
+      "source_label": "Inputting branch parameters using physical units",
+      "excerpt_sha256": "e9c5cf335ef170b4085d62bac6b1a7659e51f67128b4c57d02c39d504590a98b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1307",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 73103,
+      "end_line": 73148,
+      "source_label": "4.3.3. Simulation parameters",
+      "excerpt_sha256": "636d9ac1b22f858292d21fc641f45008c77b25820881574341e36e70f571fafd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0537",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 32087,
+      "end_line": 32137,
+      "source_label": "1.5.1. Preamble, file paths, and base simulation parameters",
+      "excerpt_sha256": "b82df67e58896126c5558a0ffe391ef49f87afa8a82fc9a3fc9069d62d67711f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0178",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5208,
+      "end_line": 5218,
+      "source_label": "[Tuning parameters](#Tuning-parameters)",
+      "excerpt_sha256": "5013b28390fcf928dfffa634b1cf0edfbc891684d670b597daf07b6a01023df3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0215",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5939,
+      "end_line": 5948,
+      "source_label": "[Resolved configuration record](#Resolved-configuration-record)",
+      "excerpt_sha256": "c6184bc84eeddd75a64a2356db85f56461aa088c5784d0f9959a7ec33002e46f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0119",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 6792,
+      "end_line": 6847,
+      "source_label": "kqcircuits.simulations.epr.example",
+      "excerpt_sha256": "70dc347a290a1ba319034b999b9c273cbc8f6107f0ec7a8b4b741af8a2fecb8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0378",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16175,
+      "end_line": 16235,
+      "source_label": "kqcircuits.simulations.export.cross\\_section.cross\\_section\\_export",
+      "excerpt_sha256": "57ac30c5014d885642c503eefbd246f1ca00d3e71bac00b4eb3f10a34d44e5ae",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

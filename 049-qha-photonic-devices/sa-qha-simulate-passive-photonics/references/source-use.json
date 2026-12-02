@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-simulate-passive-photonics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep-0380",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 16297,
+      "end_line": 16391,
+      "source_label": "Mode Decomposition",
+      "excerpt_sha256": "7ccf789b3abed9ddd5ff19f39fed6c097f2b0473ff436d8e651a23dd2dcd4406",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0127",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2121,
+      "end_line": 2126,
+      "source_label": "Why are the fields not being absorbed by the PML?",
+      "excerpt_sha256": "4b9de1f6a8d99f923bb31059839eb810b52d4c6a5b7cfa2e483672cb7a42766d"
+    },
+    {
+      "source_id": "scqubits-0047",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 1052,
+      "end_line": 1055,
+      "source_label": "Example 1: fluxonium coupled to resonator",
+      "excerpt_sha256": "9db52ebb960a26feb0cb2fdeabf8941cd5fff1777c3a2dd495bb8516d82e707e"
+    },
+    {
+      "source_id": "pyepr-0192",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11135,
+      "end_line": 11141,
+      "source_label": "Tutorial 5: Generic Junction Potential and Fluxonium EPR",
+      "excerpt_sha256": "03a9dea2c092cd7ceccdc1a54bffc939804ff3050d1365896baa6a92609d2ab9"
+    },
+    {
+      "source_id": "scqubits-0288",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 23712,
+      "end_line": 23720,
+      "source_label": "scqubits.core.fluxonium",
+      "excerpt_sha256": "271d53ae2f619ba9509ac3779447ab1362badbbc42a42d953cc16660ab63a637"
+    },
+    {
+      "source_id": "kqcircuits-0052",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 2294,
+      "end_line": 2306,
+      "source_label": "kqcircuits.elements.fluxlines",
+      "excerpt_sha256": "a6ca36982557be23e446a7ff47cd38128400497f8f2d3cb93154b3681e4d207c"
+    },
+    {
+      "source_id": "pyepr-0208",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11522,
+      "end_line": 11534,
+      "source_label": "Zero-point flux fluctuation `phi_zpf`",
+      "excerpt_sha256": "65b08736737f51e11cc05fc0ef051406b9d08952842592113c564cb666e72e52"
+    }
+  ]
+}

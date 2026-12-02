@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-curate-text-quality",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "datatrove-0005",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/datatrove.txt",
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "start_line": 1084,
+      "end_line": 1133,
+      "source_label": "examples/filter_hf_dataset.py",
+      "excerpt_sha256": "b3d7248137c0f6ed295d00618383bfbb9a80889269cd9590a669f159b689009c"
+    },
+    {
+      "source_id": "datatrove-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datatrove.txt",
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "start_line": 1711,
+      "end_line": 1945,
+      "source_label": "src/datatrove/pipeline/readers/csv.py",
+      "excerpt_sha256": "c512f649ccc81dd4d4a550a81893d3b3a5320a08847d46eff54a49806ece9d1e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_label": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "excerpt_sha256": "5fe018608f816ee2e54946ddad034cf0a1af2d61ad6cc2c54b8db7429fb74f60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 1443,
+      "end_line": 1599,
+      "source_label": "tutorials/math/2_text_preprocess.py",
+      "excerpt_sha256": "ca89258e0c60fcff9800b45bf2261c1d99a46a4f1d4e80edc0b689451f35cf4e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evidently-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 481,
+      "end_line": 1079,
+      "source_label": "examples/cookbook/descriptors.ipynb",
+      "excerpt_sha256": "91caebf4b501527420b8f80b4122f86b89e6333e2fb48c6ee3b1e2200ebfb2a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evidently-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 1749,
+      "end_line": 1874,
+      "source_label": "src/evidently/descriptors/text_match.py",
+      "excerpt_sha256": "1fd6e3f58d970084986bbee31bbd0080c917d0009a47f050ecdd5648558849d1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-interpret-molecular-vibrations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "psi4:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 4945,
+      "end_line": 5088,
+      "source_label": "doc/sphinxman/source/freq.rst",
+      "excerpt_sha256": "c130551d7af54b7a02fbf5f9cb7df0fb264314455d7c46ff2ce50c1b2d65511e"
+    },
+    {
+      "source_id": "psi4:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 2371,
+      "end_line": 3697,
+      "source_label": "doc/sphinxman/source/scf.rst",
+      "excerpt_sha256": "f0adee4238275b711180776ef4fef2da0534b2054a9842f66530c069a7d1457e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gaussian:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 4,
+      "end_line": 2751,
+      "source_label": "pages/dbfabb569b190db1f92190d918841abb53f07ae3e86f32741b0561b29374e2d6.html",
+      "excerpt_sha256": "8bcf2425e90319621b7deb05fc944645e1a9b2aafc2c15897b6b249648ee480d"
+    },
+    {
+      "source_id": "gaussian:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 4929,
+      "end_line": 7063,
+      "source_label": "pages/1d0bb19c8024daabb23d2142264e86e2a0da5a37c3df2bf692807c3ac03a4277.html",
+      "excerpt_sha256": "db11b693a5f6048fd3a8b6d0f96390d34f76816f9396cb25e35345ec899b167d"
+    },
+    {
+      "source_id": "pyscf:49",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1737,
+      "end_line": 2453,
+      "source_label": "source/user/gto.rst",
+      "excerpt_sha256": "8f1d6c0d51109eae43880bfc90a261bbcec840a334c50f714c632c48d20d1c02",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscf:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 607,
+      "end_line": 1076,
+      "source_label": "source/user/scf.rst",
+      "excerpt_sha256": "b9f0cbf82a30ebd944e0ecc3f6f31ac600e4d5d96784a9e5f2724346ab62dab1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

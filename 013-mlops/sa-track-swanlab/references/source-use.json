@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-track-swanlab",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "integrations.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "fac0e16176d6828c625f599a5fc4da723eebde7c943e4182ece2e5675251362a"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "31d0af931b97901d3d96dc0923d6dedcc961eab5b2ae7104a07e884118111029"
+    },
+    {
+      "resource": "visualization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "eee6fb4f81eac89d5abd4b37413e70ddb73348d589cb8f7e668fe3306db1651f"
+    }
+  ]
+}

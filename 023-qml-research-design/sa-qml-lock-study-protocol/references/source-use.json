@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-lock-study-protocol",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0055",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1375,
+      "end_line": 1401,
+      "source_label": "CODE EXAMPLE: Adjoint with finite shots raises DeviceError",
+      "excerpt_sha256": "02654273943b301630a381a4bc866c7bd7e0ed7a3488f34cc319bd0f627e40cb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0057",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1427,
+      "end_line": 1453,
+      "source_label": "CODE EXAMPLE: Adjoint differentiation with expectation value",
+      "excerpt_sha256": "eb5e69cf47d290b5c2e95ed8403854b413a7ed112d72cc7cbfc225aa3ea5ed22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0066",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1701,
+      "end_line": 1730,
+      "source_label": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "excerpt_sha256": "9743064bd24292c5f3806c1180536a7d6046ebb11418c0c999ce7076c95571da",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0053",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1288,
+      "end_line": 1358,
+      "source_label": "DOCUMENTATION: Unsupported gradient configurations > Adjoint differentiation",
+      "excerpt_sha256": "4417ebd9c898a214a9436683a791f23697e251461632a673afb8c3a5abaaa762",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0020",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 9908,
+      "end_line": 10333,
+      "source_label": "Executors — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "b9e79a08e5cc6b1ad2ef7f2e183645f8bec8741e97e9038121c24b6c128e0e27",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

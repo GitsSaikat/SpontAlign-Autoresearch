@@ -1,0 +1,4 @@
+interface:
+  display_name: "Train detection models"
+  short_description: "Compare object-detection or instance-segmentation hypotheses "
+  default_prompt: "Use $sa-train-detection-models to compare object-detection or instance-segmentation hypotheses with MMDetection; select retained definitions, test a tiny case and record the scientific evidence."

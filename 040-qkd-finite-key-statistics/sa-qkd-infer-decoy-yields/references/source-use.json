@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-infer-decoy-yields",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0154",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2029,
+      "end_line": 2037,
+      "source_label": "lower_bound_matrix_gain(max_num_photons: int, mus: ArrayLike) -> NDArray[np.float64]",
+      "excerpt_sha256": "d9574729c7fef18666835b803e2984e089534bdc4464067f86896259f03b128d"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0165",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2180,
+      "end_line": 2189,
+      "source_label": "BB84AsymptoticKeyRateEstimate.__init__(self, detector: Detector, number_of_decoy: int=2, **kwargs: Any) -> None",
+      "excerpt_sha256": "7627f445caaa6026acc2da1662458c9a7b2b9560f35b67a28c3dfaafc168b5b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0820",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 14040,
+      "end_line": 14051,
+      "source_label": "build_linear(nodes: int, length: float=10.0, attenuation: float=0.0002) -> nx.Graph",
+      "excerpt_sha256": "0ebc4a79d633b7d2086ba7d6bb52a898e8da11ef97ddcfd763ac26cf22d0d201",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0169",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2234,
+      "end_line": 2244,
+      "source_label": "BB84FiniteKeyRateEstimate.__init__(self, detector: Detector, number_of_pulses: int=int(1000000000000.0), number_of_decoy: int=2, **kwargs: Any) -> None",
+      "excerpt_sha256": "c88c2edf6b90f71026398b8a245f53ab723fd1c81fb21153d57e4faf5fd7a13b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1395",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 25288,
+      "end_line": 25301,
+      "source_label": "linear_range(start: float, stop: float, num_points: int) -> List[float]",
+      "excerpt_sha256": "067fdf3af193a19790d7ee8c2767b6bec92b817bbdbebeae912d36e480ad3a82",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0185",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 4276,
+      "end_line": 4324,
+      "source_label": "Alice",
+      "excerpt_sha256": "6db27942c7157b1053c7b9e6f9ed5bc1972eed150e832980a3bf72458bf9dc46"
+    },
+    {
+      "source_id": "openqkdsecurity-0033",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 3321,
+      "end_line": 3334,
+      "source_label": "Current Status",
+      "excerpt_sha256": "67bfb66158cdebac95ef1f20d1aec8e43119d384f0b2ca02c58e616ccce409af",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

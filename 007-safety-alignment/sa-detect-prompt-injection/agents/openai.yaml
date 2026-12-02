@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detect prompt injection"
+  short_description: "Detect prompt injection research workflow"
+  default_prompt: "Use $sa-detect-prompt-injection to Evaluate or integrate Prompt Guard detection at untrusted-content boundaries."

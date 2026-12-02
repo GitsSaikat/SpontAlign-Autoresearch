@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-encode-policy-rules",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfisca-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/openfisca.txt",
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "start_line": 828,
+      "end_line": 1179,
+      "source_label": "source/coding-the-legislation/legislation_parameters.md",
+      "excerpt_sha256": "23123472102dfe77ff1b56ced8de25df2473e6e81e6f3d9bffcde531139bbf8f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfisca-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/openfisca.txt",
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "start_line": 1272,
+      "end_line": 1298,
+      "source_label": "source/installation/install-country-package.md",
+      "excerpt_sha256": "af1d5d32b7c7cec3a667b82e1986ccd04f3d196ab639d449bf439968d7de8343",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

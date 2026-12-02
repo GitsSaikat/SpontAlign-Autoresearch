@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-quantize-superconducting-circuits",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyepr-0163",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10537,
+      "end_line": 10552,
+      "source_label": "The Transmon Hamiltonian",
+      "excerpt_sha256": "4b0bb92280af8578c001d51badc54b81ac5fc6e27c3477a915ce774c21593c75"
+    },
+    {
+      "source_id": "scqubits-0573",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 41076,
+      "end_line": 41096,
+      "source_label": "scqubits.core.circuit\\_utils.truncation\\_template",
+      "excerpt_sha256": "889a3d2e3167905225a392d20bb00fe124fff947053ff17e86a4a1d79dc76df8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0117",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 6760,
+      "end_line": 6770,
+      "source_label": "kqcircuits.simulations.epr.circular\\_transmon\\_single\\_island",
+      "excerpt_sha256": "3c85509ef3096deec42d95ca08e0a94c4aef1749126fceaebfa5d89430020484",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0158",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10481,
+      "end_line": 10494,
+      "source_label": "Tutorial 3: Circuit QED Parameters — Josephson Junctions, Transmons, and Unit Conversions",
+      "excerpt_sha256": "a085b00013d29c2085e3ee41e8f93c386c42add8f6482df018f69ce16990de29",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0176",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 18254,
+      "end_line": 18272,
+      "source_label": "Circuit Hamiltonian: symbolic",
+      "excerpt_sha256": "c987642630d3d2593379690b921182455760053f396c711f1e86731c34f47823"
+    },
+    {
+      "source_id": "kqcircuits-0105",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 6154,
+      "end_line": 6205,
+      "source_label": "kqcircuits.qubits.concentric\\_transmon",
+      "excerpt_sha256": "fa11301366d9b1dd3d2d8e0dc3ec589101f3b99834de4addb588c66e55f8c78c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0192",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5511,
+      "end_line": 5630,
+      "source_label": "[Running the Transmon Model with Circuit Synthesis](#Running-the-Transmon-Model-with-Circuit-Synthesis)",
+      "excerpt_sha256": "a1a2d8a7eaeace5efcf13c5c5400bee160337daf51ee7e9ec4e54068efeb7c88",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

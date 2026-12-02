@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-extract-quantum-hamiltonians",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "qutip:4",
+      "role": "definition",
+      "use_for": "convert electromagnetic modes into a validated superconducting Hamiltonian",
+      "source_file": "sources/photonics/qutip.txt",
+      "source_sha256": "268d8046d6587abaaa4c093ae7f48780591072a8ec5893fdd39a0bce6d7f8d9d",
+      "start_line": 581,
+      "end_line": 2110,
+      "source_label": "Manipulating States and Operators — QuTiP 5.3 Documentation",
+      "excerpt_sha256": "9a5dbd7089f3aa12e880bdd129ef522bc530a9f55a326b1a63409c7f3c2f1019",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "qutip:6",
+      "role": "definition",
+      "use_for": "convert electromagnetic modes into a validated superconducting Hamiltonian",
+      "source_file": "sources/photonics/qutip.txt",
+      "source_sha256": "268d8046d6587abaaa4c093ae7f48780591072a8ec5893fdd39a0bce6d7f8d9d",
+      "start_line": 271,
+      "end_line": 580,
+      "source_label": "Lindblad Master Equation Solver — QuTiP 5.3 Documentation",
+      "excerpt_sha256": "7f0894ed66c6b157899010415e7934de52ca932afbad71d8dcffb7d16bd86172",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "femwell:3",
+      "role": "definition",
+      "use_for": "convert electromagnetic modes into a validated superconducting Hamiltonian",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 382,
+      "end_line": 515,
+      "source_label": "Optical waveguide modes — Femwell",
+      "excerpt_sha256": "bd5b38d919d96fac2331d9c1173e000212b1f2fa36cd190ce3c56bad60f22af3",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

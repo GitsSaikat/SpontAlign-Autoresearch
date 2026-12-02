@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refine algorithms with cost guarantees"
+  short_description: "Refine algorithms with cost guarantees"
+  default_prompt: "Use $sa-cc-refine-verified-algorithms to preserve functional correctness and resource bounds while refining an abstract algorithm."

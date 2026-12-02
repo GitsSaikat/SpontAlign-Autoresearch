@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-transcribe-whisper",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "languages.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e655c1f33a101b40581f19d168d58dcab2de70fce4e3562a1ae972ac6517ae46"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e554ad49d6b4591ade549b91f4cf41fbfe5073fdeb6e32690e9088e93a34593d"
+    }
+  ]
+}

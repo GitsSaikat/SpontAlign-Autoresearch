@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-quantize-bitsandbytes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "memory-optimization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "95c1b71cbb4778d5b5f748b5172b97136baa60d8f313b26e50559f552a16d27c"
+    },
+    {
+      "resource": "qlora-training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "37b192fee25abd55be5ed9a779dcfea0eb6b6e1c321a2f626317db06d5000d80"
+    },
+    {
+      "resource": "quantization-formats.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3a1111385a3c1e7e57779b566e6e6e9f2349832cb75738851ee6adc829968c26"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c9fc19b6a227885b37ae5822b7f65a09c9c607d23a329e328ee0242c7d02cc3c"
+    }
+  ]
+}

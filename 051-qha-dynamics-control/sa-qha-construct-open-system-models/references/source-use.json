@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-construct-open-system-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qutip-0376",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 24080,
+      "end_line": 24216,
+      "source_label": "The Lindblad Master equation",
+      "excerpt_sha256": "1e1885cbe8364798ccb28cc722aca77f7ad02c377fc858599e043bc70cf4a7e5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0377",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 24217,
+      "end_line": 24257,
+      "source_label": "Matrix-form Lindblad solver",
+      "excerpt_sha256": "284564af0264d1a7556566e2714304203e32cad9b250beaadcfa4ee6d89551e3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0188",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 18621,
+      "end_line": 18706,
+      "source_label": "Parametric Driving",
+      "excerpt_sha256": "dd8ce7235307077e4b5ae8184ef3e6796943cce6962a469af6f92a2821583789"
+    },
+    {
+      "source_id": "meep-0074",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 1563,
+      "end_line": 1568,
+      "source_label": "Frequency-Domain Eigensolver",
+      "excerpt_sha256": "0b28f85d94fdafffffdad5984a9a0485fea64216ca056900934580a0fdc9e133",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0197",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2932,
+      "end_line": 2953,
+      "source_label": "Maxwell's Equations",
+      "excerpt_sha256": "1f91f7371314662a3ea49e75f798f1ce1f6cc13dbb69cf847291797ef943b3a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0335",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 24040,
+      "end_line": 24061,
+      "source_label": "Time-dependent Schrödinger’s equation",
+      "excerpt_sha256": "0c2d6a524c392bf38132005de22709897a84a7118fc35ca2e38c60fe3a78024d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory-0090",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 2360,
+      "end_line": 2407,
+      "source_label": "euler",
+      "excerpt_sha256": "573827d1cea0c1450bda6ba21520e72027f0fbeb07f338b7a0bcc11a71993d00",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

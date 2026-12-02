@@ -1,0 +1,34 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "openfisca-0009",
+      "file": "openfisca.txt",
+      "source_path": "source/key-concepts/reforms.md",
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/key-concepts/reforms.md",
+      "reported_payload_sha256": "16d6a36cf4e7a2a2cbc28c377d406c8d835d04359008744525598f7b6270f5da",
+      "start_line": 1369,
+      "end_line": 1386,
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "excerpt_start_line": 1369,
+      "excerpt_end_line": 1386,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "openfisca-0004",
+      "file": "openfisca.txt",
+      "source_path": "source/coding-the-legislation/legislation_parameters.md",
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/coding-the-legislation/legislation_parameters.md",
+      "reported_payload_sha256": "33e325f0daeeb37fa5c9814b153fa639f1b33543cc7927b53dcf4acf70c2fb84",
+      "start_line": 828,
+      "end_line": 1179,
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "excerpt_start_line": 828,
+      "excerpt_end_line": 877,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

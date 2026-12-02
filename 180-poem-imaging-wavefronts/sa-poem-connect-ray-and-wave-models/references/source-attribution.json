@@ -1,0 +1,74 @@
+{
+  "source_pins": {
+    "poke": {
+      "requested_url": "https://poke.readthedocs.io/en/latest/",
+      "resolved_url": "https://poke.readthedocs.io/en/latest/",
+      "scope": "https://poke.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:12.858838+00:00",
+      "reported_versions": [
+        "0.0"
+      ]
+    },
+    "rayoptics": {
+      "requested_url": "https://ray-optics.readthedocs.io/en/latest/",
+      "resolved_url": "https://ray-optics.readthedocs.io/en/latest/",
+      "scope": "https://ray-optics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:03.320551+00:00",
+      "reported_versions": [
+        "0.0.post1.dev71+ge25bc5791"
+      ]
+    },
+    "raysect": {
+      "requested_url": "https://www.raysect.org/",
+      "resolved_url": "https://www.raysect.org/",
+      "scope": "https://www.raysect.org/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:10.829386+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "poke": [],
+    "rayoptics": [
+      "https://ray-optics.readthedocs.io/en/latest/license.html"
+    ],
+    "raysect": [
+      "https://www.raysect.org/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "rayoptics:5",
+      "url": "https://ray-optics.readthedocs.io/en/latest/api/rayoptics.raytr.trace.html",
+      "original_sha256": "eabbc72706fe7eeac6bbc2983381cb669b9ea7a8b0cf26a349aa2b8a9bbedc8f"
+    },
+    {
+      "id": "rayoptics:7",
+      "url": "https://ray-optics.readthedocs.io/en/latest/api/rayoptics.optical.opticalmodel.html",
+      "original_sha256": "bc83dc6033d2bf561047d0fd935d9c1630c4edd1495ba1d4b9192cad0943cd37"
+    },
+    {
+      "id": "poke:2",
+      "url": "https://poke.readthedocs.io/en/latest/notebooks/rayfrontattributes.html",
+      "original_sha256": "b58c072a7eb19836db194c558f8287c4884d194dd2bbab9bacdbbbc2e332a08e"
+    },
+    {
+      "id": "poke:4",
+      "url": "https://poke.readthedocs.io/en/latest/notebooks/introtopolarization.html",
+      "original_sha256": "2544386c512d425bd58911b087b83a9eebed3a9ef2d20b7fca0435378416e014"
+    },
+    {
+      "id": "raysect:3",
+      "url": "https://www.raysect.org/api_reference/optical/observers.html",
+      "original_sha256": "f696a90c9e12ae173df41b2761f5095090a07a32761d3e4c3f93330628b344dc"
+    }
+  ]
+}

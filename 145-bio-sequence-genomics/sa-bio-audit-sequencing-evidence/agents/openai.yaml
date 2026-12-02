@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit sequencing evidence"
+  short_description: "Audit sequencing evidence"
+  default_prompt: "Use $sa-bio-audit-sequencing-evidence to investigate this biological question. Recover state, derive rival predictions, run a bounded informative study, challenge findings and preserve biological-unit evidence."

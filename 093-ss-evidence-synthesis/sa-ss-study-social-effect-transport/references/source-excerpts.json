@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "survey-0008",
+      "file": "survey.txt",
+      "source_path": "man/svydesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "reported_payload_sha256": "a757abb0179218ab0353cf4678502dd5de744e0b4915867a6a76116bc4c6156d",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0009",
+      "file": "survey.txt",
+      "source_path": "man/svyglm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svyglm.Rd",
+      "reported_payload_sha256": "d5dd368f813d4a654b05d18efa1267471c5b1365cb07ee83a603dc36d808a225",
+      "start_line": 1297,
+      "end_line": 1539,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1297,
+      "excerpt_end_line": 1346,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "WeightIt-0008",
+      "file": "WeightIt.txt",
+      "source_path": "vignettes/WeightIt.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/WeightIt_2.1.0.tar.gz#vignettes/WeightIt.Rmd",
+      "reported_payload_sha256": "8dc34748daee634b813d5758b90d8a5bb84795734373fcaf7cbcb99e57b8567a",
+      "start_line": 1536,
+      "end_line": 1944,
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "excerpt_start_line": 1536,
+      "excerpt_end_line": 1585,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "WeightIt-0004",
+      "file": "WeightIt.txt",
+      "source_path": "man/method_glm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/WeightIt_2.1.0.tar.gz#man/method_glm.Rd",
+      "reported_payload_sha256": "3dc61fb7850f3ad281aa4eb2be098adf29080e14f98e2fc2e5b3e8a397313cb8",
+      "start_line": 537,
+      "end_line": 868,
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "excerpt_start_line": 537,
+      "excerpt_end_line": 586,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0009",
+      "file": "marginaleffects.txt",
+      "source_path": "man/slopes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "reported_payload_sha256": "81458727986eb50579c7a3c921b3177d0ddb6b567be4a1193a715fa53c434119",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 2362,
+      "excerpt_end_line": 2411,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0004",
+      "file": "marginaleffects.txt",
+      "source_path": "man/comparisons.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/comparisons.Rd",
+      "reported_payload_sha256": "af966281505182fc8f9de9ee47aaa81fb8db5cc49158f22fd2620bce560c6cb0",
+      "start_line": 260,
+      "end_line": 1045,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 260,
+      "excerpt_end_line": 309,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

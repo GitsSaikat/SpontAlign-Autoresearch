@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-kinetic-plasmas",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "warpx:73",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/warpx.txt",
+      "source_sha256": "88bc91b579d13e4ac8001d5deea679f70b5683c62d80fc9be392152a5c281c3a",
+      "start_line": 5637,
+      "end_line": 5687,
+      "source_label": "Source/Particles/Deposition/VarianceAccumulationBuffer.H",
+      "excerpt_sha256": "569587c6aa1af75aed9784883be4fe2cb0863d9906314f9736cf9188c55154a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "warpx:72",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/warpx.txt",
+      "source_sha256": "88bc91b579d13e4ac8001d5deea679f70b5683c62d80fc9be392152a5c281c3a",
+      "start_line": 5494,
+      "end_line": 5532,
+      "source_label": "Source/Particles/Deposition/TemperatureDepositionTypes.H",
+      "excerpt_sha256": "b7f5ad20e53bd4cccc7cb80c714be9cedf291f6ef0e4104db13a77c8b58ed264"
+    },
+    {
+      "source_id": "plasmapy:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/plasmapy.txt",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 1577,
+      "end_line": 1628,
+      "source_label": "docs/particles/nuclear.rst",
+      "excerpt_sha256": "ff07486c0e515d09ec649545eab0de6b4067cdeb44fbc75b04eae91e6e8b5abb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "plasmapy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/plasmapy.txt",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 1901,
+      "end_line": 2145,
+      "source_label": "docs/notebooks/particles/ace.ipynb",
+      "excerpt_sha256": "be6964c466b89373ecb86195cb38473be8df077602f260eb5334a9e49624a656",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

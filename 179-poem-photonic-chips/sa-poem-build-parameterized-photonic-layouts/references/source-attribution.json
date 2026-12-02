@@ -1,0 +1,87 @@
+{
+  "source_pins": {
+    "gdsfactory": {
+      "requested_url": "https://gdsfactory.github.io/gdsfactory/",
+      "resolved_url": "https://gdsfactory.github.io/gdsfactory/",
+      "scope": "https://gdsfactory.github.io/gdsfactory/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.003788+00:00",
+      "reported_versions": []
+    },
+    "nazca": {
+      "requested_url": "https://nazca-design.org/",
+      "resolved_url": "https://nazca-design.org/",
+      "scope": "https://nazca-design.org/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:55.925104+00:00",
+      "reported_versions": [
+        "1.3.6"
+      ]
+    },
+    "phidl": {
+      "requested_url": "https://phidl.readthedocs.io/en/latest/",
+      "resolved_url": "https://phidl.readthedocs.io/en/latest/",
+      "scope": "https://phidl.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:03.024372+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "photonforge": {
+      "requested_url": "https://docs.flexcompute.com/projects/photonforge/en/latest/",
+      "resolved_url": "https://docs.flexcompute.com/projects/photonforge/en/latest/",
+      "scope": "https://docs.flexcompute.com/projects/photonforge/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:40.701918+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "gdsfactory": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gdsfactory"
+    ],
+    "nazca": [],
+    "phidl": [],
+    "photonforge": [
+      "https://docs.flexcompute.com/projects/photonforge/en/latest/license.html",
+      "https://docs.flexcompute.com/projects/photonforge/en/latest/third-party.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "gdsfactory:2",
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/01_references/",
+      "original_sha256": "be33dc5439e6a5bdd72e930fa8f662dd24d0dce2f3a20bc50a36ceee289fe6f6"
+    },
+    {
+      "id": "gdsfactory:7",
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/04_components_hierarchy/",
+      "original_sha256": "f47ef3f8833b09a76a2e3feb2cb3327234303c9bb12b2a45cc1b8bec05f6c5be"
+    },
+    {
+      "id": "phidl:2",
+      "url": "https://phidl.readthedocs.io/en/latest/tutorials.html",
+      "original_sha256": "9fdecadd5a6946a190e90bba03a9a9602eb20307bc390a1de4e12e75a77a3dd0"
+    },
+    {
+      "id": "photonforge:8",
+      "url": "https://docs.flexcompute.com/projects/photonforge/en/latest/examples/Optical_IO_Technology.ipynb",
+      "original_sha256": "787f0fa3c98e6d46e322485d756ec29f22a33d0fa6dae32dcad67f7b56d9399b"
+    },
+    {
+      "id": "nazca:5",
+      "url": "https://nazca-design.org/implement-a-cross-section/",
+      "original_sha256": "03d24a3e59b33ee051ee6fbd37c947c00d33a3df137e23f74343e96b502ccc75"
+    }
+  ]
+}

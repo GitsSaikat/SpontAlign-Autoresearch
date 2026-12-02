@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-financial-universes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "wrds:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/wrds.txt",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 242,
+      "end_line": 926,
+      "source_label": "wrds/sql.py",
+      "excerpt_sha256": "02d4ab5899b89bc2c54db064490de8370f9bcf7baff59f8db299e9309bb352ab",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "wrds:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/wrds.txt",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 61,
+      "end_line": 152,
+      "source_label": "README.md",
+      "excerpt_sha256": "90f16ea6a3634b40db3e6886d88fd0f87d64071294a10ec66cd53435ee1c0a1a"
+    },
+    {
+      "source_id": "french_data_library:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/french_data_library.txt",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 84,
+      "end_line": 91,
+      "source_label": "/pages/faculty/ken.french/Data_Library/six_portfolios_archive.html",
+      "excerpt_sha256": "2bb01538ce60c955a9b57067bb22a2bd72762c5f0e4d0e7564db8df67945a1af",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "french_data_library:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/french_data_library.txt",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 104,
+      "end_line": 111,
+      "source_label": "/pages/faculty/ken.french/Data_Library/six_portfolios_me_inv_archive.html",
+      "excerpt_sha256": "a3df79fbeb592ecf7732ca4b64079642a651ceab64bfec6e8c478a7822de3c4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 7563,
+      "end_line": 7760,
+      "source_label": "edgar/dates.py",
+      "excerpt_sha256": "e2e6cc393ea8c60985328a25ca933d30c94347d800f374ba6e4a0645a4700151",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 3100,
+      "end_line": 3336,
+      "source_label": "docs/13f-filings.md",
+      "excerpt_sha256": "fafea47d41a4c87fc2a3baa29c470a4c69da8d3d12e289e40bce6ad80a3e9005",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

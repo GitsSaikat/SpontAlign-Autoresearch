@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quantize with bitsandbytes"
+  short_description: "Quantize with bitsandbytes"
+  default_prompt: "Use $sa-quantize-bitsandbytes to Use bitsandbytes quantized loading, adapters, or optimizer states."

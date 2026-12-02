@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-challenge-flow-closures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openfoam:55",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 5835,
+      "end_line": 6305,
+      "url": "https://doc.cfd.direct/openfoam/user-guide-v13/turbulence",
+      "file": "openfoam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openfoam:26",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 2571,
+      "end_line": 2757,
+      "url": "https://github.com/OpenFOAM/OpenFOAM-13/blob/18870c24d21c6b982e2cdec27b2f59738cca5f90/applications/modules/XiFluid/XiModels/transport/transport.C",
+      "file": "openfoam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dedalus:26",
+      "source_sha256": "5480ce3b0b2b9f63aa3ac479408504dd4fed0f1d987f28b6ad84d9fd759c9254",
+      "start_line": 910,
+      "end_line": 929,
+      "url": "https://github.com/DedalusProject/dedalus/blob/88d9918fddd6bfaa5d0b5ba9ac167130712368f8/docs/pages/examples/images/poisson.pdf",
+      "file": "dedalus.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:12",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:21",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/sparse.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

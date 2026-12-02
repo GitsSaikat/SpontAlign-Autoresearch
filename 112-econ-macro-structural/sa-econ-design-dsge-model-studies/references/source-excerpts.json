@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "execution_status": "collected_not_executed",
+  "excerpts": [
+    {
+      "id": "dsge_jl-0004",
+      "file": "dsge_jl.txt",
+      "source_path": "DSGE_Model_Documentation_1002.pdf",
+      "url": "https://github.com/FRBNY-DSGE/DSGE.jl/blob/45c26624ec225d6d355219cde71638f6171694ad/docs/DSGE_Model_Documentation_1002.pdf",
+      "start_line": 263,
+      "end_line": 1224,
+      "source_sha256": "32b4f616ae76e8e674e7b505101a11c817608390557a77703a7ac2334455700e",
+      "excerpt_start_line": 263,
+      "excerpt_end_line": 352,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dsge_jl-0013",
+      "file": "dsge_jl.txt",
+      "source_path": "observables.jl",
+      "url": "https://github.com/FRBNY-DSGE/DSGE.jl/blob/45c26624ec225d6d355219cde71638f6171694ad/src/models/poolmodel/observables.jl",
+      "start_line": 2394,
+      "end_line": 2450,
+      "source_sha256": "32b4f616ae76e8e674e7b505101a11c817608390557a77703a7ac2334455700e",
+      "excerpt_start_line": 2394,
+      "excerpt_end_line": 2450,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dynare-0001",
+      "file": "dynare.txt",
+      "source_path": "landing-page",
+      "url": "https://www.dynare.org/manual/",
+      "start_line": 10,
+      "end_line": 233,
+      "source_sha256": "dfe6565d2e2376a11cf7bd68450789e9779d9a4be411f923625d7ba0af233886",
+      "excerpt_start_line": 65,
+      "excerpt_end_line": 154,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

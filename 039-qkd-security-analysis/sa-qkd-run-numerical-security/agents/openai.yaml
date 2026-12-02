@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run numerical QKD security analysis"
+  short_description: "Run numerical QKD security analysis"
+  default_prompt: "Use $sa-qkd-run-numerical-security to evaluate a protocol with OpenQKDsecurity while preserving bound direction and feasibility."

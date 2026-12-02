@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-construct-biochemical-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pysb:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 89,
+      "end_line": 123,
+      "source_label": "pysb/examples/expression_observables.py",
+      "excerpt_sha256": "c41d4a157fe0ae057a811d8f33a5333a5c0fad261e51bb5918e9517e92fe8196"
+    },
+    {
+      "source_id": "pysb:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 321,
+      "end_line": 376,
+      "source_label": "doc/examples/mymodel5.py",
+      "excerpt_sha256": "2131bb34d252d19abb48fba00122a109b5ad4be445926b0b39a864987b0ca7e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tellurium:16",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tellurium.txt",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 3778,
+      "end_line": 3858,
+      "source_label": "docs/_notebooks/core/parameter_scan.rst",
+      "excerpt_sha256": "499f9f0c1492c464a4c2fd2d0177c6bc1c7dabae2125fe5c80cb40f1f219ef0b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tellurium:61",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tellurium.txt",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 3736,
+      "end_line": 3777,
+      "source_label": "docs/_notebooks/core/plot2DParameterScan.rst",
+      "excerpt_sha256": "b492ec58fbc60a352f96e888ab78b6ff82fbd5fcfc444f2dbd2109f7cbfaab43",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

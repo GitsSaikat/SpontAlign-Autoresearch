@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-validate-feature-stability",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "evidently-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 481,
+      "end_line": 1079,
+      "source_label": "examples/cookbook/descriptors.ipynb",
+      "excerpt_sha256": "91caebf4b501527420b8f80b4122f86b89e6333e2fb48c6ee3b1e2200ebfb2a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evidently-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 1749,
+      "end_line": 1874,
+      "source_label": "src/evidently/descriptors/text_match.py",
+      "excerpt_sha256": "1fd6e3f58d970084986bbee31bbd0080c917d0009a47f050ecdd5648558849d1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 4402,
+      "end_line": 5427,
+      "source_label": "doc/modules/cross_validation.rst",
+      "excerpt_sha256": "42922f52cf64fc8cf593c0d6fdc349e58d5676635ebcfc76a790986968ee4b38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_label": "doc/modules/model_evaluation.rst",
+      "excerpt_sha256": "64bf054cced7be3330003e59fe9c9f130af244d1eda58752d40a1b8feeed1182",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 449,
+      "end_line": 677,
+      "source_label": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "excerpt_sha256": "532504e43d62efc100450eb242a0b30e18caafac6c3e7102459567e91018c738",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

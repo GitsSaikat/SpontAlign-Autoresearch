@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-design-multifidelity-studies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "meep-0243",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 3773,
+      "end_line": 3780,
+      "url": "https://meep.readthedocs.io/en/master/Parallel_Meep/",
+      "title": "Optimization Studies of Parallel Simulations",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0384",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16811,
+      "end_line": 16835,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.simulations.export.elmer.mesh_size_helpers.html",
+      "title": "kqcircuits.simulations.export.elmer.mesh\\_size\\_helpers",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0760",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 42281,
+      "end_line": 42363,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/device/electron_kp_jackiw_rebbi/",
+      "title": "23.13.1. Simulation",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0382",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16449,
+      "end_line": 16720,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.simulations.export.elmer.elmer_solution.html",
+      "title": "kqcircuits.simulations.export.elmer.elmer\\_solution",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-build-variational-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0036",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 884,
+      "end_line": 914,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/templates.rst",
+      "title": "CODE EXAMPLE: Parameter initialization with BasicEntanglerLayers.shape",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0038",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 940,
+      "end_line": 956,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "title": "CODE EXAMPLE: QNode with BasicEntanglerLayers",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0121",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3101,
+      "end_line": 3124,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "title": "CODE EXAMPLE: Stack compilation transforms on a QNode",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0075",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1960,
+      "end_line": 1984,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/tests/optimize/test_optimize.py",
+      "title": "CODE EXAMPLE: AdamOptimizer with step_and_cost and PauliZ expval",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mitiq-0096",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 20923,
+      "end_line": 21094,
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/pennylane-ibmq-backends.html",
+      "title": "Error mitigation with Pennylane on IBMQ backends \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mitiq-0103",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 22920,
+      "end_line": 23143,
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/simple-landscape-pennylane.html",
+      "title": "Mitigating the energy landscape of a variational circuit with Mitiq and PennyLane \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

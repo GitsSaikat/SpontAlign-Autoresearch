@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "skill": "sa-diagnose-training",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "architecture.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "89a7cc3fb0db5984f0efcf0c27fe4f7baeea0ca6191aef39303ebbe229a5d481"
+    },
+    {
+      "resource": "biomedical.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "c5b965a141853e93cbd7b58436dd35f2111a8dbbe68f3836545c2fd9988ed9bb"
+    },
+    {
+      "resource": "domain-specific.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "be8284daf1f8018ff7e87672affc5bd2cfbf69c427adb55d0821460d34f64846"
+    },
+    {
+      "resource": "experiment-loop.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "f5862d160665a44f419498e6ec8c5e208fd77e05db8550c40e57e36b356d8983"
+    },
+    {
+      "resource": "optimizers.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "dd1782af3589ce6852d872e38c29c7712e2d4b9096f524018053f0dea0246ab2"
+    },
+    {
+      "resource": "scaling-and-selection.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "5db405fdcc3797d52165171346bf3e4bbcef8c049192b13fca4d2e70277dcc03"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "9ae3348c36dd9f464c50e27d1755164b1d8b8e8e1393a3682b660ce41473958b"
+    }
+  ]
+}

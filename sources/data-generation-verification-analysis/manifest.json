@@ -1,0 +1,1577 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "anonymeter.txt",
+      "path": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "bytes": 48632,
+      "lines": 1320,
+      "sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statice/anonymeter",
+        "ref": "v1.1.0",
+        "commit": "f5c61c592e6353ed402505d7095e9a27bf1b49b9",
+        "version_identity": "v1.1.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "singling_out",
+        "linkability",
+        "inference",
+        "control_data",
+        "attack_configuration",
+        "confidence_intervals"
+      ],
+      "exported_files": [
+        "LICENSE.md",
+        "README.md",
+        "pyproject.toml",
+        "src/anonymeter/evaluators/inference_evaluator.py",
+        "src/anonymeter/evaluators/linkability_evaluator.py",
+        "src/anonymeter/evaluators/singling_out_evaluator.py",
+        "src/anonymeter/stats/confidence.py"
+      ]
+    },
+    {
+      "file": "argilla.txt",
+      "path": "sources/data-generation-verification-analysis/argilla.txt",
+      "bytes": 186438,
+      "lines": 3637,
+      "sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/argilla",
+        "ref": "v2.8.0",
+        "commit": "78cb5183f72e59857cf4da3015c42a91c3b46205",
+        "version_identity": "v2.8.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "datasets_records",
+        "questions_guidelines",
+        "suggestions_responses",
+        "metadata",
+        "vectors",
+        "task_distribution",
+        "filtering",
+        "import_export"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "argilla-frontend/LICENSE",
+        "argilla-server/LICENSE",
+        "argilla-server/pyproject.toml",
+        "docs/_source/_common/other_datasets.md",
+        "docs/_source/_common/tabs/metadata_types.md",
+        "docs/_source/_common/tabs/question_settings.md",
+        "docs/_source/practical_guides/annotate_dataset.md",
+        "docs/_source/practical_guides/collect_responses.md",
+        "docs/_source/practical_guides/create_update_dataset/vectors.md",
+        "docs/_source/practical_guides/export_dataset.md",
+        "docs/_source/practical_guides/filter_dataset.md",
+        "docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb"
+      ]
+    },
+    {
+      "file": "cleanlab.txt",
+      "path": "sources/data-generation-verification-analysis/cleanlab.txt",
+      "bytes": 158201,
+      "lines": 3299,
+      "sha256": "c903c3ca028b4d93e9f986d70bdcf83ed79682d60940293407dacbae845bf782",
+      "source_pin": {
+        "kind": "git",
+        "repository": "cleanlab/cleanlab",
+        "ref": "v2.9.0",
+        "commit": "750625747de1b26d8530954f51f0530bd0b51d3c",
+        "version_identity": "v2.9.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "datalab",
+        "label_issues",
+        "outliers",
+        "duplicates",
+        "imbalance",
+        "multiannotator",
+        "out_of_sample",
+        "reports"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/source/cleanlab/classification.rst",
+        "docs/source/cleanlab/datalab/datalab.rst",
+        "docs/source/cleanlab/datalab/internal/issue_manager/duplicate.rst",
+        "docs/source/cleanlab/datalab/internal/issue_manager/imbalance.rst",
+        "docs/source/cleanlab/experimental/label_issues_batched.rst",
+        "docs/source/cleanlab/multiannotator.rst",
+        "docs/source/cleanlab/outlier.rst",
+        "docs/source/tutorials/datalab/datalab_advanced.ipynb",
+        "docs/source/tutorials/datalab/text.ipynb",
+        "docs/source/tutorials/multiannotator.ipynb",
+        "docs/source/tutorials/outliers.ipynb",
+        "docs/source/tutorials/pred_probs_cross_val.rst",
+        "docs/source/tutorials/token_classification.ipynb",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "copulas.txt",
+      "path": "sources/data-generation-verification-analysis/copulas.txt",
+      "bytes": 57208,
+      "lines": 1848,
+      "sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/Copulas",
+        "ref": "v0.15.0",
+        "commit": "3b155bfcecf61d0d42b07f533746d3395b59327f",
+        "version_identity": "v0.15.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "univariate",
+        "selection",
+        "gaussian_copula",
+        "vine_copulas",
+        "multivariate",
+        "plots"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "copulas/multivariate/base.py",
+        "copulas/multivariate/vine.py",
+        "copulas/univariate/base.py",
+        "copulas/univariate/gaussian.py",
+        "copulas/univariate/selection.py",
+        "copulas/visualization.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "ctgan.txt",
+      "path": "sources/data-generation-verification-analysis/ctgan.txt",
+      "bytes": 39578,
+      "lines": 1130,
+      "sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/CTGAN",
+        "ref": "v0.13.0",
+        "commit": "d912585040251b715f4c22e285ca51dc500269d0",
+        "version_identity": "v0.13.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "ctgan",
+        "tvae",
+        "categorical_columns",
+        "training",
+        "sampling"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "ctgan/data_sampler.py",
+        "ctgan/data_transformer.py",
+        "ctgan/demo.py",
+        "ctgan/synthesizers/ctgan.py",
+        "ctgan/synthesizers/tvae.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "datasets.txt",
+      "path": "sources/data-generation-verification-analysis/datasets.txt",
+      "bytes": 92983,
+      "lines": 2360,
+      "sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "features",
+        "streaming",
+        "sharding",
+        "splitting",
+        "fingerprints"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "src/datasets/features/features.py",
+        "src/datasets/fingerprint.py",
+        "src/datasets/splits.py",
+        "src/datasets/streaming.py",
+        "src/datasets/utils/sharding.py"
+      ]
+    },
+    {
+      "file": "datatrove.txt",
+      "path": "sources/data-generation-verification-analysis/datatrove.txt",
+      "bytes": 87318,
+      "lines": 1945,
+      "sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datatrove",
+        "ref": "v0.10.1",
+        "commit": "1977fbb0f3c163d43cace334b073dda17fa3ef26",
+        "version_identity": "v0.10.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "readers_writers",
+        "filters",
+        "exact_dedup",
+        "url_dedup",
+        "sentence_dedup",
+        "minhash_dedup"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "examples/exact_substrings.py",
+        "examples/filter_hf_dataset.py",
+        "examples/minhash_deduplication.py",
+        "examples/sentence_deduplication.py",
+        "examples/summary_stats.py",
+        "examples/url_deduplication.py",
+        "pyproject.toml",
+        "src/datatrove/pipeline/readers/csv.py"
+      ]
+    },
+    {
+      "file": "diffprivlib.txt",
+      "path": "sources/data-generation-verification-analysis/diffprivlib.txt",
+      "bytes": 24618,
+      "lines": 661,
+      "sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "source_pin": {
+        "kind": "git",
+        "repository": "IBM/differential-privacy-library",
+        "ref": "0.6.6",
+        "commit": "5d9c9d873c99295f14b0cfb61866fafbf3cc4684",
+        "version_identity": "0.6.6",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "mechanisms",
+        "accounting",
+        "statistics",
+        "estimators",
+        "composition"
+      ],
+      "exported_files": [
+        "LICENSE.md",
+        "README.md",
+        "docs/modules/accountant.rst",
+        "docs/modules/mechanisms.rst",
+        "docs/modules/models.rst",
+        "docs/modules/tools.rst"
+      ]
+    },
+    {
+      "file": "distilabel.txt",
+      "path": "sources/data-generation-verification-analysis/distilabel.txt",
+      "bytes": 89335,
+      "lines": 1994,
+      "sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "pipelines",
+        "tasks",
+        "generators",
+        "model_integrations",
+        "prompts",
+        "structured_outputs",
+        "dialogue",
+        "preferences",
+        "scoring",
+        "filtering",
+        "export"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "docs/api/distiset.md",
+        "docs/api/models/llm/llm_gallery.md",
+        "docs/api/step/generator_step.md",
+        "docs/api/task/image_task.md",
+        "docs/sections/getting_started/quickstart.md",
+        "docs/sections/how_to_guides/advanced/pipeline_requirements.md",
+        "docs/sections/how_to_guides/advanced/structured_generation.md",
+        "examples/image_generation.py",
+        "pyproject.toml",
+        "src/distilabel/steps/filtering/minhash.py",
+        "src/distilabel/steps/formatting/dpo.py",
+        "src/distilabel/steps/tasks/quality_scorer.py",
+        "src/distilabel/utils/chat.py",
+        "src/distilabel/utils/template.py"
+      ]
+    },
+    {
+      "file": "duckdb.txt",
+      "path": "sources/data-generation-verification-analysis/duckdb.txt",
+      "bytes": 132518,
+      "lines": 3337,
+      "sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "python_api",
+        "sql_transformations",
+        "csv",
+        "json",
+        "parquet",
+        "joins",
+        "windows",
+        "constraints",
+        "transactions",
+        "plans",
+        "sampling",
+        "memory"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/stable/clients/odbc/windows.md",
+        "docs/stable/clients/python/relational_api.md",
+        "docs/stable/data/csv/overview.md",
+        "docs/stable/data/json/overview.md",
+        "docs/stable/data/parquet/overview.md",
+        "docs/stable/dev/profiling.md",
+        "docs/stable/guides/snippets/copy_in-memory_database_to_file.md",
+        "docs/stable/guides/sql_features/asof_join.md",
+        "docs/stable/sql/constraints.md",
+        "docs/stable/sql/introduction.md",
+        "docs/stable/sql/query_syntax/from.md",
+        "docs/stable/sql/samples.md",
+        "docs/stable/sql/statements/transactions.md"
+      ]
+    },
+    {
+      "file": "evaluate.txt",
+      "path": "sources/data-generation-verification-analysis/evaluate.txt",
+      "bytes": 41729,
+      "lines": 854,
+      "sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/evaluate",
+        "ref": "v0.4.6",
+        "commit": "a4fcb45252709bd07fba897afd4575735716664f",
+        "version_identity": "v0.4.6",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "metric_loading",
+        "evaluators"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "src/evaluate/evaluator/base.py",
+        "src/evaluate/loading.py"
+      ]
+    },
+    {
+      "file": "evidently.txt",
+      "path": "sources/data-generation-verification-analysis/evidently.txt",
+      "bytes": 83929,
+      "lines": 2350,
+      "sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "data_definitions",
+        "quality",
+        "drift",
+        "reference_current",
+        "text_descriptors",
+        "prediction_metrics",
+        "tests",
+        "reports"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "examples/cookbook/descriptors.ipynb",
+        "examples/cookbook/regression_preset.ipynb",
+        "examples/grafana/grafana_data_drift_dashboard/README.md",
+        "pyproject.toml",
+        "src/evidently/cli/report.py",
+        "src/evidently/core/tests.py",
+        "src/evidently/descriptors/text_match.py",
+        "src/evidently/metrics/data_quality.py",
+        "src/evidently/metrics/regression.py",
+        "src/evidently/sdk/datasets.py"
+      ]
+    },
+    {
+      "file": "faker.txt",
+      "path": "sources/data-generation-verification-analysis/faker.txt",
+      "bytes": 42921,
+      "lines": 1139,
+      "sha256": "9d3855c0de547a7a81bc316aa84e452423d530538f8c85c75a3195db3673f830",
+      "source_pin": {
+        "kind": "git",
+        "repository": "joke2k/faker",
+        "ref": "v40.44.0",
+        "commit": "685ea97a9fbb4ab36dc32ea4d318498992f7ba7e",
+        "version_identity": "v40.44.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "providers",
+        "fixtures"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE.txt",
+        "README.rst",
+        "docs/communityproviders.rst",
+        "docs/pytest-fixtures.rst"
+      ]
+    },
+    {
+      "file": "great_expectations.txt",
+      "path": "sources/data-generation-verification-analysis/great_expectations.txt",
+      "bytes": 123503,
+      "lines": 2253,
+      "sha256": "2c6a475219569041d4169e44790437564158389852c49839e6eb11d74d32d7bd",
+      "source_pin": {
+        "kind": "git",
+        "repository": "great-expectations/great_expectations",
+        "ref": "1.24.1",
+        "commit": "2f5da9ef5ab427a0c29a22047a561621cb500edc",
+        "version_identity": "1.24.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "sources",
+        "batches",
+        "expectations",
+        "suites",
+        "validation_definitions",
+        "checkpoints",
+        "custom_expectations",
+        "results",
+        "reporting",
+        "integration"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "docs/docusaurus/docs/core/configure_project_settings/configure_data_docs/configure_data_docs.md",
+        "docs/docusaurus/docs/core/connect_to_data/connect_to_data.md",
+        "docs/docusaurus/docs/core/connect_to_data/dataframes/_examples/_spark_df_data_source.py",
+        "docs/docusaurus/docs/core/customize_expectations/define_a_custom_expectation_class.md",
+        "docs/docusaurus/docs/core/define_expectations/_examples/create_an_expectation.py",
+        "docs/docusaurus/docs/core/define_expectations/_examples/retrieve_a_batch_of_test_data_pandas_default.py",
+        "docs/docusaurus/docs/core/define_expectations/define_expectations.md",
+        "docs/docusaurus/docs/core/define_expectations/organize_expectation_suites.md",
+        "docs/docusaurus/docs/core/define_expectations/retrieve_a_batch_of_test_data.md",
+        "docs/docusaurus/docs/core/introduction/introduction.mdx",
+        "docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+        "docs/docusaurus/docs/core/trigger_actions_based_on_results/run_a_checkpoint.md",
+        "docs/docusaurus/docs/reference/learn/integrations/data_pipeline_tutorial.md",
+        "great_expectations/core/expectation_validation_result.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "hypothesis.txt",
+      "path": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "bytes": 97436,
+      "lines": 2393,
+      "sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "source_pin": {
+        "kind": "git",
+        "repository": "HypothesisWorks/hypothesis",
+        "ref": "v6.170.14",
+        "commit": "255a880b2f626852a139934e7893479039db7d1e",
+        "version_identity": "v6.170.14",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "strategies",
+        "dataframes",
+        "stateful",
+        "determinism"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE.txt",
+        "README.md",
+        "hypothesis/LICENSE.txt",
+        "hypothesis/pyproject.toml",
+        "hypothesis/src/hypothesis/_settings.py",
+        "hypothesis/src/hypothesis/database.py",
+        "hypothesis/src/hypothesis/extra/numpy.py",
+        "hypothesis/src/hypothesis/stateful.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "jsonschema.txt",
+      "path": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "bytes": 69893,
+      "lines": 1811,
+      "sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "source_pin": {
+        "kind": "git",
+        "repository": "python-jsonschema/jsonschema",
+        "ref": "v4.26.0",
+        "commit": "a7277432b0f7bcd0551f6e589d30457017125df4",
+        "version_identity": "v4.26.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "drafts",
+        "validation",
+        "references",
+        "formats",
+        "custom_validators",
+        "errors"
+      ],
+      "exported_files": [
+        "COPYING",
+        "README.rst",
+        "docs/creating.rst",
+        "docs/errors.rst",
+        "docs/referencing.rst",
+        "docs/validate.rst",
+        "json/LICENSE",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "nemo_curator.txt",
+      "path": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "bytes": 129625,
+      "lines": 2839,
+      "sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "text_stages",
+        "synthetic_generation",
+        "multilingual_qa",
+        "knowledge_extraction",
+        "filtering",
+        "deduplication",
+        "distributed_execution"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "nemo_curator/stages/synthetic/qa_multilingual_synthetic.py",
+        "pyproject.toml",
+        "tutorials/audio/readspeech/extract_segments.py",
+        "tutorials/audio/single_speaker_filter/README.md",
+        "tutorials/image/getting-started/README.md",
+        "tutorials/math/2_text_preprocess.py",
+        "tutorials/math/5_deduplication.py",
+        "tutorials/slurm/retry_array.py",
+        "tutorials/synthetic/README.md",
+        "tutorials/text/README.md",
+        "tutorials/text/distributed-data-classification/README.md",
+        "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+        "tutorials/text/download-and-extract/README.md"
+      ]
+    },
+    {
+      "file": "nemo_data_designer.txt",
+      "path": "sources/data-generation-verification-analysis/nemo_data_designer.txt",
+      "bytes": 83665,
+      "lines": 1943,
+      "sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/DataDesigner",
+        "ref": "v0.10.0",
+        "commit": "4d311265a7247e8be9d9acb7c5b2991be4f59204",
+        "version_identity": "v0.10.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "schemas",
+        "dependencies",
+        "samplers",
+        "llm_columns"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/assets/recipes/code_generation/text_to_sql.py",
+        "docs/assets/recipes/plugin_development/markdown_seed_reader.py",
+        "packages/data-designer-config/src/data_designer/config/sampler_params.py",
+        "packages/data-designer-engine/src/data_designer/engine/models/recipes/base.py",
+        "pyproject.toml",
+        "scripts/check_dependency_licenses.py",
+        "scripts/generate_security_constraints.py",
+        "skills/data-designer/scripts/get_person_object_schema.py",
+        "tests_e2e/pyproject.toml"
+      ]
+    },
+    {
+      "file": "opacus.txt",
+      "path": "sources/data-generation-verification-analysis/opacus.txt",
+      "bytes": 77337,
+      "lines": 1616,
+      "sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pytorch/opacus",
+        "ref": "v1.6.0",
+        "commit": "ee79782e5478ccf0435154659c08938bdd3ba4ca",
+        "version_identity": "v1.6.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "privacy_engine",
+        "dp_sgd",
+        "gradients",
+        "clipping",
+        "noise_sampling",
+        "accounting",
+        "compatibility"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/introduction.md",
+        "opacus/grad_sample/grad_sample_module.py",
+        "opacus/optimizers/adaclipoptimizer.py",
+        "opacus/privacy_engine.py",
+        "opacus/utils/uniform_sampler.py",
+        "opacus/validators/module_validator.py",
+        "tutorials/guide_to_grad_sampler.ipynb",
+        "tutorials/guide_to_module_validator.ipynb"
+      ]
+    },
+    {
+      "file": "pandas.txt",
+      "path": "sources/data-generation-verification-analysis/pandas.txt",
+      "bytes": 642728,
+      "lines": 19517,
+      "sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pandas-dev/pandas",
+        "ref": "v3.1.1",
+        "commit": "3dcc6fbbbebc5e85dd3e83fe49b382ca7735cae1",
+        "version_identity": "v3.1.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "nullable_types",
+        "indexing",
+        "joins",
+        "grouping",
+        "reshaping",
+        "categories",
+        "strings",
+        "timestamps",
+        "missing_data",
+        "chunked_io",
+        "testing"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "doc/source/getting_started/comparison/includes/introduction.rst",
+        "doc/source/user_guide/boolean.rst",
+        "doc/source/user_guide/categorical.rst",
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/indexing.rst",
+        "doc/source/user_guide/io.rst",
+        "doc/source/user_guide/merging.rst",
+        "doc/source/user_guide/missing_data.rst",
+        "doc/source/user_guide/reshaping.rst",
+        "doc/source/user_guide/text.rst",
+        "doc/source/user_guide/timeseries.rst",
+        "pandas/testing.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "pandera.txt",
+      "path": "sources/data-generation-verification-analysis/pandera.txt",
+      "bytes": 142040,
+      "lines": 4632,
+      "sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "source_pin": {
+        "kind": "git",
+        "repository": "unionai-oss/pandera",
+        "ref": "v0.35.0",
+        "commit": "02b375ab43f39f8c5c5108695c1791fa04f99a26",
+        "version_identity": "v0.35.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "schemas",
+        "types_coercion",
+        "nullability_uniqueness",
+        "checks",
+        "custom_checks",
+        "grouped_checks",
+        "lazy_validation",
+        "errors",
+        "backends"
+      ],
+      "exported_files": [
+        "LICENSE.txt",
+        "README.md",
+        "docs/source/checks.md",
+        "docs/source/dataframe_models.md",
+        "docs/source/dataframe_schemas.md",
+        "docs/source/dtypes.md",
+        "docs/source/error_report.md",
+        "docs/source/extensions.md",
+        "docs/source/lazy_validation.md",
+        "docs/source/polars.md",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "polars.txt",
+      "path": "sources/data-generation-verification-analysis/polars.txt",
+      "bytes": 136094,
+      "lines": 3036,
+      "sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pola-rs/polars",
+        "ref": "py-2.1.0",
+        "commit": "7f902bd3ffd27ff82d14278a09a295ff2f7aed92",
+        "version_identity": "py-2.1.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "types",
+        "expressions",
+        "strings",
+        "missing_values",
+        "joins",
+        "aggregation",
+        "windows",
+        "lazy_execution",
+        "streaming",
+        "query_plans",
+        "io",
+        "testing"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/source/user-guide/concepts/data-types-and-structures.md",
+        "docs/source/user-guide/concepts/expressions-and-contexts.md",
+        "docs/source/user-guide/concepts/lazy-api.md",
+        "docs/source/user-guide/concepts/streaming.md",
+        "docs/source/user-guide/expressions/aggregation.md",
+        "docs/source/user-guide/expressions/missing-data.md",
+        "docs/source/user-guide/expressions/strings.md",
+        "docs/source/user-guide/expressions/window-functions.md",
+        "docs/source/user-guide/getting-started.md",
+        "docs/source/user-guide/io/csv.md",
+        "docs/source/user-guide/lazy/query-plan.md",
+        "docs/source/user-guide/transformations/joins.md",
+        "py-polars/LICENSE",
+        "py-polars/pyproject.toml",
+        "py-polars/src/polars/testing/asserts/frame.py",
+        "pyo3-polars/LICENSE"
+      ]
+    },
+    {
+      "file": "presidio.txt",
+      "path": "sources/data-generation-verification-analysis/presidio.txt",
+      "bytes": 74205,
+      "lines": 1955,
+      "sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "source_pin": {
+        "kind": "git",
+        "repository": "microsoft/presidio",
+        "ref": "2.2.366",
+        "commit": "211afc337241aee8bf495f282e83ef639a5d015f",
+        "version_identity": "2.2.366",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "analyzer",
+        "recognizers",
+        "context",
+        "languages",
+        "custom_patterns",
+        "anonymization",
+        "structured_data",
+        "reversible",
+        "evaluation"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "docs/analyzer/adding_recognizers.md",
+        "docs/analyzer/customizing_nlp_models.md",
+        "docs/analyzer/languages.md",
+        "docs/api/analyzer_python.md",
+        "docs/api/structured_python.md",
+        "docs/getting_started.md",
+        "docs/image-redactor/evaluating_dicom_redaction.md",
+        "docs/samples/python/example_structured.ipynb",
+        "docs/samples/python/simple_anonymization_example.py",
+        "docs/text_anonymization.md",
+        "docs/tutorial/06_context.md",
+        "docs/tutorial/12_encryption.md",
+        "presidio-analyzer/presidio_analyzer/llm_utils/examples_loader.py",
+        "presidio-analyzer/pyproject.toml",
+        "presidio-anonymizer/pyproject.toml",
+        "presidio-cli/pyproject.toml",
+        "presidio-image-redactor/pyproject.toml"
+      ]
+    },
+    {
+      "file": "pyarrow.txt",
+      "path": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "bytes": 304625,
+      "lines": 7769,
+      "sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "source_pin": {
+        "kind": "git",
+        "repository": "apache/arrow",
+        "ref": "apache-arrow-26.0.1",
+        "commit": "9e5d6978e9acf372cc989aaaf94e863fe8582c90",
+        "version_identity": "apache-arrow-26.0.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "schemas",
+        "tables",
+        "record_batches",
+        "null_nested_types",
+        "compute",
+        "parquet",
+        "scanning",
+        "partitioning",
+        "filesystems",
+        "pandas_interop"
+      ],
+      "exported_files": [
+        "LICENSE.txt",
+        "README.md",
+        "docs/source/python/api/tables.rst",
+        "docs/source/python/compute.rst",
+        "docs/source/python/data.rst",
+        "docs/source/python/dataset.rst",
+        "docs/source/python/filesystems.rst",
+        "docs/source/python/pandas.rst",
+        "docs/source/python/parquet/parquet.rst",
+        "python/pyproject.toml",
+        "r/DESCRIPTION",
+        "r/man/Dataset.Rd",
+        "r/man/FileSystem.Rd",
+        "r/man/list_compute_functions.Rd",
+        "r/man/read_parquet.Rd",
+        "r/man/record_batch.Rd",
+        "r/man/schema.Rd",
+        "r/man/table.Rd"
+      ]
+    },
+    {
+      "file": "pydantic.txt",
+      "path": "sources/data-generation-verification-analysis/pydantic.txt",
+      "bytes": 253224,
+      "lines": 8311,
+      "sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "models",
+        "strict_validation",
+        "validators",
+        "nested_objects",
+        "unions",
+        "constraints",
+        "json_parsing",
+        "json_schema",
+        "serialization",
+        "errors"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "docs/api/fields.md",
+        "docs/api/json_schema.md",
+        "docs/concepts/json.md",
+        "docs/concepts/models.md",
+        "docs/concepts/serialization.md",
+        "docs/concepts/strict_mode.md",
+        "docs/concepts/unions.md",
+        "docs/concepts/validators.md",
+        "docs/errors/validation_errors.md",
+        "pydantic-core/LICENSE",
+        "pydantic-core/pyproject.toml",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "quanteda.textmodels.txt",
+      "path": "sources/data-generation-verification-analysis/quanteda.textmodels.txt",
+      "bytes": 26715,
+      "lines": 629,
+      "sha256": "c5b94d7ee07efa6a0176884641d607921e3d2b0c9328c1ff1522c1b1b0d57100",
+      "source_pin": {
+        "kind": "cran",
+        "package": "quanteda.textmodels",
+        "version": "0.9.10",
+        "source_url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz",
+        "archive_sha256": "1182375c7b16285d748c50227c2ade54b91d9364ed8038521a98879205a01979"
+      },
+      "supported_topics": [
+        "classification",
+        "scaling",
+        "prediction"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "man/predict.textmodel_lr.Rd",
+        "man/textmodel_nb.Rd",
+        "man/textmodel_wordfish.Rd"
+      ]
+    },
+    {
+      "file": "quanteda.textstats.txt",
+      "path": "sources/data-generation-verification-analysis/quanteda.textstats.txt",
+      "bytes": 27544,
+      "lines": 688,
+      "sha256": "4ea8b1deb4c83a2ea49deffce36e45fc5574ce6b0724a1f895a2ce9d014ab8f3",
+      "source_pin": {
+        "kind": "cran",
+        "package": "quanteda.textstats",
+        "version": "0.97.2",
+        "source_url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz",
+        "archive_sha256": "36db8f7a19627983ceeefc726a3d7fe0e9ff5685597dab82e2354b4e255ff42f"
+      },
+      "supported_topics": [
+        "statistics",
+        "similarity",
+        "collocations"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/textstat_collocations.Rd",
+        "man/textstat_frequency.Rd",
+        "man/textstat_simil.Rd"
+      ]
+    },
+    {
+      "file": "quanteda.txt",
+      "path": "sources/data-generation-verification-analysis/quanteda.txt",
+      "bytes": 74604,
+      "lines": 1801,
+      "sha256": "194cfddf774d656de5eefdc259da6ca952066fa1c097068305028abcea120c6b",
+      "source_pin": {
+        "kind": "cran",
+        "package": "quanteda",
+        "version": "4.5.1",
+        "source_url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz",
+        "archive_sha256": "e12880392e72ee43b9f303114cdbbc86853ca6cc3d41c4bd30fd866812ac9c54"
+      },
+      "supported_topics": [
+        "corpus_metadata",
+        "tokens",
+        "dictionaries",
+        "weighting",
+        "collocations"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "README.md",
+        "inst/CITATION",
+        "man/corpus.Rd",
+        "man/dfm_weight.Rd",
+        "man/dictionary.Rd",
+        "man/tokens.Rd",
+        "man/tokens_compound.Rd",
+        "vignettes/quickstart.Rmd"
+      ]
+    },
+    {
+      "file": "ragas.txt",
+      "path": "sources/data-generation-verification-analysis/ragas.txt",
+      "bytes": 108956,
+      "lines": 2859,
+      "sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "evaluation_datasets",
+        "faithfulness",
+        "relevance",
+        "context_precision",
+        "context_recall",
+        "groundedness",
+        "reference_metrics",
+        "synthetic_testsets",
+        "rubrics",
+        "configuration"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/concepts/datasets.md",
+        "docs/concepts/metrics/available_metrics/answer_correctness.md",
+        "docs/concepts/metrics/available_metrics/context_precision.md",
+        "docs/concepts/metrics/available_metrics/context_recall.md",
+        "docs/concepts/metrics/available_metrics/faithfulness.md",
+        "docs/concepts/metrics/available_metrics/rubrics_based.md",
+        "docs/getstarted/quickstart.md",
+        "docs/howtos/customizations/customize_models.md",
+        "docs/references/testset_schema.md",
+        "examples/LICENSE",
+        "examples/pyproject.toml",
+        "pyproject.toml",
+        "src/ragas/metrics/collections/answer_relevancy/util.py",
+        "src/ragas/prompt/metrics/response_groundedness.py"
+      ]
+    },
+    {
+      "file": "rdt.txt",
+      "path": "sources/data-generation-verification-analysis/rdt.txt",
+      "bytes": 66639,
+      "lines": 1932,
+      "sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/RDT",
+        "ref": "v2.1.0",
+        "commit": "025ddc34f3118528fbc7ffdcafee5067a0a10c39",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "transformers",
+        "numerical",
+        "categorical",
+        "datetime",
+        "missing_values",
+        "hypertransformer",
+        "reverse_transform"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "rdt/hyper_transformer.py",
+        "rdt/transformers/categorical.py",
+        "rdt/transformers/datetime.py",
+        "rdt/transformers/null.py",
+        "rdt/transformers/numerical.py"
+      ]
+    },
+    {
+      "file": "scikit_learn.txt",
+      "path": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "bytes": 591448,
+      "lines": 14201,
+      "sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "pipelines",
+        "preprocessing",
+        "column_transformer",
+        "imputation",
+        "baselines",
+        "clustering",
+        "dimensionality",
+        "group_time_splits",
+        "tuning",
+        "calibration",
+        "metrics",
+        "leakage"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "COPYING",
+        "README.rst",
+        "doc/common_pitfalls.rst",
+        "doc/getting_started.rst",
+        "doc/modules/calibration.rst",
+        "doc/modules/clustering.rst",
+        "doc/modules/compose.rst",
+        "doc/modules/cross_validation.rst",
+        "doc/modules/decomposition.rst",
+        "doc/modules/grid_search.rst",
+        "doc/modules/impute.rst",
+        "doc/modules/model_evaluation.rst",
+        "doc/modules/preprocessing.rst",
+        "examples/calibration/plot_calibration.py",
+        "pyproject.toml",
+        "sklearn/dummy.py"
+      ]
+    },
+    {
+      "file": "scipy.txt",
+      "path": "sources/data-generation-verification-analysis/scipy.txt",
+      "bytes": 30767,
+      "lines": 767,
+      "sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "distributions",
+        "sampling",
+        "descriptives",
+        "goodness_of_fit",
+        "two_sample_tests",
+        "contingency",
+        "correlations",
+        "bootstrap",
+        "permutation",
+        "distribution_distances"
+      ],
+      "exported_files": [
+        "LICENSE.txt",
+        "README.rst",
+        "doc/source/reference/stats.sampling.rst",
+        "doc/source/tutorial/stats.rst",
+        "doc/source/tutorial/stats/plots/hinv_plot.py",
+        "doc/source/tutorial/stats/resampling.rst",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "sdmetrics.txt",
+      "path": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "bytes": 41740,
+      "lines": 1203,
+      "sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "diagnostics",
+        "quality",
+        "distributions",
+        "relationships",
+        "structure",
+        "relational",
+        "detection"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "sdmetrics/demos.py",
+        "sdmetrics/reports/diagnostic_report.py",
+        "sdmetrics/reports/multi_table/base_multi_table_report.py",
+        "sdmetrics/reports/quality_report.py",
+        "sdmetrics/single_column/statistical/category_coverage.py",
+        "sdmetrics/single_table/multi_column_pairs.py",
+        "sdmetrics/timeseries/detection.py"
+      ]
+    },
+    {
+      "file": "sdv.txt",
+      "path": "sources/data-generation-verification-analysis/sdv.txt",
+      "bytes": 99545,
+      "lines": 2821,
+      "sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDV",
+        "ref": "v2.1.0",
+        "commit": "64cc8a4539e27ca0dc933212b9ed7769bb55671f",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "metadata",
+        "single_table",
+        "relationships",
+        "sequential",
+        "constraints",
+        "conditional_sampling"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "sdv/cag/programmable_constraint.py",
+        "sdv/metadata/_single_table.py",
+        "sdv/metadata/metadata.py",
+        "sdv/multi_table/hma.py",
+        "sdv/sampling/tabular.py",
+        "sdv/sequential/par.py"
+      ]
+    },
+    {
+      "file": "sentence_transformers.txt",
+      "path": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "bytes": 157745,
+      "lines": 2835,
+      "sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "source_pin": {
+        "kind": "git",
+        "repository": "UKPLab/sentence-transformers",
+        "ref": "v6.2.0",
+        "commit": "0b6937d55981e3486caf9b64ad2664c9a9edb51d",
+        "version_identity": "v6.2.0",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "embeddings",
+        "similarity",
+        "semantic_search",
+        "paraphrase_mining",
+        "reranking",
+        "clustering",
+        "losses",
+        "evaluators",
+        "revisions",
+        "multilingual"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/cross_encoder/loss_overview.md",
+        "docs/cross_encoder/pretrained_models.md",
+        "docs/package_reference/base/evaluation.rst",
+        "docs/package_reference/util/similarity.rst",
+        "docs/quickstart.rst",
+        "examples/sentence_transformer/applications/clustering/README.md",
+        "examples/sentence_transformer/training/multilingual/README.md",
+        "examples/sentence_transformer/training/paraphrases/README.md",
+        "examples/sparse_encoder/applications/semantic_search/README.md",
+        "examples/sparse_encoder/evaluation/sparse_mse_evaluator.py",
+        "examples/sparse_encoder/evaluation/sparse_similarity_evaluator.py",
+        "pyproject.toml"
+      ]
+    },
+    {
+      "file": "simstudy.txt",
+      "path": "sources/data-generation-verification-analysis/simstudy.txt",
+      "bytes": 50453,
+      "lines": 1125,
+      "sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "source_pin": {
+        "kind": "cran",
+        "package": "simstudy",
+        "version": "0.9.2",
+        "source_url": "https://cran.r-project.org/src/contrib/simstudy_0.9.2.tar.gz",
+        "archive_sha256": "63d0bd4757ad242208c54646f5dbe74abad84da9111848577e150fbd27c5f005"
+      },
+      "supported_topics": [
+        "distributions",
+        "relationships",
+        "correlation",
+        "hierarchical",
+        "assignment",
+        "missingness",
+        "survival",
+        "examples"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/addColumns.Rd",
+        "man/defData.Rd",
+        "man/defSurv.Rd",
+        "man/genCorGen.Rd",
+        "man/genMiss.Rd",
+        "man/simstudy-package.Rd",
+        "man/trtAssign.Rd",
+        "vignettes/simstudy.Rmd"
+      ]
+    },
+    {
+      "file": "spacy.txt",
+      "path": "sources/data-generation-verification-analysis/spacy.txt",
+      "bytes": 434887,
+      "lines": 9659,
+      "sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explosion/spaCy",
+        "ref": "release-v3.8.19",
+        "commit": "3287d8d27bc0bf8239abcc68c6718fa43e5c5efc",
+        "version_identity": "release-v3.8.19",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "tokenization",
+        "sentences",
+        "entities",
+        "rule_matching",
+        "pipelines",
+        "batching",
+        "training",
+        "evaluation",
+        "serialization",
+        "languages"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "pyproject.toml",
+        "spacy/cli/evaluate.py",
+        "website/docs/usage/linguistic-features.mdx",
+        "website/docs/usage/models.mdx",
+        "website/docs/usage/processing-pipelines.mdx",
+        "website/docs/usage/rule-based-matching.mdx",
+        "website/docs/usage/saving-loading.mdx",
+        "website/docs/usage/training.mdx"
+      ]
+    },
+    {
+      "file": "statsmodels.txt",
+      "path": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "bytes": 176812,
+      "lines": 5182,
+      "sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statsmodels/statsmodels",
+        "ref": null,
+        "commit": "278ff9950636cdd4939b4055e339a8e681d79cab",
+        "version_identity": "commit:278ff9950636cdd4939b4055e339a8e681d79cab",
+        "reused_previous_checkout": true
+      },
+      "supported_topics": [
+        "regression",
+        "glm",
+        "categorical_count",
+        "robust_covariance",
+        "hypothesis_tests",
+        "diagnostics",
+        "time_series",
+        "power",
+        "multiple_testing"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE.txt",
+        "README.md",
+        "docs/source/contrasts.rst",
+        "docs/source/diagnostic.rst",
+        "docs/source/discretemod.rst",
+        "docs/source/glm.rst",
+        "docs/source/tools.rst",
+        "docs/source/tsa.rst",
+        "examples/python/ols.py",
+        "examples/python/regression_diagnostics.py",
+        "examples/python/robust_models_0.py",
+        "examples/python/tsa_dates.py",
+        "pyproject.toml",
+        "statsmodels/stats/multitest.py",
+        "statsmodels/stats/power.py"
+      ]
+    },
+    {
+      "file": "synthcity.txt",
+      "path": "sources/data-generation-verification-analysis/synthcity.txt",
+      "bytes": 146719,
+      "lines": 2820,
+      "sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "plugins",
+        "data_loaders",
+        "constraints",
+        "tabular",
+        "time_series",
+        "survival",
+        "privacy",
+        "metrics"
+      ],
+      "exported_files": [
+        "LICENSE",
+        "README.md",
+        "docs/dataloaders.rst",
+        "docs/metrics.rst",
+        "pyproject.toml",
+        "src/synthcity/metrics/eval_privacy.py",
+        "src/synthcity/plugins/core/constraints.py",
+        "src/synthcity/plugins/core/models/tabular_aim.py",
+        "src/synthcity/plugins/core/models/time_to_event/tte_survival_time_series.py",
+        "src/synthcity/plugins/core/plugin.py",
+        "src/synthcity/plugins/survival_analysis/_survival_pipeline.py",
+        "tutorials/tutorial2_benchmarks.ipynb",
+        "tutorials/tutorial3_survival_analysis.ipynb",
+        "tutorials/tutorial4_time_series.ipynb",
+        "tutorials/tutorial5_differential_privacy.ipynb",
+        "tutorials/tutorial8_hyperparameter_optimization.ipynb"
+      ]
+    },
+    {
+      "file": "synthpop.txt",
+      "path": "sources/data-generation-verification-analysis/synthpop.txt",
+      "bytes": 49854,
+      "lines": 1014,
+      "sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "synthpop",
+        "version": "1.9-3",
+        "source_url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz",
+        "archive_sha256": "65d4146e8ca5ac1236d42a89eec057291f57b1224645e958909f9539b9c54ff5"
+      },
+      "supported_topics": [
+        "methods",
+        "predictors",
+        "synthesis_order",
+        "categorical",
+        "logical_rules",
+        "missingness",
+        "utility",
+        "disclosure_risk",
+        "analysis"
+      ],
+      "exported_files": [
+        "DESCRIPTION",
+        "inst/CITATION",
+        "man/compare.Rd",
+        "man/disclosure.Rd",
+        "man/glm.synds.Rd",
+        "man/syn.Rd"
+      ]
+    },
+    {
+      "file": "transformers.txt",
+      "path": "sources/data-generation-verification-analysis/transformers.txt",
+      "bytes": 157634,
+      "lines": 3150,
+      "sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/transformers",
+        "ref": "v5.22.1",
+        "commit": "446a570e62b04a89ea001604ada7366baac2ea67",
+        "version_identity": "v5.22.1",
+        "reused_previous_checkout": false
+      },
+      "supported_topics": [
+        "tokenizers",
+        "loading_revisions",
+        "generation_pipelines",
+        "chat_templates",
+        "decoding",
+        "generation_configuration",
+        "stopping",
+        "batching",
+        "reproducibility"
+      ],
+      "exported_files": [
+        "CITATION.cff",
+        "LICENSE",
+        "README.md",
+        "docs/source/en/chat_templating.md",
+        "docs/source/en/debugging.md",
+        "docs/source/en/fast_tokenizers.md",
+        "docs/source/en/generation_features.md",
+        "docs/source/en/generation_strategies.md",
+        "docs/source/en/models.md",
+        "docs/source/en/pipeline_gradio.md",
+        "pyproject.toml",
+        "src/transformers/generation/stopping_criteria.py"
+      ]
+    }
+  ],
+  "original_archive": {
+    "path": "sources/data-generation-verification-analysis/data_generation_verification_analysis_docs.zip",
+    "sha256": "e43527cb8f1949104b6bcf10746c22b824a7ab4058c2760570a45bde95d97aa9",
+    "library_file_id": "libfile_2162916353948191b634c5e446903a4a"
+  },
+  "original_provenance": {
+    "path": "sources/data-generation-verification-analysis/coverage_and_provenance.json",
+    "sha256": "bfe88726ddc467b6e174fc5666169e3cd15848716949999648284eb5aa8a2e0d"
+  },
+  "source_pins": {
+    "path": "sources/data-generation-verification-analysis/source_pins.json",
+    "sha256": "b8d3ffcbd95b03564cdc02bd5bec3777dbf9fdaf9014807f6f4781558e3dd1e9"
+  },
+  "authored_skill_compendium": "sources/data-generation-verification-analysis/SpontAlign-Autoresearch-Data-Generation-Verification-Analysis-Skills.txt"
+}

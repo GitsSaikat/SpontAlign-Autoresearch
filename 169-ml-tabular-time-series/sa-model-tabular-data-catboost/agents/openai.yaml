@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model tabular data with CatBoost"
+  short_description: "Test tabular prediction hypotheses with CatBoost"
+  default_prompt: "Use $sa-model-tabular-data-catboost to test tabular prediction hypotheses with CatBoost; select retained definitions, test a tiny case and record the scientific evidence."

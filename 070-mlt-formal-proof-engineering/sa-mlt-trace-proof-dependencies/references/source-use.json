@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-trace-proof-dependencies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "leandojo-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/leandojo.txt",
+      "source_sha256": "34e693c08fbe86c10ac0cd29798eb71210cc8f8ca3a042b5631096aa775ed2c8",
+      "start_line": 145,
+      "end_line": 157,
+      "source_label": "docs/source/data_extraction.rst",
+      "excerpt_sha256": "9ba2b6956287d870b67668e4c214a1245623c08661b7ecdd3da32b5a38235279"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-open-quantum-dynamics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qutip:13",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 111,
+      "end_line": 469,
+      "url": "https://github.com/qutip/qutip/blob/2d2e35dea213db28ba85f737e80f64034c43786d/doc/guide/dynamics/dynamics-master.rst",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip:5",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 470,
+      "end_line": 2154,
+      "url": "https://github.com/qutip/qutip/blob/2d2e35dea213db28ba85f737e80f64034c43786d/doc/guide/guide-states.rst",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

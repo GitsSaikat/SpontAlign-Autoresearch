@@ -1,0 +1,3 @@
+# Scientific decision card: Mechanistic systems
+
+For reaction dynamics dx/dt=S*v(x,theta), verify species/compartment units, signs, nonnegativity, initial conditions and conservation vectors c with c^T*S=0 when appropriate. Choose deterministic/stochastic assumptions by physical scales and population counts. Fit identifiable parameter combinations and validate untargeted observables. For flux balance, S*v=0 and l<=v<=u define a conditional feasible set; the objective is a biological assumption, not a measurement. Check feasibility/status and alternate optima. Predicted deletion effects depend on objective/environment/model and are not experiments. Use rival networks and decisive observations rather than adding reactions until a curve fits.

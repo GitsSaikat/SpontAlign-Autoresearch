@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-validate-model-reductions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0066",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 1689,
+      "end_line": 1711,
+      "source_label": "Obtaining the Hamiltonian",
+      "excerpt_sha256": "1549c8f5e0d4791c5cfa60e91a3d14300da07f4cd895d2cf94613bc635a63f78"
+    },
+    {
+      "source_id": "pyepr-0139",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10107,
+      "end_line": 10138,
+      "source_label": "The quantum Hamiltonian and its diagonalization",
+      "excerpt_sha256": "714d2c6be6c4636437da1b4d451553d33a2c62b38d1cf335fb070f97e526dded",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0349",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 24762,
+      "end_line": 24805,
+      "source_label": "Many-body Hamiltonian for holes",
+      "excerpt_sha256": "8dcfce732a911638db15c7270dd33d3db4c7e36742d2d77ce46e6fda2964a3cd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0405",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 26939,
+      "end_line": 26988,
+      "source_label": "Calculating bulk band structures and density-of-states effective masses",
+      "excerpt_sha256": "01b815f3a3516a59e2a58cdd756d68d7dbfac9bcde6f6e941174042af510f32a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0018",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 4382,
+      "end_line": 4488,
+      "source_label": "pyEPR.calcs.hamiltonian module",
+      "excerpt_sha256": "6a0e3ca88768db7127b61d80ae16cbff74253f0fe9db59968e5913c95afa64cd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0500",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 31117,
+      "end_line": 31120,
+      "source_label": "Example: Constructing composite Hamiltonians",
+      "excerpt_sha256": "4891e73d56b51463f075e0ed7f37bb39c602711106ed3358d9353b0907cd2c0e"
+    },
+    {
+      "source_id": "scqubits-0232",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 20503,
+      "end_line": 20511,
+      "source_label": "Calculational methods related to Hamiltonian and energy spectra",
+      "excerpt_sha256": "29fa34e3b9e1f9d3be9b034f0bb944da3a7a9db5d119a33a1593481184bc9b96",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

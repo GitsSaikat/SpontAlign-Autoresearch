@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "skill": "sa-lead-research",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "resource": "agent-continuity.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "bacb8f66ad26b896173fa9c3e5053979f59704369905691246ca9dde033044b7"
+    },
+    {
+      "resource": "progress-reporting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "8cd848af07ceec6bcbd0728eb14e68246bf156001b767d4ef627424a84a21be7"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e958dd66517f9eabe1ba2f2cb554d96d00341643707ba38c83310c2a0085e6a4"
+    },
+    {
+      "source_id": "botorch:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/botorch.txt",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 893,
+      "end_line": 1079,
+      "source_label": "docs/acquisition.md",
+      "excerpt_sha256": "f14485568d30570ecd25dd11bd430386c43a0a33121742d7d20310514ef8712e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gymnasium:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/gymnasium.txt",
+      "source_sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "start_line": 2225,
+      "end_line": 2310,
+      "source_label": "docs/api/env.md",
+      "excerpt_sha256": "ac8946d36b87c934406cc444acdbadac6066134c504233c49bfae4abc87838e3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cuda_python:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/cuda_python.txt",
+      "source_sha256": "ce6e7a5262ede620559954ee05a2734b115455f94e6d23b2cb2dbcd77242f16e",
+      "start_line": 479,
+      "end_line": 549,
+      "source_label": "cuda_core/examples/host_launch.py",
+      "excerpt_sha256": "f46cfb7d558bb2d328b64c73f07334640b956df8a1c392d366aa27c18ddd77e1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

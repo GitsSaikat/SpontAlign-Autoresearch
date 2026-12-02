@@ -1,0 +1,4 @@
+interface:
+  display_name: "Execute verified Stim experiments"
+  short_description: "Execute verified Stim experiments"
+  default_prompt: "Use $sa-qec-execute-stim to Implement stabilizer-circuit sampling while preserving detector and logical semantics."

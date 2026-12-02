@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "survey-0004",
+      "file": "survey.txt",
+      "source_path": "man/calibrate.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/calibrate.Rd",
+      "reported_payload_sha256": "f4c9e14226c85aeb7d75a146ce392153dc7576152e3c37ee9e6869c59d7c1b6c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 128,
+      "excerpt_end_line": 177,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0008",
+      "file": "survey.txt",
+      "source_path": "man/svydesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "reported_payload_sha256": "a757abb0179218ab0353cf4678502dd5de744e0b4915867a6a76116bc4c6156d",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cobalt-0004",
+      "file": "cobalt.txt",
+      "source_path": "man/bal.tab.Rd",
+      "url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz#man/bal.tab.Rd",
+      "reported_payload_sha256": "2a6ceb3b93780bf3b185a264bf6763d411f7303833d890c20a0d366a6da39e6b",
+      "start_line": 394,
+      "end_line": 576,
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "excerpt_start_line": 394,
+      "excerpt_end_line": 443,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cobalt-0007",
+      "file": "cobalt.txt",
+      "source_path": "vignettes/love.plot.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz#vignettes/love.plot.Rmd",
+      "reported_payload_sha256": "b3db44c2edb29f340de7bb4007162ee7b4a22c9f56e68b9913d5a48048bc3cf0",
+      "start_line": 889,
+      "end_line": 1268,
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "excerpt_start_line": 889,
+      "excerpt_end_line": 938,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

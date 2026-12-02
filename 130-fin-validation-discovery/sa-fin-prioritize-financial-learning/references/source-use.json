@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-prioritize-financial-learning",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hark:42",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "source_label": "examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "excerpt_sha256": "d5fc9ce8825a2bb88ae2ec3f45563d96a5bfca656924a05fb6c54766be98a251",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 1114,
+      "end_line": 1755,
+      "source_label": "examples/ConsHabitModel/HabitConsumerType.ipynb",
+      "excerpt_sha256": "0304c4bbab9d7dbeb3ab1844b2401ef083abd73626aa694c1585688a77684479",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cvxpy:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/cvxpy.txt",
+      "source_sha256": "44a10ca239bcb9acd8039ce729a570401b5657c5bd0b31be80ca5b9e5693972d",
+      "start_line": 601,
+      "end_line": 606,
+      "source_label": "requirements.txt",
+      "excerpt_sha256": "e98435ea7ebe1c3ed44d79508597ebda96dbae088b4cbccb93ec8032e7baef26"
+    },
+    {
+      "source_id": "cvxpy:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/cvxpy.txt",
+      "source_sha256": "44a10ca239bcb9acd8039ce729a570401b5657c5bd0b31be80ca5b9e5693972d",
+      "start_line": 619,
+      "end_line": 660,
+      "source_label": "doc/source/api_reference/cvxpy.reductions.dcp2cone.rst",
+      "excerpt_sha256": "50cc7c3c0af4c2d3ab2c02fd0f103d254099d3b3eab3e171a56aca9311b26e29"
+    },
+    {
+      "source_id": "arch:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 1879,
+      "end_line": 7409,
+      "source_label": "arch/univariate/volatility.py",
+      "excerpt_sha256": "bb8e6397f20bee88890643bd045ebe0eeb9c32b64981708861b6f97ff8f72b7a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 9489,
+      "end_line": 9848,
+      "source_label": "examples/univariate_volatility_forecasting.ipynb",
+      "excerpt_sha256": "0ad139c6033abe3d5d3fb679afc727e255892e26e08fdc766865c72716f62c6a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

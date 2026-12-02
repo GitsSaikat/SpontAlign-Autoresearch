@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-choose-electronic-structure-methods",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyscf:37",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1301,
+      "end_line": 1530,
+      "source_label": "source/user/dft.rst",
+      "excerpt_sha256": "776131f1de4f38a1293b3148aeb93d5a95db591c0cc0e7565b81eeba6dd43d05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscf:39",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1077,
+      "end_line": 1300,
+      "source_label": "source/user/cc.rst",
+      "excerpt_sha256": "78e7d9e714da72d412daba4b60b349e3f743c627e42700779583a91bae680025",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 4574,
+      "end_line": 4944,
+      "source_label": "doc/sphinxman/source/basissets.rst",
+      "excerpt_sha256": "bd51fab233830db9441388aa233572bc00c0f7251cf2098d5f73238cdad773e2"
+    },
+    {
+      "source_id": "psi4:21",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 5741,
+      "end_line": 5805,
+      "source_label": "samples/basis-ecp/input.dat",
+      "excerpt_sha256": "f3df46fc84bac257f9c8e588e75e343258d679bc1fd4400763bded7bcc3ddc09"
+    },
+    {
+      "source_id": "basis_set_exchange:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/basis_set_exchange.txt",
+      "source_sha256": "97fa48723b0ccd268b7b22d382b22b7432cfd73c9c7070cd395ca02e63ffcb26",
+      "start_line": 512,
+      "end_line": 1292,
+      "source_label": "basis_set_exchange/api.py",
+      "excerpt_sha256": "2ecf5b2ae23401e5810b32ba7a9dbabce08746097fb636ffab45b982cb969db8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "basis_set_exchange:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/basis_set_exchange.txt",
+      "source_sha256": "97fa48723b0ccd268b7b22d382b22b7432cfd73c9c7070cd395ca02e63ffcb26",
+      "start_line": 1293,
+      "end_line": 1458,
+      "source_label": "basis_set_exchange/references.py",
+      "excerpt_sha256": "df4e5278205cb81f1c672e5ca68d3c3e1e12bab5c6a3cf9e1a6c5d593e406478",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-engineer-financial-measures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "linearmodels:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2211,
+      "end_line": 2493,
+      "source_label": "doc/source/asset-pricing/mathematical-detail.txt",
+      "excerpt_sha256": "3f0e6ea36204d0c66ecaeacc0689a50f1fdff5bb4590100e06a9a8ba855c2c42",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2506,
+      "end_line": 2751,
+      "source_label": "examples/asset-pricing_examples.ipynb",
+      "excerpt_sha256": "e8d27b6be041bf8329b651da0c8de7880e03d552416e28ae7554d6f005defc12",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 161,
+      "end_line": 231,
+      "source_label": "man/Return.read.Rd",
+      "excerpt_sha256": "5e23776543146028f0d6737832f877834da83aa9fcfe6972eab8b44cac07fda4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 244,
+      "end_line": 302,
+      "source_label": "man/Return.clean.Rd",
+      "excerpt_sha256": "a68595d77fafa74a0ef8eef71a9e824cb1eef83c5eff3e808b0b29f96d459718",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "highfrequency:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/highfrequency.txt",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5464,
+      "end_line": 5703,
+      "source_label": "man/getLiquidityMeasures.Rd",
+      "excerpt_sha256": "eb84ea58362bc93a4fe9d8f3e9549d9c6e93ff31f404bd5e33390c72d7a9950f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "highfrequency:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/highfrequency.txt",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5716,
+      "end_line": 6139,
+      "source_label": "R/liquidityMeasures.R",
+      "excerpt_sha256": "aac9ded1263f721a289c26e7f3367ccfa5dbb68bcdbcee1a9ce495d0981e2b34",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

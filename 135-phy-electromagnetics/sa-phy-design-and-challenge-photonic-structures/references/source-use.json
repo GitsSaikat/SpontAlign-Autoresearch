@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-and-challenge-photonic-structures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep:78",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 3246,
+      "end_line": 3604,
+      "source_label": "python/examples/adjoint_optimization/binary_grating_levelset.py",
+      "excerpt_sha256": "55399251a940f0e8c538be80236ee61c9cb72f83bd378167cafe39179bf6f527",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep:80",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 4175,
+      "end_line": 4593,
+      "source_label": "python/examples/adjoint_optimization/multilayer_opt.py",
+      "excerpt_sha256": "c93cb9f024c8da416d3cc3fff4356fe26d5d6e145ea81c293bcb296cd5cfb982",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jax:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/jax.txt",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 2521,
+      "end_line": 3073,
+      "source_label": "docs/notebooks/autodiff_remat.md",
+      "excerpt_sha256": "e7da81d1c0037a8d5428e9a3d7e7140ffd355f12939f211ded99f3efd43a6193",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jax:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/jax.txt",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 1578,
+      "end_line": 1769,
+      "source_label": "docs/201/precision.md",
+      "excerpt_sha256": "fd039d9e7c1edfa922b6c3b2319cf82ee4547e4e3b353a3d125fa279ade5ead2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-validate-quantum-constraints",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openqkdsecurity-0024",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1419,
+      "end_line": 1544,
+      "url": "https://github.com/Optical-Quantum-Communication-Theory/openQKDsecurity/blob/f952c355b49bbfcfcdd9571e2e6ca396ffe87b4d/OpenQKDSecurity_Version_2_User_Guide.pdf",
+      "title": "3.2.8 Math Solver Modules",
+      "file": "openqkdsecurity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-1420",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 25659,
+      "end_line": 25691,
+      "url": "https://github.com/qosst/qosst-sim/blob/5e4d3f39c3095070aaa7e88edbe718dee4823803/qosst_sim/simulator/simulator.py",
+      "title": "Simulator.covariance(self) -> Tuple[float, float, float]",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence-0531",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 9594,
+      "end_line": 9602,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/sequence/kernel/quantum_manager/fock_density_matrix.py",
+      "title": "class QuantumManagerDensityFock",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence-0522",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 9464,
+      "end_line": 9474,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/sequence/kernel/quantum_manager/density_matrix.py",
+      "title": "QuantumManagerDensity.new(self, state: OneDimensionInput | TwoDimensionInput=((1 + 0j, 0j), (0j, 0j))) -> int",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openqkdsecurity-0021",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1131,
+      "end_line": 1175,
+      "url": "https://github.com/Optical-Quantum-Communication-Theory/openQKDsecurity/blob/f952c355b49bbfcfcdd9571e2e6ca396ffe87b4d/OpenQKDSecurity_Version_2_User_Guide.pdf",
+      "title": "3.2.5 Description Modules",
+      "file": "openqkdsecurity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openqkdsecurity-0008",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 183,
+      "end_line": 334,
+      "url": "https://github.com/Optical-Quantum-Communication-Theory/openQKDsecurity/blob/f952c355b49bbfcfcdd9571e2e6ca396ffe87b4d/OpenQKDSecurity_Version_2_User_Guide.pdf",
+      "title": "2.1 Basic Layout",
+      "file": "openqkdsecurity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

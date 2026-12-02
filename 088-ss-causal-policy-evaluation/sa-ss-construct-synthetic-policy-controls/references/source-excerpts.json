@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "synthdid-0009",
+      "file": "synthdid.txt",
+      "source_path": "vignettes/synthdid.Rmd",
+      "url": "https://github.com/synth-inference/synthdid/blob/70c1ce3eac58e28c30b67435ca377bb48baa9b8a/vignettes/synthdid.Rmd",
+      "reported_payload_sha256": "9db8a8077dbd93597140b9dca5f65dee0647d5ee9992871bab4756193c5184bb",
+      "start_line": 471,
+      "end_line": 939,
+      "source_sha256": "a5ede139c2fb24a2ca533a3f8523aaebf4a1ffaea06414a31950096eb5d0b82e",
+      "excerpt_start_line": 471,
+      "excerpt_end_line": 520,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthdid-0006",
+      "file": "synthdid.txt",
+      "source_path": "man/synthdid_estimate.Rd",
+      "url": "https://github.com/synth-inference/synthdid/blob/70c1ce3eac58e28c30b67435ca377bb48baa9b8a/man/synthdid_estimate.Rd",
+      "reported_payload_sha256": "098614d97ab4bb03badd61d9f449982e34630c52d75cb445eba7a7a7676a4cb5",
+      "start_line": 237,
+      "end_line": 315,
+      "source_sha256": "a5ede139c2fb24a2ca533a3f8523aaebf4a1ffaea06414a31950096eb5d0b82e",
+      "excerpt_start_line": 237,
+      "excerpt_end_line": 286,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0012",
+      "file": "fixest.txt",
+      "source_path": "vignettes/collinearity.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#vignettes/collinearity.Rmd",
+      "reported_payload_sha256": "3cc0a40e033c984330767edb9be34cff38705102bf6ffe1172ce348fdfc6f72f",
+      "start_line": 2809,
+      "end_line": 3658,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 2809,
+      "excerpt_end_line": 2858,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0005",
+      "file": "fixest.txt",
+      "source_path": "man/feglm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feglm.Rd",
+      "reported_payload_sha256": "8c8b3628b34710f33e81f9686f9e72772c80ae77950829c4a8071dbfffd5da88",
+      "start_line": 368,
+      "end_line": 1115,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 368,
+      "excerpt_end_line": 417,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

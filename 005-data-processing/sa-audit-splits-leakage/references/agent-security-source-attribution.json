@@ -1,0 +1,160 @@
+{
+  "source_pins": {
+    "pytorch_geometric": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pyg-team/pytorch_geometric.git",
+        "commit": "d1f2f8642387b6e0563d6aee227c39130746c738",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "2.9.0",
+        "declared_versions": {
+          "pyproject.toml": "2.9.0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:30.473705+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/pyg-team/pytorch_geometric/blob/d1f2f8642387b6e0563d6aee227c39130746c738/pyproject.toml",
+            "component": "main",
+            "sha256": "61e83d1f1ddfaa364ac5403dcd6e7e72779aaa7ed0f1c7f8538b086ee8cd7e2e",
+            "git_object_id": "7e1d84a2014ab15f2b09596c9c424532cee5a234",
+            "retrieved_at": "2026-11-06T20:27:30.890822+00:00",
+            "original": "originals/pytorch_geometric/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ],
+    "river": [
+      {
+        "component": "main",
+        "repository": "https://github.com/online-ml/river.git",
+        "commit": "4768de0579f977315e65cd23ee658534c1d62c26",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.26.1",
+        "declared_versions": {
+          "pyproject.toml": "0.26.1"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:27.351927+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/pyproject.toml",
+            "component": "main",
+            "sha256": "834115891407eb28c87fcb23870162c607809a060382d029e25328c48612d75a",
+            "git_object_id": "8ac05cfabca7e4ed23e35fd09601d546b018acc5",
+            "retrieved_at": "2026-11-06T20:27:27.943043+00:00",
+            "original": "originals/river/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ],
+    "xgboost": [
+      {
+        "component": "main",
+        "repository": "https://github.com/dmlc/xgboost.git",
+        "commit": "ee6432316f56b4fb96a9787ef7c6463953830126",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "python-package/pyproject.toml": "3.5.0-dev"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:16.126314+00:00",
+        "package_metadata": {
+          "python-package/pyproject.toml": {
+            "path": "python-package/pyproject.toml",
+            "url": "https://github.com/dmlc/xgboost/blob/ee6432316f56b4fb96a9787ef7c6463953830126/python-package/pyproject.toml",
+            "component": "main",
+            "sha256": "fbef441c4526a6f50c5d7afa95f22322fa43e509c6aa983a92c6e1c13b4c7fa1",
+            "git_object_id": "f70d5671773ad16c54f87d3e5f3a1daec098e0e3",
+            "retrieved_at": "2026-11-06T20:27:16.800250+00:00",
+            "original": "originals/xgboost/main/python-package/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "pytorch_geometric": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/pyg-team/pytorch_geometric/blob/d1f2f8642387b6e0563d6aee227c39130746c738/CITATION.cff",
+        "component": "main",
+        "sha256": "5b2587fc634c61ee6ab6dd57a79ff7684ba428a27dd36cee3385720ea948e0de",
+        "git_object_id": "1e0b091de99afe681d2fb5fe82ddf5a5227ecee0",
+        "retrieved_at": "2026-11-06T20:27:30.875643+00:00",
+        "original": "originals/pytorch_geometric/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pyg-team/pytorch_geometric/blob/d1f2f8642387b6e0563d6aee227c39130746c738/LICENSE",
+        "component": "main",
+        "sha256": "89cfb6edc309735916a0c1189dccf761add4af6062ddb34b5a26f60d3efadfea",
+        "git_object_id": "1f622cff1ea1df457a7a99aff1e2b875e112604d",
+        "retrieved_at": "2026-11-06T20:27:30.883926+00:00",
+        "original": "originals/pytorch_geometric/main/LICENSE"
+      }
+    ],
+    "river": [
+      {
+        "path": "CITATION.bib",
+        "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/CITATION.bib",
+        "component": "main",
+        "sha256": "db4f3aed5f077a9018f7ad6924f49e95290d94d08502a0093255f704c134d011",
+        "git_object_id": "bb94fafcc2f78c734df228afde6c56f012e28c0d",
+        "retrieved_at": "2026-11-06T20:27:27.931452+00:00",
+        "original": "originals/river/main/CITATION.bib"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/LICENSE",
+        "component": "main",
+        "sha256": "e87f2c8f1ba611702af10cba745e6ceb773d32310135ed55aa2722c55dd0d077",
+        "git_object_id": "c3a351f973d0b1b38eadc6ae72917bfc5ce24f8e",
+        "retrieved_at": "2026-11-06T20:27:27.937145+00:00",
+        "original": "originals/river/main/LICENSE"
+      }
+    ],
+    "xgboost": [
+      {
+        "path": "CITATION",
+        "url": "https://github.com/dmlc/xgboost/blob/ee6432316f56b4fb96a9787ef7c6463953830126/CITATION",
+        "component": "main",
+        "sha256": "722bc853dbf566d65e6b85654533cf6b0c9abb415cb16bcb481fc793a8a8da9d",
+        "git_object_id": "b2acce7c13fefca35343c788f46bd2952c09794f",
+        "retrieved_at": "2026-11-06T20:27:16.777036+00:00",
+        "original": "originals/xgboost/main/CITATION"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/dmlc/xgboost/blob/ee6432316f56b4fb96a9787ef7c6463953830126/LICENSE",
+        "component": "main",
+        "sha256": "b96f9cead5f4ea4c0a217bd9d879427443a353598fb72694f2d8c4428b53a6af",
+        "git_object_id": "90c0ff9368463913b3dd7cb155578fdc78477adc",
+        "retrieved_at": "2026-11-06T20:27:16.787950+00:00",
+        "original": "originals/xgboost/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "pytorch_geometric:5",
+    "pytorch_geometric:13",
+    "pytorch_geometric:14",
+    "pytorch_geometric:33",
+    "river:2",
+    "xgboost:4",
+    "xgboost:9"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

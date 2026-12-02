@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-perturbation-responses",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pertpy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pertpy.txt",
+      "source_sha256": "965d64671b172a43f20dead8fb8b96ecc89afddae80f2edfe2a505e0f4462b64",
+      "start_line": 540,
+      "end_line": 874,
+      "source_label": "src/pertpy/tools/_distances/_distance_tests.py",
+      "excerpt_sha256": "da9120368e8e524834e94b2c4b21ffdec5f575ab003c4ee98147c81ed7cef081",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pertpy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pertpy.txt",
+      "source_sha256": "965d64671b172a43f20dead8fb8b96ecc89afddae80f2edfe2a505e0f4462b64",
+      "start_line": 1598,
+      "end_line": 3230,
+      "source_label": "src/pertpy/tools/_distances/_distances.py",
+      "excerpt_sha256": "fe3bc69e22e8ed34cd57dfc36d5371f6379007fafbef21e1fcf8a8aa530868d5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 318,
+      "end_line": 549,
+      "source_label": "docs/user_guide/background/differential_expression.md",
+      "excerpt_sha256": "c4f9fe4d3c21b8a99e00b40084270c4237346ca4d1faf4300a9765ef125bc2f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 46,
+      "end_line": 90,
+      "source_label": "docs/user_guide/use_case/scvi_criticism.md",
+      "excerpt_sha256": "8bf5e85ffb5061fdd5a1d43ebfd7997697cd6998ee33c14a8f802ff37ca5ce0c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "339987699ff8c7b7ede93f172a474313def5bba297197ce4573c5ab27f5dc1b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "d2081903272feb3a18c441c46eac0af418f16dc7a09bcb9afc744f236fc07be2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

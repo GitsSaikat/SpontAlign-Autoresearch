@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-estimate-chemical-trajectory-observables",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mdanalysis:28",
+      "source_sha256": "227ee622db11f6387640fa2c31e6e19cd40ce35ad3cce33a16a9e635f20eba5d",
+      "start_line": 4196,
+      "end_line": 4363,
+      "url": "https://github.com/MDAnalysis/UserGuide/blob/b20b22d2b050238436c76df0f984be7827854bce/doc/source/examples/analysis/trajectory_similarity/harmonic_ensemble_similarity.ipynb",
+      "file": "mdanalysis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdanalysis:31",
+      "source_sha256": "227ee622db11f6387640fa2c31e6e19cd40ce35ad3cce33a16a9e635f20eba5d",
+      "start_line": 4687,
+      "end_line": 4873,
+      "url": "https://github.com/MDAnalysis/UserGuide/blob/b20b22d2b050238436c76df0f984be7827854bce/doc/source/examples/analysis/alignment_and_rms/aligning_trajectory_to_frame.ipynb",
+      "file": "mdanalysis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdtraj:3",
+      "source_sha256": "3f4879bc48a861010102b893ede1bbd934bc8b07639572d0f0e24ca679519bd8",
+      "start_line": 515,
+      "end_line": 888,
+      "url": "https://github.com/mdtraj/mdtraj/blob/432af8f5d89d6cfb4c98226e947f364f7e51ff42/docs/hdf5_format.rst",
+      "file": "mdtraj.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdtraj:6",
+      "source_sha256": "3f4879bc48a861010102b893ede1bbd934bc8b07639572d0f0e24ca679519bd8",
+      "start_line": 889,
+      "end_line": 1014,
+      "url": "https://github.com/mdtraj/mdtraj/blob/432af8f5d89d6cfb4c98226e947f364f7e51ff42/docs/atom_selection.rst",
+      "file": "mdtraj.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpy:10",
+      "source_sha256": "01097e42cbde3ff96805f0f3adb6c045c0f90e81c8dd54e31039cb93fca53065",
+      "start_line": 72,
+      "end_line": 270,
+      "url": "https://github.com/numpy/numpy/blob/9a65034ff8e464565b4ef9fa64c5c0663b4af1e2/doc/source/reference/random/c-api.rst",
+      "file": "numpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpy:7",
+      "source_sha256": "01097e42cbde3ff96805f0f3adb6c045c0f90e81c8dd54e31039cb93fca53065",
+      "start_line": 271,
+      "end_line": 593,
+      "url": "https://github.com/numpy/numpy/blob/9a65034ff8e464565b4ef9fa64c5c0663b4af1e2/doc/source/user/basics.broadcasting.rst",
+      "file": "numpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

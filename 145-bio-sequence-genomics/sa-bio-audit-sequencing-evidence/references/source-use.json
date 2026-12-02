@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-sequencing-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pysam:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysam.txt",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 854,
+      "end_line": 1145,
+      "source_label": "pysam/Pileup.py",
+      "excerpt_sha256": "d1adcf898f80cc2267b3a3f359710a5df89348579e3c3407b1f4f871e4c6753c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysam:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysam.txt",
+      "source_sha256": "d9aabca9717bc1546584dbd9dd24cf57539a196d2bf7a2b2c03c9453636b6133",
+      "start_line": 37,
+      "end_line": 278,
+      "source_label": "pysam/libcalignmentfile.pyi",
+      "excerpt_sha256": "e80fb356f50ec9badc7d74d1d901605fbd98029206dbfcf86650cccee64e3453",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cyvcf2:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cyvcf2.txt",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 147,
+      "end_line": 265,
+      "source_label": "cyvcf2/tests/test_writer.py",
+      "excerpt_sha256": "cf247b7c6567addef778f1ac067241e21f5e96dbd9053e4670941446fecb1841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cyvcf2:2",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cyvcf2.txt",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 266,
+      "end_line": 493,
+      "source_label": "README.md",
+      "excerpt_sha256": "dfd0046b109ad3dfb618d1dc62951ca004d122c9bd1c598197ca09c15a952782",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

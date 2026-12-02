@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-quantify-chemical-analytes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 130,
+      "end_line": 1547,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "ad910cc9686d0ce57fa91e4f0fa5453ae1fb78c0f9e1da908512a9742c499d1a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 1548,
+      "end_line": 1973,
+      "source_label": "doc/confidence.rst",
+      "excerpt_sha256": "cf90503ea4d453dc071e285e1d7768c570959849d59a97ca0a4a2ac8ccd6fc74",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyopenms.txt",
+      "source_sha256": "c3ce77f4c31458e1d0c74115e5c65bc091ba2b009403df652bc891f132195386",
+      "start_line": 390,
+      "end_line": 622,
+      "source_label": "docs/source/user_guide/mzml_files.rst",
+      "excerpt_sha256": "8a281c1e555661fccd9139719d54da55f115f0a59cf6c892601282a3039a3f55",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:2",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyopenms.txt",
+      "source_sha256": "c3ce77f4c31458e1d0c74115e5c65bc091ba2b009403df652bc891f132195386",
+      "start_line": 623,
+      "end_line": 733,
+      "source_label": "docs/source/user_guide/scoring_spectra_hyperscore.rst",
+      "excerpt_sha256": "3ea1a020f5fa11d54115c9d3e255d13e0822e6e7f87037ae8535aa6a6f83ef88",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 5089,
+      "end_line": 8497,
+      "source_label": "pandas/core/reshape/merge.py",
+      "excerpt_sha256": "870885934f6a8cf35c886053ee5c044874d684745ea3b9d095ce06264df89ddc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 3249,
+      "end_line": 3451,
+      "source_label": "doc/source/reference/groupby.rst",
+      "excerpt_sha256": "e59f640f66764e6928b1033c102c4e1b1eb5712c9eee843e4ba82acc77ff7390"
+    }
+  ]
+}

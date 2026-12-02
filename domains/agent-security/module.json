@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "name": "agent-security",
+  "version": "1.0.0",
+  "skills": 14,
+  "categories": [
+    {
+      "name": "000-autoresearch-skill",
+      "skills": [
+        "sa-verify-constrained-research-plans"
+      ]
+    },
+    {
+      "name": "001-model-architecture",
+      "skills": [
+        "sa-study-graph-predictions"
+      ]
+    },
+    {
+      "name": "007-safety-alignment",
+      "skills": [
+        "sa-run-adaptive-ai-risk-studies",
+        "sa-test-predictive-model-security",
+        "sa-audit-model-artifact-trust"
+      ]
+    },
+    {
+      "name": "014-agents",
+      "skills": [
+        "sa-build-typed-research-agents",
+        "sa-build-research-tool-servers",
+        "sa-run-durable-research-workflows",
+        "sa-route-model-provider-workloads"
+      ]
+    },
+    {
+      "name": "168-ml-gpu-kernels",
+      "skills": [
+        "sa-develop-triton-kernels"
+      ]
+    },
+    {
+      "name": "169-ml-tabular-time-series",
+      "skills": [
+        "sa-compare-boosted-tree-models",
+        "sa-study-streaming-learners",
+        "sa-calibrate-anomaly-alerts"
+      ]
+    },
+    {
+      "name": "173-ml-probabilistic-design",
+      "skills": [
+        "sa-calibrate-prediction-sets"
+      ]
+    }
+  ],
+  "updated_skills": [
+    "sa-build-langchain-agents",
+    "sa-detect-prompt-injection",
+    "sa-red-team-research-tools",
+    "sa-evaluate-research-agents",
+    "sa-evaluate-tuning-regressions",
+    "sa-version-research-prompts",
+    "sa-dgv-detect-and-transform-personal-data",
+    "sa-export-portable-results",
+    "sa-plan-compute-budgets",
+    "sa-resume-bounded-research",
+    "sa-specify-tool-contracts",
+    "sa-audit-splits-leakage",
+    "sa-assess-uncertainty-robustness",
+    "sa-model-tabular-data-catboost",
+    "sa-profile-research-workloads",
+    "sa-design-evaluation-protocols",
+    "sa-lead-research"
+  ],
+  "source_manifest": "sources/agent-security/module-manifest.json",
+  "purpose": "Autonomous scientific inference through bounded agent execution, security studies, predictive evaluation and independently verified computation."
+}

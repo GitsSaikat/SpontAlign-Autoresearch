@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-serve-vllm",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "optimization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3d8a8df36dfa24b7228ed48082fec426550bc885c119f8f73b675ae87d736be8"
+    },
+    {
+      "resource": "quantization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "66c461ce04e88e3dffe92192d339434c1b8bd02233dd23e71802076cf4b39ca5"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "86eba1e4512de225112a7bc16c25a4693170e8cb6e5499590a1cb4054f31136b"
+    },
+    {
+      "resource": "server-deployment.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "b481ad3ecea39e3e16f19d175a8ec93ef44f8cbe474b291c4281d1fb1a1cf651"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ff81c911afbc11937caea0562b1cddd3dcfe4268c4444466f49d419a2116d014"
+    }
+  ]
+}

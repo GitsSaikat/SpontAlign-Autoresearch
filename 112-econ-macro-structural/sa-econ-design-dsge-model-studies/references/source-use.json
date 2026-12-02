@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-dsge-model-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dsge_jl-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dsge_jl.txt",
+      "source_sha256": "32b4f616ae76e8e674e7b505101a11c817608390557a77703a7ac2334455700e",
+      "start_line": 263,
+      "end_line": 1224,
+      "source_label": "DSGE_Model_Documentation_1002.pdf",
+      "excerpt_sha256": "02d3c7f0f458d9ca90a2c00aa2030c93c74fb948939ba09ea1343863f6af6492",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dsge_jl-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dsge_jl.txt",
+      "source_sha256": "32b4f616ae76e8e674e7b505101a11c817608390557a77703a7ac2334455700e",
+      "start_line": 2394,
+      "end_line": 2450,
+      "source_label": "observables.jl",
+      "excerpt_sha256": "f75be2bac31008584a663523a2e819646267b81524eb65165db11d16810d4623",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dynare-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dynare.txt",
+      "source_sha256": "dfe6565d2e2376a11cf7bd68450789e9779d9a4be411f923625d7ba0af233886",
+      "start_line": 10,
+      "end_line": 233,
+      "source_label": "landing-page",
+      "excerpt_sha256": "44e377a0d2c6aa930dcf34be2d4fe0ae9f22122e46a816f17a64a3c554f876bd",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

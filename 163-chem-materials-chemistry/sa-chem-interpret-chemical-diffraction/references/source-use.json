@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-interpret-chemical-diffraction",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyfai:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyfai.txt",
+      "source_sha256": "eadd52adec437057ee4e983562f56f2f6c5e98dfa7423d61885a7178c8d114e4",
+      "start_line": 296,
+      "end_line": 414,
+      "source_label": "doc/source/calibration.rst",
+      "excerpt_sha256": "0079c7f4a600e420428bbcc037b93bcaa853d2fa8857a8e261744e68b8fcabfd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyfai:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyfai.txt",
+      "source_sha256": "eadd52adec437057ee4e983562f56f2f6c5e98dfa7423d61885a7178c8d114e4",
+      "start_line": 415,
+      "end_line": 544,
+      "source_label": "doc/source/geometry.rst",
+      "excerpt_sha256": "65d77f5ba6be4cd5ab7411f4dc653cd66f6d324de9606c43e3b2a2210b38d988",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gsas_ii:10",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/chemistry/gsas_ii.txt",
+      "source_sha256": "44b426b2205ba133a0b6c77191c50a0c212f196e3227f223f059997237f254ae",
+      "start_line": 1462,
+      "end_line": 9294,
+      "source_label": "GSASII/GSASIIscriptable.py",
+      "excerpt_sha256": "ee38746e4569c35b006f64d018ff17c936e117522b7419dd08c0e762e266547e"
+    },
+    {
+      "source_id": "gsas_ii:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/gsas_ii.txt",
+      "source_sha256": "44b426b2205ba133a0b6c77191c50a0c212f196e3227f223f059997237f254ae",
+      "start_line": 9295,
+      "end_line": 10753,
+      "source_label": "GSASII/NIST_profile/profile_functions_class.py",
+      "excerpt_sha256": "362f24838094e5e8ece096af09544b2d8e6a290891d7d1917e8db89ce631643f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spglib:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/spglib.txt",
+      "source_sha256": "e4f1443f9ba534db82858ea4b06ee3ee1776fd499da024e5bae07b15618d8440",
+      "start_line": 85,
+      "end_line": 208,
+      "source_label": "docs/magnetic_dataset.md",
+      "excerpt_sha256": "e4829646921e634766242a79689a82fb73aaa553d1fe1722de2e5d4621ced8c3"
+    },
+    {
+      "source_id": "spglib:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/spglib.txt",
+      "source_sha256": "e4f1443f9ba534db82858ea4b06ee3ee1776fd499da024e5bae07b15618d8440",
+      "start_line": 209,
+      "end_line": 301,
+      "source_label": "docs/development/magnetic_symmetry_flags.md",
+      "excerpt_sha256": "1bc90bed844c6ae3db0a0d48772a24bc5e1426be064bcfa87992b1045c3716d4"
+    }
+  ]
+}

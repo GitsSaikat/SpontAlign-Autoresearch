@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-audit-physical-discovery-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "iminuit:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/iminuit.txt",
+      "source_sha256": "d63738eda136ee56d241c94923cf87612fba2983220e542140241d72182877dd",
+      "start_line": 808,
+      "end_line": 931,
+      "source_label": "doc/notebooks/correlated_data.ipynb",
+      "excerpt_sha256": "5278de8b68f6e0bbbc9839adfb328d80fdf35641e87f2779a19b3ed906525fd5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "iminuit:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/iminuit.txt",
+      "source_sha256": "d63738eda136ee56d241c94923cf87612fba2983220e542140241d72182877dd",
+      "start_line": 1150,
+      "end_line": 1762,
+      "source_label": "doc/notebooks/cost_functions.ipynb",
+      "excerpt_sha256": "e741ad45ba78bc225aa7d5615ec4519acd7665f8f595439b1295f1974853c248",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "root:69",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 4244,
+      "end_line": 4254,
+      "source_label": "roofit/roostats/inc/RooStats/ModelConfig.h",
+      "excerpt_sha256": "40f86573f7fa80fe3713fcd6044fec3bd65425311de1719ecb849746118d4137"
+    },
+    {
+      "source_id": "root:18",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 55,
+      "end_line": 256,
+      "source_label": "tutorials/roofit/roostats/IntervalExamples.C",
+      "excerpt_sha256": "46226e967d34f19922e6bd172de2433e55890e1d31e02c47f27ccc391f7f9de5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-columnar-layouts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyarrow-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyarrow.txt",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 1590,
+      "end_line": 2460,
+      "source_label": "docs/source/python/dataset.rst",
+      "excerpt_sha256": "681f79a89413c9a8cc4563f3b9c50ce1b2f058121cfeb59c2872fc50d4fd42ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyspark-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyspark.txt",
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "start_line": 21,
+      "end_line": 754,
+      "source_label": "docs/sql-data-sources-parquet.md",
+      "excerpt_sha256": "244ff34f0b8a4224d4f95c2162687f1048fd4c333d34b71c2d6245ac60038c35",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

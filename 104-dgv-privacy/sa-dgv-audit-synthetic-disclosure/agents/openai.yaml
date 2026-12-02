@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit disclosure risk in synthetic tables"
+  short_description: "Audit disclosure risk in synthetic tables"
+  default_prompt: "Use $sa-dgv-audit-synthetic-disclosure to evaluate synthetic-data disclosure using explicit attacks and controls."

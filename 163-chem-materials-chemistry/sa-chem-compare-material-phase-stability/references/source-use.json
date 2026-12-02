@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-compare-material-phase-stability",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatgen:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 746,
+      "end_line": 878,
+      "source_label": "src/pymatgen/cli/pmg_structure.py",
+      "excerpt_sha256": "28685284fab3d8683f15bf9c070a0d9a943a0772d119bd0dc622f2cd1691eb05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 879,
+      "end_line": 1251,
+      "source_label": "src/pymatgen/analysis/interfaces/zsl.py",
+      "excerpt_sha256": "6efa84b7ab4deaa3d6b70181617ab76722176f3bbabf753810412819012ced38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phonopy:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/phonopy.txt",
+      "source_sha256": "b9dd59ccfa67111ccb5ca00117d470a9d3aaa463514b456498899ac3222fe468",
+      "start_line": 39,
+      "end_line": 2023,
+      "source_label": "doc/aniso-thermal-expansion.md",
+      "excerpt_sha256": "789800094b4cbad55e2d2bf1494184492adb394c48299ce2119736c9c7c6114a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phonopy:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/phonopy.txt",
+      "source_sha256": "b9dd59ccfa67111ccb5ca00117d470a9d3aaa463514b456498899ac3222fe468",
+      "start_line": 2024,
+      "end_line": 2279,
+      "source_label": "doc/random-displacements.md",
+      "excerpt_sha256": "532a4f3469cb166c88ba156ba99cf12e475a91f0c68652f3bae71e925ae621cb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cp2k:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cp2k.txt",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 7367,
+      "end_line": 7556,
+      "source_label": "docs/getting-started/foreword-and-faq.md",
+      "excerpt_sha256": "d5306f4ebf8ddc0a0ffc192d868b5105d934acc850eb9a74b5f9d900b631a24d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cp2k:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cp2k.txt",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 2594,
+      "end_line": 3077,
+      "source_label": "docs/methods/electronic_structure/molecular_orbitals.md",
+      "excerpt_sha256": "287186f46443348bcd9b9619c885f1155214098d0a3c930a49c5fcfefda293e5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

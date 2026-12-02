@@ -1,0 +1,37 @@
+---
+name: sa-chem-study-battery-models
+description: "Use when you need to evaluate battery predictions under explicit electrochemical and thermal assumptions."
+---
+
+# Study battery models
+
+## Inputs and scope
+
+Recover the chemical question, system/state definitions, physical conditions, existing evidence, code/data and resource budget. Infer routine defaults and record assumptions; ask only for indispensable intent, access or authorization. Read [the chemistry scientific contract](references/chem-scientific-contract.md), [shared execution contract](references/research-contract.md) and [method decision card](references/method-decision-card.md). Define the explanation or scientific decision this work could change.
+
+Read [documented scope](references/documented-scope.md) and choose the supported operation that answers the scientific question.
+
+## Workflow
+
+1. Define chemistry, cell geometry, initial state, protocol and the observable being predicted.
+2. Inspect model equations, parameter provenance and compatibility of electrochemical/thermal/degradation assumptions.
+3. Verify a tiny supported case and converge discretization/solver settings for the observable.
+4. Compare untargeted measured behavior and sensitivity to uncertain parameters and model discrepancy.
+5. Report conditional predictions and avoid extrapolating beyond validated operating regimes.
+
+## Checks and failure handling
+
+- A voltage fit can leave internal states and degradation mechanisms nonidentified; a parameter set is not universally transferable.
+- Verify a tiny supported case before scaling. Declare time, memory, candidate and precision caps; permit at most two diagnosed retries per new configuration within the total budget. Retain failed, adverse and inconclusive outcomes and protocol amendments.
+- Separate chemical identity/conventions, source/API correctness, numerical verification, sampling, physical-model adequacy and independent experimental confirmation. Preserve preparation-level replication and the uncertainty attached to the actual claim.
+
+## Deliverable
+
+A battery model contract, verification record and held-out prediction assessment. Save actual commands, versions, resources, raw evidence, artifact identities, uncertainty, unresolved alternatives and one next discriminating action.
+
+## Resources
+
+- [Exact task source excerpts](references/source-excerpts.json)
+- [Task source reading guide](references/source-notes.md)
+- [Chemical study record](templates/study-record.json)
+- [Chemical model and measurement record](templates/chemical-model.json)

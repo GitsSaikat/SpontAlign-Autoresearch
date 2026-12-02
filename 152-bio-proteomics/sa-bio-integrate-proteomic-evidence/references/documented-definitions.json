@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-integrate-proteomic-evidence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyopenms:7",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1581,
+      "end_line": 1815,
+      "url": "https://github.com/OpenMS/pyopenms-docs/blob/b04069b7b8e6715cf82365af70478f0e69445f7e/docs/source/user_guide/identification_data.rst",
+      "file": "pyopenms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyopenms:5",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1198,
+      "end_line": 1297,
+      "url": "https://github.com/OpenMS/pyopenms-docs/blob/b04069b7b8e6715cf82365af70478f0e69445f7e/docs/source/user_guide/PSM_to_features.rst",
+      "file": "pyopenms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "MSstats:8",
+      "source_sha256": "2f6599c718da4b66244b5e27c42298d92eafc336357897fa228153130837a872",
+      "start_line": 1081,
+      "end_line": 1692,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/MSstats_4.20.0.tar.gz#vignettes/MSstatsWorkflow.Rmd",
+      "file": "MSstats.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "MSstats:6",
+      "source_sha256": "2f6599c718da4b66244b5e27c42298d92eafc336357897fa228153130837a872",
+      "start_line": 1693,
+      "end_line": 2123,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/MSstats_4.20.0.tar.gz#vignettes/MSstats.Rmd",
+      "file": "MSstats.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "clusterProfiler:11",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 121,
+      "end_line": 205,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/clusterProfiler_4.20.3.tar.gz#man/GSEA.Rd",
+      "file": "clusterProfiler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "clusterProfiler:9",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 325,
+      "end_line": 356,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/clusterProfiler_4.20.3.tar.gz#man/enrichPC.Rd",
+      "file": "clusterProfiler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

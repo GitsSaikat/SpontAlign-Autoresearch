@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-develop-qualitative-codebooks",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quanteda-0008",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 862,
+      "end_line": 1278,
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/tokens.Rd",
+      "file": "quanteda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda-0004",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 401,
+      "end_line": 569,
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/corpus.Rd",
+      "file": "quanteda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "targets-0008",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 1318,
+      "end_line": 1837,
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_target.Rd",
+      "file": "targets.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "targets-0007",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_option_set.Rd",
+      "file": "targets.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze causal sensitivity and partial identification"
+  short_description: "Analyze causal sensitivity and partial identification"
+  default_prompt: "Use $sa-econ-analyze-causal-sensitivity to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

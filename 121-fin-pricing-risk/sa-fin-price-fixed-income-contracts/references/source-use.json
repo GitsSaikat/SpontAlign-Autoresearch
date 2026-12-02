@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-price-fixed-income-contracts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:29",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 15367,
+      "end_line": 15808,
+      "source_label": "Examples/Bonds/Bonds.cpp",
+      "excerpt_sha256": "45e0eee0cc93b74acf659294054b23ff3adf9dbac984d10231a4f1de23e3f9aa"
+    },
+    {
+      "source_id": "quantlib:49",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 20843,
+      "end_line": 21926,
+      "source_label": "test-suite/creditdefaultswap.cpp",
+      "excerpt_sha256": "1c1bcca72f5d9360869d3cd15f1746bd0fc0417f90fb93f9553c899f06a6e06c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 10714,
+      "end_line": 11129,
+      "source_label": "python/rateslib/instruments/bonds/protocols/ytm.py",
+      "excerpt_sha256": "e919ec5b0762b287bb0c49280f4d432dae6a98b509e39862427ba5fb21a21312",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 11142,
+      "end_line": 11742,
+      "source_label": "python/rateslib/instruments/fx_swap.py",
+      "excerpt_sha256": "c6188ec6d8b7093b87e731984824ad69418457b65cd3279e514fc72e02496ce5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rquantlib:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rquantlib.txt",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 862,
+      "end_line": 1586,
+      "source_label": "R/bond.R",
+      "excerpt_sha256": "54122e279d862065a49a576462bc14f71ffdeba0ae5b645e72b0cf41f65c29de",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rquantlib:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rquantlib.txt",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 507,
+      "end_line": 635,
+      "source_label": "man/Bond.Rd",
+      "excerpt_sha256": "9535f764986d0ff4b67d64d5cf7201581b8ba7967ade5fe86a240761e2955b52",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

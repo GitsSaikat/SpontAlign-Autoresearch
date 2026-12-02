@@ -1,0 +1,28 @@
+✔ every seed name and old path resolve to the documented renamed skill (30.992513ms)
+✔ dry run validates source but creates no destination (19.173804ms)
+✔ install, idempotent update, and uninstall preserve unrelated files (34.822455ms)
+✔ locally modified files block both update and uninstall without data loss (14.626228ms)
+✔ unowned same-name directory is never overwritten (2.44078ms)
+✔ batch preflight detects later conflict before installing earlier skills (6.85163ms)
+✔ symlink destinations are refused (1.400355ms)
+✔ tampered ownership cannot traverse outside the target (1.345803ms)
+✔ dangling unowned symlinks are preserved rather than treated as missing (0.93138ms)
+✔ edited release content fails integrity check (9.508925ms)
+✔ CLI rejects unknown options and supports alias selection without network (130.348013ms)
+✔ all registered bundles install, update, and uninstall in an isolated destination (8430.140413ms)
+✔ generated Python bytecode does not block update or enter installed bundles (17.717772ms)
+✔ all previous release selectors resolve after the authorized revision (76.920037ms)
+✔ social-science names and paths resolve and instrument resources install together (20.243449ms)
+✔ every pre-social-science selector retains its exact target (94.10363ms)
+✔ data-generation names and paths resolve and feature resources install together (26.740043ms)
+✔ every pre-data-generation selector retains its exact target (106.778409ms)
+✔ economics selectors resolve and standalone policy resources install together (30.049374ms)
+✔ every pre-economics selector retains its exact target (120.325319ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10012.847904

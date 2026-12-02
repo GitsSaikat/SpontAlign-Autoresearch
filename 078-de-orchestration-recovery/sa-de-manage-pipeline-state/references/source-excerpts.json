@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dlt-0005",
+      "file": "dlt.txt",
+      "title": "docs/website/docs/general-usage/state.md",
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/state.md",
+      "reported_payload_sha256": "a8c3afe25fc2746bce503b1c00d209f43493e67984bface27497d954d6c79585",
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "exported": "2026-11-04T18:11:21.016102+00:00",
+      "start_line": 2755,
+      "end_line": 2921,
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "excerpt_start_line": 2755,
+      "excerpt_end_line": 2790,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fsspec-0001",
+      "file": "fsspec.txt",
+      "title": "docs/source/features.rst",
+      "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/docs/source/features.rst",
+      "reported_payload_sha256": "e4213a546ddca4b1a869c1c8ca2a7fffc89115207b2c59c7b4bde03e442e3a2e",
+      "commit": "b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe",
+      "exported": "2026-11-04T18:11:23.274695+00:00",
+      "start_line": 21,
+      "end_line": 493,
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "excerpt_start_line": 182,
+      "excerpt_end_line": 217,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sqlalchemy-0001",
+      "file": "sqlalchemy.txt",
+      "title": "doc/build/core/connections.rst",
+      "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/connections.rst",
+      "reported_payload_sha256": "639fb9ecdd81450b49984efc6963708b14212f1c47f90bc96fffb281e6533a89",
+      "commit": "9a77da02712315f27baa6952be289631e60c65d5",
+      "exported": "2026-11-04T18:11:22.069865+00:00",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "excerpt_start_line": 339,
+      "excerpt_end_line": 374,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

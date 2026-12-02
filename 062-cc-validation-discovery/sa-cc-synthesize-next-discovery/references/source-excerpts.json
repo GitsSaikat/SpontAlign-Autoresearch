@@ -1,0 +1,51 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "coq_complexity-0008",
+      "file": "coq_complexity.txt",
+      "title": "theories/Complexity/NP.v",
+      "url": "https://github.com/uds-psl/coq-library-complexity/blob/14b5f413d2fb7adecde79c5451b483f9a1af59a8/theories/Complexity/NP.v",
+      "upstream_payload_sha256": "aec919a5f117e3817864cdb3262220edcf93ece9813da0e2fb8c5d1ba30c3f45",
+      "collected": "2026-11-04T15:07:45.832486+00:00",
+      "start_line": 1172,
+      "end_line": 1451,
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "excerpt_start_line": 1172,
+      "excerpt_end_line": 1207,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mathlib-0001",
+      "file": "mathlib.txt",
+      "title": "Big-O, little-o and Theta definitions",
+      "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Asymptotics/Defs.html",
+      "upstream_payload_sha256": "e4423d9abcaee847c0be9642900b0e279906689c724d1d43e413e5e646fd1f2c",
+      "collected": "2026-11-04T15:07:45.832065+00:00",
+      "start_line": 19,
+      "end_line": 416,
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "excerpt_start_line": 19,
+      "excerpt_end_line": 54,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "isabelle_hol-0003",
+      "file": "isabelle_hol.txt",
+      "title": "Amortized complexity overview",
+      "url": "https://isa-afp.org/entries/Amortized_Complexity.html",
+      "upstream_payload_sha256": "97fc8bc51fe4d6105916083490e1ac17d7d0ec87a0f562d88e1d1ea0e0547785",
+      "collected": "2026-11-04T15:07:45.832328+00:00",
+      "start_line": 1610,
+      "end_line": 1673,
+      "source_sha256": "1170a22ad84c889df1a90689cff4c91e0fc6b1befe615f625c41cdb5cfd3353e",
+      "excerpt_start_line": 1610,
+      "excerpt_end_line": 1645,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

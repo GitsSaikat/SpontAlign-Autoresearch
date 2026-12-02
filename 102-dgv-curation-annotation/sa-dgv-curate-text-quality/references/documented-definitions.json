@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-curate-text-quality",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "datatrove-0011",
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "start_line": 1711,
+      "end_line": 1945,
+      "url": "https://github.com/huggingface/datatrove/blob/1977fbb0f3c163d43cace334b073dda17fa3ef26/src/datatrove/pipeline/readers/csv.py",
+      "file": "datatrove.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nemo_curator-0015",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 2157,
+      "end_line": 2491,
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "file": "nemo_curator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nemo_curator-0009",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 1443,
+      "end_line": 1599,
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/math/2_text_preprocess.py",
+      "file": "nemo_curator.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "evidently-0003",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 481,
+      "end_line": 1079,
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/examples/cookbook/descriptors.ipynb",
+      "file": "evidently.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "evidently-0009",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 1749,
+      "end_line": 1874,
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/src/evidently/descriptors/text_match.py",
+      "file": "evidently.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

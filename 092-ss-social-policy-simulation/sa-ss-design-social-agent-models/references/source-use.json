@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-design-social-agent-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mesa-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/mesa.txt",
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "start_line": 389,
+      "end_line": 442,
+      "source_label": "docs/getting_started.md",
+      "excerpt_sha256": "cd6f7c8178e8862edcdbba1be8b1ae18dda6ff67bcd5875ed8a959aa7ec86bbe"
+    },
+    {
+      "source_id": "mesa-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/mesa.txt",
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "start_line": 309,
+      "end_line": 316,
+      "source_label": "docs/apis/agent.md",
+      "excerpt_sha256": "11283dc59a06785b47efb7e43fb36a9e235dce2ebdd1cd9ceb85ceca9098bfed"
+    },
+    {
+      "source_id": "fabricatr-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 296,
+      "end_line": 378,
+      "source_label": "man/fabricate.Rd",
+      "excerpt_sha256": "eae1893b89c46084bb9e39ae900c4043efbcb0cacb252ee2357e04003933c61d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 388,
+      "end_line": 567,
+      "source_label": "man/potential_outcomes.Rd",
+      "excerpt_sha256": "7009ea4d634e9147dd11a7fbd1c973036ce3eb098b468c7edb994c767c2eb8aa",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

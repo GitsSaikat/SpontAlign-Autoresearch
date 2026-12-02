@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop CUDA Python kernels"
+  short_description: "Develop and validate a bounded CUDA kernel experiment"
+  default_prompt: "Use $sa-develop-cuda-python-kernels to develop and validate a bounded CUDA kernel experiment; select retained definitions, test a tiny case and record the scientific evidence."

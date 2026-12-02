@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate finite posterior risk"
+  short_description: "Evaluate finite posterior risk"
+  default_prompt: "Use $sa-mlt-evaluate-finite-posterior-risk to calculate exact risks for finite randomized predictors and test sample-dependent selection."

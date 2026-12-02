@@ -1,0 +1,62 @@
+{
+  "source_pins": {
+    "miepython": {
+      "requested_url": "https://miepython.readthedocs.io/en/latest/",
+      "resolved_url": "https://miepython.readthedocs.io/en/latest/",
+      "scope": "https://miepython.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.823192+00:00",
+      "reported_versions": [
+        "3.3.1"
+      ]
+    },
+    "pymiesim": {
+      "requested_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "resolved_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "scope": "https://martinpdes.github.io/PyMieSim/docs/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.949891+00:00",
+      "reported_versions": [
+        "6.1.6"
+      ]
+    }
+  },
+  "rights_references": {
+    "miepython": [
+      "https://github.com/scottprahl/miepython/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/miepython"
+    ],
+    "pymiesim": []
+  },
+  "selected_sources": [
+    {
+      "id": "miepython:2",
+      "url": "https://miepython.readthedocs.io/en/latest/02_efficiencies.html",
+      "original_sha256": "5e8ee52d84de51c0d9dcde333a4f702b9d0d4fb54252b78f39a8f5914a2de06e"
+    },
+    {
+      "id": "miepython:4",
+      "url": "https://miepython.readthedocs.io/en/latest/14_boundary_conditions.html",
+      "original_sha256": "f0625c4494bfbd63fca429c97ac727ac11d9771ace5f8cce5033ffc25e0959fc"
+    },
+    {
+      "id": "miepython:5",
+      "url": "https://miepython.readthedocs.io/en/latest/15_2D_fields.html",
+      "original_sha256": "cc2be2db6847aea72ad13069c75d71082b5de8e755fc1a60129ee98c74c1a403"
+    },
+    {
+      "id": "miepython:7",
+      "url": "https://miepython.readthedocs.io/en/latest/09_backscattering.html",
+      "original_sha256": "8c6b7c44dc1fc0b361b65c311f215fd112390854588deef8c42c7c0935ecdb63"
+    },
+    {
+      "id": "pymiesim:7",
+      "url": "https://martinpdes.github.io/PyMieSim/docs/latest/gallery/interpretation/phase_function_size_regimes.html",
+      "original_sha256": "0a3c660200be85a96141d19c815654a70f97c7853915be2c18bfb725168278e7"
+    }
+  ]
+}

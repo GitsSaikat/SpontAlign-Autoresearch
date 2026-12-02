@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-run-metamorphic-data-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hypothesis-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 1251,
+      "end_line": 1600,
+      "source_label": "hypothesis/src/hypothesis/database.py",
+      "excerpt_sha256": "09bb7e6e02ee29f5c8374aa3912878fa2d42fb3cd906c17a5d7d53e08e59c926",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hypothesis-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 1868,
+      "end_line": 2062,
+      "source_label": "hypothesis/src/hypothesis/stateful.py",
+      "excerpt_sha256": "892f235919fb2334eeeba7850b7ac9a1ebc295fe2dfa7480fe1bd53c19b1b318",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 449,
+      "end_line": 677,
+      "source_label": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "excerpt_sha256": "532504e43d62efc100450eb242a0b30e18caafac6c3e7102459567e91018c738",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 490,
+      "end_line": 2513,
+      "source_label": "website/docs/usage/linguistic-features.mdx",
+      "excerpt_sha256": "144fbfb2e1ffb1c5458fc12ceea74c7d5cd5c3b9890b9ebd23843a74aaad7eeb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "source_label": "website/docs/usage/training.mdx",
+      "excerpt_sha256": "911147eb424d4525ce40a47f2fbb0b317e875000b86517b8d9934c7a57a40813",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

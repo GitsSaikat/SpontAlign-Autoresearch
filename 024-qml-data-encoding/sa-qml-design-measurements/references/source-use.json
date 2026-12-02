@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-design-measurements",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0121",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 29508,
+      "end_line": 29862,
+      "source_label": "Classical Shadows Protocol with Cirq — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "39787dea8b8b8ebc8adc3affd1503004123b787d59a2fca2ff39b748ab8c9cac",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0041",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1014,
+      "end_line": 1042,
+      "source_label": "DOCUMENTATION: Measurements > Combined measurements",
+      "excerpt_sha256": "52e5264624c2e2209fa709b7cbc3f147c2371753eed681abb126cff2143b0387",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0021",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10334,
+      "end_line": 10525,
+      "source_label": "Observables — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "385f2428cf2484f25e87a5610a124028e311993b8d35d4fb32662b00fe39a15e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0127",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3256,
+      "end_line": 3276,
+      "source_label": "CODE EXAMPLE: Create a QuantumTape and inspect operations and measurements",
+      "excerpt_sha256": "4ec3e775eb314c1ae925bd7d2b10ed879b16f246f9f8cf41db2939526d24f105",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0040",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 987,
+      "end_line": 1013,
+      "source_label": "DOCUMENTATION: Measurements",
+      "excerpt_sha256": "b85c62efd544112d76a783aa904aeef21520303e409b758eac7ce477b7190d00"
+    },
+    {
+      "source_id": "pennylane-0113",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2879,
+      "end_line": 2912,
+      "source_label": "DOCUMENTATION: Dynamic quantum circuits > Collecting statistics on mid-circuit measurements",
+      "excerpt_sha256": "351a2f1918c1202c830c9a2010b0a6dcd82834c95c199522aa3da3b1267066f2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

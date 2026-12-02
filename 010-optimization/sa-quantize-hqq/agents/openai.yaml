@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quantize models with HQQ"
+  short_description: "Quantize models with HQQ research workflow"
+  default_prompt: "Use $sa-quantize-hqq to Evaluate HQQ quantization and backend-specific execution."

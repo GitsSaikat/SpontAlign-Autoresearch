@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-chemical-measurement-quality",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 130,
+      "end_line": 1547,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "833969ef591cdd046e4e162ae9bbb13e992ed8a308bf358e39f808ac5f78ce2e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 1548,
+      "end_line": 1973,
+      "source_label": "doc/confidence.rst",
+      "excerpt_sha256": "58a2c6a50e4df33b2b0ff6ef6ea2b29b3866cb1177e84c5da039850cef6a6527",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 5089,
+      "end_line": 8497,
+      "source_label": "pandas/core/reshape/merge.py",
+      "excerpt_sha256": "870885934f6a8cf35c886053ee5c044874d684745ea3b9d095ce06264df89ddc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 3249,
+      "end_line": 3451,
+      "source_label": "doc/source/reference/groupby.rst",
+      "excerpt_sha256": "e59f640f66764e6928b1033c102c4e1b1eb5712c9eee843e4ba82acc77ff7390"
+    }
+  ]
+}

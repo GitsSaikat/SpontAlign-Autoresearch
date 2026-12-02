@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-measure-scattering-and-resonances",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "miepython:2",
+      "role": "definition",
+      "use_for": "extract electromagnetic observables without normalization artifacts",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 312,
+      "end_line": 664,
+      "source_label": "Mie Scattering Efficiencies — miepython 3.3.1 documentation",
+      "excerpt_sha256": "466dad268f69f9014f79a5d6c49725c4d7badc7bb53d790ec2d33bf4675915cf",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "smuthi:5",
+      "role": "definition",
+      "use_for": "extract electromagnetic observables without normalization artifacts",
+      "source_file": "sources/photonics/smuthi.txt",
+      "source_sha256": "b310c57445c1b8fad17b145b325d16865a0aeffbdc0ca6a0935fa053c9dacd7d",
+      "start_line": 15,
+      "end_line": 41,
+      "source_label": "Plotting the far field — SMUTHI 2.2.4 documentation",
+      "excerpt_sha256": "b0704de6860feed11faab1b9ad4e8ee15e2a031b55f07f12d5e9ebf89b233330",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "meep:5",
+      "role": "definition",
+      "use_for": "extract electromagnetic observables without normalization artifacts",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 349,
+      "end_line": 741,
+      "source_label": "Tutorial/Resonant Modes and Transmission in a Waveguide Cavity - MEEP Documentation",
+      "excerpt_sha256": "19829eca3197907f2b67ea080ffc3e2cb0bbf4442d859531d0fd6b980e377ca9",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

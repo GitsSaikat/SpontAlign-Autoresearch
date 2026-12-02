@@ -1,0 +1,68 @@
+{
+  "source_pins": {
+    "gplugins": {
+      "requested_url": "https://gdsfactory.github.io/gplugins/",
+      "resolved_url": "https://gdsfactory.github.io/gplugins/",
+      "scope": "https://gdsfactory.github.io/gplugins/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.371923+00:00",
+      "reported_versions": []
+    },
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "tidy3d": {
+      "requested_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "resolved_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "scope": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.487179+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "gplugins": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gplugins"
+    ],
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "tidy3d": [
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/api/_autosummary/tidy3d.web.refresh_licenses.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/configuration/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/license.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/third_party_licenses.html",
+      "https://img.shields.io/github/license/flexcompute/tidy3d"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "tidy3d:4",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/notebooks/Autograd5BoundaryGradients.html",
+      "original_sha256": "2a766057ce122d8aeee28cdd5560914b0d256e495765263ed5e2f1295cdbe6db"
+    },
+    {
+      "id": "gplugins:2",
+      "url": "https://gdsfactory.github.io/gplugins/notebooks/pso/",
+      "original_sha256": "d231f1078692d999896c848e436bf831f781cae055f2c6cc31e6bbf6110ae4a3"
+    },
+    {
+      "id": "pyelli:5",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_03_custom_fitting.html",
+      "original_sha256": "0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78"
+    }
+  ]
+}

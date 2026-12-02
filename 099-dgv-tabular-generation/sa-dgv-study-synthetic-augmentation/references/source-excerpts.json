@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "synthcity-0015",
+      "file": "synthcity.txt",
+      "source_path": "tutorials/tutorial5_differential_privacy.ipynb",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "reported_payload_sha256": "c5d8de69ba9808799454095f29ad7791942ad8476a1f2b9670d62dc51efc721c",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2117,
+      "excerpt_end_line": 2166,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthcity-0010",
+      "file": "synthcity.txt",
+      "source_path": "src/synthcity/plugins/core/plugin.py",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/src/synthcity/plugins/core/plugin.py",
+      "reported_payload_sha256": "0b8447b127a0098e397cb33e1f41373cef7f819006c605da77c8ed4544c6e8c8",
+      "start_line": 1238,
+      "end_line": 1514,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1238,
+      "excerpt_end_line": 1287,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ctgan-0004",
+      "file": "ctgan.txt",
+      "source_path": "ctgan/data_transformer.py",
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/data_transformer.py",
+      "reported_payload_sha256": "f2b748df1a412238b24ed053ab3a47864f362a272b9ee5f92297ed412a76a75a",
+      "start_line": 369,
+      "end_line": 454,
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/CTGAN",
+        "ref": "v0.13.0",
+        "commit": "d912585040251b715f4c22e285ca51dc500269d0",
+        "version_identity": "v0.13.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 369,
+      "excerpt_end_line": 418,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ctgan-0006",
+      "file": "ctgan.txt",
+      "source_path": "ctgan/synthesizers/ctgan.py",
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/synthesizers/ctgan.py",
+      "reported_payload_sha256": "d105cfdff8cffb955e813ecbfd8303dfc00ffdf9f738f7e8f4aa7e6b680f9e1d",
+      "start_line": 482,
+      "end_line": 657,
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/CTGAN",
+        "ref": "v0.13.0",
+        "commit": "d912585040251b715f4c22e285ca51dc500269d0",
+        "version_identity": "v0.13.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 482,
+      "excerpt_end_line": 531,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scikit_learn-0009",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/cross_validation.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/cross_validation.rst",
+      "reported_payload_sha256": "06f22c6b86b0aa6dc18195b89b9c51295f6f2e5a78007af55b8c649c6dc091f5",
+      "start_line": 4402,
+      "end_line": 5427,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 4402,
+      "excerpt_end_line": 4451,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scikit_learn-0006",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/calibration.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/calibration.rst",
+      "reported_payload_sha256": "f18e601081d4c500cb5a9364ea5b68eee83860deeaa21857b87295d71676d88f",
+      "start_line": 1178,
+      "end_line": 1536,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1178,
+      "excerpt_end_line": 1227,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

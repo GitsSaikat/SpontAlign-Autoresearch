@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-analyze-parameterized-complexity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "coq_complexity-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 85,
+      "end_line": 382,
+      "source_label": "theories/Complexity/PolyTimeComputable.v",
+      "excerpt_sha256": "1160d27e67f8c2f4541a1729c5e8077787da69eff255970f1c2c69bc0904526a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

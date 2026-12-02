@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-quantum-many-body-states",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quspin:4",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 3916,
+      "end_line": 4017,
+      "url": "https://github.com/QuSpin/QuSpin/blob/5bf9e5b266e6d8b70e5cf5973c7c7d59d62e412f/docs/basis.html",
+      "file": "quspin.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tenpy:12",
+      "source_sha256": "da63045b0b38408eb3795bf43eee5965222bebbacb48e466cc41ab7652a4fb8c",
+      "start_line": 1397,
+      "end_line": 1479,
+      "url": "https://github.com/tenpy/tenpy/blob/8444a0320e0775b3ded0be974d509842fe3ba541/doc/intro/dmrg-protocol.rst",
+      "file": "tenpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tenpy:14",
+      "source_sha256": "da63045b0b38408eb3795bf43eee5965222bebbacb48e466cc41ab7652a4fb8c",
+      "start_line": 3738,
+      "end_line": 4963,
+      "url": "https://github.com/tenpy/tenpy/blob/8444a0320e0775b3ded0be974d509842fe3ba541/tenpy/algorithms/dmrg.py",
+      "file": "tenpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "itensors:8",
+      "source_sha256": "88652eddc6f10a3e598676da44d90abe2fa71b7611bf475ed4092b7e2e6551c3",
+      "start_line": 262,
+      "end_line": 828,
+      "url": "https://github.com/ITensor/ITensors.jl/blob/0b76d283550b25f9928a3f614cd0680ac90e0b95/docs/src/examples/ITensor.md",
+      "file": "itensors.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "itensormps:33",
+      "source_sha256": "e9cd7d47a2d1e7e2e63520769615dfb5cb165f798d4e161d3034815be959f5b1",
+      "start_line": 1190,
+      "end_line": 1325,
+      "url": "https://github.com/ITensor/ITensorMPS.jl/blob/2a98a9902948f8e07bc52dcf07a8a81a9f3caac5/docs/src/tutorials/DMRG.md",
+      "file": "itensormps.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "itensormps:11",
+      "source_sha256": "e9cd7d47a2d1e7e2e63520769615dfb5cb165f798d4e161d3034815be959f5b1",
+      "start_line": 262,
+      "end_line": 823,
+      "url": "https://github.com/ITensor/ITensorMPS.jl/blob/2a98a9902948f8e07bc52dcf07a8a81a9f3caac5/docs/src/examples/DMRG.md",
+      "file": "itensormps.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

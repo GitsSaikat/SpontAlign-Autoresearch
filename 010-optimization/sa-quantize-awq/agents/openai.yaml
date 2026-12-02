@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quantize models with AWQ"
+  short_description: "Quantize models with AWQ research workflow"
+  default_prompt: "Use $sa-quantize-awq to Evaluate activation-aware weight quantization for a supported model/backend."

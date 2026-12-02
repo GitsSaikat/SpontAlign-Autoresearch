@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-spatial-organization",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "squidpy:5",
+      "source_sha256": "25c3505cdb3fe55c25d84c4e3f32efd9ee88c701ec364b5b10de4d05306b0ef3",
+      "start_line": 977,
+      "end_line": 1479,
+      "url": "https://github.com/scverse/squidpy/blob/a7c70cfa13e3726d21d8a2f9b7de15778de5b6d4/src/squidpy/pl/_spatial.py",
+      "file": "squidpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spatialdata:13",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 489,
+      "end_line": 1562,
+      "url": "https://github.com/scverse/spatialdata/blob/ce40138982a34698e871827483af29dbc713c823/src/spatialdata/_core/query/spatial_query.py",
+      "file": "spatialdata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spatialdata:5",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 1563,
+      "end_line": 1689,
+      "url": "https://github.com/scverse/spatialdata/blob/ce40138982a34698e871827483af29dbc713c823/src/spatialdata/_io/io_points.py",
+      "file": "spatialdata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:6",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/stats/probability_distributions.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

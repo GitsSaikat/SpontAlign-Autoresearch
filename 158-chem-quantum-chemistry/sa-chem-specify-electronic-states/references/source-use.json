@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-specify-electronic-states",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyscf:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 607,
+      "end_line": 1076,
+      "source_label": "source/user/scf.rst",
+      "excerpt_sha256": "914a985bcf1422ae239ccaeed864fcaa5a984a3fbb43a2efeb0e3798d6538609",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscf:49",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1737,
+      "end_line": 2453,
+      "source_label": "source/user/gto.rst",
+      "excerpt_sha256": "5935335121a16579c02f0b35c26999c4c14788ea4fdf28f9a4a7ac36fc414b41",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 2371,
+      "end_line": 3697,
+      "source_label": "doc/sphinxman/source/scf.rst",
+      "excerpt_sha256": "54ea13068b80a47e403a96b3450ac14629e732a3b62794d7d690f4c4df0681b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 5703,
+      "end_line": 5740,
+      "source_label": "samples/scf1/test.in",
+      "excerpt_sha256": "5c38581ed5caac1622128b1abdb0ad7b6b02027e67d07e0edcf9a78ae88a558f"
+    },
+    {
+      "source_id": "orca:12",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/orca.txt",
+      "source_sha256": "8eabbef470dacf77d6e38bc657dfd6b6ae7b361a1d8137dc827be2d55d0f7225",
+      "start_line": 3397,
+      "end_line": 4499,
+      "source_label": "pages/14902ad48a4cd02cf4b8736eecdb86a94a6d0ed0566db1a4115f11da497c0440.html",
+      "excerpt_sha256": "c39e3b43159c03f715ad54feb7b9500d49f36cd72e14c53f12022186dcd3d3d3"
+    },
+    {
+      "source_id": "orca:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/orca.txt",
+      "source_sha256": "8eabbef470dacf77d6e38bc657dfd6b6ae7b361a1d8137dc827be2d55d0f7225",
+      "start_line": 18118,
+      "end_line": 24345,
+      "source_label": "pages/c856ba73d70fbe1e89eda13d33a958c3cf54112773e89b33e4ff739103a8d60f.html",
+      "excerpt_sha256": "28d607b29d02ccf517e1669110290977d88eaf9009318dcef29c2bf0545ee8df"
+    }
+  ]
+}

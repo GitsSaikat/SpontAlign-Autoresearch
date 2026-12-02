@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-model-hierarchical-social-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lme4-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/lme4.txt",
+      "source_sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "start_line": 2890,
+      "end_line": 5939,
+      "source_label": "vignettes/lmer.Rnw",
+      "excerpt_sha256": "bfbcb80f8f17575be207773c7689dd9c5eb61c757d5736292e2e6368fdf1f584",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lme4-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/lme4.txt",
+      "source_sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "start_line": 1064,
+      "end_line": 2880,
+      "source_label": "vignettes/glmer.Rnw",
+      "excerpt_sha256": "c6e72a6664d89c642310cc26808257a1bbe74e0877ba8c1de3668e70108af7ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "brms-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/brms.txt",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 964,
+      "end_line": 1647,
+      "source_label": "man/brmsformula.Rd",
+      "excerpt_sha256": "e72fcbf6c685b9c2266e1dd4d750b645f13870ce68610db07b948ff63ffbfb27",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "brms-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/brms.txt",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 2135,
+      "end_line": 2562,
+      "source_label": "man/set_prior.Rd",
+      "excerpt_sha256": "da89e678491ab6e16b3bb03ffe854aa6da00660e290323675ae0fd4ed15336e3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

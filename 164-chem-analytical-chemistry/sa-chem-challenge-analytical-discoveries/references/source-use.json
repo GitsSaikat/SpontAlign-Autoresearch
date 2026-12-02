@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-challenge-analytical-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 130,
+      "end_line": 1547,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "833969ef591cdd046e4e162ae9bbb13e992ed8a308bf358e39f808ac5f78ce2e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 1548,
+      "end_line": 1973,
+      "source_label": "doc/confidence.rst",
+      "excerpt_sha256": "58a2c6a50e4df33b2b0ff6ef6ea2b29b3866cb1177e84c5da039850cef6a6527",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 296,
+      "end_line": 2534,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "6c0e0597d73a8a019fbef6ade618ee09337c27256bb03d86d5e155c6b707026a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyopenms.txt",
+      "source_sha256": "c3ce77f4c31458e1d0c74115e5c65bc091ba2b009403df652bc891f132195386",
+      "start_line": 390,
+      "end_line": 622,
+      "source_label": "docs/source/user_guide/mzml_files.rst",
+      "excerpt_sha256": "8a281c1e555661fccd9139719d54da55f115f0a59cf6c892601282a3039a3f55",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:2",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyopenms.txt",
+      "source_sha256": "c3ce77f4c31458e1d0c74115e5c65bc091ba2b009403df652bc891f132195386",
+      "start_line": 623,
+      "end_line": 733,
+      "source_label": "docs/source/user_guide/scoring_spectra_hyperscore.rst",
+      "excerpt_sha256": "3ea1a020f5fa11d54115c9d3e255d13e0822e6e7f87037ae8535aa6a6f83ef88",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-vector-coherence-effects",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "torchoptics:8",
+      "role": "definition",
+      "use_for": "study vector and coherence effects in imaging",
+      "source_file": "sources/photonics/torchoptics.txt",
+      "source_sha256": "cfd1329b9d0355bc20e9aee2d3bf2eb6dc04f6b84f749be5e7035fd1385c0910",
+      "start_line": 1,
+      "end_line": 24,
+      "source_label": "Coherence & Polarization — TorchOptics",
+      "excerpt_sha256": "ff6f9a5e2a8923b7dbc11869612f584274a241b50a5cc944f7060539c87849da",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "torchoptics:4",
+      "role": "definition",
+      "use_for": "study vector and coherence effects in imaging",
+      "source_file": "sources/photonics/torchoptics.txt",
+      "source_sha256": "cfd1329b9d0355bc20e9aee2d3bf2eb6dc04f6b84f749be5e7035fd1385c0910",
+      "start_line": 348,
+      "end_line": 1137,
+      "source_label": "torchoptics.elements — TorchOptics",
+      "excerpt_sha256": "78bd07b9d9a77ed6f029889741739846df567cc625c393d1e3e3b1e41985d3b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "torchoptics:5",
+      "role": "definition",
+      "use_for": "study vector and coherence effects in imaging",
+      "source_file": "sources/photonics/torchoptics.txt",
+      "source_sha256": "cfd1329b9d0355bc20e9aee2d3bf2eb6dc04f6b84f749be5e7035fd1385c0910",
+      "start_line": 223,
+      "end_line": 347,
+      "source_label": "torchoptics.propagation — TorchOptics",
+      "excerpt_sha256": "e26e9a882af19ab0ed4404d4cf9102950d1caa7ff754e8eb64dbdc03b1e8a83c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pypolar:2",
+      "role": "definition",
+      "use_for": "study vector and coherence effects in imaging",
+      "source_file": "sources/photonics/pypolar.txt",
+      "source_sha256": "91aa54afc8e4a0260acefaf79bf78bea5b4248de89da49bdf91409a9ad6db216",
+      "start_line": 56,
+      "end_line": 76,
+      "source_label": "Overview of Mueller and Jones Calculi — pypolar 1.2.0 documentation",
+      "excerpt_sha256": "1c9ef6528396670185a38fe790bbcf5f72a82bed710d539fa44b2aa0dd4712c2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

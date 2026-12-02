@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mesa-0008",
+      "file": "mesa.txt",
+      "source_path": "docs/getting_started.md",
+      "url": "https://github.com/projectmesa/mesa/blob/15746252faefbfd80cd4c19dca59c6adb91b37b0/docs/getting_started.md",
+      "reported_payload_sha256": "1d980251e25d94967f182feb559b1554ca140f49774655b182c8f49c6125b544",
+      "start_line": 389,
+      "end_line": 442,
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "excerpt_start_line": 389,
+      "excerpt_end_line": 438,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mesa-0009",
+      "file": "mesa.txt",
+      "source_path": "mesa/examples/basic/schelling/app.py",
+      "url": "https://github.com/projectmesa/mesa/blob/15746252faefbfd80cd4c19dca59c6adb91b37b0/mesa/examples/basic/schelling/app.py",
+      "reported_payload_sha256": "a037e4ff7392ba48c1044e3a643501bf37fd588d86905027cdd9465607b1637c",
+      "start_line": 458,
+      "end_line": 550,
+      "source_sha256": "6a01877233e260f0f4cd93176d1d0dcd05f17c821dc63c0290192e013f001f52",
+      "excerpt_start_line": 458,
+      "excerpt_end_line": 507,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fabricatr-0007",
+      "file": "fabricatr.txt",
+      "source_path": "man/fabricate.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz#man/fabricate.Rd",
+      "reported_payload_sha256": "76e93e02bb02ef851af83810a0ed4f363c285128415c9f5bd73fe34a909e50e1",
+      "start_line": 296,
+      "end_line": 378,
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "excerpt_start_line": 296,
+      "excerpt_end_line": 345,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fabricatr-0004",
+      "file": "fabricatr.txt",
+      "source_path": "man/add_level.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz#man/add_level.Rd",
+      "reported_payload_sha256": "f661c0b23fa0802cc91a7b08d17f9a8e4aa4ed3e96d3a6afb7d2fcd18e8c9870",
+      "start_line": 145,
+      "end_line": 179,
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "excerpt_start_line": 145,
+      "excerpt_end_line": 179,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0012",
+      "file": "DeclareDesign.txt",
+      "source_path": "vignettes/declaredesign2.0.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "reported_payload_sha256": "ee8cc6a1dfd9bec4c4dce1e50f7a993372f066ee730178bed130aaf91ad159c3",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 770,
+      "excerpt_end_line": 819,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0007",
+      "file": "DeclareDesign.txt",
+      "source_path": "man/declare_inquiry.Rd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/declare_inquiry.Rd",
+      "reported_payload_sha256": "ba7488c28e8eac5d0676f867cfa2b1566cdd8628a5152a24007443c553a0f634",
+      "start_line": 375,
+      "end_line": 476,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 375,
+      "excerpt_end_line": 424,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

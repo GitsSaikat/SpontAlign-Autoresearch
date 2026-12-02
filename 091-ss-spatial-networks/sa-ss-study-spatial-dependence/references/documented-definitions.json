@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-study-spatial-dependence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "libpysal-0006",
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "start_line": 436,
+      "end_line": 1066,
+      "url": "https://github.com/pysal/libpysal/blob/bd918875ada2612f20ee64c6866cabd2adc7184e/libpysal/weights/distance.py",
+      "file": "libpysal.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "esda-0005",
+      "source_sha256": "753ede3fec174644cdfbf565bd682d0d5010c7b1195a5b444e2c3483f5d9174a",
+      "start_line": 416,
+      "end_line": 2104,
+      "url": "https://github.com/pysal/esda/blob/6ffd5b66565791cede8703c438c90a819aacd49f/esda/moran.py",
+      "file": "esda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spreg-0007",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 1608,
+      "end_line": 2037,
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/ols.py",
+      "file": "spreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spreg-0006",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 582,
+      "end_line": 1597,
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/spreg/diagnostics.py",
+      "file": "spreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

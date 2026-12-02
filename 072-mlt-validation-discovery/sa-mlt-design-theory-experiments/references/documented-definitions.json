@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-design-theory-experiments",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pepit-0010",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 3414,
+      "end_line": 3551,
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/5a061a1b2dbe450b6bac42e2442942748f3b1f32/PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "title": "PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "file": "pepit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sympy-0001",
+      "source_sha256": "6cca0735a4de1cb8203aa02dd8e9b1343a132fbea69416c18051f75e9e25cf37",
+      "start_line": 27,
+      "end_line": 1409,
+      "url": "https://docs.sympy.org/latest/guides/assumptions.html",
+      "title": "https://docs.sympy.org/latest/guides/assumptions.html",
+      "file": "sympy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

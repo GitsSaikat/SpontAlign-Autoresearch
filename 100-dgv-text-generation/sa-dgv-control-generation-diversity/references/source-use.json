@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-control-generation-diversity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "distilabel-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 654,
+      "end_line": 881,
+      "source_label": "docs/sections/how_to_guides/advanced/structured_generation.md",
+      "excerpt_sha256": "2d6394202633052235ffdb03197b3cc32330e28a5278bfebbcb61ef29bf85a9e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1424,
+      "end_line": 1596,
+      "source_label": "src/distilabel/steps/tasks/quality_scorer.py",
+      "excerpt_sha256": "282fe2476ac005568dbecf0e5fcd4efe9ee6c4456332d4835b96f08035fbabce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_label": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "excerpt_sha256": "5fe018608f816ee2e54946ddad034cf0a1af2d61ad6cc2c54b8db7429fb74f60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 1443,
+      "end_line": 1599,
+      "source_label": "tutorials/math/2_text_preprocess.py",
+      "excerpt_sha256": "ca89258e0c60fcff9800b45bf2261c1d99a46a4f1d4e80edc0b689451f35cf4e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sentence_transformers-0007",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 843,
+      "end_line": 1263,
+      "source_label": "docs/quickstart.rst",
+      "excerpt_sha256": "a4988b035f7d45094dc765831716b0ee1e2e581b3814cbbedfb0fe01eb13374a"
+    },
+    {
+      "source_id": "sentence_transformers-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sentence_transformers.txt",
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "start_line": 645,
+      "end_line": 806,
+      "source_label": "docs/cross_encoder/pretrained_models.md",
+      "excerpt_sha256": "937ca35873c07a941fc7d03779423f0b59338b9622cc95655f2155c94a0c9cad",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

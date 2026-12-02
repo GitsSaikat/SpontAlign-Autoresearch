@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-audit-source-environment",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sequence-0120",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 1104,
+      "end_line": 1107,
+      "source_label": "Prerequisites & Installation",
+      "excerpt_sha256": "4b59123b01dd3709648a9ffd7d2e5fb9a1cae2b8c5ee23d9ff9e9b9049b840b7"
+    },
+    {
+      "source_id": "openqkdsecurity-0031",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 3285,
+      "end_line": 3311,
+      "source_label": "Installation",
+      "excerpt_sha256": "92bf8b01e1bacdeb99df0b359cc9a693e6c8f2b6230f54cbe495c51dc11b6bf9"
+    },
+    {
+      "source_id": "qosst-0051",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 1179,
+      "end_line": 1184,
+      "source_label": "qosst-pp",
+      "excerpt_sha256": "5be4ecd4a7c9c06dd018e61eec504501dd0e92645b589b66e3040a957b0ebe0e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qkdnetsim-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 476,
+      "end_line": 483,
+      "source_label": "Quantum Key Distribution Network Simulation Module for NS-3",
+      "excerpt_sha256": "86d0c3622531935af84217c3f56a12a62428b0bb4c7b1c4d1bc2bb945053f4d6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0007",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 153,
+      "end_line": 182,
+      "source_label": "1.2 Installation",
+      "excerpt_sha256": "df02debd80adf4a52e7f4d3f0e396392317cccb4d8eea53aaa915d6adbc86810"
+    },
+    {
+      "source_id": "qosst-0058",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 1378,
+      "end_line": 1381,
+      "source_label": "RAM requirements",
+      "excerpt_sha256": "616cba8f07fe9c8db231b5d08989e445b1d135141348c2b3eaa31c253e40736e"
+    },
+    {
+      "source_id": "qkdnetsim-0016",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 496,
+      "end_line": 501,
+      "source_label": "Installation",
+      "excerpt_sha256": "beea5e6964264421d12411fa2619faa3e495d415d5d1488e3560ea53f23976de",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

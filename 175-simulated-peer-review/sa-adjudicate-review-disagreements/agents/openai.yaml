@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adjudicate review disagreements"
+  short_description: "Simulate review with independent evidence checks"
+  default_prompt: "Use $sa-adjudicate-review-disagreements for an evidence-grounded, clearly labeled peer-review rehearsal that preserves the research record."

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-infer-molecular-activities",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "decoupler:6",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 46,
+      "end_line": 137,
+      "url": "https://github.com/scverse/decoupler/blob/27f0006793b241b6e9459da0430c26ae3ab8d8dc/src/decoupler/_skills/data/references/resources.md",
+      "file": "decoupler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "decoupler:5",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 471,
+      "end_line": 586,
+      "url": "https://github.com/scverse/decoupler/blob/27f0006793b241b6e9459da0430c26ae3ab8d8dc/src/decoupler/op/_resource.py",
+      "file": "decoupler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "clusterProfiler:11",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 121,
+      "end_line": 205,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/clusterProfiler_4.20.3.tar.gz#man/GSEA.Rd",
+      "file": "clusterProfiler.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gseapy:8",
+      "source_sha256": "9b93ae88de9123c8647c36a84ff11d54e7ae87f1ca65d7935c62096d7c7b4aab",
+      "start_line": 364,
+      "end_line": 2059,
+      "url": "https://github.com/zqfang/GSEApy/blob/fedb6015200adc21ed06cb2ca143ca272373a240/docs/gseapy_example.ipynb",
+      "file": "gseapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gseapy:7",
+      "source_sha256": "9b93ae88de9123c8647c36a84ff11d54e7ae87f1ca65d7935c62096d7c7b4aab",
+      "start_line": 2060,
+      "end_line": 2463,
+      "url": "https://github.com/zqfang/GSEApy/blob/fedb6015200adc21ed06cb2ca143ca272373a240/docs/gseapy_tutorial.rst",
+      "file": "gseapy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

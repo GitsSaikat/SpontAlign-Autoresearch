@@ -1,0 +1,61 @@
+{
+  "source_pins": {
+    "pyod": [
+      {
+        "component": "main",
+        "repository": "https://github.com/yzhao062/pyod.git",
+        "commit": "7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:25.892864+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/yzhao062/pyod/blob/7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c/pyproject.toml",
+            "component": "main",
+            "sha256": "eeeb416f83f0398186877b7a3f77da4363f134bc3be7a887cd826b2f4181a495",
+            "git_object_id": "e0d72dd0da855b9bc6ae3712b6c8a84b70817b38",
+            "retrieved_at": "2026-11-06T20:27:26.480641+00:00",
+            "original": "originals/pyod/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "pyod": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/yzhao062/pyod/blob/7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c/CITATION.cff",
+        "component": "main",
+        "sha256": "c3eb0d009941f15bf8e0d0f299991267de425a1c77424fde841ee4b73be3fd61",
+        "git_object_id": "e5d688725f58d242681f9a2e8083f4f3ee714aeb",
+        "retrieved_at": "2026-11-06T20:27:26.459470+00:00",
+        "original": "originals/pyod/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/yzhao062/pyod/blob/7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c/LICENSE",
+        "component": "main",
+        "sha256": "2aad003d1faca304e013f82e5088e8cb1c364470d4755e1e2175922a9872bf56",
+        "git_object_id": "96752b2d8d126e754a23df2de084557b538ab8f1",
+        "retrieved_at": "2026-11-06T20:27:26.470787+00:00",
+        "original": "originals/pyod/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "pyod:4",
+    "pyod:5",
+    "pyod:6",
+    "pyod:7"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

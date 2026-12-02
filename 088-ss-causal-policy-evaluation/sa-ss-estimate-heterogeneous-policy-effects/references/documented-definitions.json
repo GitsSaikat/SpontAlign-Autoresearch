@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-estimate-heterogeneous-policy-effects",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "econml-0004",
+      "source_sha256": "04b2d2c0a215ffe5c254b7a1fdb57e5a319f8fff3becae56be5b47e6576b6c09",
+      "start_line": 1031,
+      "end_line": 1642,
+      "url": "https://github.com/py-why/EconML/blob/f0fc2e7d39d20e1a9d9201233fb7945e88cab0cc/econml/dml/causal_forest.py",
+      "file": "econml.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "econml-0005",
+      "source_sha256": "04b2d2c0a215ffe5c254b7a1fdb57e5a319f8fff3becae56be5b47e6576b6c09",
+      "start_line": 1651,
+      "end_line": 3012,
+      "url": "https://github.com/py-why/EconML/blob/f0fc2e7d39d20e1a9d9201233fb7945e88cab0cc/econml/dr/_drlearner.py",
+      "file": "econml.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dowhy-0014",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 1979,
+      "end_line": 2008,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dowhy-0010",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 1254,
+      "end_line": 1451,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/identifying_effects_using_id_algorithm.ipynb",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

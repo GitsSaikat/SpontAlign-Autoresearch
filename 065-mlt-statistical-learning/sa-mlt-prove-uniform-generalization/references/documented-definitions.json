@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-prove-uniform-generalization",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mathlib-0019",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 14193,
+      "end_line": 15325,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Probability/Independence/Basic.lean",
+      "title": "Mathlib/Probability/Independence/Basic.lean",
+      "file": "mathlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "isabelle_afp-0001",
+      "source_sha256": "2c46a1e7c1493ed59ec9b8c99f1e00022f14e1f01d250589db331608d38325fd",
+      "start_line": 27,
+      "end_line": 45,
+      "url": "https://isa-afp.org/entries/No_Free_Lunch_ML.html",
+      "title": "https://isa-afp.org/entries/No_Free_Lunch_ML.html",
+      "file": "isabelle_afp.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

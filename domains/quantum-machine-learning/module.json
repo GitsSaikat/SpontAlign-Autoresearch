@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "name": "quantum-machine-learning",
+  "version": "1.0.0",
+  "entry_skill": "sa-qml-lead-discovery",
+  "categories": [
+    {
+      "path": "023-qml-research-design",
+      "title": "Research design and scientific reasoning",
+      "skills": [
+        "sa-qml-lead-discovery",
+        "sa-qml-form-mechanistic-hypotheses",
+        "sa-qml-lock-study-protocol",
+        "sa-qml-audit-theory-assumptions",
+        "sa-qml-audit-source-environment"
+      ]
+    },
+    {
+      "path": "024-qml-data-encoding",
+      "title": "Quantum data, encoding, and measurement",
+      "skills": [
+        "sa-qml-prepare-classical-data",
+        "sa-qml-generate-quantum-data",
+        "sa-qml-design-data-encodings",
+        "sa-qml-design-measurements",
+        "sa-qml-quantify-shot-uncertainty"
+      ]
+    },
+    {
+      "path": "025-qml-models",
+      "title": "Quantum models and learning systems",
+      "skills": [
+        "sa-qml-build-variational-models",
+        "sa-qml-build-quantum-kernels",
+        "sa-qml-build-hybrid-networks",
+        "sa-qml-learn-quantum-systems",
+        "sa-qml-build-quantum-generators"
+      ]
+    },
+    {
+      "path": "026-qml-optimization-trainability",
+      "title": "Optimization, gradients, and trainability",
+      "skills": [
+        "sa-qml-verify-quantum-gradients",
+        "sa-qml-optimize-quantum-models",
+        "sa-qml-diagnose-trainability",
+        "sa-qml-study-expressivity",
+        "sa-qml-optimize-quantum-geometry"
+      ]
+    },
+    {
+      "path": "027-qml-execution",
+      "title": "Simulation, compilation, and execution",
+      "skills": [
+        "sa-qml-execute-pennylane",
+        "sa-qml-execute-aer",
+        "sa-qml-verify-backend-parity",
+        "sa-qml-compile-profile-circuits",
+        "sa-qml-design-hardware-protocols"
+      ]
+    },
+    {
+      "path": "028-qml-noise-mitigation",
+      "title": "Noise characterization and error mitigation",
+      "skills": [
+        "sa-qml-characterize-noise",
+        "sa-qml-build-mitiq-executors",
+        "sa-qml-evaluate-zne",
+        "sa-qml-evaluate-pec",
+        "sa-qml-compare-mitigation-strategies"
+      ]
+    },
+    {
+      "path": "029-qml-evaluation-discovery",
+      "title": "Evaluation, reproducibility, and discovery",
+      "skills": [
+        "sa-qml-benchmark-classical-controls",
+        "sa-qml-design-causal-ablations",
+        "sa-qml-confirm-qml-findings",
+        "sa-qml-audit-quantum-advantage",
+        "sa-qml-synthesize-next-discovery"
+      ]
+    }
+  ],
+  "source_manifest": "sources/quantum-machine-learning/manifest.json",
+  "skills": 35,
+  "runtime_support": "PennyLane, Qiskit Aer, and Mitiq guided workflows; optional runtime checks; independent NumPy reference pilot.",
+  "limitations": [
+    "No guarantee of novel discovery or quantum advantage.",
+    "No Qiskit Machine Learning source collection was supplied.",
+    "No hardware access or paid execution implied.",
+    "Source collections are not complete, uniformly version-pinned documentation."
+  ],
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

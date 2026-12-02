@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-verify-sensitivities-and-hedges",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quantlib:41",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 19932,
+      "end_line": 20046,
+      "url": "https://github.com/lballabio/QuantLib/blob/07f3ea1c1dc0ed294fa1e30a4a64369371f0b38e/ql/option.hpp",
+      "file": "quantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quantlib:23",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 13972,
+      "end_line": 14432,
+      "url": "https://github.com/lballabio/QuantLib/blob/07f3ea1c1dc0ed294fa1e30a4a64369371f0b38e/test-suite/fxforward.cpp",
+      "file": "quantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rateslib:9",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 4775,
+      "end_line": 7331,
+      "url": "https://github.com/attack68/rateslib/blob/1c4e6f060e1b251f166221a03323336c295ba68a/python/rateslib/solver.py",
+      "file": "rateslib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rateslib:27",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 16524,
+      "end_line": 16854,
+      "url": "https://github.com/attack68/rateslib/blob/1c4e6f060e1b251f166221a03323336c295ba68a/python/rateslib/instruments/protocols/sensitivities.py",
+      "file": "rateslib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ore:4",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/Docs/userguide.pdf",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ore:53",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 46707,
+      "end_line": 47077,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/OREAnalytics/orea/engine/xvaenginecg.hpp",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

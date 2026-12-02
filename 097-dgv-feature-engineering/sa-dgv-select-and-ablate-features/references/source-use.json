@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-select-and-ablate-features",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_learn-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 1546,
+      "end_line": 3768,
+      "source_label": "doc/modules/clustering.rst",
+      "excerpt_sha256": "d391f838bfadfa2e7cdc60203d3039f504932bc28f0cbf47a0d5b42b09cda5c0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scikit_learn.txt",
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_label": "doc/modules/model_evaluation.rst",
+      "excerpt_sha256": "64bf054cced7be3330003e59fe9c9f130af244d1eda58752d40a1b8feeed1182",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 302,
+      "end_line": 538,
+      "source_label": "docs/source/contrasts.rst",
+      "excerpt_sha256": "53891a0a98f03a0c67d20f277373bdecf80d0c1de67a74aad6904db2a6c15559"
+    },
+    {
+      "source_id": "statsmodels-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 548,
+      "end_line": 767,
+      "source_label": "docs/source/diagnostic.rst",
+      "excerpt_sha256": "b99e5714ef4c552744b3bed26c392a5afdca206cf1e9258a582e03f7539485da",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

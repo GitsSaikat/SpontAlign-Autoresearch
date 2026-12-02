@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-construct-spatial-social-data",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sf-0011",
+      "source_sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "start_line": 1039,
+      "end_line": 1186,
+      "url": "https://cran.r-project.org/src/contrib/sf_1.1-3.tar.gz#man/st_transform.Rd",
+      "file": "sf.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sf-0005",
+      "source_sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "start_line": 273,
+      "end_line": 382,
+      "url": "https://cran.r-project.org/src/contrib/sf_1.1-3.tar.gz#man/geos_binary_ops.Rd",
+      "file": "sf.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "geopandas-0004",
+      "source_sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "start_line": 169,
+      "end_line": 354,
+      "url": "https://github.com/geopandas/geopandas/blob/199fc53c8a1b87fe4f11d7a8f69f0d1408d9ef71/doc/source/docs/user_guide/data_structures.rst",
+      "file": "geopandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "geopandas-0008",
+      "source_sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "start_line": 1183,
+      "end_line": 1648,
+      "url": "https://github.com/geopandas/geopandas/blob/199fc53c8a1b87fe4f11d7a8f69f0d1408d9ef71/doc/source/docs/user_guide/projections.rst",
+      "file": "geopandas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

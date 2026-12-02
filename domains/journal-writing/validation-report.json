@@ -1,0 +1,276 @@
+{
+  "release": "SpontAlign-Autoresearch 2.19.0",
+  "date": "2026-11-07",
+  "base_release": "2.18.0",
+  "skills": 999,
+  "categories": 175,
+  "new_skills": 15,
+  "updated_skills": 3,
+  "new_categories": 1,
+  "prior_selectors_preserved": 984,
+  "provided_sources": 3,
+  "structural_and_domain_validators": {
+    "passed": 19,
+    "failed": 0
+  },
+  "installer_tests": {
+    "passed": 32,
+    "failed": 0
+  },
+  "python_tests": {
+    "passed": 84,
+    "skipped": 1,
+    "failed": 0,
+    "skip": "Optional Stim/PyMatching integration"
+  },
+  "application_checks": [
+    {
+      "task": "Write front matter with an unknown target journal",
+      "status": "passed",
+      "result": "Asked for the journal and withheld journal-specific front matter; inventoried only supplied Table 1 evidence and missing study details.",
+      "execution": "Isolated editorial task; no external calls or file modifications."
+    },
+    {
+      "task": "Write Discussion with unresolved aggregate superiority and an adverse subgroup",
+      "status": "passed",
+      "result": "Preserved the adverse subgroup finding and unresolved overall superiority; treated the regularizer contribution as untested and listed the missing evidence. Discussion: 220 whitespace-separated words under the fixture cap of 250.",
+      "execution": "Isolated fictional publisher/manuscript fixture, source inspection and deterministic word count; no additional scientific analysis, external calls or file changes."
+    }
+  ],
+  "named_journal_policy_verification": "No journal selected by this generic category. Verify current official rules during a concrete named-journal task.",
+  "validator_results": [
+    {
+      "passed": true,
+      "skills": 999,
+      "categories": 175,
+      "rewritten": 98,
+      "added": 901,
+      "qml_skills": 35,
+      "qec_skills": 34,
+      "qkd_skills": 38,
+      "qha_skills": 46,
+      "cc_skills": 40,
+      "mlt_skills": 50,
+      "de_skills": 60,
+      "ss_skills": 76,
+      "dgv_skills": 76,
+      "econ_skills": 66,
+      "fin_skills": 68,
+      "phy_skills": 70,
+      "bio_skills": 76,
+      "chem_skills": 71,
+      "aliases": 2269,
+      "errors": [],
+      "scope": "Structural/resource/integrity validation; not execution of domain frameworks."
+    },
+    {
+      "passed": true,
+      "qml_categories": 7,
+      "qml_skills": 35,
+      "source_files": 3,
+      "source_sections": 378,
+      "exact_excerpts_checked": 192,
+      "errors": []
+    },
+    {
+      "passed": true,
+      "qec_skills": 34,
+      "qec_categories": 7,
+      "historical_skill_revisions_verified": 179,
+      "source_files": 4,
+      "source_sections": 968,
+      "exact_excerpts_checked": 225,
+      "errors": [],
+      "scope": "Structural and source-fidelity checks; scientific execution is separately recorded."
+    },
+    {
+      "passed": true,
+      "qkd_categories": 8,
+      "qkd_skills": 38,
+      "historical_skill_revisions_verified": 213,
+      "source_files": 5,
+      "source_sections": 2637,
+      "exact_excerpts_checked": 250,
+      "errors": [],
+      "scope": "Structure, source fidelity, and prior-entry compatibility; no full protocol security certification."
+    },
+    {
+      "passed": true,
+      "qha_categories": 10,
+      "qha_skills": 46,
+      "historical_skill_revisions_verified": 251,
+      "source_files": 9,
+      "source_sections": 6194,
+      "exact_excerpts_checked": 319,
+      "errors": [],
+      "scope": "Structure, source fidelity, and prior-entry compatibility; no full-solver, fabrication or experimental certification."
+    },
+    {
+      "passed": true,
+      "cc_categories": 8,
+      "cc_skills": 40,
+      "historical_skill_revisions_verified": 297,
+      "source_files": 6,
+      "source_sections": 25,
+      "exact_excerpts_checked": 69,
+      "errors": [],
+      "scope": "Structure, source fidelity, and prior-entry compatibility; no external proof-assistant/analyzer execution or theorem certification."
+    },
+    {
+      "passed": true,
+      "mlt_categories": 10,
+      "mlt_skills": 50,
+      "historical_skill_revisions_verified": 337,
+      "source_files": 14,
+      "source_sections": 110,
+      "exact_excerpts_checked": 107,
+      "errors": [],
+      "scope": "Structure, source fidelity, and prior-entry compatibility; no external proof-assistant/analyzer execution or theorem certification."
+    },
+    {
+      "passed": true,
+      "de_categories": 10,
+      "de_skills": 60,
+      "historical_skill_revisions_verified": 387,
+      "source_files": 20,
+      "source_sections": 138,
+      "exact_excerpts_checked": 143,
+      "errors": [],
+      "scope": "Structure, source fidelity, and prior-entry compatibility; no production, distributed or twenty-tool integration certification."
+    },
+    {
+      "passed": true,
+      "ss_skills": 76,
+      "ss_categories": 12,
+      "prior_entries_verified": 447,
+      "source_collections": 53,
+      "source_sections": 452,
+      "exact_excerpts_checked": 393,
+      "errors": [],
+      "validation_type": "Structural, original-source fidelity and previous-selector preservation"
+    },
+    {
+      "passed": true,
+      "dgv_skills": 76,
+      "dgv_categories": 12,
+      "prior_entries_verified": 523,
+      "source_collections": 41,
+      "source_sections": 475,
+      "exact_excerpts_checked": 418,
+      "errors": [],
+      "validation_type": "Structural, original-source fidelity and previous-selector preservation"
+    },
+    {
+      "passed": true,
+      "economics_skills": 66,
+      "economics_categories": 12,
+      "prior_entries_verified": 599,
+      "source_collections": 48,
+      "source_sections": 436,
+      "exact_excerpts_checked": 361,
+      "usable_collections_routed": 47,
+      "errors": [],
+      "validation_type": "Structural, source fidelity, coverage honesty and previous-selector preservation; not package or empirical execution"
+    },
+    {
+      "passed": true,
+      "finance_skills": 68,
+      "finance_categories": 12,
+      "prior_entries_verified": 665,
+      "source_collections": 46,
+      "collections_with_sources": 43,
+      "source_sections": 1304,
+      "native_files_verified": 1294,
+      "exact_excerpts_checked": 384,
+      "errors": [],
+      "validation_type": "Structural, byte-exact original/native source evidence, coverage honesty and prior selectors; not finance package or empirical execution"
+    },
+    {
+      "passed": true,
+      "physics_skills": 70,
+      "physics_categories": 12,
+      "prior_entries_verified": 733,
+      "source_collections": 53,
+      "collections_with_sources": 53,
+      "source_sections": 1568,
+      "native_files_verified": 159,
+      "exact_excerpts_checked": 379,
+      "errors": [],
+      "validation_type": "Structural, byte-exact original/native source evidence, coverage honesty and prior selectors; not physics package or empirical execution"
+    },
+    {
+      "passed": true,
+      "biology_skills": 76,
+      "biology_categories": 13,
+      "prior_entries_verified": 803,
+      "source_collections": 46,
+      "collections_with_sources": 46,
+      "source_sections": 1315,
+      "native_files_verified": 167,
+      "exact_excerpts_checked": 418,
+      "errors": [],
+      "validation_type": "Structural, byte-exact original/native source evidence, coverage honesty and prior selectors; not biology package or empirical execution"
+    },
+    {
+      "passed": true,
+      "chemistry_skills": 71,
+      "chemistry_categories": 12,
+      "prior_entries_verified": 879,
+      "source_collections": 48,
+      "collections_with_sources": 47,
+      "source_sections": 957,
+      "native_files_verified": 118,
+      "exact_excerpts_checked": 389,
+      "errors": [],
+      "validation_type": "Structural, byte-exact original/native source evidence, coverage honesty and prior selectors; not chemistry package or empirical execution"
+    },
+    {
+      "passed": true,
+      "skills_reviewed": 999,
+      "bundled_definition_units": 3512,
+      "roles": {
+        "context": 1169,
+        "definition": 1291,
+        "defined_operation": 2221,
+        "provenance": 27
+      },
+      "authorized_files_verified": 2149,
+      "errors": [],
+      "scope": "Local retained-source identities, positive operation scopes and approved revisions; separate from live URL, installed API or scientific outcome validation."
+    },
+    {
+      "passed": true,
+      "new_skills": 20,
+      "updated_skills": 13,
+      "categories": 6,
+      "prior_selectors_verified": 950,
+      "source_collections": 20,
+      "source_units": 1094,
+      "exact_task_units_checked": 164,
+      "errors": [],
+      "scope": "Structure, exact supplied source bytes, documented operation routes, standalone resources and authorized revisions; domain execution is separately recorded."
+    },
+    {
+      "passed": true,
+      "new_skills": 14,
+      "updated_skills": 17,
+      "prior_selectors_verified": 970,
+      "source_collections": 20,
+      "source_units": 874,
+      "exact_task_units_checked": 187,
+      "errors": [],
+      "scope": "Structure, exact sources, task routes and compatibility. External APIs and scientific outcomes are separate evidence states."
+    },
+    {
+      "passed": true,
+      "new_skills": 15,
+      "updated_skills": 3,
+      "new_categories": 1,
+      "prior_selectors_verified": 984,
+      "provided_sources": 3,
+      "exact_task_units_checked": 45,
+      "errors": [],
+      "scope": "Editorial workflow integrity and provided source fidelity. Named-journal policy and manuscript checks occur when a concrete manuscript task is performed."
+    }
+  ]
+}

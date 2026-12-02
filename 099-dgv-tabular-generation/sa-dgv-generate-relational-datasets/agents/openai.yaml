@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate linked synthetic tables"
+  short_description: "Generate linked synthetic tables"
+  default_prompt: "Use $sa-dgv-generate-relational-datasets to preserve relational structure in synthetic multi-table datasets."

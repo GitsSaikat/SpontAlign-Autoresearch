@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-build-topological-experiments",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "stim-api-0112",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 9957,
+      "end_line": 10062,
+      "source_label": "stim.Circuit.generated",
+      "excerpt_sha256": "f8f135287e36a1f90c833032ce186547d4ee0e9e45eef49ad9d594a2061dbe7c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0096",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 1949,
+      "end_line": 2002,
+      "source_label": "Fully Annotated Noisy Repetition Code Circuit",
+      "excerpt_sha256": "8476b6216ba1e3e71e643a39a7b6187b672489c800acba3a19e839e1b4456955"
+    },
+    {
+      "source_id": "stim-0097",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 2003,
+      "end_line": 2115,
+      "source_label": "Fully Annotated Noisy Surface Code Circuit",
+      "excerpt_sha256": "4bfb8291f559cb22c952ff63fe1db15999c8810eb8ebe2f2860fbc6cde0f51ad"
+    },
+    {
+      "source_id": "sinter-api-0018",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 547,
+      "end_line": 600,
+      "source_label": "sinter.Task",
+      "excerpt_sha256": "a4612aeef90e9fef64b1a1abab5a29661f1194c135b13f2e7ece304d1105392d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0035",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 1267,
+      "end_line": 1392,
+      "source_label": "sinter.iter_collect",
+      "excerpt_sha256": "05b74a72037dc55b5d8a233e1fb122ce2664c6bf0882ae855a79c08b21845e47",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0029",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 940,
+      "end_line": 1074,
+      "source_label": "sinter.collect",
+      "excerpt_sha256": "a16c3108a19fbe6803d35203dd62a82140c5663d0567ab6ed1301c9ab0571af2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 101,
+      "end_line": 163,
+      "source_label": "Decoding Stim circuits",
+      "excerpt_sha256": "a13c9c17d88669e55f09c471d25ea016c27e141b8c2fcdcb843a749805cc82ad"
+    }
+  ]
+}

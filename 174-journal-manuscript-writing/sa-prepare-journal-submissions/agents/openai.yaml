@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare journal submission materials"
+  short_description: "Write for a named journal with verified evidence"
+  default_prompt: "Use $sa-prepare-journal-submissions; ask for the target journal if absent, verify its rules and preserve the existing science."

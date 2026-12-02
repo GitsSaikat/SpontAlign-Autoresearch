@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "opacus-0006",
+      "file": "opacus.txt",
+      "source_path": "opacus/privacy_engine.py",
+      "url": "https://github.com/pytorch/opacus/blob/ee79782e5478ccf0435154659c08938bdd3ba4ca/opacus/privacy_engine.py",
+      "reported_payload_sha256": "aa0fce5417bdec5c7260d1303e58673b06b4d34da221093f3b591af575a3c70c",
+      "start_line": 700,
+      "end_line": 967,
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pytorch/opacus",
+        "ref": "v1.6.0",
+        "commit": "ee79782e5478ccf0435154659c08938bdd3ba4ca",
+        "version_identity": "v1.6.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 700,
+      "excerpt_end_line": 749,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "opacus-0010",
+      "file": "opacus.txt",
+      "source_path": "tutorials/guide_to_module_validator.ipynb",
+      "url": "https://github.com/pytorch/opacus/blob/ee79782e5478ccf0435154659c08938bdd3ba4ca/tutorials/guide_to_module_validator.ipynb",
+      "reported_payload_sha256": "95ad878cb6f4c7a376371c87fc3e789db2e2fff7bbddb2e551dee799e4d3de96",
+      "start_line": 1275,
+      "end_line": 1616,
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pytorch/opacus",
+        "ref": "v1.6.0",
+        "commit": "ee79782e5478ccf0435154659c08938bdd3ba4ca",
+        "version_identity": "v1.6.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1275,
+      "excerpt_end_line": 1324,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "diffprivlib-0003",
+      "file": "diffprivlib.txt",
+      "source_path": "docs/modules/accountant.rst",
+      "url": "https://github.com/IBM/differential-privacy-library/blob/5d9c9d873c99295f14b0cfb61866fafbf3cc4684/docs/modules/accountant.rst",
+      "reported_payload_sha256": "f7977e8b2589aff7eb48fd41ff828946397e72934db4dd67cacbe1ded4326cbf",
+      "start_line": 208,
+      "end_line": 217,
+      "source_sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "source_pin": {
+        "kind": "git",
+        "repository": "IBM/differential-privacy-library",
+        "ref": "0.6.6",
+        "commit": "5d9c9d873c99295f14b0cfb61866fafbf3cc4684",
+        "version_identity": "0.6.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 208,
+      "excerpt_end_line": 217,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "diffprivlib-0006",
+      "file": "diffprivlib.txt",
+      "source_path": "docs/modules/tools.rst",
+      "url": "https://github.com/IBM/differential-privacy-library/blob/5d9c9d873c99295f14b0cfb61866fafbf3cc4684/docs/modules/tools.rst",
+      "reported_payload_sha256": "73259d2cb4c68ac358fab45b018d21bdab9df89a2907aee18a6874c8432afc1a",
+      "start_line": 456,
+      "end_line": 661,
+      "source_sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "source_pin": {
+        "kind": "git",
+        "repository": "IBM/differential-privacy-library",
+        "ref": "0.6.6",
+        "commit": "5d9c9d873c99295f14b0cfb61866fafbf3cc4684",
+        "version_identity": "0.6.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 456,
+      "excerpt_end_line": 505,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "anonymeter-0007",
+      "file": "anonymeter.txt",
+      "source_path": "src/anonymeter/stats/confidence.py",
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/stats/confidence.py",
+      "reported_payload_sha256": "08231044fbab070fd7693b1cd9b993eb88eb4954ab4c9a0cfc06284661f15260",
+      "start_line": 1023,
+      "end_line": 1320,
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statice/anonymeter",
+        "ref": "v1.1.0",
+        "commit": "f5c61c592e6353ed402505d7095e9a27bf1b49b9",
+        "version_identity": "v1.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1023,
+      "excerpt_end_line": 1072,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "anonymeter-0004",
+      "file": "anonymeter.txt",
+      "source_path": "src/anonymeter/evaluators/inference_evaluator.py",
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/inference_evaluator.py",
+      "reported_payload_sha256": "737868d99f1fa65a57fe07e86e96d27406d06ce1668a8f0bf21e06974743b23b",
+      "start_line": 380,
+      "end_line": 545,
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "source_pin": {
+        "kind": "git",
+        "repository": "statice/anonymeter",
+        "ref": "v1.1.0",
+        "commit": "f5c61c592e6353ed402505d7095e9a27bf1b49b9",
+        "version_identity": "v1.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 380,
+      "excerpt_end_line": 429,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

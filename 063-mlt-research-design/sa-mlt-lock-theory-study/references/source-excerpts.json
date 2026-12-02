@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pantograph-0003",
+      "file": "pantograph.txt",
+      "title": "lean-toolchain",
+      "url": "https://github.com/leanprover/Pantograph/blob/0789692d65e365c027d171074bf747f1d40328d0/lean-toolchain",
+      "fetched": "2026-11-04T17:14:45.350609+00:00",
+      "version_or_commit": "0789692d65e365c027d171074bf747f1d40328d0",
+      "reported_payload_sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "start_line": 127,
+      "end_line": 130,
+      "source_sha256": "64558cf223e995e7002df22c916176320f7b4432f6e6540f56e6e59307926484",
+      "excerpt_start_line": 127,
+      "excerpt_end_line": 130,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pepit-0001",
+      "file": "pepit.txt",
+      "title": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "url": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "fetched": "2026-11-04T17:14:23.021747+00:00",
+      "version_or_commit": "Unpinned web documentation",
+      "reported_payload_sha256": "9cff8314196736288542b2e4e581949307ff23f4516fe822856dcd2af65d99bf",
+      "start_line": 27,
+      "end_line": 734,
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "excerpt_start_line": 220,
+      "excerpt_end_line": 255,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lean-0002",
+      "file": "lean.txt",
+      "title": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "fetched": "2026-11-04T17:13:26.320507+00:00",
+      "version_or_commit": "Unpinned web documentation",
+      "reported_payload_sha256": "c66aa22fec204f38d1afd07f889fad0f021947326605e7d0dd902f7975f960d2",
+      "start_line": 1698,
+      "end_line": 2585,
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "excerpt_start_line": 1906,
+      "excerpt_end_line": 1941,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

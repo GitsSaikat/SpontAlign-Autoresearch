@@ -1,0 +1,21 @@
+✔ every seed name and old path resolve to the documented renamed skill (20.086958ms)
+✔ dry run validates source but creates no destination (11.413483ms)
+✔ install, idempotent update, and uninstall preserve unrelated files (17.214268ms)
+✔ locally modified files block both update and uninstall without data loss (6.537821ms)
+✔ unowned same-name directory is never overwritten (0.890793ms)
+✔ batch preflight detects later conflict before installing earlier skills (2.366848ms)
+✔ symlink destinations are refused (0.686836ms)
+✔ tampered ownership cannot traverse outside the target (0.619443ms)
+✔ dangling unowned symlinks are preserved rather than treated as missing (0.651512ms)
+✔ edited release content fails integrity check (4.160135ms)
+✔ CLI rejects unknown options and supports alias selection without network (151.035013ms)
+✔ all registered bundles install, update, and uninstall in an isolated destination (1717.649689ms)
+✔ generated Python bytecode does not block update or enter installed bundles (13.418356ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2292.737569

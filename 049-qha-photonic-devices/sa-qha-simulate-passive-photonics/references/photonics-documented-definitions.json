@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "file": "meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tmm:3",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "file": "tmm.txt",
+      "source_sha256": "2af8b8b4b86b6db98e4a952f0f0089b72865726d20c7d2f56ea60cb32a408f61",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sax:5",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/02_all_pass_filter/",
+      "file": "sax.txt",
+      "source_sha256": "2970ff3978cba18c1f6ee11d5c2d2ce77439be815f0fae6405cdb4063ba00053",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

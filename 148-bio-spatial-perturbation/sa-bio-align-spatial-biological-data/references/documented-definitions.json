@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-align-spatial-biological-data",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "spatialdata:8",
+      "source_sha256": "47b058a4043e25a9b519e47e5c4695bb168deba99f80453deb889532427f6d14",
+      "start_line": 2322,
+      "end_line": 2645,
+      "url": "https://github.com/scverse/spatialdata/blob/ce40138982a34698e871827483af29dbc713c823/src/spatialdata/transformations/ngff/ngff_coordinate_system.py",
+      "file": "spatialdata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "squidpy:8",
+      "source_sha256": "25c3505cdb3fe55c25d84c4e3f32efd9ee88c701ec364b5b10de4d05306b0ef3",
+      "start_line": 1480,
+      "end_line": 1682,
+      "url": "https://github.com/scverse/squidpy/blob/a7c70cfa13e3726d21d8a2f9b7de15778de5b6d4/src/squidpy/experimental/pl/_qc_image.py",
+      "file": "squidpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

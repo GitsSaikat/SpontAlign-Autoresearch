@@ -1,0 +1,88 @@
+{
+  "source_pins": {
+    "lightgbm": [
+      {
+        "component": "main",
+        "repository": "https://github.com/microsoft/LightGBM.git",
+        "commit": "3ee03c26ba8c9e8ddc05fa8687717cae8a7d61d9",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {},
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:21.878040+00:00"
+      }
+    ],
+    "xgboost": [
+      {
+        "component": "main",
+        "repository": "https://github.com/dmlc/xgboost.git",
+        "commit": "ee6432316f56b4fb96a9787ef7c6463953830126",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "python-package/pyproject.toml": "3.5.0-dev"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:16.126314+00:00",
+        "package_metadata": {
+          "python-package/pyproject.toml": {
+            "path": "python-package/pyproject.toml",
+            "url": "https://github.com/dmlc/xgboost/blob/ee6432316f56b4fb96a9787ef7c6463953830126/python-package/pyproject.toml",
+            "component": "main",
+            "sha256": "fbef441c4526a6f50c5d7afa95f22322fa43e509c6aa983a92c6e1c13b4c7fa1",
+            "git_object_id": "f70d5671773ad16c54f87d3e5f3a1daec098e0e3",
+            "retrieved_at": "2026-11-06T20:27:16.800250+00:00",
+            "original": "originals/xgboost/main/python-package/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "lightgbm": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/microsoft/LightGBM/blob/3ee03c26ba8c9e8ddc05fa8687717cae8a7d61d9/LICENSE",
+        "component": "main",
+        "sha256": "ca70f15d841f7e76c8bbd284d25300cd4ae2ef1035e7e5252b13b73449464305",
+        "git_object_id": "54a487f9fd099e729a636c91deb01c717441e08b",
+        "retrieved_at": "2026-11-06T20:27:22.458136+00:00",
+        "original": "originals/lightgbm/main/LICENSE"
+      }
+    ],
+    "xgboost": [
+      {
+        "path": "CITATION",
+        "url": "https://github.com/dmlc/xgboost/blob/ee6432316f56b4fb96a9787ef7c6463953830126/CITATION",
+        "component": "main",
+        "sha256": "722bc853dbf566d65e6b85654533cf6b0c9abb415cb16bcb481fc793a8a8da9d",
+        "git_object_id": "b2acce7c13fefca35343c788f46bd2952c09794f",
+        "retrieved_at": "2026-11-06T20:27:16.777036+00:00",
+        "original": "originals/xgboost/main/CITATION"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/dmlc/xgboost/blob/ee6432316f56b4fb96a9787ef7c6463953830126/LICENSE",
+        "component": "main",
+        "sha256": "b96f9cead5f4ea4c0a217bd9d879427443a353598fb72694f2d8c4428b53a6af",
+        "git_object_id": "90c0ff9368463913b3dd7cb155578fdc78477adc",
+        "retrieved_at": "2026-11-06T20:27:16.787950+00:00",
+        "original": "originals/xgboost/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "xgboost:1",
+    "xgboost:4",
+    "xgboost:7",
+    "xgboost:9",
+    "lightgbm:1",
+    "lightgbm:2"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

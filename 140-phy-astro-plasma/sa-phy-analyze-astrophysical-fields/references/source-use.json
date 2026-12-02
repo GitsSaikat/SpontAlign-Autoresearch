@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-astrophysical-fields",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "yt:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/yt.txt",
+      "source_sha256": "ed0a8e64e1b1fa8b1eb95a11f573b9575ad8bd2aa0b1b789d126c04e1151ef20",
+      "start_line": 2570,
+      "end_line": 3475,
+      "source_label": "doc/source/analyzing/fields.rst",
+      "excerpt_sha256": "fe8df999fe02ac26fae8b8a6c30dffad0b13b81345e341aae015c6b33c2267ee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "yt:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/yt.txt",
+      "source_sha256": "ed0a8e64e1b1fa8b1eb95a11f573b9575ad8bd2aa0b1b789d126c04e1151ef20",
+      "start_line": 4544,
+      "end_line": 4589,
+      "source_label": "doc/source/cookbook/derived_field.py",
+      "excerpt_sha256": "82c866bdc9843d251509921720b035d7d84b1be79bedb088814950c1039b6da8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "xarray:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/xarray.txt",
+      "source_sha256": "6728ab5a58fc016b78e7740d26417477f84f8a5dabb4876cca3cfcb39e4f9414",
+      "start_line": 2227,
+      "end_line": 2441,
+      "source_label": "doc/internals/zarr-encoding-spec.md",
+      "excerpt_sha256": "effa6a8232ae0395f13f6d6e9775d80f8710945e4e77d7102d2601c1d7cee812"
+    },
+    {
+      "source_id": "xarray:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/xarray.txt",
+      "source_sha256": "6728ab5a58fc016b78e7740d26417477f84f8a5dabb4876cca3cfcb39e4f9414",
+      "start_line": 2442,
+      "end_line": 2950,
+      "source_label": "doc/user-guide/dask.md",
+      "excerpt_sha256": "c5f5bf21b860bdda3746cf6f3cf437bd0c5fea0b751e741af9ee1c896abd7157",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 2972,
+      "end_line": 3020,
+      "source_label": "docs/units/constants_versions.rst",
+      "excerpt_sha256": "42510d03a3c5e82d9a4e4b3c3afd0beae25f5e7179504c5633ae9e5dec6651e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3021,
+      "end_line": 3257,
+      "source_label": "docs/modeling/units.rst",
+      "excerpt_sha256": "d28b1589a12b6797d20f8d6ef1d1e52b9808d5f3aecf92be783aea5a5ec8d00c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "collections": 48,
+  "usable_collections_routed": 47,
+  "collection_interrupted": true,
+  "execution_status": "collected_not_executed",
+  "coverage_notes": [
+    "FRED/ALFRED download failed; no endpoint documentation was collected.",
+    "Dynare manual landing page only; detailed implementation documentation must be retrieved before use.",
+    "GAMS includes recovered pages with reported retrieval failures; do not infer full example coverage.",
+    "Upstream source licenses remain attached; the repository MIT license applies to authored content, not all source snapshots."
+  ],
+  "source_statuses": [
+    {
+      "file": "HonestDiD.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "relative_magnitude",
+        "smoothness",
+        "intervals",
+        "breakdown",
+        "inputs"
+      ]
+    },
+    {
+      "file": "WDI.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "discovery",
+        "retrieval",
+        "metadata",
+        "reproducibility"
+      ]
+    },
+    {
+      "file": "arch.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "doc/source/covariance/covariance.rst: generated API directives retained as source.",
+        "doc/source/unitroot/cointegration.rst: generated API directives retained as source.",
+        "doc/source/univariate/distribution.rst: generated API directives retained as source.",
+        "doc/source/univariate/forecasting.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "volatility",
+        "innovations",
+        "forecasting",
+        "simulation",
+        "bootstrap",
+        "unit_roots",
+        "cointegration",
+        "long_run_covariance",
+        "model_comparison"
+      ]
+    },
+    {
+      "file": "biogeme.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "choice_data",
+        "utility",
+        "logit",
+        "nested_logit",
+        "mixed_logit",
+        "panel",
+        "draws",
+        "estimation",
+        "normalization",
+        "elasticities",
+        "willingness_to_pay",
+        "validation"
+      ]
+    },
+    {
+      "file": "did.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "group_time_att",
+        "comparison_groups",
+        "parallel_trends",
+        "aggregation",
+        "event_studies",
+        "simultaneous_inference"
+      ]
+    },
+    {
+      "file": "dowhy.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "docs/source/dowhy.causal_estimators.rst: generated API directives retained as source.",
+        "docs/source/dowhy.causal_identifier.rst: generated API directives retained as source.",
+        "docs/source/dowhy.causal_refuters.rst: generated API directives retained as source.",
+        "docs/source/dowhy.graph_learners.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "graphs",
+        "estimands",
+        "identification",
+        "adjustment",
+        "iv",
+        "mediation",
+        "estimation",
+        "refutation",
+        "sensitivity"
+      ]
+    },
+    {
+      "file": "dsge_jl.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "models_parameters",
+        "observables",
+        "data_transformations",
+        "solution",
+        "filtering",
+        "likelihood",
+        "estimation",
+        "forecast",
+        "shock_decomposition"
+      ]
+    },
+    {
+      "file": "dynare.txt",
+      "coverage_status": "landing_page_only",
+      "reported_issues": [],
+      "recovery_scope": "Manual landing page only; detailed section collection remains pending.",
+      "supported_topics": []
+    },
+    {
+      "file": "econml.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "double_ml",
+        "doubly_robust",
+        "causal_forest",
+        "heterogeneity",
+        "sample_splitting",
+        "inference",
+        "overlap",
+        "policy"
+      ]
+    },
+    {
+      "file": "eurostat.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "discovery",
+        "retrieval",
+        "labels",
+        "time",
+        "regional_codes",
+        "metadata",
+        "cache"
+      ]
+    },
+    {
+      "file": "fable.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "arima",
+        "smoothing",
+        "dynamic_regression",
+        "distributions",
+        "combinations",
+        "evaluation"
+      ]
+    },
+    {
+      "file": "feasts.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "decomposition",
+        "autocorrelation",
+        "seasonality",
+        "features",
+        "graphics"
+      ]
+    },
+    {
+      "file": "fixest.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "fixed_effects",
+        "panel",
+        "iv",
+        "count_models",
+        "interactions_event_studies",
+        "covariance",
+        "small_sample",
+        "collinearity",
+        "prediction"
+      ]
+    },
+    {
+      "file": "fpp3.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": []
+    },
+    {
+      "file": "fred_alfred.txt",
+      "coverage_status": "failed_collection",
+      "reported_issues": [
+        "https://fred.stlouisfed.org/docs/api/fred/: ConnectionError",
+        "https://fred.stlouisfed.org/docs/api/fred/series_search.html: ConnectionError",
+        "https://fred.stlouisfed.org/docs/api/fred/series_observations.html: ConnectionError",
+        "https://fred.stlouisfed.org/docs/api/fred/series_vintagedates.html: ConnectionError",
+        "Recovery failed: https://fred.stlouisfed.org/docs/api/fred/: ReadTimeout"
+      ],
+      "recovery_scope": null,
+      "supported_topics": []
+    },
+    {
+      "file": "gams.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "Recovery failed: https://www.gams.com/53/gamslib_ml/libhtml/gamslib_harberger.html: HTTPError"
+      ],
+      "recovery_scope": null,
+      "supported_topics": []
+    },
+    {
+      "file": "gamspy.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "docs/reference/gamspy._container.rst: generated API directives retained as source.",
+        "docs/reference/gamspy._model.rst: generated API directives retained as source.",
+        "docs/reference/gamspy._symbols.equation.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "containers_symbols",
+        "indexed_equations",
+        "model_types",
+        "solvers",
+        "data_exchange",
+        "debugging",
+        "equilibrium",
+        "economic_examples"
+      ]
+    },
+    {
+      "file": "hark.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "docs/reference/ConsumptionSaving/ConsRepAgentModel.rst: generated API directives retained as source.",
+        "docs/reference/tools/distribution.rst: generated API directives retained as source.",
+        "docs/reference/tools/incomeprocess.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "agent_market",
+        "consumption_saving",
+        "income_risk",
+        "constraints",
+        "lifecycle",
+        "distributions",
+        "simulation",
+        "steady_state",
+        "numerical_accuracy"
+      ]
+    },
+    {
+      "file": "ivreg.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "specification",
+        "diagnostics",
+        "influence",
+        "robust_inference"
+      ]
+    },
+    {
+      "file": "jump.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "formulation",
+        "linear_integer",
+        "nonlinear",
+        "duality",
+        "sensitivity",
+        "solver_status",
+        "complementarity",
+        "economic_examples"
+      ]
+    },
+    {
+      "file": "libpysal.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "spatial_weights",
+        "neighbors",
+        "spatial_graph",
+        "examples"
+      ]
+    },
+    {
+      "file": "linearmodels.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "panel_estimators",
+        "iv_2sls_liml_gmm",
+        "instrument_diagnostics",
+        "systems",
+        "asset_pricing",
+        "covariance",
+        "formulas"
+      ]
+    },
+    {
+      "file": "marginaleffects.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "predictions",
+        "effects",
+        "elasticities",
+        "contrasts",
+        "standardization",
+        "weights",
+        "hypotheses",
+        "uncertainty"
+      ]
+    },
+    {
+      "file": "og_core.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "docs/book/content/api/SS.rst: generated API directives retained as source.",
+        "docs/book/content/api/TPI.rst: generated API directives retained as source.",
+        "docs/book/content/api/demographics.rst: generated API directives retained as source.",
+        "docs/book/content/api/firm.rst: generated API directives retained as source.",
+        "docs/book/content/api/household.rst: generated API directives retained as source.",
+        "docs/book/content/api/tax.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "households",
+        "firms",
+        "government",
+        "demographics",
+        "taxes",
+        "calibration",
+        "steady_state",
+        "transition_paths",
+        "closure",
+        "welfare_distribution",
+        "convergence"
+      ]
+    },
+    {
+      "file": "openfisca.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "source/openfisca-python-api/entities.rst: generated API directives retained as source.",
+        "source/openfisca-python-api/populations.rst: generated API directives retained as source.",
+        "source/openfisca-python-api/tracer.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "entities",
+        "variables",
+        "formulas",
+        "parameters",
+        "legal_periods",
+        "country_models",
+        "reforms",
+        "simulations",
+        "population",
+        "tracing",
+        "testing"
+      ]
+    },
+    {
+      "file": "plm.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "panel_indexing",
+        "estimators",
+        "dynamic_gmm",
+        "specification_tests",
+        "serial_correlation",
+        "cross_section_dependence",
+        "covariance",
+        "unbalanced_panels"
+      ]
+    },
+    {
+      "file": "policyengine_us.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "policyengine_us/entities.py: ValueError",
+        "policyengine_us/reforms/reforms.py: ValueError",
+        "policyengine_us/reforms/taxsim.py: ValueError",
+        "policyengine_us/variables/gov/hud/household_income_ami_ratio.py: ValueError",
+        "policyengine_us/variables/household/income/tax_unit/form_4972_lumpsum_distributions.py: ValueError"
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "setup",
+        "entities",
+        "households",
+        "population",
+        "rules",
+        "reforms",
+        "baseline",
+        "distribution",
+        "legal_references"
+      ]
+    },
+    {
+      "file": "pyblp.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "data",
+        "demand_supply",
+        "instruments",
+        "random_coefficients",
+        "gmm",
+        "micro_moments",
+        "optimization",
+        "elasticities",
+        "markups",
+        "counterfactuals"
+      ]
+    },
+    {
+      "file": "pyfixest.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "fixed_effects",
+        "iv",
+        "did",
+        "inference",
+        "quantile",
+        "formulas",
+        "marginal_effects",
+        "replications"
+      ]
+    },
+    {
+      "file": "pymrio.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "doc/source/api_doc/pymrio.ClassificationData.rst: generated API directives retained as source.",
+        "doc/source/api_doc/pymrio.MRIOMetaData.rst: generated API directives retained as source.",
+        "doc/source/api_doc/pymrio.generic_exiobase12_parser.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "tables",
+        "classifications",
+        "coefficients",
+        "leontief",
+        "extensions",
+        "footprints",
+        "aggregation",
+        "parsers",
+        "metadata",
+        "accounting"
+      ]
+    },
+    {
+      "file": "pyomo.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "doc/OnlineDocs/explanation/modeling/gdp/solving.rst: generated API directives retained as source.",
+        "doc/OnlineDocs/explanation/modeling/math_programming/constraints.rst: external code include requires follow-up.",
+        "doc/OnlineDocs/explanation/modeling/math_programming/sets.rst: external code include requires follow-up.",
+        "doc/OnlineDocs/explanation/modeling/math_programming/variables.rst: external code include requires follow-up.",
+        "doc/OnlineDocs/howto/solver_recipes.rst: external code include requires follow-up.",
+        "doc/OnlineDocs/reference/topical/kernel/suffix.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "sets_parameters",
+        "variables",
+        "constraints",
+        "objectives",
+        "lp_mip_nlp",
+        "solver_status",
+        "duals",
+        "complementarity",
+        "stochastic",
+        "economic_examples"
+      ]
+    },
+    {
+      "file": "quantecon.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "docs/source/markov/approximation.rst: generated API directives retained as source.",
+        "docs/source/markov/ddp.rst: generated API directives retained as source.",
+        "docs/source/tools/inequality.rst: generated API directives retained as source.",
+        "docs/source/tools/kalman.rst: generated API directives retained as source.",
+        "docs/source/tools/lqcontrol.rst: generated API directives retained as source.",
+        "docs/source/tools/lqnash.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "markov",
+        "discretization",
+        "dynamic_programming",
+        "fixed_points",
+        "optimization",
+        "lq_control",
+        "kalman",
+        "inequality",
+        "game_theory",
+        "nash",
+        "learning_dynamics"
+      ]
+    },
+    {
+      "file": "rddensity.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "manipulation",
+        "bandwidth",
+        "plots"
+      ]
+    },
+    {
+      "file": "rdlocrand.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "windows",
+        "inference",
+        "sensitivity",
+        "bounds"
+      ]
+    },
+    {
+      "file": "rdmulti.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "multiple_cutoffs",
+        "multiple_scores",
+        "plots"
+      ]
+    },
+    {
+      "file": "rdpower.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "power",
+        "sample_size",
+        "detectable_effect"
+      ]
+    },
+    {
+      "file": "rdrobust.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "estimation",
+        "bandwidth",
+        "bias_correction",
+        "plots"
+      ]
+    },
+    {
+      "file": "sandwich.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "heteroskedasticity",
+        "clustering",
+        "hac",
+        "bootstrap",
+        "interfaces",
+        "small_sample"
+      ]
+    },
+    {
+      "file": "sdmx1.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "doc/api/convert.rst: generated API directives retained as source.",
+        "doc/api/format.rst: generated API directives retained as source.",
+        "doc/sources.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "providers",
+        "dataflows",
+        "structures",
+        "dimensions_codelists",
+        "flags",
+        "queries",
+        "formats",
+        "pandas"
+      ]
+    },
+    {
+      "file": "sensemakr.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "omitted_variable_bias",
+        "partial_r2",
+        "robustness",
+        "benchmarking",
+        "adjustment",
+        "plots"
+      ]
+    },
+    {
+      "file": "sequence_jacobian.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "src/sequence_jacobian/classes/steady_state_dict.py: ValueError"
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "blocks",
+        "steady_states",
+        "household_distribution",
+        "jacobians",
+        "equilibrium",
+        "impulse_responses",
+        "transitions",
+        "estimation"
+      ]
+    },
+    {
+      "file": "spreg.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "spatial_regression",
+        "panels",
+        "endogeneity",
+        "diagnostics",
+        "regional_examples"
+      ]
+    },
+    {
+      "file": "statsforecast.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "experiments/ces_intervals/src/evaluation.py: ValueError",
+        "nbs/docs/tutorials/UncertaintyIntervals.ipynb: ValueError"
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "models",
+        "exogenous",
+        "seasonality",
+        "intermittent",
+        "probabilistic",
+        "cross_validation",
+        "scaling"
+      ]
+    },
+    {
+      "file": "statsmodels.txt",
+      "coverage_status": "partial_collection",
+      "reported_issues": [
+        "docs/source/discretemod.rst: generated API directives retained as source.",
+        "docs/source/glm.rst: generated API directives retained as source.",
+        "docs/source/gmm.rst: generated API directives retained as source.",
+        "docs/source/statespace.rst: generated API directives retained as source.",
+        "docs/source/tools.rst: generated API directives retained as source.",
+        "docs/source/vector_ar.rst: generated API directives retained as source."
+      ],
+      "recovery_scope": null,
+      "supported_topics": [
+        "ols_wls_gls",
+        "glm",
+        "discrete_count",
+        "quantile",
+        "iv_gmm",
+        "covariance",
+        "tests",
+        "influence",
+        "arima_state_space",
+        "var_vecm",
+        "stationarity",
+        "forecasts_intervals"
+      ]
+    },
+    {
+      "file": "survey.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "design",
+        "weights",
+        "calibration",
+        "replicate_weights",
+        "domains",
+        "regression",
+        "variance"
+      ]
+    },
+    {
+      "file": "synthdid.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "panel",
+        "estimation",
+        "weights",
+        "inference",
+        "plots",
+        "replication"
+      ]
+    },
+    {
+      "file": "tax_calculator.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "records",
+        "policy",
+        "calculations",
+        "marginal_rates",
+        "weights",
+        "revenue",
+        "distribution",
+        "difference_tables",
+        "behavior"
+      ]
+    },
+    {
+      "file": "tsibble.txt",
+      "coverage_status": "collected_not_executed",
+      "reported_issues": [],
+      "recovery_scope": null,
+      "supported_topics": [
+        "keys_indexes",
+        "frequency",
+        "missing_periods",
+        "aggregation",
+        "rolling",
+        "panels"
+      ]
+    }
+  ]
+}

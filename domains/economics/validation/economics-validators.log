@@ -1,0 +1,138 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> spontalign-autoresearch@2.11.0 validate
+> python3 scripts/validate_library.py && python3 scripts/validate_qml_module.py && python3 scripts/validate_qec_module.py && python3 scripts/validate_qkd_module.py && python3 scripts/validate_qha_module.py && python3 scripts/validate_cc_module.py && python3 scripts/validate_mlt_module.py && python3 scripts/validate_de_module.py && python3 scripts/validate_ss_module.py && python3 scripts/validate_dgv_module.py && python3 scripts/validate_econ_module.py
+
+{
+  "passed": true,
+  "skills": 665,
+  "categories": 119,
+  "rewritten": 98,
+  "added": 567,
+  "qml_skills": 35,
+  "qec_skills": 34,
+  "qkd_skills": 38,
+  "qha_skills": 46,
+  "cc_skills": 40,
+  "mlt_skills": 50,
+  "de_skills": 60,
+  "ss_skills": 76,
+  "dgv_skills": 76,
+  "aliases": 1601,
+  "errors": [],
+  "scope": "Structural/resource/integrity validation; not execution of domain frameworks."
+}
+{
+  "passed": true,
+  "qml_categories": 7,
+  "qml_skills": 35,
+  "source_files": 3,
+  "source_sections": 378,
+  "exact_excerpts_checked": 192,
+  "errors": []
+}
+{
+  "passed": true,
+  "qec_skills": 34,
+  "qec_categories": 7,
+  "historical_skill_revisions_verified": 179,
+  "source_files": 4,
+  "source_sections": 968,
+  "exact_excerpts_checked": 225,
+  "errors": [],
+  "scope": "Structural and source-fidelity checks; scientific execution is separately recorded."
+}
+{
+  "passed": true,
+  "qkd_categories": 8,
+  "qkd_skills": 38,
+  "historical_skill_revisions_verified": 213,
+  "source_files": 5,
+  "source_sections": 2637,
+  "exact_excerpts_checked": 250,
+  "errors": [],
+  "scope": "Structure, source fidelity, and prior-entry compatibility; no full protocol security certification."
+}
+{
+  "passed": true,
+  "qha_categories": 10,
+  "qha_skills": 46,
+  "historical_skill_revisions_verified": 251,
+  "source_files": 9,
+  "source_sections": 6194,
+  "exact_excerpts_checked": 319,
+  "errors": [],
+  "scope": "Structure, source fidelity, and prior-entry compatibility; no full-solver, fabrication or experimental certification."
+}
+{
+  "passed": true,
+  "cc_categories": 8,
+  "cc_skills": 40,
+  "historical_skill_revisions_verified": 297,
+  "source_files": 6,
+  "source_sections": 25,
+  "exact_excerpts_checked": 69,
+  "errors": [],
+  "scope": "Structure, source fidelity, and prior-entry compatibility; no external proof-assistant/analyzer execution or theorem certification."
+}
+{
+  "passed": true,
+  "mlt_categories": 10,
+  "mlt_skills": 50,
+  "historical_skill_revisions_verified": 337,
+  "source_files": 14,
+  "source_sections": 110,
+  "exact_excerpts_checked": 107,
+  "errors": [],
+  "scope": "Structure, source fidelity, and prior-entry compatibility; no external proof-assistant/analyzer execution or theorem certification."
+}
+{
+  "passed": true,
+  "de_categories": 10,
+  "de_skills": 60,
+  "historical_skill_revisions_verified": 387,
+  "source_files": 20,
+  "source_sections": 138,
+  "exact_excerpts_checked": 143,
+  "errors": [],
+  "scope": "Structure, source fidelity, and prior-entry compatibility; no production, distributed or twenty-tool integration certification."
+}
+{
+  "passed": true,
+  "ss_skills": 76,
+  "ss_categories": 12,
+  "prior_entries_verified": 447,
+  "source_collections": 53,
+  "source_sections": 452,
+  "exact_excerpts_checked": 393,
+  "errors": [],
+  "validation_type": "Structural, original-source fidelity and previous-selector preservation"
+}
+{
+  "passed": true,
+  "dgv_skills": 76,
+  "dgv_categories": 12,
+  "prior_entries_verified": 523,
+  "source_collections": 41,
+  "source_sections": 475,
+  "exact_excerpts_checked": 418,
+  "errors": [],
+  "validation_type": "Structural, original-source fidelity and previous-selector preservation"
+}
+{
+  "passed": true,
+  "economics_skills": 66,
+  "economics_categories": 12,
+  "prior_entries_verified": 599,
+  "source_collections": 48,
+  "source_sections": 436,
+  "exact_excerpts_checked": 361,
+  "usable_collections_routed": 47,
+  "errors": [],
+  "validation_type": "Structural, source fidelity, coverage honesty and previous-selector preservation; not package or empirical execution"
+}
+npm notice
+npm notice New major version of npm available! 11.9.0 -> 12.2.2
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+npm notice To update run: npm install -g npm@12.2.2
+npm notice

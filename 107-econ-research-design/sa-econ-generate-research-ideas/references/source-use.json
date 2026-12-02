@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-generate-research-ideas",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 140,
+      "end_line": 235,
+      "source_label": "README.md",
+      "excerpt_sha256": "2adcfbbe62172937426a32b94d7f918a7a09c3d1a8d709c9f79e6f12bd3c39b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/did.txt",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 1066,
+      "end_line": 1536,
+      "source_label": "vignettes/did-basics.Rmd",
+      "excerpt_sha256": "38280afb9ef9343886fcf8bde8cf0a0757f8308a6c198140183aefd2ced52246",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/did.txt",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 644,
+      "end_line": 1060,
+      "source_label": "man/att_gt.Rd",
+      "excerpt_sha256": "76709724a344cec8c522819a56a47f24500116aeb3276426806b5487ab4a56e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymrio-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 466,
+      "end_line": 815,
+      "source_label": "math.rst",
+      "excerpt_sha256": "416d22d5bf2b98f82619e8a1fbd795deb0244f25e8a3a70c9333d609e17c589d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymrio-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 27,
+      "end_line": 50,
+      "source_label": "CITATION",
+      "excerpt_sha256": "5cea55e67f61b83af06bd69b06a8296cb3f3d18b833c29e6705803a7fbe0e59c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

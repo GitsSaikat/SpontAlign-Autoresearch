@@ -1,0 +1,50 @@
+{
+  "source_pins": {
+    "femwell": {
+      "requested_url": "https://helgegehring.github.io/femwell/",
+      "resolved_url": "https://helgegehring.github.io/femwell/",
+      "scope": "https://helgegehring.github.io/femwell/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.300492+00:00",
+      "reported_versions": []
+    },
+    "meow": {
+      "repository": "gdsfactory/meow",
+      "commit": "a813eadc283d74ca8a5c27fb1c78510dd0bd6cf2",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:07:04.837044+00:00"
+    }
+  },
+  "rights_references": {
+    "femwell": [],
+    "meow": [
+      "https://github.com/gdsfactory/meow/blob/a813eadc283d74ca8a5c27fb1c78510dd0bd6cf2/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "femwell:2",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/effective_area.html",
+      "original_sha256": "ddb350420700f54dd4809eedc2601a5c53e3b2ab2825ab7a4f9bb77f04661520"
+    },
+    {
+      "id": "femwell:4",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/vary_wavelength.html",
+      "original_sha256": "f5b6f23326303bffa5b1dc34e0e4799e1e47b479bd42e8861ad2c3279cee7308"
+    },
+    {
+      "id": "femwell:5",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/calculate_GVD.html",
+      "original_sha256": "66e87254896760d570a98d0330b95f49e1b6efdcade8852f68624bd1b02a44c4"
+    },
+    {
+      "id": "meow:5",
+      "url": "https://github.com/gdsfactory/meow/blob/a813eadc283d74ca8a5c27fb1c78510dd0bd6cf2/src/meow/mode.py",
+      "original_sha256": "6389d6fc3443a8db8162ef5fb1175f8bd56803d7332dd701db726ef997c3fb90"
+    }
+  ]
+}

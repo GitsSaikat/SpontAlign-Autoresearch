@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-evaluate-plasma-regimes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "plasmapy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/plasmapy.txt",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 3294,
+      "end_line": 3585,
+      "source_label": "src/plasmapy/dispersion/analytical/stix_.py",
+      "excerpt_sha256": "1a0d924ad03753720102fc1a173d31e036b122287b4e369664b3a41f80ae4b21",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "plasmapy:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/plasmapy.txt",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 3586,
+      "end_line": 4607,
+      "source_label": "src/plasmapy/diagnostics/thomson.py",
+      "excerpt_sha256": "40a429acfaf2e451645c3a5343adca0c3ea36afc65e238365e35fbb51940ccd9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 517,
+      "end_line": 618,
+      "source_label": "docs/user/angular_frequency.rst",
+      "excerpt_sha256": "ff1ed8de038a35b7e64d2a7cc3d799914a991e820bb85fefc9eca8260db0fd8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "source_label": "docs/user/quantity-to.rst",
+      "excerpt_sha256": "ab38613d09fca7fea4f4066d08f78a067b629cdc0fbfbebebea734cf02be2e10",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3021,
+      "end_line": 3257,
+      "source_label": "docs/modeling/units.rst",
+      "excerpt_sha256": "daa3ce861d99cfabbdd04e5a7c8582d7f8159cb6b200a493ea28e6be614ab10b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:35",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 1628,
+      "end_line": 1786,
+      "source_label": "docs/modeling/example-fitting-line.rst",
+      "excerpt_sha256": "d35021aa961457e0d78dd3b03cafe3aaf72d8882ebd0b220c037dc0da7157620"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-design-private-generation-training",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "opacus-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/opacus.txt",
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "start_line": 700,
+      "end_line": 967,
+      "source_label": "opacus/privacy_engine.py",
+      "excerpt_sha256": "86998055abbaa55b09dab66d584ec0db34b7ba7c63d71fdc6453420f2f4da48e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "opacus-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/opacus.txt",
+      "source_sha256": "be02e58960b1115c3824035129da14336feedbb048cc9828300fd1319a697350",
+      "start_line": 1275,
+      "end_line": 1616,
+      "source_label": "tutorials/guide_to_module_validator.ipynb",
+      "excerpt_sha256": "ca4ad5e7e14adae8392cf4b9eeeda75d565b93abbf4eca506b822bbfa51e2cf1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_label": "tutorials/tutorial5_differential_privacy.ipynb",
+      "excerpt_sha256": "fb6646e871959c497f6dea385588bde501473eafda2031d68c16bdaddc790fca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 874,
+      "end_line": 1001,
+      "source_label": "src/synthcity/metrics/eval_privacy.py",
+      "excerpt_sha256": "540a49a775cb4b0b749c030dd31577a8a3cb02dcd652090df3a8036d5e44d688",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

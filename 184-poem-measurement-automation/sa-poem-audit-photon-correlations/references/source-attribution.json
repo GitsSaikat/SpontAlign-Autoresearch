@@ -1,0 +1,59 @@
+{
+  "source_pins": {
+    "swabian_time_tagger_api": {
+      "requested_url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/",
+      "resolved_url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/",
+      "scope": "https://www.swabianinstruments.com/static/documentation/TimeTagger/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:28.704092+00:00",
+      "reported_versions": [
+        "2.22.6.0"
+      ]
+    },
+    "tttrlib": {
+      "requested_url": "https://tttrlib.readthedocs.io/en/latest/",
+      "resolved_url": "https://tttrlib.readthedocs.io/en/latest/",
+      "scope": "https://tttrlib.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:31.862277+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "swabian_time_tagger_api": [
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/InDepthGuides/ConditionalFilter.html",
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/api/TimeTaggerLibrary.html",
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/gettingStarted/HardwareLicenseUpgrade.html",
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/gettingStarted/installation.html"
+    ],
+    "tttrlib": [
+      "https://tttrlib.readthedocs.io/en/latest/faq.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "swabian_time_tagger_api:3",
+      "url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/tutorials/FluorescenceCorrelationSpectroscopy.html",
+      "original_sha256": "ac0847c7f24279423830ed951b48f3eaffea2a31c9482f5bd339da102ecf9625"
+    },
+    {
+      "id": "swabian_time_tagger_api:8",
+      "url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/api/measurements/time_histograms.html",
+      "original_sha256": "7400a09ea95bbb6511d2283ea4fa723dc5796cfbd886ea3b9e9f9e98e3a5e939"
+    },
+    {
+      "id": "swabian_time_tagger_api:2",
+      "url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/api/examples.html",
+      "original_sha256": "dafaedba4e2dd1692733fed4d557151caf356635cddbeb08680339fee9c97d08"
+    },
+    {
+      "id": "tttrlib:6",
+      "url": "https://tttrlib.readthedocs.io/en/latest/auto_examples/tttr/plot_tttr_microtime_histogram.html",
+      "original_sha256": "650e62414207306db6d1a77a474898b7a6ad74da348f4bf60ab7b01dab284d83"
+    }
+  ]
+}

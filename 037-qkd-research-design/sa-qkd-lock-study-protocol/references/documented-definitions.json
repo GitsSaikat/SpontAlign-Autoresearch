@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-lock-study-protocol",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openqkdsecurity-0030",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 3252,
+      "end_line": 3284,
+      "url": "https://github.com/Optical-Quantum-Communication-Theory/openQKDsecurity/blob/f952c355b49bbfcfcdd9571e2e6ca396ffe87b4d/README.md",
+      "title": "OpenQKDSecurity Version 2.2",
+      "file": "openqkdsecurity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-0421",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 7661,
+      "end_line": 7666,
+      "url": "https://github.com/qosst/qosst-core/blob/f89dc1526ba0b7953daac1f81a9a8b36bfc97ad0/qosst_core/configuration/alice.py",
+      "title": "class AliceSignalGenerationConfiguration",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-0454",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 7993,
+      "end_line": 7998,
+      "url": "https://github.com/qosst/qosst-core/blob/f89dc1526ba0b7953daac1f81a9a8b36bfc97ad0/qosst_core/configuration/bob.py",
+      "title": "class BobDSPEqualizerConfiguration",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0168",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2226,
+      "end_line": 2233,
+      "url": "https://github.com/TNO-Quantum/communication.qkd_key_rate/blob/494ad4ca978147734759aece32e82a494028fd5d/src/tno/quantum/communication/qkd_key_rate/quantum/bb84.py",
+      "title": "class BB84FiniteKeyRateEstimate",
+      "file": "tno_qkd_key_rate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

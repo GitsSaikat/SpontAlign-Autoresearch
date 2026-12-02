@@ -1,0 +1,57 @@
+{
+  "source_pins": {
+    "pypolar": {
+      "requested_url": "https://pypolar.readthedocs.io/en/latest/",
+      "resolved_url": "https://pypolar.readthedocs.io/en/latest/",
+      "scope": "https://pypolar.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:45.588204+00:00",
+      "reported_versions": [
+        "1.2.0"
+      ]
+    },
+    "torchoptics": {
+      "requested_url": "https://torchoptics.readthedocs.io/en/latest/",
+      "resolved_url": "https://torchoptics.readthedocs.io/en/latest/",
+      "scope": "https://torchoptics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:24.334125+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "pypolar": [
+      "https://github.com/scottprahl/pypolar/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/pypolar"
+    ],
+    "torchoptics": [
+      "https://github.com/MatthewFilipovich/torchoptics/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "torchoptics:8",
+      "url": "https://torchoptics.readthedocs.io/en/latest/examples/coherence_and_polarization/index.html",
+      "original_sha256": "2444616cd404ddd4d1a5a01550b1b8c2e220e197ff79a53851d463995b079824"
+    },
+    {
+      "id": "torchoptics:4",
+      "url": "https://torchoptics.readthedocs.io/en/latest/autoapi/torchoptics/elements/index.html",
+      "original_sha256": "ddc52619a55001803e5725bec9c876f2f26f550247b879899c3fb160d9e174f4"
+    },
+    {
+      "id": "torchoptics:5",
+      "url": "https://torchoptics.readthedocs.io/en/latest/autoapi/torchoptics/propagation/index.html",
+      "original_sha256": "718ae4f7dad40397aefbe5300f40c1e41e9b954efe94663ca445c446856598c1"
+    },
+    {
+      "id": "pypolar:2",
+      "url": "https://pypolar.readthedocs.io/en/latest/jones-or-mueller.html",
+      "original_sha256": "d394d21d250956e3d0bb2cb51558555c1c7f3409cf78dcacdf9cae9c0c08dc07"
+    }
+  ]
+}

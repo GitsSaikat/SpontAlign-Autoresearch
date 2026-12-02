@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-forecast-with-sktime",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "sktime:4",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 6702,
+      "end_line": 9749,
+      "source_label": "examples/01_forecasting.ipynb",
+      "excerpt_sha256": "a769e10268a4be4b9a972d66d8c15948387cf30f6a66bfcf35d0beb64bb28337",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sktime:13",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 20616,
+      "end_line": 20967,
+      "source_label": "examples/forecasting/window_splitters.ipynb",
+      "excerpt_sha256": "ca5b8a3d133991bba39543db71e2350ff2e5513b23207afd9c5d5b895f425574",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sktime:15",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 16149,
+      "end_line": 17329,
+      "source_label": "examples/03b_forecasting_transformers_pipelines_tuning.ipynb",
+      "excerpt_sha256": "0bf3d9bdc9a9468580f7e4983951c7edc0f5a3167e6ca0fc0158d9c40cd60c8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sktime:14",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 25227,
+      "end_line": 25347,
+      "source_label": "sktime/split/fh.py",
+      "excerpt_sha256": "1bcbf377e3160b7e9205ba684f174e6c3f2d4c104df00f9c806656c2d94eca15",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sktime:16",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 22228,
+      "end_line": 23538,
+      "source_label": "sktime/performance_metrics/forecasting/probabilistic/_classes.py",
+      "excerpt_sha256": "2ae39c6250a42cf4b4692f0e379f26e47e31a2cc32bde1a26ee3a67ffdf1870b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sktime:41",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/sktime.txt",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 9750,
+      "end_line": 11152,
+      "source_label": "examples/01c_forecasting_hierarchical_global.ipynb",
+      "excerpt_sha256": "ae86cf2cd73d0c87e8fb94e350f5fa2ac817e8aada1d9de77f8d2546b4043723",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

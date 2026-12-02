@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-optimize-quantum-geometry",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0080",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2106,
+      "end_line": 2149,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.21.0.md",
+      "title": "DOCUMENTATION: Release 0.21.0 > Speedier quantum natural gradient \u26a1",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0065",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1665,
+      "end_line": 1700,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.42.0.md",
+      "title": "CODE EXAMPLE: Optimize hybrid workflow with QNGOptimizerQJIT and qml.qjit",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0069",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1801,
+      "end_line": 1824,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/numpy.rst",
+      "title": "DOCUMENTATION: NumPy interface > Quantum gradients > Differentiable and non-differentiable arguments",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

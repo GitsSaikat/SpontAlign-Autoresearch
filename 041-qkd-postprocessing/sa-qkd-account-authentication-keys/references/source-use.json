@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-account-authentication-keys",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qkdnetsim-0062",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1872,
+      "end_line": 2001,
+      "source_label": "SECOQC QKD Network",
+      "excerpt_sha256": "67d6e2541bda2d0c4467cd6c1e449063ce1d85b1a5db2463289c8790e0f6e367"
+    },
+    {
+      "source_id": "qkdnetsim-0058",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1575,
+      "end_line": 1621,
+      "source_label": "Key Relay Function",
+      "excerpt_sha256": "f12b8800a9869cac0737fa0591909080fbc777fa0fe20567f0421798f5f8d2f0"
+    },
+    {
+      "source_id": "qkdnetsim-0061",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1634,
+      "end_line": 1871,
+      "source_label": "ETSI 014 - Point-to-point example",
+      "excerpt_sha256": "29c2baed48510cdd28d0f3fe402e730fadb0198dd352f722bba9fe5facc3d6ff"
+    },
+    {
+      "source_id": "qosst-0346",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 6737,
+      "end_line": 6742,
+      "source_label": "AUTHENTICATION_INVALID",
+      "excerpt_sha256": "74c589e05221a8ba8b42d0226187d497ee4010fb355fb576ffcbde9ebfe6c09e"
+    },
+    {
+      "source_id": "qosst-0374",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 7104,
+      "end_line": 7111,
+      "source_label": "qosst_core/authentication/__init__.py",
+      "excerpt_sha256": "df0c5c2ab3e7a39a285445cb2c497fa89f58c024c9d672681f7d9af06936c290"
+    },
+    {
+      "source_id": "qosst-0121",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 2775,
+      "end_line": 2783,
+      "source_label": "Authentication commands",
+      "excerpt_sha256": "9d7f3b41c3d426fec0c74a82976dc8537334cde6c7edebc584a8523bfc6a693d"
+    },
+    {
+      "source_id": "sequence-0796",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 13577,
+      "end_line": 13615,
+      "source_label": "class QKDNode",
+      "excerpt_sha256": "e021bb266f8a874e609efc91a0d59fabae164c6f59d6388d70307ffab2bc096a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

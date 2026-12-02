@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-construct-synthetic-policy-controls",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "synthdid-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/synthdid.txt",
+      "source_sha256": "a5ede139c2fb24a2ca533a3f8523aaebf4a1ffaea06414a31950096eb5d0b82e",
+      "start_line": 471,
+      "end_line": 939,
+      "source_label": "vignettes/synthdid.Rmd",
+      "excerpt_sha256": "9fa7b6900666f485421ffa4c737d4498049ba94647ce8262975a58f39ca1b2b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthdid-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/synthdid.txt",
+      "source_sha256": "a5ede139c2fb24a2ca533a3f8523aaebf4a1ffaea06414a31950096eb5d0b82e",
+      "start_line": 237,
+      "end_line": 315,
+      "source_label": "man/synthdid_estimate.Rd",
+      "excerpt_sha256": "1872ea0b6b6af2527e5a5cd187efeb4f565ad9adb45a066353d922136dd4457f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 2809,
+      "end_line": 3658,
+      "source_label": "vignettes/collinearity.Rmd",
+      "excerpt_sha256": "16f26fcc7b48af7a6895017f4bf19bbefc9b4771daad424256fb5a80060994d9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 368,
+      "end_line": 1115,
+      "source_label": "man/feglm.Rd",
+      "excerpt_sha256": "abc39170c79541bf81d5c0b7ccab8156d7b3a76f249d6a81f2b555f7d157330e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

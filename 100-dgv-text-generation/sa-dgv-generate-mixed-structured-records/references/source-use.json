@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-mixed-structured-records",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "nemo_data_designer-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_data_designer.txt",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 479,
+      "end_line": 813,
+      "source_label": "docs/assets/recipes/code_generation/text_to_sql.py",
+      "excerpt_sha256": "83fa7fbb9befe724b4652b50141c480d9309d311cebce9fd3b02f2191639be6c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_data_designer-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_data_designer.txt",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 1037,
+      "end_line": 1299,
+      "source_label": "packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "excerpt_sha256": "9e540a10736c03a9b7e4c2e9ecbabf0d5bc41e60716f6bb7490d239fc04d6b94",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 654,
+      "end_line": 881,
+      "source_label": "docs/sections/how_to_guides/advanced/structured_generation.md",
+      "excerpt_sha256": "2d6394202633052235ffdb03197b3cc32330e28a5278bfebbcb61ef29bf85a9e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0017",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1631,
+      "end_line": 1994,
+      "source_label": "src/distilabel/utils/template.py",
+      "excerpt_sha256": "2639b7cb0914d70fc792bf3345dfba80c054feb0e4d7229d2744a5a99331009a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_label": "docs/concepts/models.md",
+      "excerpt_sha256": "99b8c33de0937c0ee31684d8d50ef79d2238d93529fd6b579b30bb6d748706ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 3502,
+      "end_line": 4123,
+      "source_label": "docs/concepts/unions.md",
+      "excerpt_sha256": "4f7c81d03b023a6af940088b997247b596af3d093913c135fbb589e7c5821f56",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

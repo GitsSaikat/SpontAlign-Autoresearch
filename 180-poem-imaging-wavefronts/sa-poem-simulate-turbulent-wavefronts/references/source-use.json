@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-simulate-turbulent-wavefronts",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "aotools:5",
+      "role": "definition",
+      "use_for": "simulate and challenge turbulent wavefronts",
+      "source_file": "sources/photonics/aotools.txt",
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "start_line": 84,
+      "end_line": 255,
+      "source_label": "aotools.turbulence.phasescreen — AOtools 1.0.6+34.gb8324e1.dirty documentation",
+      "excerpt_sha256": "631cf52460d1b307787cc5f1adbfb0b3ff4ca13ff4851624e9ababd05f1398b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "aotools:6",
+      "role": "definition",
+      "use_for": "simulate and challenge turbulent wavefronts",
+      "source_file": "sources/photonics/aotools.txt",
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "start_line": 810,
+      "end_line": 1257,
+      "source_label": "aotools.turbulence.infinitephasescreen — AOtools 1.0.6+34.gb8324e1.dirty documentation",
+      "excerpt_sha256": "d32f46fa36ac0f3d0590fd7614ae692be67059ad7f0272cae8966dc708df9521",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "aotools:4",
+      "role": "definition",
+      "use_for": "simulate and challenge turbulent wavefronts",
+      "source_file": "sources/photonics/aotools.txt",
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "start_line": 1,
+      "end_line": 83,
+      "source_label": "Normalised Fourier Transforms — AOtools 1.0.6+34.gb8324e1.dirty documentation",
+      "excerpt_sha256": "819c54cf479e29ce072342c073b5f7e99f69fb7f2050236a51ee224009bd0d06",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "aotools:7",
+      "role": "definition",
+      "use_for": "simulate and challenge turbulent wavefronts",
+      "source_file": "sources/photonics/aotools.txt",
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "start_line": 256,
+      "end_line": 549,
+      "source_label": "aotools.functions.zernike — AOtools 1.0.6+34.gb8324e1.dirty documentation",
+      "excerpt_sha256": "0aa05af0fb1252754e741d4427d11febf6e406cc59d7b0f754419dac0ca5f456",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-scientific-test-fixtures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "faker-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/faker.txt",
+      "source_sha256": "9d3855c0de547a7a81bc316aa84e452423d530538f8c85c75a3195db3673f830",
+      "start_line": 726,
+      "end_line": 1139,
+      "source_label": "docs/pytest-fixtures.rst",
+      "excerpt_sha256": "ce5f95694c8173436c250fddd135f55d194db5ff37581e3caaa2c7c1d239ae83",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "faker-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/faker.txt",
+      "source_sha256": "9d3855c0de547a7a81bc316aa84e452423d530538f8c85c75a3195db3673f830",
+      "start_line": 585,
+      "end_line": 716,
+      "source_label": "docs/communityproviders.rst",
+      "excerpt_sha256": "ea3f0e6bc4f9a1bf5adad775cb73cda8af00a44b3c77978ca9003395479d41b4"
+    },
+    {
+      "source_id": "hypothesis-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 780,
+      "end_line": 1241,
+      "source_label": "hypothesis/src/hypothesis/_settings.py",
+      "excerpt_sha256": "a3f5a6e5a557393edd911ac12e68da5e3d8eb779aec09dfd15094190673d4588",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hypothesis-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 1868,
+      "end_line": 2062,
+      "source_label": "hypothesis/src/hypothesis/stateful.py",
+      "excerpt_sha256": "892f235919fb2334eeeba7850b7ac9a1ebc295fe2dfa7480fe1bd53c19b1b318",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 3075,
+      "end_line": 4068,
+      "source_label": "docs/source/python/data.rst",
+      "excerpt_sha256": "a5868a70098606fb7edc5f9c6396afb0afe83158bf21918709265f8d0207dc73",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 4078,
+      "end_line": 4944,
+      "source_label": "docs/source/python/dataset.rst",
+      "excerpt_sha256": "199717bc766636cc8e984fccc56239360936828cff2c794e794b7b5b5f302d32",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

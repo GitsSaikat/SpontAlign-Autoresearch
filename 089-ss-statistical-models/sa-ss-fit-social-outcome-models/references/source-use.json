@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-fit-social-outcome-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "statsmodels-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/statsmodels.txt",
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "start_line": 1854,
+      "end_line": 2178,
+      "source_label": "examples/python/count_hurdle.py",
+      "excerpt_sha256": "1ba68a0719dabd1f0352c32bf50cd89a8570ed4ae429ef7e1b4dd048a46702f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/statsmodels.txt",
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "start_line": 117,
+      "end_line": 353,
+      "source_label": "docs/source/contrasts.rst",
+      "excerpt_sha256": "53891a0a98f03a0c67d20f277373bdecf80d0c1de67a74aad6904db2a6c15559"
+    },
+    {
+      "source_id": "fixest-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 2809,
+      "end_line": 3658,
+      "source_label": "vignettes/collinearity.Rmd",
+      "excerpt_sha256": "16f26fcc7b48af7a6895017f4bf19bbefc9b4771daad424256fb5a80060994d9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 368,
+      "end_line": 1115,
+      "source_label": "man/feglm.Rd",
+      "excerpt_sha256": "abc39170c79541bf81d5c0b7ccab8156d7b3a76f249d6a81f2b555f7d157330e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/marginaleffects.txt",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_label": "man/slopes.Rd",
+      "excerpt_sha256": "694acdcfdddb4c0d38158cb05d4e84db5829554c122659393f1825d2a896f7f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/marginaleffects.txt",
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "start_line": 1681,
+      "end_line": 2352,
+      "source_label": "man/predictions.Rd",
+      "excerpt_sha256": "0826371479201403cc6b103aa8ea82e9c5400e2f38a71ac073f6d6831774677f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

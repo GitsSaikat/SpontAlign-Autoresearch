@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-recoverable-workflows",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "airflow-0003",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 1173,
+      "end_line": 1728,
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/tasks.rst",
+      "title": "airflow-core/docs/core-concepts/tasks.rst",
+      "file": "airflow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

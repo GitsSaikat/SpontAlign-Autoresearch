@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-boundary-electromagnetics",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "treams:2",
+      "role": "definition",
+      "use_for": "study scattering or electrostatics with boundary-element methods",
+      "source_file": "sources/photonics/treams.txt",
+      "source_sha256": "d14a3ec7d8b022ea6f34fe5072a2f1c0b5ed032da506b5b53b85764318e384e3",
+      "start_line": 1,
+      "end_line": 208,
+      "source_label": "S-Matrices for plane waves — Treams",
+      "excerpt_sha256": "695e27b87689e8f20e5ed0e99a0759acee8f0e6c9f9c9062149700bcf545d00b",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "treams:5",
+      "role": "definition",
+      "use_for": "study scattering or electrostatics with boundary-element methods",
+      "source_file": "sources/photonics/treams.txt",
+      "source_sha256": "d14a3ec7d8b022ea6f34fe5072a2f1c0b5ed032da506b5b53b85764318e384e3",
+      "start_line": 361,
+      "end_line": 549,
+      "source_label": "Cluster TMatrices — Treams",
+      "excerpt_sha256": "a7bf9178b943200d8e242982aecdff9d7aca63dc924ca556d95177f26fa2b796",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "miepython:4",
+      "role": "definition",
+      "use_for": "study scattering or electrostatics with boundary-element methods",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 665,
+      "end_line": 1034,
+      "source_label": "Boundary Conditions at a Spherical Interface — miepython 3.3.1 documentation",
+      "excerpt_sha256": "ef89bad611baf78d95bb90b2b38ab670cec189539834d5bafb85ea644500db84",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

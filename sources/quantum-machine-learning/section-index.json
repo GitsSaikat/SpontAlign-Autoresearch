@@ -1,0 +1,3407 @@
+{
+  "schema_version": 1,
+  "sections": [
+    {
+      "id": "pennylane-0001",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Installation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/README.md",
+      "start_line": 54,
+      "end_line": 66,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0002",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Installation and dependencies > Dependencies",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/installation.rst",
+      "start_line": 67,
+      "end_line": 89,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0003",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Installation and dependencies > Dependencies",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/installation.rst",
+      "start_line": 90,
+      "end_line": 101,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0004",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Getting started",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/README.md",
+      "start_line": 102,
+      "end_line": 111,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0005",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Install PennyLane with pip",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/README.md",
+      "start_line": 112,
+      "end_line": 123,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0006",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Quantum circuits > Quantum functions",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 124,
+      "end_line": 155,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0007",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Architectural overview > Components",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/architecture.rst",
+      "start_line": 156,
+      "end_line": 178,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0008",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: PennyLane circuit definition",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.44.0.md",
+      "start_line": 179,
+      "end_line": 196,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0009",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Define a quantum function with gates and a noisy channel",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/operations.rst",
+      "start_line": 197,
+      "end_line": 215,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0010",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Quantum teleportation with qml.measure and qml.cond",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.22.0.md",
+      "start_line": 216,
+      "end_line": 252,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0011",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Quantum circuits > Defining a device",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 253,
+      "end_line": 276,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0012",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.11.0 > New features since last release > New and improved simulators",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.11.0.md",
+      "start_line": 277,
+      "end_line": 300,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0013",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Creating a lightning.qubit device",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.11.0.md",
+      "start_line": 301,
+      "end_line": 312,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0014",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Load a default.qubit device with 2 wires",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 313,
+      "end_line": 324,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0015",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Using lightning.qubit with adjoint differentiation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.18.0.md",
+      "start_line": 325,
+      "end_line": 347,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0016",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.41.0 > Improvements 🛠 > QNode execution configuration",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.41.0.md",
+      "start_line": 348,
+      "end_line": 377,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0017",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "start_line": 378,
+      "end_line": 391,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0018",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Execute and differentiate a pulse circuit on default.qubit.jax",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.29.0.md",
+      "start_line": 392,
+      "end_line": 410,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0019",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Convert and differentiate a parametrized Qiskit circuit",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.35.0.md",
+      "start_line": 411,
+      "end_line": 446,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0020",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Convert a simple Qiskit circuit with qml.from_qiskit and append measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.35.0.md",
+      "start_line": 447,
+      "end_line": 472,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0021",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.38.0 > New features since last release > Quantum arithmetic operations 🧮",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.38.0.md",
+      "start_line": 473,
+      "end_line": 505,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0022",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Operator arithmetic: addition, scalar multiplication, and adjoint",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/adding_operators.rst",
+      "start_line": 506,
+      "end_line": 527,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0023",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Quantum arithmetic with Adder and OutMultiplier",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.38.0.md",
+      "start_line": 528,
+      "end_line": 571,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0024",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Decompose a matrix into a PennyLane operator",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/operations.rst",
+      "start_line": 572,
+      "end_line": 588,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0025",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.46.0 (development release)",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-dev.md",
+      "start_line": 589,
+      "end_line": 644,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0026",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Merge Amplitude Embedding Transform Example",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.20.0.md",
+      "start_line": 645,
+      "end_line": 674,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0027",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Sparse StatePrep and QubitUnitary Example",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.41.0.md",
+      "start_line": 675,
+      "end_line": 712,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0028",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: QROM State Preparation Example",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.41.0.md",
+      "start_line": 713,
+      "end_line": 739,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0029",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: VQE circuit for H2 molecule",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/chemistry.rst",
+      "start_line": 740,
+      "end_line": 769,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0030",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.9.0 > New templates",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.9.0.md",
+      "start_line": 770,
+      "end_line": 777,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0031",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Templates > Embedding templates",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/templates.rst",
+      "start_line": 778,
+      "end_line": 787,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0032",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.20.0",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.20.0.md",
+      "start_line": 788,
+      "end_line": 799,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0033",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Quantum kernel circuit and kernel matrices using qml.kernels",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.16.0.md",
+      "start_line": 800,
+      "end_line": 831,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0034",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: JAX interface test for template and decomposed circuits",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/tests.rst",
+      "start_line": 832,
+      "end_line": 869,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0035",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: BasicEntanglerLayers shape and usage",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.15.0.md",
+      "start_line": 870,
+      "end_line": 883,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0036",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Parameter initialization with BasicEntanglerLayers.shape",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/templates.rst",
+      "start_line": 884,
+      "end_line": 914,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0037",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Quantum circuit with StronglyEntanglingLayers and DiagonalQubitUnitary",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.9.0.md",
+      "start_line": 915,
+      "end_line": 939,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0038",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: QNode with BasicEntanglerLayers",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "start_line": 940,
+      "end_line": 956,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0039",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Measurements > Counts",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/measurements.rst",
+      "start_line": 957,
+      "end_line": 986,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0040",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/measurements.rst",
+      "start_line": 987,
+      "end_line": 1013,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0041",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Measurements > Combined measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/measurements.rst",
+      "start_line": 1014,
+      "end_line": 1042,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0042",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Individual measurement return types",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/pennylane/workflow/return_types_spec.rst",
+      "start_line": 1043,
+      "end_line": 1075,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0043",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Executing a tape with a shot vector returns per-shot-value tuples",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/pennylane/workflow/return_types_spec.rst",
+      "start_line": 1076,
+      "end_line": 1096,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0044",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Creating a quantum node > Shots",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 1097,
+      "end_line": 1122,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0045",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Return Types Specification > Shot vectors",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/pennylane/workflow/return_types_spec.rst",
+      "start_line": 1123,
+      "end_line": 1131,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0046",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Execute with shot vector and inspect shot_vector",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/plugins.rst",
+      "start_line": 1132,
+      "end_line": 1153,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0047",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Shot batching with qp.set_shots",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 1154,
+      "end_line": 1170,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0048",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.15.0 > Support for higher-order derivatives on hardware",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.15.0.md",
+      "start_line": 1171,
+      "end_line": 1195,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0049",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Hessian computation with parameter-shift",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.15.0.md",
+      "start_line": 1196,
+      "end_line": 1222,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0050",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Gradient computation with qml.grad",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.19.0.md",
+      "start_line": 1223,
+      "end_line": 1244,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0051",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Using argnum for trainability",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.21.0.md",
+      "start_line": 1245,
+      "end_line": 1263,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0052",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Use reversed-hadamard diff_method",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.41.0.md",
+      "start_line": 1264,
+      "end_line": 1287,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0053",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Unsupported gradient configurations > Adjoint differentiation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1288,
+      "end_line": 1358,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0054",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Interfaces > Differentiability and training > Simulator-only differentiation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "start_line": 1359,
+      "end_line": 1374,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0055",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Adjoint with finite shots raises DeviceError",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1375,
+      "end_line": 1401,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0056",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Adjoint with device_vjp for probs measurement",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1402,
+      "end_line": 1426,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0057",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Adjoint differentiation with expectation value",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/unsupported_gradients.rst",
+      "start_line": 1427,
+      "end_line": 1453,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0058",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.10.0 > New features since last release > New machine learning functionality and integrations",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.10.0.md",
+      "start_line": 1454,
+      "end_line": 1481,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0059",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: PyTorch interface",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/torch.rst",
+      "start_line": 1482,
+      "end_line": 1491,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0060",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Converting a QNode to a Torch layer with qml.qnn.TorchLayer",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.10.0.md",
+      "start_line": 1492,
+      "end_line": 1509,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0061",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Define a TorchLayer with qml.qnn.TorchLayer",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.31.0.md",
+      "start_line": 1510,
+      "end_line": 1532,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0062",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Constructing a hybrid model with TorchLayer",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.10.0.md",
+      "start_line": 1533,
+      "end_line": 1544,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0063",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Optimization using JAXopt and Optax",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1545,
+      "end_line": 1619,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0064",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Quantum JIT optimization with MomentumQNGOptimizerQJIT",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.43.0.md",
+      "start_line": 1620,
+      "end_line": 1664,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0065",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Optimize hybrid workflow with QNGOptimizerQJIT and qml.qjit",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.42.0.md",
+      "start_line": 1665,
+      "end_line": 1700,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0066",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1701,
+      "end_line": 1730,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0067",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Vector-valued QNode with JAX JIT",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 1731,
+      "end_line": 1757,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0068",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.21.0 > Breaking changes",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.21.0.md",
+      "start_line": 1758,
+      "end_line": 1800,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0069",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: NumPy interface > Quantum gradients > Differentiable and non-differentiable arguments",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/numpy.rst",
+      "start_line": 1801,
+      "end_line": 1824,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0070",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Autograd trainability change example",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.21.0.md",
+      "start_line": 1825,
+      "end_line": 1843,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0071",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Setting requires_grad for non-differentiable data",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.14.0.md",
+      "start_line": 1844,
+      "end_line": 1865,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0072",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1866,
+      "end_line": 1901,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0073",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Use qml.SPSAOptimizer for noisy cost functions",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.25.0.md",
+      "start_line": 1902,
+      "end_line": 1917,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0074",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Optimize a QNode with TensorFlow SGD optimizer",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/tf.rst",
+      "start_line": 1918,
+      "end_line": 1959,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0075",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: AdamOptimizer with step_and_cost and PauliZ expval",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/tests/optimize/test_optimize.py",
+      "start_line": 1960,
+      "end_line": 1984,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0076",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Using SPSA gradient as a differentiation method",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.29.0.md",
+      "start_line": 1985,
+      "end_line": 2002,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0077",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.20.0 > New features since last release > New and improved quantum-aware optimizers",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.20.0.md",
+      "start_line": 2003,
+      "end_line": 2042,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0078",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.5.0 > New features since last release",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.5.0.md",
+      "start_line": 2043,
+      "end_line": 2054,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0079",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.19.0 > Improvements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.19.0.md",
+      "start_line": 2055,
+      "end_line": 2105,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0080",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.21.0 > Speedier quantum natural gradient ⚡",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.21.0.md",
+      "start_line": 2106,
+      "end_line": 2149,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0081",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Compute natural gradient using Fisher information",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 2150,
+      "end_line": 2165,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0082",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: qp.kernels > Overview",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_kernels.rst",
+      "start_line": 2166,
+      "end_line": 2177,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0083",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.29.0 > kernel matrix utilities",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.29.0.md",
+      "start_line": 2178,
+      "end_line": 2189,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0084",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.16.0 > First class support for quantum kernels",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.16.0.md",
+      "start_line": 2190,
+      "end_line": 2200,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0085",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Compute kernel matrix with shot vectors",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.29.0.md",
+      "start_line": 2201,
+      "end_line": 2232,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0086",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Gradients and training",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "start_line": 2233,
+      "end_line": 2243,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0087",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Architectural overview",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/architecture.rst",
+      "start_line": 2244,
+      "end_line": 2257,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0088",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Documentation > Overview",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/documentation.rst",
+      "start_line": 2258,
+      "end_line": 2270,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0089",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.16.0 > Extract the fourier representation of quantum circuits",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.16.0.md",
+      "start_line": 2271,
+      "end_line": 2284,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0090",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Templates > Layer templates",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/templates.rst",
+      "start_line": 2285,
+      "end_line": 2294,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0091",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Compute Fourier coefficients with pennylane.fourier.coefficients",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_fourier.rst",
+      "start_line": 2295,
+      "end_line": 2309,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0092",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Quantum Chemistry > VQE simulations",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/chemistry.rst",
+      "start_line": 2310,
+      "end_line": 2347,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0093",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: VQE with Hamiltonian observable",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.17.0.md",
+      "start_line": 2348,
+      "end_line": 2374,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0094",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Define Hamiltonian as sum of observables",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.12.0.md",
+      "start_line": 2375,
+      "end_line": 2388,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0095",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Sparse Hamiltonian expectation value",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.17.0.md",
+      "start_line": 2389,
+      "end_line": 2411,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0096",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Trainable Hamiltonian coefficients with gradient",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.18.0.md",
+      "start_line": 2412,
+      "end_line": 2441,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0097",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Quantum Chemistry > Building the electronic Hamiltonian",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/chemistry.rst",
+      "start_line": 2442,
+      "end_line": 2466,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0098",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Quantum Chemistry",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/chemistry.rst",
+      "start_line": 2467,
+      "end_line": 2480,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0099",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Build molecular Hamiltonian with qp.qchem.molecular_hamiltonian",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/chemistry.rst",
+      "start_line": 2481,
+      "end_line": 2498,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0100",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Differentiable Hartree-Fock molecular Hamiltonian",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.23.0.md",
+      "start_line": 2499,
+      "end_line": 2512,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0101",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.11.0 > New features since last release > New algorithms and templates",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.11.0.md",
+      "start_line": 2513,
+      "end_line": 2559,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0102",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: qp.qaoa > Solving the MaxCut problem using QAOA",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_qaoa.rst",
+      "start_line": 2560,
+      "end_line": 2568,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0103",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: PennyLane Documentation > Key Features",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/index.rst",
+      "start_line": 2569,
+      "end_line": 2580,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0104",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Estimate resources for a QNode with qre.estimate",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.43.0.md",
+      "start_line": 2581,
+      "end_line": 2620,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0105",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.12.0 > New features since last release > New and improved simulators",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.12.0.md",
+      "start_line": 2621,
+      "end_line": 2655,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0106",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.38.0 > Converting noise models from Qiskit ♻️",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.38.0.md",
+      "start_line": 2656,
+      "end_line": 2699,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0107",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Apply noise model with qml.add_noise and draw circuit",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.39.0.md",
+      "start_line": 2700,
+      "end_line": 2729,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0108",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: QNode with AmplitudeDamping channel on default.mixed",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.12.0.md",
+      "start_line": 2730,
+      "end_line": 2750,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0109",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Create NoiseModel with meas_map for readout noise",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.39.0.md",
+      "start_line": 2751,
+      "end_line": 2778,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0110",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.19.0 > New features since last release > Integration with Mitiq",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.19.0.md",
+      "start_line": 2779,
+      "end_line": 2821,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0111",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Applying zero-noise extrapolation with Mitiq",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.19.0.md",
+      "start_line": 2822,
+      "end_line": 2847,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0112",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Convert Qiskit noise model to PennyLane NoiseModel",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.38.0.md",
+      "start_line": 2848,
+      "end_line": 2878,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0113",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Dynamic quantum circuits > Collecting statistics on mid-circuit measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/dynamic_quantum_circuits.rst",
+      "start_line": 2879,
+      "end_line": 2912,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0114",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Dynamic quantum circuits > Available features > Conditional operators",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/dynamic_quantum_circuits.rst",
+      "start_line": 2913,
+      "end_line": 2923,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0115",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Combine mid-circuit measurements arithmetically for conditionals",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.28.0.md",
+      "start_line": 2924,
+      "end_line": 2945,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0116",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Collecting statistics for mid-circuit measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.33.0.md",
+      "start_line": 2946,
+      "end_line": 2969,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0117",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Defer mid-circuit measurements with @qml.defer_measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.22.0.md",
+      "start_line": 2970,
+      "end_line": 3012,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0118",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Enable graph-based decomposition with custom gate_set",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.42.0.md",
+      "start_line": 3013,
+      "end_line": 3043,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0119",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Custom CNOT decomposition with resource registration and graph decomposition",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.45.0.md",
+      "start_line": 3044,
+      "end_line": 3077,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0120",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Add transforms to the compile pipeline",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/plugins.rst",
+      "start_line": 3078,
+      "end_line": 3100,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0121",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Stack compilation transforms on a QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/compiling_circuits.rst",
+      "start_line": 3101,
+      "end_line": 3124,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0122",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: to_ppr transform example",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.44.0.md",
+      "start_line": 3125,
+      "end_line": 3159,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0123",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: qp.tape > QuantumTape versus QuantumScript",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_tape.rst",
+      "start_line": 3160,
+      "end_line": 3210,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0124",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Create a QuantumTape using a queuing context",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_tape.rst",
+      "start_line": 3211,
+      "end_line": 3227,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0125",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Inspect the unprocessed queue of a QuantumTape",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_tape.rst",
+      "start_line": 3228,
+      "end_line": 3240,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0126",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Capture a quantum function into a QuantumScript via AnnotatedQueue",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/code/qp_tape.rst",
+      "start_line": 3241,
+      "end_line": 3255,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0127",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Create a QuantumTape and inspect operations and measurements",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/guide/architecture.rst",
+      "start_line": 3256,
+      "end_line": 3276,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0128",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Introduction > Circuits > Parameter Broadcasting in QNodes",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 3277,
+      "end_line": 3318,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0129",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Parameter Broadcasting: Run QNode on Array of Parameters (Python REPL)",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/circuits.rst",
+      "start_line": 3319,
+      "end_line": 3333,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0130",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Broadcast parameters in a QNode circuit",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 3334,
+      "end_line": 3354,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0131",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: qml.batch_partial with batched parameters",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 3355,
+      "end_line": 3379,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0132",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Parameter broadcasting with probs and expval",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/pennylane/workflow/return_types_spec.rst",
+      "start_line": 3380,
+      "end_line": 3405,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0133",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: QuantumTape resource estimation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.13.0.md",
+      "start_line": 3406,
+      "end_line": 3428,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0134",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Estimate resources for TrotterCDF Hamiltonian",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.43.0.md",
+      "start_line": 3429,
+      "end_line": 3454,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0135",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Estimate circuit resources with re.get_resources()",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.40.0.md",
+      "start_line": 3455,
+      "end_line": 3484,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0136",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Resource estimation with qml.estimator.BBQRAM",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.44.0.md",
+      "start_line": 3485,
+      "end_line": 3518,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0137",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Inspecting circuits > Circuit drawing",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/inspecting_circuits.rst",
+      "start_line": 3519,
+      "end_line": 3566,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0138",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.34.0 > New features since last release > Statistics and drawing for mid-circuit measurements 🎨",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.34.0.md",
+      "start_line": 3567,
+      "end_line": 3616,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0139",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Draw circuit with PennyLane style using qml.draw_mpl",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.32.0.md",
+      "start_line": 3617,
+      "end_line": 3636,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0140",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Customize wire drawing with qml.draw_mpl wire_options",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.40.0.md",
+      "start_line": 3637,
+      "end_line": 3659,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0141",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Draw QNode at different transform levels with qml.draw",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.37.0.md",
+      "start_line": 3660,
+      "end_line": 3680,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0142",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Release 0.25.0 > Relative entropy is now available in qml.qinfo 💥",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.25.0.md",
+      "start_line": 3681,
+      "end_line": 3719,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0143",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Compute von Neumann entropy with qml.math.vn_entropy",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 3720,
+      "end_line": 3737,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0144",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Compute fidelity and its gradient",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 3738,
+      "end_line": 3756,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0145",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Define circuits for fidelity computation",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 3757,
+      "end_line": 3779,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0146",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Compute classical and quantum Fisher information",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "start_line": 3780,
+      "end_line": 3803,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0147",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Identifying and installing your device",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/plugins.rst",
+      "start_line": 3804,
+      "end_line": 3829,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0148",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Legacy plugins > Identifying and installing your device",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/legacy_plugins.rst",
+      "start_line": 3830,
+      "end_line": 3867,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0149",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Register plugin devices via entry_points",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/legacy_plugins.rst",
+      "start_line": 3868,
+      "end_line": 3883,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0150",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Register devices with setuptools entry_points",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/plugins.rst",
+      "start_line": 3884,
+      "end_line": 3899,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0151",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Override Device.execute for a custom PennyLane device",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/plugins.rst",
+      "start_line": 3900,
+      "end_line": 3922,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0152",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Adding operators",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/adding_operators.rst",
+      "start_line": 3923,
+      "end_line": 3933,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0153",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Validate custom operator with assert_valid",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/development/adding_operators.rst",
+      "start_line": 3934,
+      "end_line": 3945,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0154",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Suppress ComplexWarning in differentiable workflows",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "start_line": 3946,
+      "end_line": 3958,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0155",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: PennyLane NumPy returns scalar arrays",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.12.0.md",
+      "start_line": 3959,
+      "end_line": 3974,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "pennylane-0156",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Add qp_debug_file handler in log_config.toml",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/logging.rst",
+      "start_line": 3975,
+      "end_line": 3986,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216"
+    },
+    {
+      "id": "qiskit_aer-0001",
+      "file": "qiskit_aer.txt",
+      "title": "Installing GPU support",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/README.md",
+      "start_line": 32,
+      "end_line": 39,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0002",
+      "file": "qiskit_aer.txt",
+      "title": "Installation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/README.md",
+      "start_line": 40,
+      "end_line": 47,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0003",
+      "file": "qiskit_aer.txt",
+      "title": "Install development dependencies",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/getting_started.md",
+      "start_line": 48,
+      "end_line": 60,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0004",
+      "file": "qiskit_aer.txt",
+      "title": "Install Qiskit Aer development requirements",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 61,
+      "end_line": 73,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0005",
+      "file": "qiskit_aer.txt",
+      "title": "Install development requirements",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/CONTRIBUTING.md",
+      "start_line": 74,
+      "end_line": 86,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0006",
+      "file": "qiskit_aer.txt",
+      "title": "Run a noisy simulation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 87,
+      "end_line": 109,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0007",
+      "file": "qiskit_aer.txt",
+      "title": "Configure AerSimulator with different methods",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 110,
+      "end_line": 140,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0008",
+      "file": "qiskit_aer.txt",
+      "title": "Initialize AerSimulator with Matrix Product State Method",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/7_matrix_product_state_method.ipynb",
+      "start_line": 141,
+      "end_line": 171,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0009",
+      "file": "qiskit_aer.txt",
+      "title": "Density Matrix and Matrix Product State Simulation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 172,
+      "end_line": 190,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0010",
+      "file": "qiskit_aer.txt",
+      "title": "Create and run a Bell-state circuit",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 191,
+      "end_line": 215,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0011",
+      "file": "qiskit_aer.txt",
+      "title": "Using the matrix product state simulation method",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/7_matrix_product_state_method.ipynb",
+      "start_line": 216,
+      "end_line": 223,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0012",
+      "file": "qiskit_aer.txt",
+      "title": "Simulation Method Option",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 224,
+      "end_line": 231,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0013",
+      "file": "qiskit_aer.txt",
+      "title": "Save Statevector and Matrix Product State Data",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/7_matrix_product_state_method.ipynb",
+      "start_line": 232,
+      "end_line": 258,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0014",
+      "file": "qiskit_aer.txt",
+      "title": "Extended Stabilizer Tutorial > Runtime Options",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/6_extended_stabilizer_tutorial.ipynb",
+      "start_line": 259,
+      "end_line": 266,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0015",
+      "file": "qiskit_aer.txt",
+      "title": "Per-method custom instructions (kraus/superop support) for AerSimulator",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/qiskit_aer/backends/aer_simulator.py",
+      "start_line": 267,
+      "end_line": 454,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0016",
+      "file": "qiskit_aer.txt",
+      "title": "Run Extended Stabilizer with Approximation Error",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/6_extended_stabilizer_tutorial.ipynb",
+      "start_line": 455,
+      "end_line": 472,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0017",
+      "file": "qiskit_aer.txt",
+      "title": "Set Custom Unitary with AerSimulator",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 473,
+      "end_line": 503,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0018",
+      "file": "qiskit_aer.txt",
+      "title": "Simulating your first Qiskit circuit with Aer",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/README.md",
+      "start_line": 504,
+      "end_line": 511,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0019",
+      "file": "qiskit_aer.txt",
+      "title": "0.15 > New Features",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 512,
+      "end_line": 519,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0020",
+      "file": "qiskit_aer.txt",
+      "title": "0.14 > Prelude",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 520,
+      "end_line": 527,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0021",
+      "file": "qiskit_aer.txt",
+      "title": "Simulate circuits with Qiskit Aer primitives",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/README.md",
+      "start_line": 528,
+      "end_line": 626,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0022",
+      "file": "qiskit_aer.txt",
+      "title": "Simulate a GHZ state circuit with SamplerV2",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/getting_started.md",
+      "start_line": 627,
+      "end_line": 655,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0023",
+      "file": "qiskit_aer.txt",
+      "title": "Define Basic Bit-Flip Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 656,
+      "end_line": 687,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0024",
+      "file": "qiskit_aer.txt",
+      "title": "Append QuantumError Directly to QuantumCircuit",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 688,
+      "end_line": 717,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0025",
+      "file": "qiskit_aer.txt",
+      "title": "Create a noise model with custom unitary errors",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/4_custom_gate_noise.ipynb",
+      "start_line": 718,
+      "end_line": 743,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0026",
+      "file": "qiskit_aer.txt",
+      "title": "Add errors to a noise model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 744,
+      "end_line": 765,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0027",
+      "file": "qiskit_aer.txt",
+      "title": "Add All-Qubit Quantum Error to Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 766,
+      "end_line": 785,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0028",
+      "file": "qiskit_aer.txt",
+      "title": "Noise Model Examples > Example 2: T1/T2 thermal relaxation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 786,
+      "end_line": 793,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0029",
+      "file": "qiskit_aer.txt",
+      "title": "Quantum Errors",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 794,
+      "end_line": 801,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0030",
+      "file": "qiskit_aer.txt",
+      "title": "Define Thermal Relaxation Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 802,
+      "end_line": 847,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0031",
+      "file": "qiskit_aer.txt",
+      "title": "Device Backend Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/2_device_noise_simulation.ipynb",
+      "start_line": 848,
+      "end_line": 855,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0032",
+      "file": "qiskit_aer.txt",
+      "title": "Building Noise Models > Executing a noisy simulation with a noise model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 856,
+      "end_line": 863,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0033",
+      "file": "qiskit_aer.txt",
+      "title": "Create a noisy simulator from a device backend",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/2_device_noise_simulation.ipynb",
+      "start_line": 864,
+      "end_line": 875,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0034",
+      "file": "qiskit_aer.txt",
+      "title": "Saving the simulator state",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 876,
+      "end_line": 883,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0035",
+      "file": "qiskit_aer.txt",
+      "title": "Save Final Statevector",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 884,
+      "end_line": 913,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0036",
+      "file": "qiskit_aer.txt",
+      "title": "Save Multiple States with Labels",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 914,
+      "end_line": 944,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0037",
+      "file": "qiskit_aer.txt",
+      "title": "Building with GPU support > Building with CUDA support",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/CONTRIBUTING.md",
+      "start_line": 945,
+      "end_line": 952,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0038",
+      "file": "qiskit_aer.txt",
+      "title": "Release Notes > New Features > Tensor Network Simulation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 953,
+      "end_line": 960,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0039",
+      "file": "qiskit_aer.txt",
+      "title": "0.11.0 > New Features",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 961,
+      "end_line": 968,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0040",
+      "file": "qiskit_aer.txt",
+      "title": "Execute Simulation with cuStateVec",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/CONTRIBUTING.md",
+      "start_line": 969,
+      "end_line": 986,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0041",
+      "file": "qiskit_aer.txt",
+      "title": "Initialize AerSimulator with Tensor Network Method",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 987,
+      "end_line": 1000,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0042",
+      "file": "qiskit_aer.txt",
+      "title": "Running with multiple-GPUs and/or multiple nodes",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/CONTRIBUTING.md",
+      "start_line": 1001,
+      "end_line": 1008,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0043",
+      "file": "qiskit_aer.txt",
+      "title": "0.9.0 > New Features",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1009,
+      "end_line": 1016,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0044",
+      "file": "qiskit_aer.txt",
+      "title": "Enable GPU Simulation with Blocking",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/howtos/running_gpu.md",
+      "start_line": 1017,
+      "end_line": 1031,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0045",
+      "file": "qiskit_aer.txt",
+      "title": "Configure AerSimulator with custom executor",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1032,
+      "end_line": 1044,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0046",
+      "file": "qiskit_aer.txt",
+      "title": "Configure max_shot_size with a custom executor",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1045,
+      "end_line": 1058,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0047",
+      "file": "qiskit_aer.txt",
+      "title": "Extended Stabilizer Tutorial > Runtime Options",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/6_extended_stabilizer_tutorial.ipynb",
+      "start_line": 1059,
+      "end_line": 1066,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0048",
+      "file": "qiskit_aer.txt",
+      "title": "Running with multiple-GPUs and/or multiple nodes",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/howtos/running_gpu.md",
+      "start_line": 1067,
+      "end_line": 1074,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0049",
+      "file": "qiskit_aer.txt",
+      "title": "Ensure Consistent Random Seed",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/howtos/running_gpu.md",
+      "start_line": 1075,
+      "end_line": 1087,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0050",
+      "file": "qiskit_aer.txt",
+      "title": "Optimize Extended Stabilizer with Measure Sampling",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/6_extended_stabilizer_tutorial.ipynb",
+      "start_line": 1088,
+      "end_line": 1106,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0051",
+      "file": "qiskit_aer.txt",
+      "title": "Set Consistent Random Seed",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/CONTRIBUTING.md",
+      "start_line": 1107,
+      "end_line": 1119,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0052",
+      "file": "qiskit_aer.txt",
+      "title": "New Features > Shot-branching",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1120,
+      "end_line": 1127,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0053",
+      "file": "qiskit_aer.txt",
+      "title": "Release Notes > Features > Control Flow",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1128,
+      "end_line": 1135,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0054",
+      "file": "qiskit_aer.txt",
+      "title": "0.13.0 > Prelude",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1136,
+      "end_line": 1143,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0055",
+      "file": "qiskit_aer.txt",
+      "title": "Bug Fixes > Compiler Improvements",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1144,
+      "end_line": 1151,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0056",
+      "file": "qiskit_aer.txt",
+      "title": "Simulation Precision",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 1152,
+      "end_line": 1159,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0057",
+      "file": "qiskit_aer.txt",
+      "title": "Set Simulation Precision to Single",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "start_line": 1160,
+      "end_line": 1177,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0058",
+      "file": "qiskit_aer.txt",
+      "title": "Upgrade CUDA GPU Package",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/release_notes.md",
+      "start_line": 1178,
+      "end_line": 1189,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "qiskit_aer-0059",
+      "file": "qiskit_aer.txt",
+      "title": "Optimize Extended Stabilizer with Reduced Mixing Time",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/6_extended_stabilizer_tutorial.ipynb",
+      "start_line": 1190,
+      "end_line": 1208,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee"
+    },
+    {
+      "id": "mitiq-0001",
+      "file": "mitiq.txt",
+      "title": "MITIQ — OFFICIAL DOCUMENTATION COLLECTION",
+      "url": "https://mitiq.readthedocs.io/en/stable/",
+      "start_line": 2,
+      "end_line": 12,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0002",
+      "file": "mitiq.txt",
+      "title": "— Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/index.html",
+      "start_line": 13,
+      "end_line": 194,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0003",
+      "file": "mitiq.txt",
+      "title": "Index — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/genindex.html",
+      "start_line": 195,
+      "end_line": 371,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0004",
+      "file": "mitiq.txt",
+      "title": "Python Module Index — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/py-modindex.html",
+      "start_line": 372,
+      "end_line": 449,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0005",
+      "file": "mitiq.txt",
+      "title": "Users Guide — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/guide.html",
+      "start_line": 450,
+      "end_line": 554,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0006",
+      "file": "mitiq.txt",
+      "title": "Examples — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/examples.html",
+      "start_line": 555,
+      "end_line": 690,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0007",
+      "file": "mitiq.txt",
+      "title": "API-doc — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/apidoc.html",
+      "start_line": 691,
+      "end_line": 6301,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0008",
+      "file": "mitiq.txt",
+      "title": "Contributing — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/toc_contributing.html",
+      "start_line": 6302,
+      "end_line": 6344,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0009",
+      "file": "mitiq.txt",
+      "title": "Changelog — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/changelog.html",
+      "start_line": 6345,
+      "end_line": 8843,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0010",
+      "file": "mitiq.txt",
+      "title": "References — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/bibliography.html",
+      "start_line": 8844,
+      "end_line": 9203,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0011",
+      "file": "mitiq.txt",
+      "title": "Quantum Subspace Expansion — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/qse.html",
+      "start_line": 9204,
+      "end_line": 9228,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0012",
+      "file": "mitiq.txt",
+      "title": "Layerwise Richardson Extrapolation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/lre.html",
+      "start_line": 9229,
+      "end_line": 9256,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0013",
+      "file": "mitiq.txt",
+      "title": "Classical Shadows — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/shadows.html",
+      "start_line": 9257,
+      "end_line": 9292,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0014",
+      "file": "mitiq.txt",
+      "title": "Probabilistic Error Amplification — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pea.html",
+      "start_line": 9293,
+      "end_line": 9318,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0015",
+      "file": "mitiq.txt",
+      "title": "Virtual Distillation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/vd.html",
+      "start_line": 9319,
+      "end_line": 9342,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0016",
+      "file": "mitiq.txt",
+      "title": "Contributing to the Documentation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/contributing_docs.html",
+      "start_line": 9343,
+      "end_line": 9610,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0017",
+      "file": "mitiq.txt",
+      "title": "Contributing to Mitiq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/contributing.html",
+      "start_line": 9611,
+      "end_line": 9800,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0018",
+      "file": "mitiq.txt",
+      "title": "Core Concepts — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/core-concepts.html",
+      "start_line": 9801,
+      "end_line": 9815,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0019",
+      "file": "mitiq.txt",
+      "title": "Frontends and Backends — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/frontends-backends.html",
+      "start_line": 9816,
+      "end_line": 9907,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0020",
+      "file": "mitiq.txt",
+      "title": "Executors — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/executors.html",
+      "start_line": 9908,
+      "end_line": 10333,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0021",
+      "file": "mitiq.txt",
+      "title": "Observables — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/observables.html",
+      "start_line": 10334,
+      "end_line": 10525,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0022",
+      "file": "mitiq.txt",
+      "title": "Calibration — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/calibrators.html",
+      "start_line": 10526,
+      "end_line": 10682,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0023",
+      "file": "mitiq.txt",
+      "title": "Benchmarking Circuits — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/benchmarking-circuits.html",
+      "start_line": 10683,
+      "end_line": 10993,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0024",
+      "file": "mitiq.txt",
+      "title": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/resource-requirements.html",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0025",
+      "file": "mitiq.txt",
+      "title": "Zero-Noise Extrapolation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/zne.html",
+      "start_line": 11108,
+      "end_line": 11142,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0026",
+      "file": "mitiq.txt",
+      "title": "How do I use ZNE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/zne-1-intro.html",
+      "start_line": 11143,
+      "end_line": 11394,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0027",
+      "file": "mitiq.txt",
+      "title": "When should I use ZNE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/zne-2-use-case.html",
+      "start_line": 11395,
+      "end_line": 11426,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0028",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using ZNE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/zne-3-options.html",
+      "start_line": 11427,
+      "end_line": 12038,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0029",
+      "file": "mitiq.txt",
+      "title": "What happens when I use ZNE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/zne-4-low-level.html",
+      "start_line": 12039,
+      "end_line": 12330,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0030",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind ZNE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/zne-5-theory.html",
+      "start_line": 12331,
+      "end_line": 12436,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0031",
+      "file": "mitiq.txt",
+      "title": "Probabilistic Error Cancellation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec.html",
+      "start_line": 12437,
+      "end_line": 12466,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0032",
+      "file": "mitiq.txt",
+      "title": "How do I use PEC? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-1-intro.html",
+      "start_line": 12467,
+      "end_line": 12695,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0033",
+      "file": "mitiq.txt",
+      "title": "When should I use PEC? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-2-use-case.html",
+      "start_line": 12696,
+      "end_line": 12721,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0034",
+      "file": "mitiq.txt",
+      "title": "What additional options are available in PEC? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-3-options.html",
+      "start_line": 12722,
+      "end_line": 13435,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0035",
+      "file": "mitiq.txt",
+      "title": "What happens when I use PEC? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-4-low-level.html",
+      "start_line": 13436,
+      "end_line": 13694,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0036",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind PEC? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pec-5-theory.html",
+      "start_line": 13695,
+      "end_line": 13825,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0037",
+      "file": "mitiq.txt",
+      "title": "Clifford Data Regression — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr.html",
+      "start_line": 13826,
+      "end_line": 13850,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0038",
+      "file": "mitiq.txt",
+      "title": "How do I use CDR? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr-1-intro.html",
+      "start_line": 13851,
+      "end_line": 14040,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0039",
+      "file": "mitiq.txt",
+      "title": "When should I use CDR? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr-2-use-case.html",
+      "start_line": 14041,
+      "end_line": 14070,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0040",
+      "file": "mitiq.txt",
+      "title": "What additional options are available in CDR? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr-3-options.html",
+      "start_line": 14071,
+      "end_line": 14166,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0041",
+      "file": "mitiq.txt",
+      "title": "What happens when I use CDR? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr-4-low-level.html",
+      "start_line": 14167,
+      "end_line": 14200,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0042",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind CDR? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/cdr-5-theory.html",
+      "start_line": 14201,
+      "end_line": 14222,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0043",
+      "file": "mitiq.txt",
+      "title": "Digital Dynamical Decoupling — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/ddd.html",
+      "start_line": 14223,
+      "end_line": 14257,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0044",
+      "file": "mitiq.txt",
+      "title": "How do I use DDD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/ddd-1-intro.html",
+      "start_line": 14258,
+      "end_line": 14441,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0045",
+      "file": "mitiq.txt",
+      "title": "When should I use DDD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/ddd-2-use-case.html",
+      "start_line": 14442,
+      "end_line": 14463,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0046",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using DDD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/ddd-3-options.html",
+      "start_line": 14464,
+      "end_line": 14687,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0047",
+      "file": "mitiq.txt",
+      "title": "What happens when I use DDD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/ddd-4-low-level.html",
+      "start_line": 14688,
+      "end_line": 14930,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0048",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind DDD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/ddd-5-theory.html",
+      "start_line": 14931,
+      "end_line": 15006,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0049",
+      "file": "mitiq.txt",
+      "title": "How do I use LRE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/lre-1-intro.html",
+      "start_line": 15007,
+      "end_line": 15171,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0050",
+      "file": "mitiq.txt",
+      "title": "When should I use LRE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/lre-2-use-case.html",
+      "start_line": 15172,
+      "end_line": 15200,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0051",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using LRE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/lre-3-options.html",
+      "start_line": 15201,
+      "end_line": 15527,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0052",
+      "file": "mitiq.txt",
+      "title": "What happens when I use LRE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/lre-4-low-level.html",
+      "start_line": 15528,
+      "end_line": 15555,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0053",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind LRE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/lre-5-theory.html",
+      "start_line": 15556,
+      "end_line": 15643,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0054",
+      "file": "mitiq.txt",
+      "title": "Readout-Error Mitigation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/rem.html",
+      "start_line": 15644,
+      "end_line": 15673,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0055",
+      "file": "mitiq.txt",
+      "title": "How do I use REM? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/rem-1-intro.html",
+      "start_line": 15674,
+      "end_line": 15845,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0056",
+      "file": "mitiq.txt",
+      "title": "When should I use REM? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/rem-2-use-case.html",
+      "start_line": 15846,
+      "end_line": 15875,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0057",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using REM? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/rem-3-options.html",
+      "start_line": 15876,
+      "end_line": 16092,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0058",
+      "file": "mitiq.txt",
+      "title": "What happens when I use REM? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/rem-4-low-level.html",
+      "start_line": 16093,
+      "end_line": 16224,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0059",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind REM? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/rem-5-theory.html",
+      "start_line": 16225,
+      "end_line": 16278,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0060",
+      "file": "mitiq.txt",
+      "title": "Twirled Readout Error eXtinction — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/trex.html",
+      "start_line": 16279,
+      "end_line": 16308,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0061",
+      "file": "mitiq.txt",
+      "title": "How do I use TREX? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/trex-1-intro.html",
+      "start_line": 16309,
+      "end_line": 16436,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0062",
+      "file": "mitiq.txt",
+      "title": "When should I use TREX? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/trex-2-use-case.html",
+      "start_line": 16437,
+      "end_line": 16488,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0063",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using TREX? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/trex-3-options.html",
+      "start_line": 16489,
+      "end_line": 16649,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0064",
+      "file": "mitiq.txt",
+      "title": "What happens when I use TREX? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/trex-4-low-level.html",
+      "start_line": 16650,
+      "end_line": 16810,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0065",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind TREX? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/trex-5-theory.html",
+      "start_line": 16811,
+      "end_line": 16930,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0066",
+      "file": "mitiq.txt",
+      "title": "How do I use QSE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/qse-1-intro.html",
+      "start_line": 16931,
+      "end_line": 17174,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0067",
+      "file": "mitiq.txt",
+      "title": "When should I use QSE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/qse-2-use-case.html",
+      "start_line": 17175,
+      "end_line": 17192,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0068",
+      "file": "mitiq.txt",
+      "title": "What additional options are available in QSE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/qse-3-options.html",
+      "start_line": 17193,
+      "end_line": 17219,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0069",
+      "file": "mitiq.txt",
+      "title": "What happens when I use QSE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/qse-4-low-level.html",
+      "start_line": 17220,
+      "end_line": 17243,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0070",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind QSE? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/qse-5-theory.html",
+      "start_line": 17244,
+      "end_line": 17273,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0071",
+      "file": "mitiq.txt",
+      "title": "Pauli Twirling — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt.html",
+      "start_line": 17274,
+      "end_line": 17305,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0072",
+      "file": "mitiq.txt",
+      "title": "How do I use PT? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt-1-intro.html",
+      "start_line": 17306,
+      "end_line": 17465,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0073",
+      "file": "mitiq.txt",
+      "title": "When should I use PT? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt-2-use-case.html",
+      "start_line": 17466,
+      "end_line": 17490,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0074",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using PT? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt-3-options.html",
+      "start_line": 17491,
+      "end_line": 17625,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0075",
+      "file": "mitiq.txt",
+      "title": "What happens when I use PT? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt-4-low-level.html",
+      "start_line": 17626,
+      "end_line": 17790,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0076",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind Pauli Twirling? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pt-5-theory.html",
+      "start_line": 17791,
+      "end_line": 17826,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0077",
+      "file": "mitiq.txt",
+      "title": "About Error Mitigation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/error-mitigation.html",
+      "start_line": 17827,
+      "end_line": 18155,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0078",
+      "file": "mitiq.txt",
+      "title": "Glossary — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/glossary.html",
+      "start_line": 18156,
+      "end_line": 18225,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0079",
+      "file": "mitiq.txt",
+      "title": "What is VD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/vd-1-intro.html",
+      "start_line": 18226,
+      "end_line": 18313,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0080",
+      "file": "mitiq.txt",
+      "title": "When should I use VD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/vd-2-use-case.html",
+      "start_line": 18314,
+      "end_line": 18336,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0081",
+      "file": "mitiq.txt",
+      "title": "What additional options are available when using VD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/vd-3-options.html",
+      "start_line": 18337,
+      "end_line": 18346,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0082",
+      "file": "mitiq.txt",
+      "title": "What happens when I use VD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/vd-4-low-level.html",
+      "start_line": 18347,
+      "end_line": 18420,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0083",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind VD? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/vd-5-theory.html",
+      "start_line": 18421,
+      "end_line": 18496,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0084",
+      "file": "mitiq.txt",
+      "title": "How do I use PEA? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pea-1-intro.html",
+      "start_line": 18497,
+      "end_line": 18674,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0085",
+      "file": "mitiq.txt",
+      "title": "When should I use PEA? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pea-2-use-case.html",
+      "start_line": 18675,
+      "end_line": 18704,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0086",
+      "file": "mitiq.txt",
+      "title": "What additional options are available in PEA? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pea-3-options.html",
+      "start_line": 18705,
+      "end_line": 18858,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0087",
+      "file": "mitiq.txt",
+      "title": "What happens when I use PEA? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pea-4-low-level.html",
+      "start_line": 18859,
+      "end_line": 19064,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0088",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind PEA? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/pea-5-theory.html",
+      "start_line": 19065,
+      "end_line": 19106,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0089",
+      "file": "mitiq.txt",
+      "title": "How Do I Use Classical Shadows Estimation? — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/shadows-1-intro.html",
+      "start_line": 19107,
+      "end_line": 19524,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0090",
+      "file": "mitiq.txt",
+      "title": "What is the theory behind Classical Shadow Estimation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/shadows-5-theory.html",
+      "start_line": 19525,
+      "end_line": 19704,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0091",
+      "file": "mitiq.txt",
+      "title": "Debiasing — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/deb.html",
+      "start_line": 19705,
+      "end_line": 19772,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0092",
+      "file": "mitiq.txt",
+      "title": "Breaking into error mitigation with Mitiq’s calibration module — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/calibration-tutorial.html",
+      "start_line": 19773,
+      "end_line": 20065,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0093",
+      "file": "mitiq.txt",
+      "title": "Mitiq with Braket — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/braket_mirror_circuit.html",
+      "start_line": 20066,
+      "end_line": 20391,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0094",
+      "file": "mitiq.txt",
+      "title": "Zero-noise extrapolation with Braket on the IonQ backend — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/zne-braket-ionq.html",
+      "start_line": 20392,
+      "end_line": 20642,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0095",
+      "file": "mitiq.txt",
+      "title": "Error mitigation on IBMQ backends with Qiskit — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/ibmq-backends.html",
+      "start_line": 20643,
+      "end_line": 20922,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0096",
+      "file": "mitiq.txt",
+      "title": "Error mitigation with Pennylane on IBMQ backends — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/pennylane-ibmq-backends.html",
+      "start_line": 20923,
+      "end_line": 21094,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0097",
+      "file": "mitiq.txt",
+      "title": "Error mitigation with Cirq on IBMQ backends — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/cirq-ibmq-backends.html",
+      "start_line": 21095,
+      "end_line": 21375,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0098",
+      "file": "mitiq.txt",
+      "title": "Zero Noise Extrapolation with pyQuil and parametric compilation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/pyquil_demo.html",
+      "start_line": 21376,
+      "end_line": 21583,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0099",
+      "file": "mitiq.txt",
+      "title": "Variational Quantum Eigensolver improved with Zero Noise Extrapolation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/vqe-pyquil-demo.html",
+      "start_line": 21584,
+      "end_line": 22013,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0100",
+      "file": "mitiq.txt",
+      "title": "Mitigating the energy landscape of a variational circuit with Mitiq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/simple-landscape-cirq.html",
+      "start_line": 22014,
+      "end_line": 22217,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0101",
+      "file": "mitiq.txt",
+      "title": "Using ZNE to compute the energy landscape of a variational circuit with Braket — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/simple-landscape-braket.html",
+      "start_line": 22218,
+      "end_line": 22447,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0102",
+      "file": "mitiq.txt",
+      "title": "Using ZNE to compute the energy landscape of a variational circuit with Qiskit — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/simple-landscape-qiskit.html",
+      "start_line": 22448,
+      "end_line": 22919,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0103",
+      "file": "mitiq.txt",
+      "title": "Mitigating the energy landscape of a variational circuit with Mitiq and PennyLane — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/simple-landscape-pennylane.html",
+      "start_line": 22920,
+      "end_line": 23143,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0104",
+      "file": "mitiq.txt",
+      "title": "ZNE with Qiskit: Layerwise folding — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/layerwise-folding.html",
+      "start_line": 23144,
+      "end_line": 23494,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0105",
+      "file": "mitiq.txt",
+      "title": "Use ZNE to simulate quantum many body scars with Qiskit on IBMQ backends — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/quantum_simulation_scars_ibmq.html",
+      "start_line": 23495,
+      "end_line": 24258,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0106",
+      "file": "mitiq.txt",
+      "title": "ZNE with Qiskit: Simulation of Loschmidt Echo Revival — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/loschmidt_echo_revival_zne.html",
+      "start_line": 24259,
+      "end_line": 24745,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0107",
+      "file": "mitiq.txt",
+      "title": "Solving MaxCut with Mitiq-improved QAOA — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/maxcut-demo.html",
+      "start_line": 24746,
+      "end_line": 25295,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0108",
+      "file": "mitiq.txt",
+      "title": "Defining Hamiltonians as Linear Combinations of Pauli Strings — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/hamiltonians.html",
+      "start_line": 25296,
+      "end_line": 25502,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0109",
+      "file": "mitiq.txt",
+      "title": "Estimating the potential energy surface of molecular Hydrogen with ZNE and OpenFermion — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/molecular_hydrogen.html",
+      "start_line": 25503,
+      "end_line": 25913,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0110",
+      "file": "mitiq.txt",
+      "title": "Noise Scaling Methods — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/scaling.html",
+      "start_line": 25914,
+      "end_line": 26118,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0111",
+      "file": "mitiq.txt",
+      "title": "Error mitigation with Qibo using noisy simulation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/qibo-noisy-simulation.html",
+      "start_line": 26119,
+      "end_line": 26222,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0112",
+      "file": "mitiq.txt",
+      "title": "Using ZNE and learning-based methods to mitigate the 1D transverse-longitudinal Ising model — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/quantum_simulation_1d_ising.html",
+      "start_line": 26223,
+      "end_line": 26920,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0113",
+      "file": "mitiq.txt",
+      "title": "Estimating the potential energy surface of molecular Hydrogen with ZNE and PennyLane + Cirq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/molecular_hydrogen_pennylane.html",
+      "start_line": 26921,
+      "end_line": 27360,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0114",
+      "file": "mitiq.txt",
+      "title": "Improving the accuracy of BQSKit compiled circuits with error mitigation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/bqskit.html",
+      "start_line": 27361,
+      "end_line": 27593,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0115",
+      "file": "mitiq.txt",
+      "title": "ZNE on Stim backend with Cirq: Logical randomized benchmarking circuits — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/zne_logical_rb_cirq_stim.html",
+      "start_line": 27594,
+      "end_line": 27862,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0116",
+      "file": "mitiq.txt",
+      "title": "Zero-Noise Extrapolation with Pauli Twirling — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/pt_zne.html",
+      "start_line": 27863,
+      "end_line": 28491,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0117",
+      "file": "mitiq.txt",
+      "title": "Using the UCC Compiler with Mitiq’s Error Mitigation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/ucc.html",
+      "start_line": 28492,
+      "end_line": 28738,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0118",
+      "file": "mitiq.txt",
+      "title": "Comparing LRE and ZNE — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/lre-zne-comparison.html",
+      "start_line": 28739,
+      "end_line": 28951,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0119",
+      "file": "mitiq.txt",
+      "title": "Probabilistic error cancellation (PEC) with Mirror Circuits — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/pec_tutorial.html",
+      "start_line": 28952,
+      "end_line": 29275,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0120",
+      "file": "mitiq.txt",
+      "title": "Learning quasiprobability representations with a depolarizing noise model — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/learning-depolarizing-noise.html",
+      "start_line": 29276,
+      "end_line": 29507,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0121",
+      "file": "mitiq.txt",
+      "title": "Classical Shadows Protocol with Cirq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/shadows_tutorial.html",
+      "start_line": 29508,
+      "end_line": 29862,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0122",
+      "file": "mitiq.txt",
+      "title": "Robust Shadow Estimation with Mitiq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/rshadows_tutorial.html",
+      "start_line": 29863,
+      "end_line": 30455,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0123",
+      "file": "mitiq.txt",
+      "title": "Digital dynamical decoupling (DDD) with Mirror Circuits — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/ddd_tutorial.html",
+      "start_line": 30456,
+      "end_line": 30775,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0124",
+      "file": "mitiq.txt",
+      "title": "Digital dynamical decoupling (DDD) with Qiskit on GHZ Circuits — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/ddd_on_ibmq_ghz.html",
+      "start_line": 30776,
+      "end_line": 31045,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0125",
+      "file": "mitiq.txt",
+      "title": "CDR with Qrack as Near-Clifford Simulator — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/cdr_qrack.html",
+      "start_line": 31046,
+      "end_line": 31248,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0126",
+      "file": "mitiq.txt",
+      "title": "Clifford data regression with the Clifft near-Clifford simulator — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/cdr_demo.html",
+      "start_line": 31249,
+      "end_line": 31621,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0127",
+      "file": "mitiq.txt",
+      "title": "Hands-on lab on error mitigation with Mitiq. — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/ggi_summer_school_unsolved.html",
+      "start_line": 31622,
+      "end_line": 31949,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0128",
+      "file": "mitiq.txt",
+      "title": "Composing techniques: Readout Error Mitigation and Zero Noise Extrapolation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/combine_rem_zne.html",
+      "start_line": 31950,
+      "end_line": 32079,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0129",
+      "file": "mitiq.txt",
+      "title": "Composing techniques: Digital Dynamical Decoupling and Zero Noise Extrapolation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/combine_ddd_zne.html",
+      "start_line": 32080,
+      "end_line": 32420,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0130",
+      "file": "mitiq.txt",
+      "title": "Composing techniques: [[4,2,2]] Error Detection and Zero Noise Extrapolation — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/combine_422_zne.html",
+      "start_line": 32421,
+      "end_line": 32736,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0131",
+      "file": "mitiq.txt",
+      "title": "Advanced Error Mitigation Pipeline: Combining PT, DDD, REM, and ZNE — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/advanced_error_mitigation_pipeline.html",
+      "start_line": 32737,
+      "end_line": 33352,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0132",
+      "file": "mitiq.txt",
+      "title": "Mitiq paper codeblocks — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/mitiq-paper/mitiq-paper-codeblocks.html",
+      "start_line": 33353,
+      "end_line": 33888,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0133",
+      "file": "mitiq.txt",
+      "title": "Tags — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/tags.html",
+      "start_line": 33889,
+      "end_line": 33921,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0134",
+      "file": "mitiq.txt",
+      "title": "An example Jupyter Notebook — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/template.html",
+      "start_line": 33922,
+      "end_line": 34121,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0135",
+      "file": "mitiq.txt",
+      "title": "Releasing a new version of Mitiq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/release.html",
+      "start_line": 34122,
+      "end_line": 34251,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0136",
+      "file": "mitiq.txt",
+      "title": "Milestone Managing — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/milestone_managing.html",
+      "start_line": 34252,
+      "end_line": 34286,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0137",
+      "file": "mitiq.txt",
+      "title": "Contributor Covenant Code of Conduct — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/code_of_conduct.html",
+      "start_line": 34287,
+      "end_line": 34419,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0138",
+      "file": "mitiq.txt",
+      "title": "— Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/readme.html",
+      "start_line": 34420,
+      "end_line": 34601,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0139",
+      "file": "mitiq.txt",
+      "title": "Tags: advanced — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/advanced.html",
+      "start_line": 34602,
+      "end_line": 34627,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0140",
+      "file": "mitiq.txt",
+      "title": "Tags: basic — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/basic.html",
+      "start_line": 34628,
+      "end_line": 34650,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0141",
+      "file": "mitiq.txt",
+      "title": "Tags: beginner — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/beginner.html",
+      "start_line": 34651,
+      "end_line": 34662,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0142",
+      "file": "mitiq.txt",
+      "title": "Tags: bqskit — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/bqskit.html",
+      "start_line": 34663,
+      "end_line": 34674,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0143",
+      "file": "mitiq.txt",
+      "title": "Tags: braket — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/braket.html",
+      "start_line": 34675,
+      "end_line": 34688,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0144",
+      "file": "mitiq.txt",
+      "title": "Tags: calibration — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/calibration.html",
+      "start_line": 34689,
+      "end_line": 34700,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0145",
+      "file": "mitiq.txt",
+      "title": "Tags: cdr — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/cdr.html",
+      "start_line": 34701,
+      "end_line": 34714,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0146",
+      "file": "mitiq.txt",
+      "title": "Tags: cirq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/cirq.html",
+      "start_line": 34715,
+      "end_line": 34746,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0147",
+      "file": "mitiq.txt",
+      "title": "Tags: clifft — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/clifft.html",
+      "start_line": 34747,
+      "end_line": 34758,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0148",
+      "file": "mitiq.txt",
+      "title": "Tags: ddd — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/ddd.html",
+      "start_line": 34759,
+      "end_line": 34773,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0149",
+      "file": "mitiq.txt",
+      "title": "Tags: intermediate — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/intermediate.html",
+      "start_line": 34774,
+      "end_line": 34796,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0150",
+      "file": "mitiq.txt",
+      "title": "Tags: ionq — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/ionq.html",
+      "start_line": 34797,
+      "end_line": 34808,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0151",
+      "file": "mitiq.txt",
+      "title": "Tags: pec — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/pec.html",
+      "start_line": 34809,
+      "end_line": 34821,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0152",
+      "file": "mitiq.txt",
+      "title": "Tags: pennylane — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/pennylane.html",
+      "start_line": 34822,
+      "end_line": 34835,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0153",
+      "file": "mitiq.txt",
+      "title": "Tags: pt — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/pt.html",
+      "start_line": 34836,
+      "end_line": 34848,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0154",
+      "file": "mitiq.txt",
+      "title": "Tags: qibo — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/qibo.html",
+      "start_line": 34849,
+      "end_line": 34860,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0155",
+      "file": "mitiq.txt",
+      "title": "Tags: qiskit — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/qiskit.html",
+      "start_line": 34861,
+      "end_line": 34886,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0156",
+      "file": "mitiq.txt",
+      "title": "Tags: qrack — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/qrack.html",
+      "start_line": 34887,
+      "end_line": 34898,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0157",
+      "file": "mitiq.txt",
+      "title": "Tags: rem — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/rem.html",
+      "start_line": 34899,
+      "end_line": 34912,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0158",
+      "file": "mitiq.txt",
+      "title": "Tags: shadows — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/shadows.html",
+      "start_line": 34913,
+      "end_line": 34925,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0159",
+      "file": "mitiq.txt",
+      "title": "Tags: stim — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/stim.html",
+      "start_line": 34926,
+      "end_line": 34937,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0160",
+      "file": "mitiq.txt",
+      "title": "Tags: ucc — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/ucc.html",
+      "start_line": 34938,
+      "end_line": 34949,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0161",
+      "file": "mitiq.txt",
+      "title": "Tags: zne — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/zne.html",
+      "start_line": 34950,
+      "end_line": 34992,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0162",
+      "file": "mitiq.txt",
+      "title": "Solution to hands-on lab on error mitigation with Mitiq. — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/ggi_summer_school_solved.html",
+      "start_line": 34993,
+      "end_line": 35462,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    },
+    {
+      "id": "mitiq-0163",
+      "file": "mitiq.txt",
+      "title": "All tags — Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/tags/tagsindex.html",
+      "start_line": 35463,
+      "end_line": 35506,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7"
+    }
+  ]
+}

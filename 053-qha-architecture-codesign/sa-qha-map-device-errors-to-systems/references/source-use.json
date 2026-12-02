@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-map-device-errors-to-systems",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0207",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19381,
+      "end_line": 19424,
+      "source_label": "Flux-bias line noise",
+      "excerpt_sha256": "520b0d1d590b8d4286317b14559314b6c358ddca7133b49834ca62a0486d57d5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 503,
+      "end_line": 936,
+      "source_label": "API documentation",
+      "excerpt_sha256": "09bffad61b2cc7b4afeab089f9af85a606cd22868bd8d1a3eba129d29c8e214e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0204",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19243,
+      "end_line": 19287,
+      "source_label": "Capacitive noise",
+      "excerpt_sha256": "7150417bd49090e3d346842f9d24446ac5e6eec8fd05aff45c276abaea7404ff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0229",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 18467,
+      "end_line": 18493,
+      "source_label": "5.4.2. Atomic structure relaxation",
+      "excerpt_sha256": "4aa60ab20e102030ca1ba753d443040ab7da07bc52da718cfe6ba82035294b92"
+    },
+    {
+      "source_id": "qtcad-0240",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 19180,
+      "end_line": 19228,
+      "source_label": "8.4. Simulation without noise",
+      "excerpt_sha256": "3202a2f615a50501a3fdcc4cdc86301036c7ffb9792ed2e524f6d65747689719",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0346",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 22581,
+      "end_line": 22597,
+      "source_label": "Introduction",
+      "excerpt_sha256": "db16dc7246e7b60a991a15bec87cc85750e6612b93e65abf2a0e294f33a273e5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0111",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2007,
+      "end_line": 2010,
+      "source_label": "How do I model incoherent spontaneous/thermal emission?",
+      "excerpt_sha256": "a2a26e24fdaca3499738074aaed66c300f1f06d0634c9f1f59bad74104a78bb6"
+    }
+  ]
+}

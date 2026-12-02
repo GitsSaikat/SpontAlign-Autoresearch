@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-finite-element-physics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dolfinx:11",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/cpp/demo/mixed_poisson/main.cpp",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dolfinx:5",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1807,
+      "end_line": 2019,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/python/demo/demo_poisson.py",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dealii:27",
+      "source_sha256": "a490f43b73560932b8a0065aadfade8c247d80a528933a8cd708e48a4341b1a2",
+      "start_line": 5559,
+      "end_line": 6128,
+      "url": "https://github.com/dealii/dealii/blob/e79892050bd06926e604da53321eab8026acbfdb/examples/step-37/doc/intro.dox",
+      "file": "dealii.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dealii:6",
+      "source_sha256": "a490f43b73560932b8a0065aadfade8c247d80a528933a8cd708e48a4341b1a2",
+      "start_line": 4410,
+      "end_line": 4936,
+      "url": "https://github.com/dealii/dealii/blob/e79892050bd06926e604da53321eab8026acbfdb/examples/step-3/doc/intro.dox",
+      "file": "dealii.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mfem:6",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 165,
+      "end_line": 517,
+      "url": "https://github.com/mfem/mfem/blob/7576462eff973959f9b3b000a38d8b1cb566c001/examples/ex1p.cpp",
+      "file": "mfem.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mfem:5",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 1635,
+      "end_line": 1946,
+      "url": "https://github.com/mfem/mfem/blob/7576462eff973959f9b3b000a38d8b1cb566c001/examples/ex1.cpp",
+      "file": "mfem.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

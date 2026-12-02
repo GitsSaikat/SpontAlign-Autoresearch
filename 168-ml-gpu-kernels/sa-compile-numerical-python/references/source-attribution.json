@@ -1,0 +1,73 @@
+{
+  "source_pins": {
+    "numba": [
+      {
+        "component": "main",
+        "repository": "https://github.com/numba/numba.git",
+        "commit": "dc36a43c4226f34032c82b720d8d5dcb16beac39",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {},
+        "pinned_at": "2026-11-06T02:16:36.892072+00:00"
+      },
+      {
+        "component": "cuda_target",
+        "repository": "https://github.com/NVIDIA/numba-cuda.git",
+        "commit": "a665c187a9c09c50470e6b15a4948cfb288be740",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:06.412415+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "numba": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/LICENSE",
+        "component": "main",
+        "sha256": "3a70e0a21cad03147246f6363d07bf76fae216c72779707f4ae5db06bcacf067",
+        "git_object_id": "7d19426e7a09d04cef6dbd2a2857434036362ee1",
+        "retrieved_at": "2026-11-06T02:16:38.401418+00:00",
+        "original": "originals/numba/main/LICENSE"
+      },
+      {
+        "path": "LICENSES.third-party",
+        "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/LICENSES.third-party",
+        "component": "main",
+        "sha256": "fdc60ca21d827beb3835ffc6b7a99bda14a5cfcb379d0c82c05e3c1ff4a482f2",
+        "git_object_id": "6684e9e8dc0d945c34ceea929e0433d140b994af",
+        "retrieved_at": "2026-11-06T02:16:38.415244+00:00",
+        "original": "originals/numba/main/LICENSES.third-party"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/NVIDIA/numba-cuda/blob/a665c187a9c09c50470e6b15a4948cfb288be740/LICENSE",
+        "component": "cuda_target",
+        "sha256": "a9e4bc20eb44a09978a8787d4bd2c83cf266efb19094995dd9173744d321824f",
+        "git_object_id": "0fe65f7dae3db678b0c2161bfa7892a4892cd6b5",
+        "retrieved_at": "2026-11-06T02:17:07.573728+00:00",
+        "original": "originals/numba/cuda_target/LICENSE"
+      },
+      {
+        "path": "LICENSE.numba",
+        "url": "https://github.com/NVIDIA/numba-cuda/blob/a665c187a9c09c50470e6b15a4948cfb288be740/LICENSE.numba",
+        "component": "cuda_target",
+        "sha256": "3a70e0a21cad03147246f6363d07bf76fae216c72779707f4ae5db06bcacf067",
+        "git_object_id": "7d19426e7a09d04cef6dbd2a2857434036362ee1",
+        "retrieved_at": "2026-11-06T02:17:07.576852+00:00",
+        "original": "originals/numba/cuda_target/LICENSE.numba"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

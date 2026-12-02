@@ -1,0 +1,68 @@
+{
+  "source_pins": {
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "qcodes": {
+      "requested_url": "https://microsoft.github.io/Qcodes/",
+      "resolved_url": "https://microsoft.github.io/Qcodes/",
+      "scope": "https://microsoft.github.io/Qcodes/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:20.071383+00:00",
+      "reported_versions": [
+        "0.63.0.dev181"
+      ]
+    }
+  },
+  "rights_references": {
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "qcodes": []
+  },
+  "selected_sources": [
+    {
+      "id": "meep:2",
+      "url": "https://meep.readthedocs.io/en/stable/Units_and_Nonlinearity/",
+      "original_sha256": "8f06de26b6c018497c263b0469c4f82e52da7805fa6b6b30812710cf902d3c05"
+    },
+    {
+      "id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6"
+    },
+    {
+      "id": "pyelli:6",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_01_basic_usage.html",
+      "original_sha256": "56bed8e6c1b3048df6641044c6cf733f0c5b31a9e98691fce03b0d791d7cb8e4"
+    },
+    {
+      "id": "qcodes:3",
+      "url": "https://microsoft.github.io/Qcodes/examples/Parameters/Simple-Example-of-ParameterWithSetpoints.html",
+      "original_sha256": "1c7a09f17ec3ebb53262b0b382be650cc722ca6bf22a986ea08e21c1db010082"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-codesign-connectivity-spectra",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0080",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 2465,
+      "end_line": 2529,
+      "source_label": "`ParameterSweep` class",
+      "excerpt_sha256": "6174202e6ebdfb83774014bc9bf5e825d3c6c5637b5c7094ceace08617d8770c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0338",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 24213,
+      "end_line": 24266,
+      "source_label": "A more realistic scenario: noisy electric-dipole spin resonance",
+      "excerpt_sha256": "b6abf02420ac9c6f6758e755a31997da780906df1e55cca5d4147e6ba8225cc6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0081",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 2530,
+      "end_line": 2603,
+      "source_label": "Creating a ParameterSweep object",
+      "excerpt_sha256": "2380fca3795ce3e42b619169bdc5e54dd8c0d5bc560bf6cfd3b189c53c69f1a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1393",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 76921,
+      "end_line": 76935,
+      "source_label": "3.4. Constructing a valley-coupling map",
+      "excerpt_sha256": "a8644535fc99138dc43d1a8926972c67d71c54fc65ce62876fc3921cf02b3bdb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0030",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 1295,
+      "end_line": 1332,
+      "source_label": "kqcircuits.chips.xmons\\_direct\\_coupling",
+      "excerpt_sha256": "2e93ea1eb4d018c58570b3eb4e09845e9e03c0a21a3c485527f111a905570439",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0153",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 9012,
+      "end_line": 9075,
+      "source_label": "kqcircuits.simulations.xmons\\_direct\\_coupling\\_sim",
+      "excerpt_sha256": "aa6b5f8658162ce919ccaf51c227ce0e70f2c1cce9930773daf0dcdd265dc4f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0423",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 26710,
+      "end_line": 26725,
+      "source_label": "Underdamped Environment",
+      "excerpt_sha256": "466b15bcd2ca7f0e0df3d077ed1f13cc31a3d1aef3ce8ac9eea8dea6666df5a5"
+    }
+  ]
+}

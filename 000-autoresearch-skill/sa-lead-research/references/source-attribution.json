@@ -1,0 +1,122 @@
+{
+  "source_pins": {
+    "botorch": [
+      {
+        "component": "main",
+        "repository": "https://github.com/meta-pytorch/botorch.git",
+        "commit": "77ea79169616c285938cd86fa2942b6f251bb120",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:50.612706+00:00"
+      }
+    ],
+    "cuda_python": [
+      {
+        "component": "main",
+        "repository": "https://github.com/NVIDIA/cuda-python.git",
+        "commit": "ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {},
+        "pinned_at": "2026-11-06T02:16:36.821710+00:00"
+      }
+    ],
+    "gymnasium": [
+      {
+        "component": "main",
+        "repository": "https://github.com/Farama-Foundation/Gymnasium.git",
+        "commit": "c08564bb8edd741ff20430d3b500b2e76966772d",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:07.219513+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "botorch": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/meta-pytorch/botorch/blob/77ea79169616c285938cd86fa2942b6f251bb120/LICENSE",
+        "component": "main",
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "git_object_id": "b93be90515ccd0b9daedaa589e42bf5929693f1f",
+        "retrieved_at": "2026-11-06T02:18:51.451464+00:00",
+        "original": "originals/botorch/main/LICENSE"
+      }
+    ],
+    "cuda_python": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/LICENSE",
+        "component": "main",
+        "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+        "git_object_id": "f3fe76ecadf88e6fa1f23005a590a7f0f3500cfe",
+        "retrieved_at": "2026-11-06T02:16:38.424835+00:00",
+        "original": "originals/cuda_python/main/LICENSE"
+      },
+      {
+        "path": "cuda_core/LICENSE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/LICENSE",
+        "component": "main",
+        "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+        "git_object_id": "f3fe76ecadf88e6fa1f23005a590a7f0f3500cfe",
+        "retrieved_at": "2026-11-06T02:16:38.435753+00:00",
+        "original": "originals/cuda_python/main/cuda_core/LICENSE"
+      },
+      {
+        "path": "cuda_core/NOTICE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/NOTICE",
+        "component": "main",
+        "sha256": "735412a5b7a4e33fdd511f346d275fc693cafc373a128dc0e3121aa11075f9c3",
+        "git_object_id": "a9c6a7e8090ba4fe61a5d122fd308164d243a759",
+        "retrieved_at": "2026-11-06T02:16:38.456458+00:00",
+        "original": "originals/cuda_python/main/cuda_core/NOTICE"
+      },
+      {
+        "path": "cuda_bindings_13/LICENSE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_bindings_13/LICENSE",
+        "component": "main",
+        "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+        "git_object_id": "f3fe76ecadf88e6fa1f23005a590a7f0f3500cfe",
+        "retrieved_at": "2026-11-06T02:16:38.476313+00:00",
+        "original": "originals/cuda_python/main/cuda_bindings_13/LICENSE"
+      }
+    ],
+    "gymnasium": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/CITATION.cff",
+        "component": "main",
+        "sha256": "9587ed7033ddf0e1bb63f935ada2ea271427d219ee9fb7c861e76ca01227eee2",
+        "git_object_id": "ab362c8746e31b1cd281193911b1df397b04955c",
+        "retrieved_at": "2026-11-06T02:18:07.903675+00:00",
+        "original": "originals/gymnasium/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/LICENSE",
+        "component": "main",
+        "sha256": "7dacaa9772e856aee6943b32ef663d3634d91d72ec7bbc74d136943673f91e18",
+        "git_object_id": "ac10bf443756cdc02724943ac09021092ce9e737",
+        "retrieved_at": "2026-11-06T02:18:07.911885+00:00",
+        "original": "originals/gymnasium/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-replicate-economic-research",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "statsmodels-0008",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 1051,
+      "end_line": 1960,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/docs/source/statespace.rst",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels-0013",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 3001,
+      "end_line": 3157,
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/examples/python/robust_models_0.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0005",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 372,
+      "end_line": 1124,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feglm.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0006",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 1130,
+      "end_line": 1977,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feols.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "linearmodels-0011",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 1710,
+      "end_line": 2336,
+      "url": "https://github.com/bashtage/linearmodels/blob/89c34872291d7f1fbdd2a56b91d26546d153c2db/linearmodels/iv/covariance.py",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "linearmodels-0010",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 1601,
+      "end_line": 1703,
+      "url": "https://github.com/bashtage/linearmodels/blob/89c34872291d7f1fbdd2a56b91d26546d153c2db/examples/system_formulas.ipynb",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

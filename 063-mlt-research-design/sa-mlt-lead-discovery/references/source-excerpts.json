@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mathlib-0006",
+      "file": "mathlib.txt",
+      "title": "Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "fetched": "2026-11-04T17:14:34.098427+00:00",
+      "version_or_commit": "a84939a26903163e1b98ee002bc94e9563e75c12",
+      "reported_payload_sha256": "3a427ea97bc7675a1e42c96b618f7270001c50e3d2e7cbb88a01ccbc90f9425d",
+      "start_line": 2411,
+      "end_line": 2814,
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "excerpt_start_line": 2411,
+      "excerpt_end_line": 2446,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lean-0002",
+      "file": "lean.txt",
+      "title": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "fetched": "2026-11-04T17:13:26.320507+00:00",
+      "version_or_commit": "Unpinned web documentation",
+      "reported_payload_sha256": "c66aa22fec204f38d1afd07f889fad0f021947326605e7d0dd902f7975f960d2",
+      "start_line": 1698,
+      "end_line": 2585,
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "excerpt_start_line": 1945,
+      "excerpt_end_line": 1980,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pepit-0010",
+      "file": "pepit.txt",
+      "title": "PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/5a061a1b2dbe450b6bac42e2442942748f3b1f32/PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "fetched": "2026-11-04T17:14:55.955347+00:00",
+      "version_or_commit": "5a061a1b2dbe450b6bac42e2442942748f3b1f32",
+      "reported_payload_sha256": "64789e92ad794a64e9f6113c95372e182f5b239cb0ef10b0e30ed7d2df6374be",
+      "start_line": 3414,
+      "end_line": 3551,
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "excerpt_start_line": 3414,
+      "excerpt_end_line": 3449,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

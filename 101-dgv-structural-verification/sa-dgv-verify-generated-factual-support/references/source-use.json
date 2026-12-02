@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-generated-factual-support",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ragas-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 1120,
+      "end_line": 1268,
+      "source_label": "docs/concepts/metrics/available_metrics/faithfulness.md",
+      "excerpt_sha256": "a24f3938d43e59f7a6b6ab1634438758d13559b12ce44c7a2e7c73e10843a77c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 587,
+      "end_line": 695,
+      "source_label": "docs/concepts/metrics/available_metrics/answer_correctness.md",
+      "excerpt_sha256": "9dc9f6461b66de6fe537866fe743b0548ccc66a08058de9b5c1bcff58b382043",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 5061,
+      "end_line": 7518,
+      "source_label": "docs/errors/validation_errors.md",
+      "excerpt_sha256": "88659c5de313a54701deb19ba85b8dd80d1322ba49e7de320ebf166b688a7452",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_label": "docs/concepts/models.md",
+      "excerpt_sha256": "99b8c33de0937c0ee31684d8d50ef79d2238d93529fd6b579b30bb6d748706ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "argilla-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/argilla.txt",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 2936,
+      "end_line": 3637,
+      "source_label": "docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb",
+      "excerpt_sha256": "b757fbd488f1dc2cb790f09fb0998936394d249a7871b76487a2c776c8abe468",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "argilla-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/argilla.txt",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 1510,
+      "end_line": 2007,
+      "source_label": "docs/_source/practical_guides/collect_responses.md",
+      "excerpt_sha256": "81d3eb696f81f2f9fac1c2bf5cc5448c1720712cf81244f4bf80335645686e6a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

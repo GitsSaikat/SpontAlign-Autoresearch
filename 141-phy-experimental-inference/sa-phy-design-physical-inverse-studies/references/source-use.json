@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-physical-inverse-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3390,
+      "end_line": 3448,
+      "source_label": "doc/source/tutorial/examples/optimize_global_1.py",
+      "excerpt_sha256": "486bec1231b0a37cd2a70073338dde7c499d7c43f68ccad4f46673ff0db28b00",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:47",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2656,
+      "end_line": 2689,
+      "source_label": "doc/source/tutorial/examples/optimize_global_2.py",
+      "excerpt_sha256": "f4f68b0db07b0015d63c09185f7daadbe64932545c81eeeaf24faa1ce95e960c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jax:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/jax.txt",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 234,
+      "end_line": 902,
+      "source_label": "docs/201/jit.md",
+      "excerpt_sha256": "c2c05ce5397b1f64f20b22d6ad6587aba5810386903a51a62244e3663e3912bc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jax:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/jax.txt",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 929,
+      "end_line": 1185,
+      "source_label": "docs/notebooks/vmapped_log_probs.md",
+      "excerpt_sha256": "ab02827d28f2f31ccc8d332448f988f2dcba595aaa3afc55ba51b8b0e63a3653",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pymc.txt",
+      "source_sha256": "f582d9d449e800acaff0a3ce90b543489d52f14a3948b01691bee644bf85b246",
+      "start_line": 7823,
+      "end_line": 7846,
+      "source_label": "docs/source/api/model.rst",
+      "excerpt_sha256": "68327638df9d3dfbb7b65384cc152a3477e08899304579d367c3046f5c1c87a0"
+    },
+    {
+      "source_id": "pymc:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pymc.txt",
+      "source_sha256": "f582d9d449e800acaff0a3ce90b543489d52f14a3948b01691bee644bf85b246",
+      "start_line": 7917,
+      "end_line": 7990,
+      "source_label": "docs/source/api/samplers.rst",
+      "excerpt_sha256": "64a5b4116ae7499150113fb3af83ac651bdece112b551e1f63c037176b0cce54"
+    }
+  ]
+}

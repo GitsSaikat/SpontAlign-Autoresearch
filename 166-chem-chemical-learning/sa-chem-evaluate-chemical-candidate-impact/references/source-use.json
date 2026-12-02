@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-evaluate-chemical-candidate-impact",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandas:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 5089,
+      "end_line": 8497,
+      "source_label": "pandas/core/reshape/merge.py",
+      "excerpt_sha256": "870885934f6a8cf35c886053ee5c044874d684745ea3b9d095ce06264df89ddc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pandas.txt",
+      "source_sha256": "d6449d8ee0aea078c6510a155bcde4f5917d50176659b8ce062ab6ce4c0e9461",
+      "start_line": 3249,
+      "end_line": 3451,
+      "source_label": "doc/source/reference/groupby.rst",
+      "excerpt_sha256": "e59f640f66764e6928b1033c102c4e1b1eb5712c9eee843e4ba82acc77ff7390"
+    },
+    {
+      "source_id": "botorch:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/botorch.txt",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 1243,
+      "end_line": 2406,
+      "source_label": "tutorials/multi_objective_bo/multi_objective_bo.ipynb",
+      "excerpt_sha256": "fc7d16d06d85236b00c32e45f2f26a4d533abcf2a81adade64c5f4c1e59aa279",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "botorch:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/botorch.txt",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 34,
+      "end_line": 119,
+      "source_label": "docs/objectives.md",
+      "excerpt_sha256": "925439905dd8bbf9eacdecd3f270d94a1a13caddea0f225bcd5909b9bb6afd9a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 34,
+      "end_line": 46,
+      "source_label": "docs/thermo.flash.rst",
+      "excerpt_sha256": "b886704d61676aecb51a58768cc0f1f6b4d4b68ee74e9835882c0444abaab483"
+    },
+    {
+      "source_id": "thermo:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 47,
+      "end_line": 59,
+      "source_label": "docs/thermo.eos.rst",
+      "excerpt_sha256": "da88d39eb89c755eb553988b5b8aa007509434b538e916de7cc528fc3c16b413"
+    }
+  ]
+}

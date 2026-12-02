@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-harmonize-prices-and-units",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "WDI-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/WDI.txt",
+      "source_sha256": "3d63760f634764e98bdea15062004e1f6a7669ebbb942a73aacce6510eb3d4aa",
+      "start_line": 253,
+      "end_line": 345,
+      "source_label": "man/WDI.Rd",
+      "excerpt_sha256": "2a121b15e1784da1e1f12dc239cb120b2b114ca3a44b53224f967a1488f0a627",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WDI-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/WDI.txt",
+      "source_sha256": "3d63760f634764e98bdea15062004e1f6a7669ebbb942a73aacce6510eb3d4aa",
+      "start_line": 351,
+      "end_line": 376,
+      "source_label": "man/WDIcache.Rd",
+      "excerpt_sha256": "5b652e3ac6813112891dd065a185af002fac28fa9a82fd1d3ffc0c0981e2894c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 617,
+      "end_line": 1029,
+      "source_label": "man/get_eurostat.Rd",
+      "excerpt_sha256": "da8d077da3a29241a6e1b3c0792fb07e522fc49b4801a1289d96848f08f91c0f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/eurostat.txt",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 1161,
+      "end_line": 1305,
+      "source_label": "man/label_eurostat.Rd",
+      "excerpt_sha256": "13b39d1ae0b949cc6683d2f2de9785b861ecbc5fe4af943d97adadf98506473a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "41551f7c9b78fbe011ce0304d58f2c038b173eb331f5a5c2faff660be4cfc8cc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1197,
+      "end_line": 1363,
+      "source_label": "man/get_vcov.Rd",
+      "excerpt_sha256": "02c0cca3b11ce78b2c1a426cbb65cf6fc3838387802fe20042ce50a06550ee0a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

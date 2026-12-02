@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-audit-source-environment",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 90,
+      "end_line": 101,
+      "source_label": "DOCUMENTATION: Installation and dependencies > Dependencies",
+      "excerpt_sha256": "976e36a05f135656fba822d2b20c337ef22a31affce9f159b8329cc82cecef92"
+    },
+    {
+      "source_id": "mitiq-0019",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 9816,
+      "end_line": 9907,
+      "source_label": "Frontends and Backends — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "8e904a83b85d917a50d587d9a9a20fe290e9dbe84ce35c2c9052c417c190be80",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 67,
+      "end_line": 89,
+      "source_label": "DOCUMENTATION: Installation and dependencies > Dependencies",
+      "excerpt_sha256": "66c5a489138ae52c54e56d8f18539e9c086bb18e0ab4a79690f0cb8e4fd9c040"
+    },
+    {
+      "source_id": "qiskit_aer-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 40,
+      "end_line": 47,
+      "source_label": "Installation",
+      "excerpt_sha256": "187a33fc9dadcb8f0d26611864ac16fa9222d8439d593496db582f354f441b74"
+    },
+    {
+      "source_id": "pennylane-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 54,
+      "end_line": 66,
+      "source_label": "DOCUMENTATION: Installation",
+      "excerpt_sha256": "43d38ef59d4ea8640c9986b4674ab93febf3daf66c55a196afd99fda34a6dcae"
+    },
+    {
+      "source_id": "qiskit_aer-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 48,
+      "end_line": 60,
+      "source_label": "Install development dependencies",
+      "excerpt_sha256": "8345a5aec6e4d13845adfb575f2b78fba445c891636b6c204786408e66b7c194",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-price-fixed-income-contracts",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quantlib:49",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 20843,
+      "end_line": 21926,
+      "url": "https://github.com/lballabio/QuantLib/blob/07f3ea1c1dc0ed294fa1e30a4a64369371f0b38e/test-suite/creditdefaultswap.cpp",
+      "file": "quantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rateslib:15",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 10714,
+      "end_line": 11129,
+      "url": "https://github.com/attack68/rateslib/blob/1c4e6f060e1b251f166221a03323336c295ba68a/python/rateslib/instruments/bonds/protocols/ytm.py",
+      "file": "rateslib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rateslib:16",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 11142,
+      "end_line": 11742,
+      "url": "https://github.com/attack68/rateslib/blob/1c4e6f060e1b251f166221a03323336c295ba68a/python/rateslib/instruments/fx_swap.py",
+      "file": "rateslib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rquantlib:10",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 862,
+      "end_line": 1586,
+      "url": "https://cran.r-project.org/src/contrib/RQuantLib_0.4.29.tar.gz#R/bond.R",
+      "file": "rquantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rquantlib:7",
+      "source_sha256": "d4ac7008d6edba00facefc2ebc2649f884680d9e55950c30ab94f5d865e37afa",
+      "start_line": 507,
+      "end_line": 635,
+      "url": "https://cran.r-project.org/src/contrib/RQuantLib_0.4.29.tar.gz#man/Bond.Rd",
+      "file": "rquantlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

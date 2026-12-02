@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deduplicate text research corpora"
+  short_description: "Deduplicate text research corpora"
+  default_prompt: "Use $sa-dgv-deduplicate-research-corpora to remove redundant text with explicit scientific sampling consequences."

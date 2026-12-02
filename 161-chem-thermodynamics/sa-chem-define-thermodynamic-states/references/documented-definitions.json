@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-define-thermodynamic-states",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "thermo:6",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 1110,
+      "end_line": 2503,
+      "url": "https://github.com/CalebBell/thermo/blob/2bb466e98439c2395a004e7095d07f9b97a5a0f0/thermo/activity.py",
+      "file": "thermo.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "thermo:8",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 2504,
+      "end_line": 5921,
+      "url": "https://github.com/CalebBell/thermo/blob/2bb466e98439c2395a004e7095d07f9b97a5a0f0/thermo/mixture.py",
+      "file": "thermo.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chemicals:10",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 3007,
+      "end_line": 6231,
+      "url": "https://github.com/CalebBell/chemicals/blob/e79047588b30cfabc564c79fb26d760c746877d7/chemicals/viscosity.py",
+      "file": "chemicals.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chemicals:8",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 6232,
+      "end_line": 9418,
+      "url": "https://github.com/CalebBell/chemicals/blob/e79047588b30cfabc564c79fb26d760c746877d7/chemicals/heat_capacity.py",
+      "file": "chemicals.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

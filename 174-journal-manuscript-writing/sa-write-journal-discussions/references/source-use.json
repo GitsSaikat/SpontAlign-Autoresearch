@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "skill": "sa-write-journal-discussions",
+  "sources": [
+    {
+      "source_id": "journal-writing:1",
+      "role": "definition",
+      "use_for": "User-authored editorial constraints",
+      "source_file": "sources/journal-writing/user-ground-rules.txt",
+      "source_sha256": "3e4645767c23009732cb5a8df1808faa9b95d850beea2879a8ad3fd3777cd618",
+      "start_line": 1,
+      "end_line": 42,
+      "excerpt_sha256": "f1fbb18b782534b053775b979f2594eb7900d968338d28458d74c5372d34c060",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "journal-writing:2",
+      "role": "context",
+      "use_for": "Example requirement categories; never a universal or current target-journal rule",
+      "source_file": "sources/journal-writing/provided-guide-1.txt",
+      "source_sha256": "86274bd93f614b96c635d76f67a37fdb043761bf6a3784849111794a08141eb2",
+      "start_line": 1,
+      "end_line": 284,
+      "excerpt_sha256": "6abafda3654747de5bf71dc0e2216314b65a91876a85f0c0e4b06df9aa7a2017",
+      "bundled_definition": null
+    },
+    {
+      "source_id": "journal-writing:3",
+      "role": "context",
+      "use_for": "Example requirement categories; never a universal or current target-journal rule",
+      "source_file": "sources/journal-writing/provided-guide-2.txt",
+      "source_sha256": "3ba58ece2c142dfb27ec2f04f35245c39e01d751c7232385624c9c0a7b803130",
+      "start_line": 1,
+      "end_line": 580,
+      "excerpt_sha256": "0f3a362cc21a858eb56f71c37e1807103463ea072aaf7142d970c311dddd7e2d",
+      "bundled_definition": null
+    }
+  ]
+}

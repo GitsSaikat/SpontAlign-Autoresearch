@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-deduplicate-research-corpora",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "datatrove-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datatrove.txt",
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "start_line": 1263,
+      "end_line": 1330,
+      "source_label": "examples/sentence_deduplication.py",
+      "excerpt_sha256": "73200ebe61d59930d4226c446ef78e1cf34ae71a4c6b7dc55c36228b9408dfbb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datatrove-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datatrove.txt",
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "start_line": 1429,
+      "end_line": 1508,
+      "source_label": "examples/url_deduplication.py",
+      "excerpt_sha256": "209d089d8c80479a305975a07fd4185cebb9e8ed08fdc833a9185df85914e318",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_label": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "excerpt_sha256": "5fe018608f816ee2e54946ddad034cf0a1af2d61ad6cc2c54b8db7429fb74f60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_curator-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_curator.txt",
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "start_line": 1609,
+      "end_line": 1794,
+      "source_label": "tutorials/math/5_deduplication.py",
+      "excerpt_sha256": "9fc3c701e11beb9efec0e375df7d00cfa0d314706bf62e5d272e28d91eb11f17",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

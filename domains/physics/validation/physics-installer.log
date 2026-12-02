@@ -1,0 +1,32 @@
+✔ every seed name and old path resolve to the documented renamed skill (35.212344ms)
+✔ dry run validates source but creates no destination (31.333639ms)
+✔ install, idempotent update, and uninstall preserve unrelated files (50.932079ms)
+✔ locally modified files block both update and uninstall without data loss (24.674019ms)
+✔ unowned same-name directory is never overwritten (0.977368ms)
+✔ batch preflight detects later conflict before installing earlier skills (9.901848ms)
+✔ symlink destinations are refused (2.29505ms)
+✔ tampered ownership cannot traverse outside the target (2.993206ms)
+✔ dangling unowned symlinks are preserved rather than treated as missing (0.537513ms)
+✔ edited release content fails integrity check (19.070736ms)
+✔ CLI rejects unknown options and supports alias selection without network (248.027793ms)
+✔ all registered bundles install, update, and uninstall in an isolated destination (12801.596072ms)
+✔ generated Python bytecode does not block update or enter installed bundles (33.766209ms)
+✔ all previous release selectors resolve after the authorized revision (85.07931ms)
+✔ social-science names and paths resolve and instrument resources install together (40.229236ms)
+✔ every pre-social-science selector retains its exact target (123.888082ms)
+✔ data-generation names and paths resolve and feature resources install together (29.132616ms)
+✔ every pre-data-generation selector retains its exact target (137.007957ms)
+✔ economics selectors resolve and standalone policy resources install together (43.956809ms)
+✔ every pre-economics selector retains its exact target (120.88444ms)
+✔ finance selectors resolve and institutional policy resources install together (37.950053ms)
+✔ every pre-finance selector retains its exact target (163.975442ms)
+✔ physics selectors resolve and standalone scientific resources install together (43.5589ms)
+✔ every pre-physics selector retains its exact target (193.076001ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16112.701854

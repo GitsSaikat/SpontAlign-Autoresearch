@@ -1,0 +1,80 @@
+{
+  "source_pins": {
+    "gplugins": {
+      "requested_url": "https://gdsfactory.github.io/gplugins/",
+      "resolved_url": "https://gdsfactory.github.io/gplugins/",
+      "scope": "https://gdsfactory.github.io/gplugins/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.371923+00:00",
+      "reported_versions": []
+    },
+    "mpb": {
+      "requested_url": "https://mpb.readthedocs.io/en/latest/",
+      "resolved_url": "https://mpb.readthedocs.io/en/latest/",
+      "scope": "https://mpb.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.333917+00:00",
+      "reported_versions": []
+    },
+    "poppy": {
+      "requested_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "resolved_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "scope": "https://poppy-optics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:17.189453+00:00",
+      "reported_versions": []
+    },
+    "pyvisa": {
+      "requested_url": "https://pyvisa.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyvisa.readthedocs.io/en/latest/",
+      "scope": "https://pyvisa.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:14.849074+00:00",
+      "reported_versions": [
+        "1.16.3.dev20+ga5b56ab85"
+      ]
+    }
+  },
+  "rights_references": {
+    "gplugins": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gplugins"
+    ],
+    "mpb": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://mpb.readthedocs.io/en/latest/License_and_Copyright/"
+    ],
+    "poppy": [],
+    "pyvisa": []
+  },
+  "selected_sources": [
+    {
+      "id": "poppy:7",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/gpu_acceleration.html",
+      "original_sha256": "734be78059eb62579aa9a391e3d142e65b350549bb4098f733cfbc9e96b5e957"
+    },
+    {
+      "id": "gplugins:2",
+      "url": "https://gdsfactory.github.io/gplugins/notebooks/pso/",
+      "original_sha256": "d231f1078692d999896c848e436bf831f781cae055f2c6cc31e6bbf6110ae4a3"
+    },
+    {
+      "id": "mpb:2",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Tutorial/",
+      "original_sha256": "258946644e1a484065db432d84305a2f405c7ea9e88e936485a1e28604c0a9ce"
+    },
+    {
+      "id": "pyvisa:5",
+      "url": "https://pyvisa.readthedocs.io/en/latest/introduction/example.html",
+      "original_sha256": "4127455424a2be099353c7deb14d52d961b24f00f3002a9aa5cbea7e1bf802d0"
+    }
+  ]
+}

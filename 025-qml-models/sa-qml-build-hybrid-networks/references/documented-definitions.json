@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-build-hybrid-networks",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0017",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 378,
+      "end_line": 391,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "title": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0066",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1701,
+      "end_line": 1730,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "title": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0072",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1866,
+      "end_line": 1901,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "title": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

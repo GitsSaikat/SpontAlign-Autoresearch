@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "skill": "sa-review-computational-reproducibility",
+  "sources": [
+    {
+      "source_id": "peer-review:1",
+      "role": "definition",
+      "use_for": "Generic authored simulation procedure",
+      "source_file": "sources/peer-review/simulation-protocol.txt",
+      "source_sha256": "17d31d823dd4f7329590d2af24114f7c8daa4273c21bf5fe1e8081f5fab4fd39",
+      "start_line": 1,
+      "end_line": 45,
+      "excerpt_sha256": "33602d10ba245d1b4563b5ca23eb7877830d1564500556be46bb623a89f51335",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "peer-review:2",
+      "role": "context",
+      "use_for": "Attributed source context; verify applicability before use",
+      "source_file": "sources/peer-review/provided-staged-review.md",
+      "source_sha256": "06a2d6ce0f9c5347ffc8761e133e4c121a8abfe2aff332c7199074bab782200f",
+      "start_line": 1,
+      "end_line": 209,
+      "excerpt_sha256": "ee6fcf9f9d637dff9b34deb320ea4a00a6bd5c23deccee222e498948865a0f12",
+      "bundled_definition": null
+    },
+    {
+      "source_id": "peer-review:3",
+      "role": "context",
+      "use_for": "Attributed source context; verify applicability before use",
+      "source_file": "sources/peer-review/provided-reviewer-guidance.txt",
+      "source_sha256": "6fd1e1f999ceaa836a98557663d0cfca9f53cb98a1cad14b0c5f4730085d3713",
+      "start_line": 1,
+      "end_line": 211,
+      "excerpt_sha256": "4fe10599193eeb230f3c2844c01504934e7cafbb34594f0a66062fd16265dc93",
+      "bundled_definition": null
+    },
+    {
+      "source_id": "peer-review:4",
+      "role": "context",
+      "use_for": "Attributed source context; verify applicability before use",
+      "source_file": "sources/peer-review/provided-transparent-review.md",
+      "source_sha256": "9dcdae64aed9cfe5e2e82c0576663ba1aee42dc92e93afbc6c4da804937495dd",
+      "start_line": 1,
+      "end_line": 96,
+      "excerpt_sha256": "9dcdae64aed9cfe5e2e82c0576663ba1aee42dc92e93afbc6c4da804937495dd",
+      "bundled_definition": null
+    },
+    {
+      "source_id": "peer-review:5",
+      "role": "context",
+      "use_for": "Attributed source context; verify applicability before use",
+      "source_file": "sources/peer-review/review-guideline-extracted.txt",
+      "source_sha256": "15dd9508436a064a2d977010f2a8592bdecb83066cfbc31638e3304d014720c5",
+      "start_line": 1,
+      "end_line": 137,
+      "excerpt_sha256": "d5778b01b09adb7e4b0400f216cb04392cf3b6cec044a527c408e9575d245665",
+      "bundled_definition": null
+    }
+  ]
+}

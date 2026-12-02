@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze space and arithmetic costs"
+  short_description: "Analyze space and arithmetic costs"
+  default_prompt: "Use $sa-cc-analyze-space-bit-costs to derive space or bit-complexity bounds that expose costs hidden by operation counting."

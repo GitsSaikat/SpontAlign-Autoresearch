@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-finance-source-coverage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "basel_framework:1",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/basel_framework.txt",
+      "source_sha256": "4d97d0ab8fb374adf21001287230470b28e247f13265a136c1f5c917cccb1ef8",
+      "start_line": 21,
+      "end_line": 646,
+      "source_label": "/committees/bcbs/basel-framework",
+      "excerpt_sha256": "ffe18b5e7dfde2d05c894e2f3bccc5ebf7a8bfee860c72bef1d135d3a793bee7"
+    },
+    {
+      "source_id": "eba_stress:1",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/eba_stress.txt",
+      "source_sha256": "0940204cd6072e91d13b9696a27e899b69f52d3597a08626976a497559624eb6",
+      "start_line": 21,
+      "end_line": 59,
+      "source_label": "/risk-and-data-analysis/risk-analysis/eu-wide-stress-testing",
+      "excerpt_sha256": "81eb3f2b92e9a6678e46ccc77a025b3944d8662e3010263c97a8cac077f6c397"
+    },
+    {
+      "source_id": "ofr_stress:1",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ofr_stress.txt",
+      "source_sha256": "9eafafbd3dd797ab2a0cc4a878c85ac0628aa5c860a7104a24986e6abc50a16d",
+      "start_line": 21,
+      "end_line": 108,
+      "source_label": "/financial-stress-index/",
+      "excerpt_sha256": "27f364c5f174398ac45bd01139d016325668da87004a8f2c01dc8b24b3e7d344",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 38887,
+      "end_line": 42688,
+      "source_label": "Examples/Exposure/Input/scenario.csv",
+      "excerpt_sha256": "4cb5c696076d9c9e32c1af42779d4485426f22829005628ac780cf9e0e3d08cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "7800d375b68747fb774e1bef6ec5c8b8885fbbc5b8ac73d46299b0280d3b3267",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

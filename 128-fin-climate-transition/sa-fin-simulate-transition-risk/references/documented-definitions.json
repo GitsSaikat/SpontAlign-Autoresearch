@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-simulate-transition-risk",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "ore:28",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 38887,
+      "end_line": 42688,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/Examples/Exposure/Input/scenario.csv",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dynare:2",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 257,
+      "end_line": 17362,
+      "url": "https://www.dynare.org/manual/the-model-file.html",
+      "file": "dynare.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dynare:1",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 21,
+      "end_line": 244,
+      "url": "https://www.dynare.org/manual/",
+      "file": "dynare.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

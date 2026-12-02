@@ -1,0 +1,52 @@
+{
+  "source_pins": {
+    "ceviche": {
+      "repository": "fancompute/ceviche",
+      "commit": "dcb8587c46e8e64b281004c3dee02a8ecd139721",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:07:17.668605+00:00"
+    },
+    "tidy3d": {
+      "requested_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "resolved_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "scope": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.487179+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "ceviche": [
+      "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/LICENSE"
+    ],
+    "tidy3d": [
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/api/_autosummary/tidy3d.web.refresh_licenses.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/configuration/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/license.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/third_party_licenses.html",
+      "https://img.shields.io/github/license/flexcompute/tidy3d"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "tidy3d:3",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/notebooks/Autograd3InverseDesign.html",
+      "original_sha256": "cabb25de78537455abd11412e344cf69217a4a16e40faaa7c80f385f8ccfc22e"
+    },
+    {
+      "id": "tidy3d:4",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/notebooks/Autograd5BoundaryGradients.html",
+      "original_sha256": "2a766057ce122d8aeee28cdd5560914b0d256e495765263ed5e2f1295cdbe6db"
+    },
+    {
+      "id": "ceviche:7",
+      "url": "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/examples/optimize_1_3.py",
+      "original_sha256": "7b1d71644cac4deb972d369ef27c8a0401ff8ca0fb4bbf7697e73b198d8eaf03"
+    }
+  ]
+}

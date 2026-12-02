@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-diagnose-degeneracy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatching-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 591,
+      "end_line": 683,
+      "source_label": "Noisy syndromes",
+      "excerpt_sha256": "f6f98b0ed65bab733b2facfa93b22ae2487500c1c7728e455cd2ae6a5761edc4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0032",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 932,
+      "end_line": 1269,
+      "source_label": "Mod2 Linear Algebra",
+      "excerpt_sha256": "b55e5b7156b34e140f72f888504956adbeb0e8340a08b4ae2536d74b2c41dda6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0251",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 15186,
+      "end_line": 15209,
+      "source_label": "stim.DemTarget.is_logical_observable_id",
+      "excerpt_sha256": "255877e5965d5ac43ed7b34cfe8fd7e6babc1ed946c29a4c9de221303f4eefb7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0533",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 25699,
+      "end_line": 25727,
+      "source_label": "stim.target_logical_observable_id",
+      "excerpt_sha256": "f3f0d0c5b3496943129add30c7d990f07aa1e5eed320d498220e61e3db663239",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0254",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 15258,
+      "end_line": 15287,
+      "source_label": "stim.DemTarget.logical_observable_id",
+      "excerpt_sha256": "9a9d65411d452b6aeaf485c18d3f1f7633d82383105f03d69ac8876fc70fd3dc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 181,
+      "end_line": 197,
+      "source_label": "Code dimension (number of logical bits)",
+      "excerpt_sha256": "99918a21388834183bf8489b4c2362e8d2b69df9d9aa640b0c008e2eba6f7519"
+    },
+    {
+      "source_id": "ldpc-0019",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 421,
+      "end_line": 455,
+      "source_label": "Syndrome decoding",
+      "excerpt_sha256": "0e579ca79cb13b7034108ebe1992bdf65b416177e3e2d3060522e0b108600d83"
+    }
+  ]
+}

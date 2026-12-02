@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-engineer-financial-measures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "linearmodels:11",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2211,
+      "end_line": 2493,
+      "url": "https://github.com/bashtage/linearmodels/blob/5b85e0d7dc8695cb7761aecfd3e90ef2fd3ddc38/doc/source/asset-pricing/mathematical-detail.txt",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "linearmodels:12",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2506,
+      "end_line": 2751,
+      "url": "https://github.com/bashtage/linearmodels/blob/5b85e0d7dc8695cb7761aecfd3e90ef2fd3ddc38/examples/asset-pricing_examples.ipynb",
+      "file": "linearmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "performanceanalytics:3",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 161,
+      "end_line": 231,
+      "url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz#man/Return.read.Rd",
+      "file": "performanceanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "performanceanalytics:4",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 244,
+      "end_line": 302,
+      "url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz#man/Return.clean.Rd",
+      "file": "performanceanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "highfrequency:13",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5464,
+      "end_line": 5703,
+      "url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz#man/getLiquidityMeasures.Rd",
+      "file": "highfrequency.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "highfrequency:14",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 5716,
+      "end_line": 6139,
+      "url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz#R/liquidityMeasures.R",
+      "file": "highfrequency.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

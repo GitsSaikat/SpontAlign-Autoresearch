@@ -1,0 +1,62 @@
+{
+  "source_pins": {
+    "pypolar": {
+      "requested_url": "https://pypolar.readthedocs.io/en/latest/",
+      "resolved_url": "https://pypolar.readthedocs.io/en/latest/",
+      "scope": "https://pypolar.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:45.588204+00:00",
+      "reported_versions": [
+        "1.2.0"
+      ]
+    },
+    "simphony": {
+      "requested_url": "https://simphonyphotonics.readthedocs.io/en/latest/",
+      "resolved_url": "https://simphonyphotonics.readthedocs.io/en/latest/",
+      "scope": "https://simphonyphotonics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:36.255864+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    }
+  },
+  "rights_references": {
+    "pypolar": [
+      "https://github.com/scottprahl/pypolar/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/pypolar"
+    ],
+    "simphony": []
+  },
+  "selected_sources": [
+    {
+      "id": "simphony:2",
+      "url": "https://simphonyphotonics.readthedocs.io/en/latest/tutorials/filters.html",
+      "original_sha256": "e9aebbdf4f2237b094c159c9f0b7182cd3adf5c235312aa9a67c137b566ee031"
+    },
+    {
+      "id": "simphony:3",
+      "url": "https://simphonyphotonics.readthedocs.io/en/latest/tutorials/quantum.html",
+      "original_sha256": "fd1c62f7ae07a07f153a0b7f97f563e246ee52094d6f6a1500fbad811186fc1e"
+    },
+    {
+      "id": "simphony:4",
+      "url": "https://simphonyphotonics.readthedocs.io/en/latest/api/simphony.classical.ClassicalResult.html",
+      "original_sha256": "cbd64479c11952115c1cf604fca69f04c2ca29db2867020af2004617c213210f"
+    },
+    {
+      "id": "simphony:6",
+      "url": "https://simphonyphotonics.readthedocs.io/en/latest/api/simphony.quantum.QuantumResult.html",
+      "original_sha256": "e9fd4891893793dd4d9114a8c22d854d98f70351b2b069dc4cd8b61ed335e5d6"
+    },
+    {
+      "id": "pypolar:2",
+      "url": "https://pypolar.readthedocs.io/en/latest/jones-or-mueller.html",
+      "original_sha256": "d394d21d250956e3d0bb2cb51558555c1c7f3409cf78dcacdf9cae9c0c08dc07"
+    }
+  ]
+}

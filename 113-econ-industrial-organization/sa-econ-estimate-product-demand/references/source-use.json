@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-estimate-product-demand",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyblp-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 606,
+      "end_line": 1353,
+      "source_label": "post_estimation.ipynb",
+      "excerpt_sha256": "d8807a0e19ad530f5725315ff7e95534e93f0eaba904bb075bd73e75baad9ee9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyblp-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 2200,
+      "end_line": 3136,
+      "source_label": "problem.py",
+      "excerpt_sha256": "7d059c44fcb6c81fba97de9506a20d4b77abf5e23a079035d095c598f75635b9",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

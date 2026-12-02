@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandas-0001",
+      "file": "pandas.txt",
+      "title": "doc/source/user_guide/boolean.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/boolean.rst",
+      "reported_payload_sha256": "250c8eaf846789b222505a299d2f6396c8a326238d5c49639656673228ac17f0",
+      "commit": "129921e3220ed0ed0b598ffaae14d2f5a0459e8c",
+      "exported": "2026-11-04T18:11:16.015551+00:00",
+      "start_line": 21,
+      "end_line": 133,
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "excerpt_start_line": 21,
+      "excerpt_end_line": 56,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0001",
+      "file": "polars.txt",
+      "title": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "exported": "2026-11-04T18:11:14.274030+00:00",
+      "start_line": 21,
+      "end_line": 237,
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "excerpt_start_line": 21,
+      "excerpt_end_line": 56,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyarrow-0001",
+      "file": "pyarrow.txt",
+      "title": "docs/source/python/compute.rst",
+      "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/compute.rst",
+      "reported_payload_sha256": "747d9edff95f8fd1999c83dd90089a8c85da65fb9efbc5b3e594d9427ffd3876",
+      "commit": "6bddeb67e992f0c73da27e864bc986955719d7bb",
+      "exported": "2026-11-04T18:11:19.317103+00:00",
+      "start_line": 21,
+      "end_line": 580,
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "excerpt_start_line": 314,
+      "excerpt_end_line": 349,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

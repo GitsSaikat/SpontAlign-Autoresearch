@@ -1,0 +1,52 @@
+{
+  "source_pins": {
+    "picoquant_snapi": {
+      "requested_url": "https://picoquant.github.io/snAPI/",
+      "resolved_url": "https://picoquant.github.io/snAPI/",
+      "scope": "https://picoquant.github.io/snAPI/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:28.717660+00:00",
+      "reported_versions": []
+    },
+    "tttrlib": {
+      "requested_url": "https://tttrlib.readthedocs.io/en/latest/",
+      "resolved_url": "https://tttrlib.readthedocs.io/en/latest/",
+      "scope": "https://tttrlib.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:31.862277+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "picoquant_snapi": [],
+    "tttrlib": [
+      "https://tttrlib.readthedocs.io/en/latest/faq.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "tttrlib:3",
+      "url": "https://tttrlib.readthedocs.io/en/latest/auto_examples/flim/plot_tutorial_python.html",
+      "original_sha256": "f4c3786f9a0bfc3fa289393f479dd996fcb18f8d80d472dddb8c810f86c83002"
+    },
+    {
+      "id": "tttrlib:6",
+      "url": "https://tttrlib.readthedocs.io/en/latest/auto_examples/tttr/plot_tttr_microtime_histogram.html",
+      "original_sha256": "650e62414207306db6d1a77a474898b7a6ad74da348f4bf60ab7b01dab284d83"
+    },
+    {
+      "id": "tttrlib:8",
+      "url": "https://tttrlib.readthedocs.io/en/latest/auto_examples/single_molecule/plot_pda_synthetic.html",
+      "original_sha256": "133ecb315906f55c911eab288765cfb78e96f7b23400d80bdde1f191dd875829"
+    },
+    {
+      "id": "picoquant_snapi:4",
+      "url": "https://picoquant.github.io/snAPI/tttr%20data%20format.html",
+      "original_sha256": "9132b715f487e23c5228f89eb360a032a899d7931b002a74025cec627c43ef47"
+    }
+  ]
+}

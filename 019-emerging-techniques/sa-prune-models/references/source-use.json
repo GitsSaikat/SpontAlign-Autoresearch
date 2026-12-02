@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-prune-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "a05bb17a5e8dbd6b05599b502cc904e30887e456926e7ad6869c043b54003982"
+    },
+    {
+      "resource": "wanda.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "512c32a421544407768909e248c78b600a42ab83b628ec8677bb7194eae73db1"
+    }
+  ]
+}

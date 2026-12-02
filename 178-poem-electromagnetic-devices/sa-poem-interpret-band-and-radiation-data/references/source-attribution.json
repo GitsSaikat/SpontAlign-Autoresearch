@@ -1,0 +1,70 @@
+{
+  "source_pins": {
+    "legume": {
+      "requested_url": "https://legume.readthedocs.io/en/latest/",
+      "resolved_url": "https://legume.readthedocs.io/en/latest/",
+      "scope": "https://legume.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:17.351055+00:00",
+      "reported_versions": [
+        "1.0.3"
+      ]
+    },
+    "mpb": {
+      "requested_url": "https://mpb.readthedocs.io/en/latest/",
+      "resolved_url": "https://mpb.readthedocs.io/en/latest/",
+      "scope": "https://mpb.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.333917+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "legume": [],
+    "mpb": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://mpb.readthedocs.io/en/latest/License_and_Copyright/"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "mpb:2",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Tutorial/",
+      "original_sha256": "258946644e1a484065db432d84305a2f405c7ea9e88e936485a1e28604c0a9ce"
+    },
+    {
+      "id": "mpb:3",
+      "url": "https://mpb.readthedocs.io/en/latest/Python_Data_Analysis_Tutorial/",
+      "original_sha256": "92ca32c1708a1c125a88aee1fe057b599829e15fab098bcdba638e493b1bb623"
+    },
+    {
+      "id": "legume:4",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.freqs.html",
+      "original_sha256": "b0ab09de888c2d6d0456a77eba8a35068d107a089a4c693aa06abb0ad62d04c8"
+    },
+    {
+      "id": "legume:5",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.freqs_im.html",
+      "original_sha256": "c993cca344a0a5f4042ae2b49773644da36054dbfcf5a4028ccd46c46d026622"
+    },
+    {
+      "id": "legume:6",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.eigvecs.html",
+      "original_sha256": "742f1c9f8249a6326825edf12bb0b5603b7dab89187eb7d119099f91b2cf545e"
+    },
+    {
+      "id": "legume:7",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.kpoints.html",
+      "original_sha256": "b8db5663f0a0ad96b3d23e7976da41119d3c7c7de73b4160697fcea5e6ac1180"
+    },
+    {
+      "id": "legume:8",
+      "url": "https://legume.readthedocs.io/en/latest/generated/legume.GuidedModeExp.gvec.html",
+      "original_sha256": "2ffbce4147027a2715fc7dc2f6133a2e52a49032eb035910e94efee11297e176"
+    }
+  ]
+}

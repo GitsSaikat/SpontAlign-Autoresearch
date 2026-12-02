@@ -1,0 +1,94 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "scikit_learn-0014",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/preprocessing.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/preprocessing.rst",
+      "reported_payload_sha256": "5f187d90bf2838f75353ca6ce74d4b0d1dcf97a10c523c56a2fd599be50d2b89",
+      "start_line": 10917,
+      "end_line": 12228,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 10917,
+      "excerpt_end_line": 10966,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scikit_learn-0013",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/model_evaluation.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/model_evaluation.rst",
+      "reported_payload_sha256": "3079217460fde8562441a4fe89ed86af64fe94dcdc8bdfed00604f2b1cd6a1e9",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 7665,
+      "excerpt_end_line": 7714,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0005",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/features/features.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/features/features.py",
+      "reported_payload_sha256": "1dfadc8657f0968d38079b5e1a3e13a4a1580eaeba2325e02cc24271e20e6e17",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 741,
+      "excerpt_end_line": 790,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0007",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/splits.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/splits.py",
+      "reported_payload_sha256": "73a700891bf9e328347105cd4bc725f8d2d733a43db512a2a770e5ff1d80e5de",
+      "start_line": 1739,
+      "end_line": 2052,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1739,
+      "excerpt_end_line": 1788,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

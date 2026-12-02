@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-mixed-structured-records",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "nemo_data_designer-0003",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 479,
+      "end_line": 813,
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/docs/assets/recipes/code_generation/text_to_sql.py",
+      "file": "nemo_data_designer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nemo_data_designer-0005",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 1037,
+      "end_line": 1299,
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "file": "nemo_data_designer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "distilabel-0010",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 654,
+      "end_line": 881,
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/docs/sections/how_to_guides/advanced/structured_generation.md",
+      "file": "distilabel.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "distilabel-0017",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1631,
+      "end_line": 1994,
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/utils/template.py",
+      "file": "distilabel.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pydantic-0007",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "file": "pydantic.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pydantic-0010",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 3502,
+      "end_line": 4123,
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/unions.md",
+      "file": "pydantic.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

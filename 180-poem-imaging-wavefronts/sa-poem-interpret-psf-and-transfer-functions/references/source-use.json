@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-interpret-psf-and-transfer-functions",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "prysm:4",
+      "role": "definition",
+      "use_for": "interpret PSFs and optical transfer functions",
+      "source_file": "sources/photonics/prysm.txt",
+      "source_sha256": "d90a7c36b736574d6ab35ba46e716063b548c1b8294ced6dd110ad332cb2ff10",
+      "start_line": 1,
+      "end_line": 215,
+      "source_label": "Your First Diffraction Model — prysm 0.22 documentation",
+      "excerpt_sha256": "0038f44fc04becdedfaa5573061d3b9ada62c63f1b48d560ae33540d9d64cb3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "prysm:3",
+      "role": "definition",
+      "use_for": "interpret PSFs and optical transfer functions",
+      "source_file": "sources/photonics/prysm.txt",
+      "source_sha256": "d90a7c36b736574d6ab35ba46e716063b548c1b8294ced6dd110ad332cb2ff10",
+      "start_line": 216,
+      "end_line": 503,
+      "source_label": "prysm.otf — prysm 0.22 documentation",
+      "excerpt_sha256": "9167b2f62fcac21cbc432897a006e586ee624855706a6dfd210aa04ac3e384c6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "poppy:2",
+      "role": "definition",
+      "use_for": "interpret PSFs and optical transfer functions",
+      "source_file": "sources/photonics/poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "start_line": 272,
+      "end_line": 401,
+      "source_label": "Fresnel Propagation — poppy vdev",
+      "excerpt_sha256": "7f83a54e2f99b2ef8c9fbccac4150860c6d116557954c8378c731c77abdac890",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "poppy:3",
+      "role": "definition",
+      "use_for": "interpret PSFs and optical transfer functions",
+      "source_file": "sources/photonics/poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "start_line": 100,
+      "end_line": 196,
+      "source_label": "FresnelOpticalSystem — poppy vdev",
+      "excerpt_sha256": "11a5057b1ce212e0cc799978e3b83044f138c00ab7e18dbaa26394962801fe33",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

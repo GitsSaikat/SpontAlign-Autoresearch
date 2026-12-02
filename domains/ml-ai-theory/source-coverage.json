@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "toolchain_snapshots": {
+    "mathlib.txt": "leanprover/lean4:v4.36.0-rc2",
+    "aesop.txt": "leanprover/lean4:v4.36.0-rc2",
+    "leansearchclient.txt": "leanprover/lean4:v4.36.0-rc2",
+    "pantograph.txt": "leanprover/lean4:v4.35.0",
+    "scilean.txt": "leanprover/lean4:v4.28.0-rc1",
+    "leandojo.txt": "leanprover/lean4:v4.20.0"
+  },
+  "compatibility_status": "Not jointly tested; use a coherent supported revision set or isolated environments.",
+  "coverage_gaps": [
+    "mathlib collection reports no information-theory match",
+    "FormalML stochastic-approximation and CertRL full proof modules absent",
+    "Isabelle theorem entries are summaries; full sessions absent",
+    "LeanDojo RST includes unresolved automodule/toctree directives",
+    "PEPit stochastic/inexact package listings are not full example implementations",
+    "Complete specialized learning theory and concentration modules require further primary sources"
+  ],
+  "third_party_terms": "Original per-file terms, including LGPL notices in copied FormalML/Elfic auxiliary source, remain applicable.",
+  "dependency_limits": [
+    "Matching Lean targets do not establish dependency compatibility",
+    "Resolve and pin Lake manifests and native libraries",
+    "Supplied SciLean Lake file includes moving LeanBLAS and BLAS/C dependencies"
+  ]
+}

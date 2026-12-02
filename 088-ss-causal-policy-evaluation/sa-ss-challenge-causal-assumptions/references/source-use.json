@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-challenge-causal-assumptions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sensemakr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/sensemakr.txt",
+      "source_sha256": "ff500e83a8cde11dad4831c87e8b4c765fff9686289a55fdcfd522e0e8749c90",
+      "start_line": 1244,
+      "end_line": 1598,
+      "source_label": "vignettes/sensemakr.Rmd",
+      "excerpt_sha256": "c6415247707d039cf7c514b4be4fbca0ed459a0a9b73aa7fcc2397400b5ce250",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/sensemakr.txt",
+      "source_sha256": "ff500e83a8cde11dad4831c87e8b4c765fff9686289a55fdcfd522e0e8749c90",
+      "start_line": 878,
+      "end_line": 1037,
+      "source_label": "man/robustness_value.Rd",
+      "excerpt_sha256": "5e59930d08c660c026f5d7a7f62beaaf22b9ec913844dae3750fbb44d752c69e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/HonestDiD.txt",
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "start_line": 321,
+      "end_line": 535,
+      "source_label": "man/createSensitivityResults_relativeMagnitudes.Rd",
+      "excerpt_sha256": "b78f22e455699816e3ff7eb179dff99629cbcc460486de195489580389d1c17b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/HonestDiD.txt",
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "start_line": 217,
+      "end_line": 311,
+      "source_label": "man/createSensitivityResults.Rd",
+      "excerpt_sha256": "6ce05dd2005f06c368cea10c3683447992cc13e3a98621da58358d6659da665f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/dowhy.txt",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 1567,
+      "end_line": 1837,
+      "source_label": "docs/source/example_notebooks/sensitivity_analysis_testing.ipynb",
+      "excerpt_sha256": "a545b4c130351d9b20e6a1c836c34aa550e53e6ebc7240d16871f0a67eb0dabe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0016",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/dowhy.txt",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 2080,
+      "end_line": 2092,
+      "source_label": "docs/source/user_guide/refuting_causal_estimates/refuting_effect_estimates/sensitivity_analysis/index.rst",
+      "excerpt_sha256": "0c92fa046a67ac716c836428e8a1825fc173fc14322e482f0e5e957bfac9165f"
+    }
+  ]
+}

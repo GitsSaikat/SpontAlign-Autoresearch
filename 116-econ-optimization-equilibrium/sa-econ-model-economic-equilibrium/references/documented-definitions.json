@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-model-economic-equilibrium",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "gamspy-0002",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 59,
+      "end_line": 176,
+      "url": "https://github.com/GAMS-dev/gamspy/blob/b9e8b6390e8954187c1bf2ca0c79af0ce1ce98f4/README.md",
+      "file": "gamspy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gams-0001",
+      "source_sha256": "3a4a966bf6eb7a79d0fb943a428074366a2392b2e4c0291bb20bfc424a0207d4",
+      "start_line": 10,
+      "end_line": 921,
+      "url": "https://www.gams.com/53/docs/UG_ModelSolve.html",
+      "file": "gams.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gams-0004",
+      "source_sha256": "3a4a966bf6eb7a79d0fb943a428074366a2392b2e4c0291bb20bfc424a0207d4",
+      "start_line": 2576,
+      "end_line": 4099,
+      "url": "https://www.gams.com/53/docs/S_PATH.html",
+      "file": "gams.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

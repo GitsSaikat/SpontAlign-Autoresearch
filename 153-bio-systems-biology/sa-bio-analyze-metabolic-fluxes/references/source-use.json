@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-metabolic-fluxes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cobrapy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cobrapy.txt",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 2093,
+      "end_line": 2246,
+      "source_label": "src/cobra/flux_analysis/parsimonious.py",
+      "excerpt_sha256": "3e782e6b141fc73927032c11f9d7d7904eb986e7d69298a6e5be366bb7d001bd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cobrapy:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cobrapy.txt",
+      "source_sha256": "634eedddb5444bf4d129adbc2d3e7167baff8c31890fe8451124b976d94673c2",
+      "start_line": 2247,
+      "end_line": 2423,
+      "source_label": "src/cobra/flux_analysis/room.py",
+      "excerpt_sha256": "a53723b8c21f8d20830097191bca1378a0a25c7b5e4a31d5014e39ad9dded934",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "source_label": "doc/source/tutorial/optimize.rst",
+      "excerpt_sha256": "fcdad1f13960d34b272c221382a0cd437c1ed77ba8d54b5580742bbf4d84182a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "43adae12ef1c5a9f71dea8a657e1dff78cb8cb7fadf113049d2bf85c1c9e8585",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-molecular-stationary-points",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "ase:11",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 884,
+      "end_line": 1519,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/optimize.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:15",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1520,
+      "end_line": 1824,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/neb.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "psi4:8",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 2371,
+      "end_line": 3697,
+      "url": "https://github.com/psi4/psi4/blob/f46fa5c71ffb4a0fe1c30008cbe4682225a0d35f/doc/sphinxman/source/scf.rst",
+      "file": "psi4.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

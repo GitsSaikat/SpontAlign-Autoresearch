@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-characterize-noise",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0108",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2730,
+      "end_line": 2750,
+      "source_label": "CODE EXAMPLE: QNode with AmplitudeDamping channel on default.mixed",
+      "excerpt_sha256": "4ce945a622f7d06fbb5f9260e8867dbd3c0cab664d699f86bb1f38f2362cedbe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0028",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 786,
+      "end_line": 793,
+      "source_label": "Noise Model Examples > Example 2: T1/T2 thermal relaxation",
+      "excerpt_sha256": "f9aefe40bd5f05795a74a0845fc2cd1a66868e61d0ca3f3734bb9cb5112dfe58"
+    },
+    {
+      "source_id": "qiskit_aer-0030",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 802,
+      "end_line": 847,
+      "source_label": "Define Thermal Relaxation Noise Model",
+      "excerpt_sha256": "8d0df1aac6c51445a1ef77be4e7fcd9ff9f33a3c3319e15d08fca1224cdcfc28",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0109",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2751,
+      "end_line": 2778,
+      "source_label": "CODE EXAMPLE: Create NoiseModel with meas_map for readout noise",
+      "excerpt_sha256": "b545ac735610b69463bccfea13229d3d3e5c72fe7d403ca91b84cee63e143f08",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0112",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2848,
+      "end_line": 2878,
+      "source_label": "CODE EXAMPLE: Convert Qiskit noise model to PennyLane NoiseModel",
+      "excerpt_sha256": "8f3f6054461b9eab2a47a3b0928195bf4781e8049e63f5e17a1e53852fd34872",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0027",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 766,
+      "end_line": 785,
+      "source_label": "Add All-Qubit Quantum Error to Noise Model",
+      "excerpt_sha256": "00b85946d78bd9d1c5f1c8eba59b0ba5c08e7239bd8792a5c0b46fd16372fd6e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

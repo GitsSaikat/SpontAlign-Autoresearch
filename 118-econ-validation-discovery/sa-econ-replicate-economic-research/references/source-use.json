@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-replicate-economic-research",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "statsmodels-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 1051,
+      "end_line": 1960,
+      "source_label": "statespace.rst",
+      "excerpt_sha256": "5290055ec71f92bb72c2958834a33f5d79fd22058620dcb7dd92c1e0ab202edd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 3001,
+      "end_line": 3157,
+      "source_label": "robust_models_0.py",
+      "excerpt_sha256": "10ed341797c1bee56fae49ddb4be3088bb8e3cff40f7841b8b3c26f12931c49b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/fixest.txt",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 372,
+      "end_line": 1124,
+      "source_label": "man/feglm.Rd",
+      "excerpt_sha256": "2cb4879f3b8a03dfe61948b5a7786a8b2e65defa7d3ec2f1028977cb225ad00f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/fixest.txt",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 1130,
+      "end_line": 1977,
+      "source_label": "man/feols.Rd",
+      "excerpt_sha256": "f39af66f3628b72ee36cf25fd250c5c44f0d88d24646573802b563b314f38bc0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/linearmodels.txt",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 1710,
+      "end_line": 2336,
+      "source_label": "covariance.py",
+      "excerpt_sha256": "af0aada34b5056683f901ffe5c9aca55b3e0c13e9fec1dce084a494364d03b3e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/linearmodels.txt",
+      "source_sha256": "156c196050a92dc8666d0cd3045af92d3d0c4ae682f4aedfaf891c955cb20146",
+      "start_line": 1601,
+      "end_line": 1703,
+      "source_label": "system_formulas.ipynb",
+      "excerpt_sha256": "f7db915e63598f568aba36a9fdc6490733a39f0db90b61339077799beec862ce",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

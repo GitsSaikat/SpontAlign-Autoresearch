@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scale RLlib experiments"
+  short_description: "Test RLlib scaling without changing the learning experiment"
+  default_prompt: "Use $sa-scale-rllib-experiments to test RLlib scaling without changing the learning experiment; select retained definitions, test a tiny case and record the scientific evidence."

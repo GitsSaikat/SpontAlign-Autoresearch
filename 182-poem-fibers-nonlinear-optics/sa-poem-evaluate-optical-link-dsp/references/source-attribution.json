@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "opticommpy": {
+      "requested_url": "https://opticommpy.readthedocs.io/en/latest/",
+      "resolved_url": "https://opticommpy.readthedocs.io/en/latest/",
+      "scope": "https://opticommpy.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:53.933491+00:00",
+      "reported_versions": [
+        "0.11.1.dev1+gba150b437"
+      ]
+    }
+  },
+  "rights_references": {
+    "opticommpy": [
+      "https://github.com/edsonportosilva/OptiCommPy/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "opticommpy:3",
+      "url": "https://opticommpy.readthedocs.io/en/latest/generated/optic.models.channels.linearFiberChannel.html",
+      "original_sha256": "a9e866e226655dbb685320d0bbc29cb4eb74abc1647310d844798b7ddee25481"
+    },
+    {
+      "id": "opticommpy:7",
+      "url": "https://opticommpy.readthedocs.io/en/latest/generated/optic.models.devices.coherentReceiver.html",
+      "original_sha256": "a44e6fe869a0250ecb3ddd942ffb65cf0c235730aa186a7f1859b3219a0f0195"
+    },
+    {
+      "id": "opticommpy:8",
+      "url": "https://opticommpy.readthedocs.io/en/latest/generated/optic.models.devices.pdmCoherentReceiver.html",
+      "original_sha256": "33a189ed971133002f816bd24f6c8e0a12d5bcc1c24fa840b2336e3b6750c190"
+    },
+    {
+      "id": "opticommpy:5",
+      "url": "https://opticommpy.readthedocs.io/en/latest/test_WDM_transmission.html",
+      "original_sha256": "fbd0670a6cd856f0511cb22931fe34e368676cf99b39427662a90ee984688156"
+    }
+  ]
+}

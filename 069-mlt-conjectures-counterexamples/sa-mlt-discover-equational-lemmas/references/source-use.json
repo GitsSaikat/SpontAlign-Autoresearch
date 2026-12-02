@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-discover-equational-lemmas",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quickspec-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ml-ai-theory/quickspec.txt",
+      "source_sha256": "769f5dc3babd7baa85b0600aecb8fa0f6782effaeb8a6f5d6a3989a867d29690",
+      "start_line": 100,
+      "end_line": 110,
+      "source_label": "examples/Arith.hs",
+      "excerpt_sha256": "9888c0a9fa68a812fec99e9eef85dc8e7dff91e9f116239b8feb663a20c9d39a"
+    }
+  ]
+}

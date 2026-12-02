@@ -1,0 +1,3 @@
+# Scientific decision card: Continuum and multiphysics
+
+Derive a weak form from governing laws and integration by parts; identify essential/natural conditions, nullspaces and compatibility. Verify signs and units on a manufactured or analytic solution. Mesh interfaces, tags and element spaces must represent geometry and constraints. Refine h/p, timestep and domain with matched observables. Spectral solutions require boundary basis, dealiasing and resolution checks. Coupled subsystems need matched interface fluxes and conserved exchange; convergence of each subsystem does not prove coupled stability. Validate reduced models on untargeted observables and out-of-fit regimes.

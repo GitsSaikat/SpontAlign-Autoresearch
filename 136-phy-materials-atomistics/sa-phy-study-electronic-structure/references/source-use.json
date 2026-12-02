@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-electronic-structure",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantum_espresso:32",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quantum_espresso.txt",
+      "source_sha256": "a05f9de04df045d1b640147d567ac713251ead64b50bc0ba275657ff4848569b",
+      "start_line": 7601,
+      "end_line": 7771,
+      "source_label": "PP/Doc/INPUT_BANDS.def",
+      "excerpt_sha256": "b1138f3495295b0c76235e01db9865f07ff6ef298aaa457ad2edafda5ce6b3e7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantum_espresso:22",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quantum_espresso.txt",
+      "source_sha256": "a05f9de04df045d1b640147d567ac713251ead64b50bc0ba275657ff4848569b",
+      "start_line": 941,
+      "end_line": 1253,
+      "source_label": "PW/examples/example01/reference/si.scf.cg.out",
+      "excerpt_sha256": "dcf4fc469b069906b6264774ed7dddd8633191b55242233b6391ac23ae3d0f95",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gpaw:19",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/gpaw.txt",
+      "source_sha256": "e5fe7d7e677791732c84a90a0d1c79e2a47c7d61ea512d9dcb1ecd2a2257fa69",
+      "start_line": 3994,
+      "end_line": 4052,
+      "source_label": "doc/documentation/dscf/co.py",
+      "excerpt_sha256": "278a0ea4efbb18af1a44bd76328e436b8195cda97b6fb84ec8847bb1c333a375"
+    },
+    {
+      "source_id": "gpaw:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/gpaw.txt",
+      "source_sha256": "e5fe7d7e677791732c84a90a0d1c79e2a47c7d61ea512d9dcb1ecd2a2257fa69",
+      "start_line": 3710,
+      "end_line": 3729,
+      "source_label": "gpaw/test/sjm/test_scf.py",
+      "excerpt_sha256": "7beacf16b5ad47b3547f44ac59f5224660bd34481d8d3ae1ce4df66be1518b87",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 2269,
+      "end_line": 2574,
+      "source_label": "doc/ase/neb.rst",
+      "excerpt_sha256": "02746d5fc9000e6e4e5fe8ad276672bdce20e269759b4a21a0fc8d48040d8f2d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1078,
+      "end_line": 1714,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "5256d2e447fc8c64b84ed53bea2b0bed0d27ffda978be03d19d9dd909c0e0fab",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

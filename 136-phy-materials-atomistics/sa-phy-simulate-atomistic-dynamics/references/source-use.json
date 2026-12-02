@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-atomistic-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lammps:25",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/lammps.txt",
+      "source_sha256": "9b4e50fd2a4bd86cf63fac769aa30e3fffdd849fb0ccc5bd086a01a807deb4c1",
+      "start_line": 4563,
+      "end_line": 4639,
+      "source_label": "doc/src/timestep.rst",
+      "excerpt_sha256": "6e5bdbfe7da2e019b1d9a1d17ffeb3fac048bc109a56354d625f48156bc43349"
+    },
+    {
+      "source_id": "lammps:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lammps.txt",
+      "source_sha256": "9b4e50fd2a4bd86cf63fac769aa30e3fffdd849fb0ccc5bd086a01a807deb4c1",
+      "start_line": 4640,
+      "end_line": 4769,
+      "source_label": "doc/src/Howto_thermostat.rst",
+      "excerpt_sha256": "203359376d55e790c2c70e41f5b32b84a7ca2e8289ab8001540ecd45e8d894a7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1078,
+      "end_line": 1714,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "db1d9d690f8a1b547df8ea506cd5e4fd49c8bf5706a2dfa6185b89e432d57905",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:28",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 934,
+      "end_line": 999,
+      "source_label": "doc/ase/fix_symmetry_example.py",
+      "excerpt_sha256": "5e3f7b284a188643c7eba650234bc079d99534a394730adec9546ae22b14b2cf"
+    }
+  ]
+}

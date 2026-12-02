@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-audit-physics-source-support",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mpb:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mpb.txt",
+      "source_sha256": "be83d0d2861658c7b907e1f2fe4a45fda7670882e3aeadab435181e93975b2f8",
+      "start_line": 356,
+      "end_line": 391,
+      "source_label": "README.md",
+      "excerpt_sha256": "5c8ac7108488b1f7a210f8c6fd65a2a77c2c002d0c34766b3ed621d20a96f93c"
+    },
+    {
+      "source_id": "pymatgen:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pymatgen.txt",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 424,
+      "end_line": 5078,
+      "source_label": "docs/CHANGES.md",
+      "excerpt_sha256": "747c5d4cfe5909ba05c0b5637b3942212eacb8f0baa7af6391374e4a1c3382c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pymatgen.txt",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 5406,
+      "end_line": 5539,
+      "source_label": "src/pymatgen/cli/pmg_structure.py",
+      "excerpt_sha256": "faada823d429a10422fc13143787541620c129d709ae8ab5f57b66bbcf81284e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyvisa:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pyvisa.txt",
+      "source_sha256": "2c84522d74d62d0aabc281aafc59a260d95a2e75dd6cbf19e6bc939704f72943",
+      "start_line": 128,
+      "end_line": 339,
+      "source_label": "docs/source/advanced/backends.rst",
+      "excerpt_sha256": "0de855cbab5806b0406375a67520c994fc283b9875e749630bd29dbf9df4476f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyvisa:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pyvisa.txt",
+      "source_sha256": "2c84522d74d62d0aabc281aafc59a260d95a2e75dd6cbf19e6bc939704f72943",
+      "start_line": 340,
+      "end_line": 403,
+      "source_label": "docs/source/substitutions.sub",
+      "excerpt_sha256": "0843b7be2201320ccbf912b70edae586b92c8692a4c63aa58d24db6e00c30189"
+    }
+  ]
+}

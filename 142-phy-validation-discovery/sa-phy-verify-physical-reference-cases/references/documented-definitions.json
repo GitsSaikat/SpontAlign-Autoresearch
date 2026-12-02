@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-verify-physical-reference-cases",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scipy:12",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:21",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/sparse.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sympy:13",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 3114,
+      "end_line": 3559,
+      "url": "https://github.com/sympy/sympy/blob/6452b07714b77e63b3c07a434ad388d7b7722992/doc/src/tutorials/intro-tutorial/calculus.rst",
+      "file": "sympy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sympy:7",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "url": "https://github.com/sympy/sympy/blob/6452b07714b77e63b3c07a434ad388d7b7722992/doc/src/guides/assumptions.rst",
+      "file": "sympy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mpmath:5",
+      "source_sha256": "eb966902dad7cea0a05be386bbe030d2b8aa865fe6ceee94daf9bcdb6972fccc",
+      "start_line": 60,
+      "end_line": 439,
+      "url": "https://github.com/mpmath/mpmath/blob/758e736b9ebacb730febd34940372db6efaedb92/docs/contexts.rst",
+      "file": "mpmath.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

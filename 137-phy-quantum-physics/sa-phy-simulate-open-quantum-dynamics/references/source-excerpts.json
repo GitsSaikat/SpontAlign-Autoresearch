@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "execution_status": "collected_not_executed",
+  "excerpts": [
+    {
+      "id": "qutip:13",
+      "file": "qutip.txt",
+      "source_path": "doc/guide/dynamics/dynamics-master.rst",
+      "url": "https://github.com/qutip/qutip/blob/2d2e35dea213db28ba85f737e80f64034c43786d/doc/guide/dynamics/dynamics-master.rst",
+      "start_line": 111,
+      "end_line": 469,
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "original_file": null,
+      "original_sha256": "bd3cdd7e0a3712388d743b230e57e436a928d0cd25fb9e7afe8197e1d4058151",
+      "native_original_in_zip": false,
+      "source_component": "main",
+      "pin_reference": "qutip/main",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": false,
+        "api_tested": false,
+        "numerically_verified": false,
+        "independently_reproduced": false,
+        "hardware_executed": false
+      },
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 184,
+      "excerpt_end_line": 263,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qutip:5",
+      "file": "qutip.txt",
+      "source_path": "doc/guide/guide-states.rst",
+      "url": "https://github.com/qutip/qutip/blob/2d2e35dea213db28ba85f737e80f64034c43786d/doc/guide/guide-states.rst",
+      "start_line": 470,
+      "end_line": 2154,
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "original_file": null,
+      "original_sha256": "92556f664bb1be39d44912e15ff082e22b926cd979dd5f32d4acd3f1a43a8c3a",
+      "native_original_in_zip": false,
+      "source_component": "main",
+      "pin_reference": "qutip/main",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": false,
+        "api_tested": false,
+        "numerically_verified": false,
+        "independently_reproduced": false,
+        "hardware_executed": false
+      },
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 982,
+      "excerpt_end_line": 1061,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

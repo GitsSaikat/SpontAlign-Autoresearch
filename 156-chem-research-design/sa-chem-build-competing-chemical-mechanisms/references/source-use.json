@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-build-competing-chemical-mechanisms",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cantera:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 496,
+      "end_line": 1424,
+      "source_label": "doc/sphinx/yaml/reactions.md",
+      "excerpt_sha256": "7a7b55d77467432ba74f0bbd6f7f3bde32e6625b0537d828ca1a744f3b7ec285",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cantera:27",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2672,
+      "end_line": 2805,
+      "source_label": "samples/python/kinetics/mechanism_reduction.py",
+      "excerpt_sha256": "e2d9b3c474fad3c5d4b88d5692f37273cd6bb37e77399db33d6df993b892b832",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rmg_py:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rmg_py.txt",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 38770,
+      "end_line": 40694,
+      "source_label": "rmgpy/reaction.py",
+      "excerpt_sha256": "b694f3b4bbf28924f4d612489b479afce66fd0850f01066616c991a70fe17c81",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rmg_py:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rmg_py.txt",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 712,
+      "end_line": 786,
+      "source_label": "documentation/source/reference/pdep/reaction.rst",
+      "excerpt_sha256": "3b1c267810f5866d068cf060c77b794054c846fa6eaaaabd0da27e5f09f49256"
+    }
+  ]
+}

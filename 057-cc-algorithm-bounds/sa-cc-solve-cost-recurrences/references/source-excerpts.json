@@ -1,0 +1,36 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "lean-0002",
+      "file": "lean.txt",
+      "title": "Induction, recursion and well-founded reasoning",
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Induction-and-Recursion/",
+      "upstream_payload_sha256": "3ead765fd410fcd3b19162e37a2f9da7ada0a1287b18cad7d6d3bd7146e59125",
+      "collected": "2026-11-04T15:07:45.829726+00:00",
+      "start_line": 4725,
+      "end_line": 6354,
+      "source_sha256": "b61477cba68b6c1572b0b6ecb99ac634063392d2f62849e12a902138fde6a5c5",
+      "excerpt_start_line": 4725,
+      "excerpt_end_line": 4760,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mathlib-0002",
+      "file": "mathlib.txt",
+      "title": "Asymptotic reasoning lemmas",
+      "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Asymptotics/Lemmas.html",
+      "upstream_payload_sha256": "2502a226e95969cb0bd40d503472f50c297492284df6e1fb2e4e41646f81e858",
+      "collected": "2026-11-04T15:07:45.832065+00:00",
+      "start_line": 423,
+      "end_line": 1272,
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "excerpt_start_line": 1145,
+      "excerpt_end_line": 1180,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

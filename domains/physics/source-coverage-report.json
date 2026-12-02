@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "collections": 53,
+  "source_sections": 1568,
+  "native_files": 159,
+  "export_policy": {
+    "max_archive_bytes": 10000000,
+    "per_library_text_bytes": 300000,
+    "required_scientific_review_fields": {
+      "physical_model": [
+        "governing equations",
+        "constitutive relations",
+        "approximations",
+        "validity regime"
+      ],
+      "conventions": [
+        "units",
+        "coordinate frames",
+        "signs",
+        "Fourier convention",
+        "angular/cyclic frequency",
+        "normalization"
+      ],
+      "problem": [
+        "geometry",
+        "domain",
+        "initial conditions",
+        "boundary conditions",
+        "sources",
+        "materials"
+      ],
+      "discretization": [
+        "mesh",
+        "basis",
+        "order",
+        "cutoff",
+        "timestep",
+        "quadrature",
+        "truncation"
+      ],
+      "numerical_reliability": [
+        "residual",
+        "tolerance",
+        "convergence",
+        "refinement",
+        "conditioning",
+        "precision sensitivity"
+      ],
+      "physical_verification": [
+        "conservation",
+        "symmetry",
+        "positivity",
+        "normalization",
+        "dimensional consistency",
+        "limiting cases"
+      ],
+      "experimental_evidence": [
+        "calibration",
+        "instrument settings",
+        "noise",
+        "systematics",
+        "sampling",
+        "uncertainty"
+      ],
+      "reproducibility": [
+        "input identities",
+        "versions",
+        "seeds",
+        "commands",
+        "hardware",
+        "parallel settings",
+        "raw outputs"
+      ],
+      "rights": [
+        "source licence",
+        "documentation licence",
+        "data terms",
+        "attribution",
+        "citations"
+      ]
+    },
+    "limitations": [
+      "Keyword/path matches identify candidates, not substantive scientific coverage.",
+      "All formulas, conventions and assumptions are retained where present; none are inferred or independently verified.",
+      "Examples may require external mesh/data/material/PAW/pseudopotential identities or compiled dependencies.",
+      "Published outputs are not new numerical verification. No simulations, imported example code or hardware procedures are executed.",
+      "Native PDFs/images/notebooks retain equations, tables and plots that extracted TXT cannot reproduce reliably.",
+      "Separate documentation components may describe a different release: each has its own pin and compatibility-review flag."
+    ],
+    "full_local_output_directory": "/content/physics_selected_documentation/output",
+    "coverage_reduced_for_size": true
+  },
+  "coverage_notes": [
+    "All 53 collections were size-reduced; selected sources are not complete method manuals.",
+    "MPB and uncertainties retain overview/license/metadata text only. Pymatgen retains mostly metadata and a narrow structure CLI, not full phase-analysis APIs.",
+    "PETSc examples include legacy interfaces. Inspect exact installed versions and source components before execution.",
+    "Collector-reported missing paths, failed downloads and failed syntax checks remain unresolved unless separately investigated.",
+    "Only explicitly retained native originals are available. External collector cache paths and omitted code blocks are not supplied files.",
+    "Quantum ESPRESSO reference outputs are historical fixtures, not runs executed for this study.",
+    "PyVISA simulation-reference material does not establish a physical device calibration or authorize instrument operation.",
+    "Component pins may differ within a collection; preserve the component and exact commit.",
+    "No supplied source establishes empirical validation of an authored workflow. Preserve source licenses and attribution."
+  ],
+  "source_statuses": [
+    {
+      "file": "ase.txt",
+      "source_count": 28,
+      "original_collected_source_count": 28,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "astropy.txt",
+      "source_count": 44,
+      "original_collected_source_count": 72,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "awkward.txt",
+      "source_count": 25,
+      "original_collected_source_count": 26,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "clawpack.txt",
+      "source_count": 12,
+      "original_collected_source_count": 12,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "dask.txt",
+      "source_count": 32,
+      "original_collected_source_count": 42,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "dealii.txt",
+      "source_count": 33,
+      "original_collected_source_count": 45,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "dedalus.txt",
+      "source_count": 48,
+      "original_collected_source_count": 63,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "dolfinx.txt",
+      "source_count": 16,
+      "original_collected_source_count": 16,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "emcee.txt",
+      "source_count": 16,
+      "original_collected_source_count": 16,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "fipy.txt",
+      "source_count": 73,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "geant4.txt",
+      "source_count": 54,
+      "original_collected_source_count": 63,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "gmsh.txt",
+      "source_count": 38,
+      "original_collected_source_count": 40,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "gpaw.txt",
+      "source_count": 34,
+      "original_collected_source_count": 34,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "h5py.txt",
+      "source_count": 34,
+      "original_collected_source_count": 36,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "iminuit.txt",
+      "source_count": 15,
+      "original_collected_source_count": 20,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "itensormps.txt",
+      "source_count": 28,
+      "original_collected_source_count": 40,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "itensors.txt",
+      "source_count": 13,
+      "original_collected_source_count": 18,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "jax.txt",
+      "source_count": 17,
+      "original_collected_source_count": 20,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "kwant.txt",
+      "source_count": 19,
+      "original_collected_source_count": 19,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "lammps.txt",
+      "source_count": 33,
+      "original_collected_source_count": 44,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "lmfit.txt",
+      "source_count": 19,
+      "original_collected_source_count": 21,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "mdanalysis.txt",
+      "source_count": 21,
+      "original_collected_source_count": 27,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "meep.txt",
+      "source_count": 23,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "mfem.txt",
+      "source_count": 45,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "mpb.txt",
+      "source_count": 2,
+      "original_collected_source_count": 2,
+      "coverage_status": "overview_only_size_reduced"
+    },
+    {
+      "file": "mpi4py.txt",
+      "source_count": 12,
+      "original_collected_source_count": 12,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "mpmath.txt",
+      "source_count": 11,
+      "original_collected_source_count": 11,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "numba.txt",
+      "source_count": 20,
+      "original_collected_source_count": 20,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "numpy.txt",
+      "source_count": 41,
+      "original_collected_source_count": 49,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "openfoam.txt",
+      "source_count": 45,
+      "original_collected_source_count": 55,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "petsc_petsc4py.txt",
+      "source_count": 47,
+      "original_collected_source_count": 47,
+      "coverage_status": "legacy_examples_partial"
+    },
+    {
+      "file": "phonopy.txt",
+      "source_count": 21,
+      "original_collected_source_count": 29,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "pint.txt",
+      "source_count": 19,
+      "original_collected_source_count": 19,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "plasmapy.txt",
+      "source_count": 18,
+      "original_collected_source_count": 18,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "pymatgen.txt",
+      "source_count": 5,
+      "original_collected_source_count": 6,
+      "coverage_status": "narrow_cli_and_metadata"
+    },
+    {
+      "file": "pymc.txt",
+      "source_count": 40,
+      "original_collected_source_count": 65,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "pyvisa.txt",
+      "source_count": 20,
+      "original_collected_source_count": 20,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "quantum_espresso.txt",
+      "source_count": 30,
+      "original_collected_source_count": 48,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "quspin.txt",
+      "source_count": 11,
+      "original_collected_source_count": 12,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "qutip.txt",
+      "source_count": 17,
+      "original_collected_source_count": 20,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "rebound.txt",
+      "source_count": 48,
+      "original_collected_source_count": 51,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "root.txt",
+      "source_count": 54,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "scipy.txt",
+      "source_count": 43,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "scuff_em.txt",
+      "source_count": 57,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "slepc_slepc4py.txt",
+      "source_count": 24,
+      "original_collected_source_count": 24,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "sunpy.txt",
+      "source_count": 67,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "sympy.txt",
+      "source_count": 32,
+      "original_collected_source_count": 52,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "tenpy.txt",
+      "source_count": 33,
+      "original_collected_source_count": 41,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "uncertainties.txt",
+      "source_count": 3,
+      "original_collected_source_count": 3,
+      "coverage_status": "overview_only_size_reduced"
+    },
+    {
+      "file": "uproot.txt",
+      "source_count": 9,
+      "original_collected_source_count": 9,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "warpx.txt",
+      "source_count": 64,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "xarray.txt",
+      "source_count": 23,
+      "original_collected_source_count": 27,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    },
+    {
+      "file": "yt.txt",
+      "source_count": 32,
+      "original_collected_source_count": 39,
+      "coverage_status": "selected_sources_size_reduced_not_methodologically_verified"
+    }
+  ]
+}

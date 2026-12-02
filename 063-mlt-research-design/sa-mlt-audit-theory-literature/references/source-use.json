@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-audit-theory-literature",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "formalml-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/formalml.txt",
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "start_line": 80,
+      "end_line": 94,
+      "source_label": "rocq/CertRL/refs.md",
+      "excerpt_sha256": "cddc259d6f0612bb5e2d61db9b33b2eb7dc7509419418a7fb739fa9c2c9f179c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "isabelle_afp-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/isabelle_afp.txt",
+      "source_sha256": "2c46a1e7c1493ed59ec9b8c99f1e00022f14e1f01d250589db331608d38325fd",
+      "start_line": 27,
+      "end_line": 45,
+      "source_label": "https://isa-afp.org/entries/No_Free_Lunch_ML.html",
+      "excerpt_sha256": "976dea0f78dd317bed1eb1e9b0a2eede6d14399a528d7ab6efb17eb1a7d19517",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pepit-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 2037,
+      "end_line": 2444,
+      "source_label": "https://pepit.readthedocs.io/en/latest/api/steps.html",
+      "excerpt_sha256": "932da0f3ec46801d13a6c8aaf783eb2704c63eebd533f4344308ca7eb6fd8074",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

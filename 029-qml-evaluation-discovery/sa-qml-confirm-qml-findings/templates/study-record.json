@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-confirm-qml-findings",
+  "study_id": null,
+  "question": null,
+  "competing_explanations": [],
+  "predictions": [],
+  "access_model": null,
+  "source_refs": [],
+  "data_splits": {},
+  "encoding": {},
+  "circuit": {},
+  "observables": [],
+  "backend": {},
+  "optimizer": {},
+  "noise": {},
+  "shot_policy": {},
+  "classical_controls": [],
+  "budget": {
+    "paid_execution": false,
+    "max_wall_minutes": 15
+  },
+  "stopping_rules": [],
+  "independent_unit": null,
+  "validation_checks": [],
+  "runs": [],
+  "evidence": [],
+  "claim_status": "unassessed",
+  "next_action": null
+}

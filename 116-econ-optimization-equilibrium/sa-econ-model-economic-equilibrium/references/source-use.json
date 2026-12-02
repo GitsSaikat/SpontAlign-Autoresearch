@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-model-economic-equilibrium",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "gamspy-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/gamspy.txt",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 59,
+      "end_line": 176,
+      "source_label": "README.md",
+      "excerpt_sha256": "ec599d39b5e3c305509c00f5d152ca93afafd73b6a1e7c691d98c72515580e74",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gamspy-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/gamspy.txt",
+      "source_sha256": "ec8ce700402a9aece6893a09327eaba23e5f3eb4ea347612c8303dfc43edb64d",
+      "start_line": 182,
+      "end_line": 197,
+      "source_label": "gamspy._container.rst",
+      "excerpt_sha256": "102993352a6e3319ab40b79da2285eba4a1ada8a9952b52fc8d68e3dd52a93d0"
+    },
+    {
+      "source_id": "gams-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/gams.txt",
+      "source_sha256": "3a4a966bf6eb7a79d0fb943a428074366a2392b2e4c0291bb20bfc424a0207d4",
+      "start_line": 10,
+      "end_line": 921,
+      "source_label": "UG_ModelSolve.html",
+      "excerpt_sha256": "92b5faccdd3cef0d2264443c975bdf5af8b2839c2951f308d573a922da189a29",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gams-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/gams.txt",
+      "source_sha256": "3a4a966bf6eb7a79d0fb943a428074366a2392b2e4c0291bb20bfc424a0207d4",
+      "start_line": 2576,
+      "end_line": 4099,
+      "source_label": "S_PATH.html",
+      "excerpt_sha256": "20a854344e7d7480ba786e0860aa687ba59ae3bdb53d740b1b2033e2f9c4d6f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyomo-0009",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 1494,
+      "end_line": 1504,
+      "source_label": "mpec.rst",
+      "excerpt_sha256": "7a285938614ae083206d5261c1a02bbc527c0b11400ac5a2152ae418517897cc"
+    },
+    {
+      "source_id": "pyomo-0014",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 1932,
+      "end_line": 1969,
+      "source_label": "df.py",
+      "excerpt_sha256": "eb636ed7fa92eb2658a31aa90315b24b3864880c4d95d2571ec25c8d027966fe"
+    }
+  ]
+}

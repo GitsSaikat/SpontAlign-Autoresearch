@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-biochemical-dynamics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "tellurium:18",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 445,
+      "end_line": 515,
+      "url": "https://github.com/sys-bio/tellurium/blob/594a62e00b953a30b0f2836af0661a6139c4cebb/docs/_notebooks/core/steadystate_scan.rst",
+      "file": "tellurium.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pysb:16",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 321,
+      "end_line": 376,
+      "url": "https://github.com/pysb/pysb/blob/9fc6bcb118683ad851e0a4d5604abe646f77cae3/doc/examples/mymodel5.py",
+      "file": "pysb.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:11",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/optimize.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:24",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

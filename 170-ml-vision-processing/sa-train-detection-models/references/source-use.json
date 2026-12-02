@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-detection-models",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "mmdetection:2",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/mmdetection.txt",
+      "source_sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "start_line": 1,
+      "end_line": 621,
+      "source_label": "docs/en/user_guides/config.md",
+      "excerpt_sha256": "fd14edef8a13bfaf80f2f000078057c17c83e07fffb18de922b35438f9a8e85e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mmdetection:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/mmdetection.txt",
+      "source_sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "start_line": 622,
+      "end_line": 808,
+      "source_label": "docs/en/notes/compatibility.md",
+      "excerpt_sha256": "260f1e6344d25c0c4b088955cae8b6dab89ce631d4c2f02ee3c2bd32ce91ad33",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mmdetection:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/mmdetection.txt",
+      "source_sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "start_line": 1697,
+      "end_line": 2161,
+      "source_label": "docs/en/user_guides/train.md",
+      "excerpt_sha256": "c05be1fd93d54db530a4e0aee2e578693f25635c1c00d9573656ed7f50ce053b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mmdetection:14",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/mmdetection.txt",
+      "source_sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "start_line": 2714,
+      "end_line": 3162,
+      "source_label": "docs/en/user_guides/inference.md",
+      "excerpt_sha256": "31ffb36f496a4b4664327a5a31eaa90360cd8301c69a166965d8c9da2c0c2530",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mmdetection:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/mmdetection.txt",
+      "source_sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "start_line": 4634,
+      "end_line": 4768,
+      "source_label": "docs/en/advanced_guides/customize_losses.md",
+      "excerpt_sha256": "cf6109cc3521d4344b98e0e1121ffba42e0413e8e9dcf68e2ecd318a069156f3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mmdetection:72",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/mmdetection.txt",
+      "source_sha256": "0627a3a70867fca340c7867aeb157055de8173de1a14f39e242babefb48bb315",
+      "start_line": 6143,
+      "end_line": 6237,
+      "source_label": "docs/en/design/evaluation.md",
+      "excerpt_sha256": "414ffd03a3690f670413cfa6dd0bdb632eca8e00c25aea46bb8e136b172e1f71",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

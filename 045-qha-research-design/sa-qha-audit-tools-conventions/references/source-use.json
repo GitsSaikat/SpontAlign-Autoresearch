@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-audit-tools-conventions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep-0091",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 1791,
+      "end_line": 1888,
+      "source_label": "FAQ",
+      "excerpt_sha256": "4bbf24698185849e774ac9292a8b30069470a6014814ade68138a6d523d33388",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0151",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 15947,
+      "end_line": 15951,
+      "source_label": "[4. What are the system requirements for QTCAD?](#id4)",
+      "excerpt_sha256": "7d98f84f45e3901ae08554e391c78479a073977ab617873e378ec247c35fb945"
+    },
+    {
+      "source_id": "qtcad-0169",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 16531,
+      "end_line": 16539,
+      "source_label": "3.1. Units",
+      "excerpt_sha256": "3944de83b5df33bda342e1b0ca18b7a78a8e7fd78a18630b265298684e7b9334"
+    },
+    {
+      "source_id": "meep-0198",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2954,
+      "end_line": 2967,
+      "source_label": "Units in Meep",
+      "excerpt_sha256": "e76ac507bbc47824b3833bd90cc5fd954506d2a9ce0fcc0008d25b7ca822cade",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 25,
+      "end_line": 28,
+      "source_label": "[Palace: 3D Finite Element Solver for Computational Electromagnetics](#Palace:-3D-Finite-Element-Solver-for-Computational-Electromagnetics)",
+      "excerpt_sha256": "ba0dc2e566749136834a22ed462f44f6ac67eace95f202bfc635848e2985b907"
+    },
+    {
+      "source_id": "qutip-0404",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 25741,
+      "end_line": 25746,
+      "source_label": "Visualising Solver Results",
+      "excerpt_sha256": "01f13edc354dc858bcb22f5692b5dec4b55ee1bea8dbe0c082be1184de09945c"
+    },
+    {
+      "source_id": "qutip-0351",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 22949,
+      "end_line": 22956,
+      "source_label": "Solver Class Interface",
+      "excerpt_sha256": "d7c5f60da0edb701f98b27405171c0cc85073a6287b8e959e3e17dd34b4716bb"
+    }
+  ]
+}

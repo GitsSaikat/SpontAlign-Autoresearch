@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-format-text-research-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "spacy-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 4941,
+      "end_line": 6820,
+      "source_label": "website/docs/usage/rule-based-matching.mdx",
+      "excerpt_sha256": "6ca573d07635e78d800e581b19e653d84a016c09a50e0bf4f6d06c7f48b9f996",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/spacy.txt",
+      "source_sha256": "b1df3a439aeeb60f0e029c81d3aef069314fb6f440b35d18407de5dd1f7ef71d",
+      "start_line": 7616,
+      "end_line": 9659,
+      "source_label": "website/docs/usage/training.mdx",
+      "excerpt_sha256": "911147eb424d4525ce40a47f2fbb0b317e875000b86517b8d9934c7a57a40813",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_label": "src/datasets/features/features.py",
+      "excerpt_sha256": "55fe9526c37356cca867c7f1fdcc4213c3625dfdf80c9bbb6aa39127be6a2997",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 2097,
+      "end_line": 2360,
+      "source_label": "src/datasets/utils/sharding.py",
+      "excerpt_sha256": "8fcf3c3c6586b6e79fcc1f765d392a96027ae9b868e855407282234ad542c129",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 5426,
+      "end_line": 5964,
+      "source_label": "docs/source/python/pandas.rst",
+      "excerpt_sha256": "a5b8260526ab192f62ba5561fc05af8e0b9efcecdd01eb75d4a6d477c754c20e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 3075,
+      "end_line": 4068,
+      "source_label": "docs/source/python/data.rst",
+      "excerpt_sha256": "a5868a70098606fb7edc5f9c6396afb0afe83158bf21918709265f8d0207dc73",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

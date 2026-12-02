@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-audit-proof-trust",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lean-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/lean.txt",
+      "source_sha256": "b61477cba68b6c1572b0b6ecb99ac634063392d2f62849e12a902138fde6a5c5",
+      "start_line": 19,
+      "end_line": 4718,
+      "source_label": "Recursive definitions and termination",
+      "excerpt_sha256": "98f2c62355eb8c27c65d7f929487511ea6dcf32941c09c704c6533fc90d455bb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/mathlib.txt",
+      "source_sha256": "e4575fdbdc5e38881d8de0111513335c554f121d4f0426fd436f275faa20fb7b",
+      "start_line": 19,
+      "end_line": 416,
+      "source_label": "Big-O, little-o and Theta definitions",
+      "excerpt_sha256": "7a1333b4ecc751c198646d6df4d03974419ced8d45a0ca40915badabc06d54d1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "coq_complexity-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 691,
+      "end_line": 878,
+      "source_label": "theories/Complexity/Definitions.v",
+      "excerpt_sha256": "209ff924f5d3e67046d6a46a8e7bc08959782a3de119b0b1e4436ce48e7a5a3e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

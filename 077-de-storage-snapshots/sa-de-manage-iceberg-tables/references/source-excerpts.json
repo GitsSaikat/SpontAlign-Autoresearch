@@ -1,0 +1,22 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pyiceberg-0003",
+      "file": "pyiceberg.txt",
+      "title": "pyiceberg/table/update/schema.py",
+      "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/pyiceberg/table/update/schema.py",
+      "reported_payload_sha256": "2237df0901c7c34ec07bae5ecd6c49b8e7d37a54f08307d362ac86b4bfa484e0",
+      "commit": "e3564a54c10960307147377c578680276865ed18",
+      "exported": "2026-11-04T18:11:46.534249+00:00",
+      "start_line": 3392,
+      "end_line": 3528,
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "excerpt_start_line": 3392,
+      "excerpt_end_line": 3427,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

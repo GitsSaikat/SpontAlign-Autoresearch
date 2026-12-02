@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-compressible-waves",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "clawpack:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/clawpack.txt",
+      "source_sha256": "5b4969c41b716055696ef26696de63ab03094187437e7179a451b8d1c229a8d0",
+      "start_line": 487,
+      "end_line": 740,
+      "source_label": "doc/riemann.rst",
+      "excerpt_sha256": "e7f6f0cdef89176c5432a0fe4f84f2baf0b7fc998ef5ed14e3ba501c8424b6f9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "clawpack:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/clawpack.txt",
+      "source_sha256": "5b4969c41b716055696ef26696de63ab03094187437e7179a451b8d1c229a8d0",
+      "start_line": 823,
+      "end_line": 869,
+      "source_label": "doc/sphere_source.rst",
+      "excerpt_sha256": "f19cc28bf9f32c2443d45228fd9d1c904f505c3470e0b634b5bb8d91d26a8edb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfoam:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 703,
+      "end_line": 739,
+      "source_label": "tutorials/incompressibleFluid/cavity/constant/momentumTransport",
+      "excerpt_sha256": "bc8bd16603adaceb01a0ed13136c0f82fdaf819c746021cd47d63d13c5f0ea63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfoam:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 740,
+      "end_line": 816,
+      "source_label": "tutorials/incompressibleFluid/cavity/system/blockMeshDict",
+      "excerpt_sha256": "b56eb18f1e7f395890d6a6b7aef73489ad06f001e99b7b14729719f2c132bf41",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

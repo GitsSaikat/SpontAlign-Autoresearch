@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-audit-policy-implementation",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openfisca-0013",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1187,
+      "end_line": 1422,
+      "url": "https://github.com/openfisca/openfisca-doc/blob/35577e3c38b3439695df77dde859ea21a7c99125/source/openfisca-python-api/tracer.rst",
+      "file": "openfisca.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "policyengine_us-0004",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 737,
+      "end_line": 880,
+      "url": "https://github.com/PolicyEngine/policyengine-us/blob/cfba583a0b18d4ce97d6a2ffae3a05458b24b745/policyengine_us/variables/household/demographic/identifiers/tax_unit_id.py",
+      "file": "policyengine_us.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "policyengine_us-0003",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 716,
+      "end_line": 731,
+      "url": "https://github.com/PolicyEngine/policyengine-us/blob/cfba583a0b18d4ce97d6a2ffae3a05458b24b745/policyengine_us/variables/household/demographic/household/household_size.py",
+      "file": "policyengine_us.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0009",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 1070,
+      "end_line": 1317,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svyglm.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "survey-0004",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 131,
+      "end_line": 260,
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/brrweights.Rd",
+      "file": "survey.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

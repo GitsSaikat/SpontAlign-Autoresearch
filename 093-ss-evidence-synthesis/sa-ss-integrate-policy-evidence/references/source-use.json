@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-integrate-policy-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "metafor-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/metafor.txt",
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "start_line": 1971,
+      "end_line": 2704,
+      "source_label": "man/rma.uni.Rd",
+      "excerpt_sha256": "52a8d93ee9088a9419f830707436ab43c99f10163e6ca31cba16b3e4bbee9745",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "metafor-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/metafor.txt",
+      "source_sha256": "43e31107717875e581c9aef9201adaa84787685c8513f83a45cf7bc652b592b0",
+      "start_line": 1660,
+      "end_line": 1961,
+      "source_label": "man/rma.mv.Rd",
+      "excerpt_sha256": "21a346f73d1e820e004b37465400e9ad59ea4affa3e4c4e35d8b648552d36512",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfisca-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/openfisca.txt",
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "start_line": 828,
+      "end_line": 1179,
+      "source_label": "source/coding-the-legislation/legislation_parameters.md",
+      "excerpt_sha256": "23123472102dfe77ff1b56ced8de25df2473e6e81e6f3d9bffcde531139bbf8f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfisca-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/openfisca.txt",
+      "source_sha256": "e39c00852ba154cdf63fd48f298d5ddcb554506bcba38f43a850e0323c7dc61b",
+      "start_line": 1336,
+      "end_line": 1359,
+      "source_label": "source/key-concepts/periods_instants.md",
+      "excerpt_sha256": "f88f7bb9b8cf83bf02fbb13ce869c1e34a657ad6be6aef100987408b2d765b6d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 620,
+      "end_line": 709,
+      "source_label": "man/redesign.Rd",
+      "excerpt_sha256": "4d3ef9589d43ff6796ed2cbc6ef2b29b39ccbd540dd877716ace559eedde132f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

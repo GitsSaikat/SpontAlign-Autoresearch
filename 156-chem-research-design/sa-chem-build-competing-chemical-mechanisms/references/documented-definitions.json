@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-build-competing-chemical-mechanisms",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "cantera:6",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 496,
+      "end_line": 1424,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/doc/sphinx/yaml/reactions.md",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cantera:27",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2672,
+      "end_line": 2805,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/samples/python/kinetics/mechanism_reduction.py",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rmg_py:8",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 38770,
+      "end_line": 40694,
+      "url": "https://github.com/ReactionMechanismGenerator/RMG-Py/blob/91884b4ddb002ef59a77a7154aff86d6874a013d/rmgpy/reaction.py",
+      "file": "rmg_py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

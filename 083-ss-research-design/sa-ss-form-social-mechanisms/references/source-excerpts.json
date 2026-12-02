@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "DeclareDesign-0012",
+      "file": "DeclareDesign.txt",
+      "source_path": "vignettes/declaredesign2.0.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#vignettes/declaredesign2.0.Rmd",
+      "reported_payload_sha256": "ee8cc6a1dfd9bec4c4dce1e50f7a993372f066ee730178bed130aaf91ad159c3",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 770,
+      "excerpt_end_line": 819,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "DeclareDesign-0007",
+      "file": "DeclareDesign.txt",
+      "source_path": "man/declare_inquiry.Rd",
+      "url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz#man/declare_inquiry.Rd",
+      "reported_payload_sha256": "ba7488c28e8eac5d0676f867cfa2b1566cdd8628a5152a24007443c553a0f634",
+      "start_line": 375,
+      "end_line": 476,
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "excerpt_start_line": 375,
+      "excerpt_end_line": 424,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fabricatr-0007",
+      "file": "fabricatr.txt",
+      "source_path": "man/fabricate.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz#man/fabricate.Rd",
+      "reported_payload_sha256": "76e93e02bb02ef851af83810a0ed4f363c285128415c9f5bd73fe34a909e50e1",
+      "start_line": 296,
+      "end_line": 378,
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "excerpt_start_line": 296,
+      "excerpt_end_line": 345,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fabricatr-0008",
+      "file": "fabricatr.txt",
+      "source_path": "man/potential_outcomes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz#man/potential_outcomes.Rd",
+      "reported_payload_sha256": "02dfd88c37dcf7199996375e6ce5943dd4bfc681d207f9a5580a92ea29181fa1",
+      "start_line": 388,
+      "end_line": 567,
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "excerpt_start_line": 388,
+      "excerpt_end_line": 437,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dowhy-0014",
+      "file": "dowhy.txt",
+      "source_path": "docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "reported_payload_sha256": "b91240a42dfebb3d55d7efd74f36314abd5c1d0c9426ddbe473db079f30facf2",
+      "start_line": 1979,
+      "end_line": 2008,
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "excerpt_start_line": 1979,
+      "excerpt_end_line": 2008,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dowhy-0009",
+      "file": "dowhy.txt",
+      "source_path": "docs/source/example_notebooks/gcm_icc.ipynb",
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/gcm_icc.ipynb",
+      "reported_payload_sha256": "eb1ecc9ef77a54a0f04404c71af41703ac76ef864ff9b516216a5902a3755771",
+      "start_line": 1124,
+      "end_line": 1245,
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "excerpt_start_line": 1124,
+      "excerpt_end_line": 1173,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

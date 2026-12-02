@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "execution_status": "source_inspected",
+  "excerpts": [
+    {
+      "id": "stable_baselines3:27",
+      "file": "stable_baselines3.txt",
+      "source_path": "stable_baselines3/common/evaluation.py",
+      "url": "https://github.com/DLR-RM/stable-baselines3/blob/0cdcd200deef06b9ad0af72f6ddfb07c06c6df39/stable_baselines3/common/evaluation.py",
+      "start_line": 10993,
+      "end_line": 11144,
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "original_sha256": "a60cc695f1b0fa70c008efffd59fb5e3b1b590601e7992099cfd8b07665983d8",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 10993,
+      "excerpt_end_line": 11144,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sktime:13",
+      "file": "sktime.txt",
+      "source_path": "examples/forecasting/window_splitters.ipynb",
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/examples/forecasting/window_splitters.ipynb",
+      "start_line": 20616,
+      "end_line": 20967,
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "original_sha256": "2549284cc4b6090b37774829d6965c3a4e29741b46f48c33548d6a0b855023c3",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 20616,
+      "excerpt_end_line": 20967,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "gpytorch:2",
+      "file": "gpytorch.txt",
+      "source_path": "examples/01_Exact_GPs/Simple_GP_Regression.ipynb",
+      "url": "https://github.com/cornellius-gp/gpytorch/blob/e1302d24cbd334649ada70608cbe98e903a47a83/examples/01_Exact_GPs/Simple_GP_Regression.ipynb",
+      "start_line": 2026,
+      "end_line": 2324,
+      "source_sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "original_sha256": "818fe90201313a99f3050e906770618ba93fec1eb3f0f394051efc53c0bfb6cb",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 2026,
+      "excerpt_end_line": 2324,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

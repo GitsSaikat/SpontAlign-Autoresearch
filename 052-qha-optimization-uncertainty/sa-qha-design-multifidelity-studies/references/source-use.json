@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-design-multifidelity-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep-0243",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 3773,
+      "end_line": 3780,
+      "source_label": "Optimization Studies of Parallel Simulations",
+      "excerpt_sha256": "1414f9939c6e2d50a8d04e57cebb9890aa4f75f8573a474fd733e384ce91b3aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1009",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 55390,
+      "end_line": 55410,
+      "source_label": "4.4. Mesh construction—Requirements for NEGF simulations",
+      "excerpt_sha256": "9b4a5316c3e672ea4464b56b86c1167e823100dadffcf3687cecb7dc114e3fbc"
+    },
+    {
+      "source_id": "kqcircuits-0384",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16811,
+      "end_line": 16835,
+      "source_label": "kqcircuits.simulations.export.elmer.mesh\\_size\\_helpers",
+      "excerpt_sha256": "f1db3f4a4eaae6ce382ffec07cc0afee1554b4fea0c6053a21ee8366a3ad0feb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0760",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 42281,
+      "end_line": 42363,
+      "source_label": "23.13.1. Simulation",
+      "excerpt_sha256": "88a10f366b6ad84e8cd58c90ca9c17547098463fbb72658595387dfa7261ec32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0211",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5895,
+      "end_line": 5900,
+      "source_label": "[Mesh refinement](#Mesh-refinement)",
+      "excerpt_sha256": "8920440961cf5e293bb41d8318f60b49d78478934619ef888882e676064689cd"
+    },
+    {
+      "source_id": "palace-0210",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5887,
+      "end_line": 5894,
+      "source_label": "[Supported mesh formats](#Supported-mesh-formats)",
+      "excerpt_sha256": "a8fbe2e3c8fc5dec9733d1ae98cde5415fca9d5234f5d69bf3807e969bb531fa"
+    },
+    {
+      "source_id": "kqcircuits-0382",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16449,
+      "end_line": 16720,
+      "source_label": "kqcircuits.simulations.export.elmer.elmer\\_solution",
+      "excerpt_sha256": "1e40923eafb4ad8d01883f3c49e784880bd8160cf67d8c6424928273150f453d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

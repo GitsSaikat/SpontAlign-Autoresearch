@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-validate-particle-scattering",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "miepython:2",
+      "role": "definition",
+      "use_for": "validate particle-scattering predictions",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 312,
+      "end_line": 664,
+      "source_label": "Mie Scattering Efficiencies — miepython 3.3.1 documentation",
+      "excerpt_sha256": "466dad268f69f9014f79a5d6c49725c4d7badc7bb53d790ec2d33bf4675915cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "miepython:4",
+      "role": "definition",
+      "use_for": "validate particle-scattering predictions",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 665,
+      "end_line": 1034,
+      "source_label": "Boundary Conditions at a Spherical Interface — miepython 3.3.1 documentation",
+      "excerpt_sha256": "ef89bad611baf78d95bb90b2b38ab670cec189539834d5bafb85ea644500db84",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "miepython:5",
+      "role": "definition",
+      "use_for": "validate particle-scattering predictions",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 1,
+      "end_line": 311,
+      "source_label": "Near-Field Validation — miepython 3.3.1 documentation",
+      "excerpt_sha256": "c3fd3a3da1f0cf48c2928db0f48d1914131c279822f38073932064ab143daa7a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "miepython:7",
+      "role": "definition",
+      "use_for": "validate particle-scattering predictions",
+      "source_file": "sources/photonics/miepython.txt",
+      "source_sha256": "9d7930adc9f18e025aee7d0d5d66f0e3422261bb5cad5624309fdd20ea2b90fd",
+      "start_line": 1667,
+      "end_line": 2020,
+      "source_label": "Backscattering Efficiency Validation — miepython 3.3.1 documentation",
+      "excerpt_sha256": "d62d4aee8186cb3f592d1f327c119b572bff1913f791eb6ccf73ef43111e4b1b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymiesim:7",
+      "role": "definition",
+      "use_for": "validate particle-scattering predictions",
+      "source_file": "sources/photonics/pymiesim.txt",
+      "source_sha256": "44d0093a79a9da11518154ed0536c6afd2ce7583dcbea7051c59403ed70e991b",
+      "start_line": 224,
+      "end_line": 309,
+      "source_label": "See how particle size reshapes angular scattering — PyMieSim 6.1.6 documentation",
+      "excerpt_sha256": "ede9b14e10e0ae1508da85808b9e187184313a3e9fefcec8ed2e34996e8e94c6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

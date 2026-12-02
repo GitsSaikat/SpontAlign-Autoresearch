@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-validate-inference-contracts",
+  "definitions": [
+    {
+      "source_id": "openvino:3",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 829,
+      "end_line": 1070,
+      "url": "https://github.com/openvinotoolkit/openvino/blob/0dbc82e49d77a50e4b19ef3e07f5f58f78878526/docs/articles_en/assets/snippets/ov_preprocessing.py",
+      "file": "openvino.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openvino:5",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 2294,
+      "end_line": 2315,
+      "url": "https://github.com/openvinotoolkit/openvino/blob/0dbc82e49d77a50e4b19ef3e07f5f58f78878526/docs/articles_en/assets/snippets/dynamic_shape.py",
+      "file": "openvino.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openvino:2",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 6691,
+      "end_line": 6800,
+      "url": "https://github.com/openvinotoolkit/openvino/blob/0dbc82e49d77a50e4b19ef3e07f5f58f78878526/src/bindings/python/src/openvino/tools/ovc/convert.pyi",
+      "file": "openvino.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

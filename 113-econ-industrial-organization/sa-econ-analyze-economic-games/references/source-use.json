@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-economic-games",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantecon-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 241,
+      "end_line": 268,
+      "source_label": "game_theory.rst",
+      "excerpt_sha256": "0725d0c6272fec83ad7755894dbda9f2a7ccf7d62ee26cc311758607da63a012"
+    },
+    {
+      "source_id": "quantecon-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 419,
+      "end_line": 429,
+      "source_label": "lqnash.rst",
+      "excerpt_sha256": "e5e81d01a1ce4a695293ce6e3d12fe067afccdce955655e027871d68739300f1"
+    }
+  ]
+}

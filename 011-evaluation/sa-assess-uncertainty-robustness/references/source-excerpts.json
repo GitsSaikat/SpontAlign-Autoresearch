@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "execution_status": "source_inspected",
+  "excerpts": [
+    {
+      "id": "gpytorch:2",
+      "file": "gpytorch.txt",
+      "source_path": "examples/01_Exact_GPs/Simple_GP_Regression.ipynb",
+      "url": "https://github.com/cornellius-gp/gpytorch/blob/e1302d24cbd334649ada70608cbe98e903a47a83/examples/01_Exact_GPs/Simple_GP_Regression.ipynb",
+      "start_line": 2026,
+      "end_line": 2324,
+      "source_sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "original_sha256": "818fe90201313a99f3050e906770618ba93fec1eb3f0f394051efc53c0bfb6cb",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 2026,
+      "excerpt_end_line": 2324,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyro:23",
+      "file": "pyro.txt",
+      "source_path": "pyro/infer/predictive.py",
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/predictive.py",
+      "start_line": 5963,
+      "end_line": 6613,
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "original_sha256": "d75b0a9a50a74ebabe6e49e93456a8f8f253338928dfa5f316cf067035e1168a",
+      "original_file": null,
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_start_line": 5963,
+      "excerpt_end_line": 6613,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "numpyro:20",
+      "file": "numpyro.txt",
+      "source_path": "docs/source/diagnostics.rst",
+      "url": "https://github.com/pyro-ppl/numpyro/blob/bf3b66797a71987193ff4efbf1b1d0d185f287fc/docs/source/diagnostics.rst",
+      "start_line": 1873,
+      "end_line": 1914,
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "original_sha256": "93426d9304339b53c4cc9f321af55f23e62549bd5243205b82041e5052e1cba7",
+      "original_file": null,
+      "source_component": "main",
+      "role": "context",
+      "excerpt_start_line": 1873,
+      "excerpt_end_line": 1914,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

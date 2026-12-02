@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-standardize-chemical-structures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openbabel:23",
+      "source_sha256": "3d7c86920b91e33a10eed893bc09a639577759042d518b9020dd64527e723a1b",
+      "start_line": 406,
+      "end_line": 603,
+      "url": "https://github.com/openbabel/documentation/blob/3a901f416eb6cc86523faa4ec778f327d5d2d9af/Stereochemistry/stereo.rst",
+      "file": "openbabel.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openbabel:4",
+      "source_sha256": "3d7c86920b91e33a10eed893bc09a639577759042d518b9020dd64527e723a1b",
+      "start_line": 10281,
+      "end_line": 11457,
+      "url": "https://github.com/openbabel/openbabel/blob/9be528bcdb31a219637ae3d1699170a8aaa5be6d/include/openbabel/stereo/stereo.h",
+      "file": "openbabel.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

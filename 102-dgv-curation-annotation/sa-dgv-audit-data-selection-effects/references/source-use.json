@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-audit-data-selection-effects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "polars-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 449,
+      "end_line": 677,
+      "source_label": "docs/source/user-guide/concepts/expressions-and-contexts.md",
+      "excerpt_sha256": "532504e43d62efc100450eb242a0b30e18caafac6c3e7102459567e91018c738",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 168,
+      "end_line": 205,
+      "source_label": "doc/source/tutorial/stats.rst",
+      "excerpt_sha256": "740777246b57e36f6a395b238ab441cd0d6ccf9b9cbc3872dbbbb1a07ebe53d9"
+    },
+    {
+      "source_id": "evidently-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 1883,
+      "end_line": 1918,
+      "source_label": "src/evidently/metrics/data_quality.py",
+      "excerpt_sha256": "546269a7ce8c39864fc4a8ebe17f9ff8f674870000d22d3cd320fe854f8b0c61",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evidently-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evidently.txt",
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "start_line": 481,
+      "end_line": 1079,
+      "source_label": "examples/cookbook/descriptors.ipynb",
+      "excerpt_sha256": "91caebf4b501527420b8f80b4122f86b89e6333e2fb48c6ee3b1e2200ebfb2a0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

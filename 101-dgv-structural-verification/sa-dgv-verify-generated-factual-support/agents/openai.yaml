@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify generated text against evidence"
+  short_description: "Verify generated text against evidence"
+  default_prompt: "Use $sa-dgv-verify-generated-factual-support to evaluate factual claims separately from fluent or schema-valid text."

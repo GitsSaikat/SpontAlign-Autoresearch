@@ -1,0 +1,3 @@
+# Scientific decision card: Thermodynamics
+
+Use chemical potentials and the appropriate potential under explicit constraints. For a dimensionless equilibrium constant, DeltaG_standard=-R*T*ln(K); the chosen standard states determine K. If ideal species reference concentrations change, reaction corrections depend on stoichiometric sum, temperature and the exact phase/model. Do not silently mix gas and solution states. Check phase stability, model domains and balances, not only numerical roots. A closed cycle among identical states should sum to zero within its justified error budget; shared errors can cancel, so closure does not validate individual legs. The local checker audits supplied labels/metadata and energy-unit arithmetic only.

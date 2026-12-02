@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-measure-tabular-fidelity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdmetrics-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 570,
+      "end_line": 658,
+      "source_label": "sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "excerpt_sha256": "17af104992bf246a3a34293fe926e6ea5bcc7fc8fb38d8cc965a97774ddd82fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 553,
+      "end_line": 560,
+      "source_label": "sdmetrics/reports/diagnostic_report.py",
+      "excerpt_sha256": "223ebbe3fdfca8c70aab6cadbc47cec3825a1d2aa091a6e0b4cf9a2e6f5608aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 155,
+      "end_line": 158,
+      "source_label": "doc/source/reference/stats.sampling.rst",
+      "excerpt_sha256": "cc4d507a6504d36ae8589d4e56a357b17ea13d2064c16f38cef8f14706dacba5"
+    },
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 874,
+      "end_line": 1001,
+      "source_label": "src/synthcity/metrics/eval_privacy.py",
+      "excerpt_sha256": "540a49a775cb4b0b749c030dd31577a8a3cb02dcd652090df3a8036d5e44d688",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_label": "tutorials/tutorial5_differential_privacy.ipynb",
+      "excerpt_sha256": "fb6646e871959c497f6dea385588bde501473eafda2031d68c16bdaddc790fca",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

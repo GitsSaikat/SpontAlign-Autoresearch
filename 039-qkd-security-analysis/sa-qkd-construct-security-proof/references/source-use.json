@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-construct-security-proof",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0155",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2038,
+      "end_line": 2050,
+      "source_label": "bound_f(number_of_pulses: int, probability: float, epsilon: NDArray[np.float64]) -> NDArray[np.float64]",
+      "excerpt_sha256": "4dd08402176efd3fb1dc17df5494dc7ecd9e37066b4db0a156ac84fc6fb3cc51",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0024",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1419,
+      "end_line": 1544,
+      "source_label": "3.2.8 Math Solver Modules",
+      "excerpt_sha256": "8bad092f6655936ef85513e64e1eb4efda74ef2f5f48344b22a430fbfa099e2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0023",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1206,
+      "end_line": 1418,
+      "source_label": "3.2.7 Key Rate Modules",
+      "excerpt_sha256": "805dcecca0cabba5fd9b463499436ad4672344c6dcd4663e6104766d9685bf5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0159",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2093,
+      "end_line": 2123,
+      "source_label": "solve_finite_lp(target_vacuum: float, target_single: float, probabilities_intensity_j: NDArray[np.float64], mu: NDArray[np.float64], max_num_photons: int, number_of_pulses: int, observed_count: NDArray[np.float64], epsilon_mu_j: NDArray[np.float64], epsilon_num_photons_M: float, epsilon_num_photons_M_in_basis_B: NDArray[np.float64]) -> scipy.optimize.OptimizeResult",
+      "excerpt_sha256": "755b5e925ca7e34bdafd0308943a254f05268d573c903753674d93fee436182a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0030",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 3252,
+      "end_line": 3284,
+      "source_label": "OpenQKDSecurity Version 2.2",
+      "excerpt_sha256": "beca24bb9e45a66d6a3aadae18bea9e195754a982963433d4631185499b353e4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1301",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 22870,
+      "end_line": 22885,
+      "source_label": "Secret key rate in CV-QKD",
+      "excerpt_sha256": "d4cbf38186fa38b622616302889f3146d42ffe79244eca1de4a9d00217deb52d"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0020",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 462,
+      "end_line": 480,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/classical/__init__.py",
+      "excerpt_sha256": "62995ad76d810d1db6d46a5673ced1b0c0ca954559d91373bb5f2475da4168b8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

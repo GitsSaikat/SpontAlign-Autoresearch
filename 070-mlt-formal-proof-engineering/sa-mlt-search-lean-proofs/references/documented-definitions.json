@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-search-lean-proofs",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pantograph-0006",
+      "source_sha256": "64558cf223e995e7002df22c916176320f7b4432f6e6540f56e6e59307926484",
+      "start_line": 409,
+      "end_line": 888,
+      "url": "https://github.com/leanprover/Pantograph/blob/0789692d65e365c027d171074bf747f1d40328d0/Pantograph/Protocol.lean",
+      "title": "Pantograph/Protocol.lean",
+      "file": "pantograph.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "aesop-0001",
+      "source_sha256": "5a106ba44e03e13814fbabe676acd96695c7a5507683a873d1fb984d29338a72",
+      "start_line": 27,
+      "end_line": 993,
+      "url": "https://github.com/leanprover-community/aesop/blob/7d11bfa88558f8d3d90afdf6bd877ed70001498d/README.md",
+      "title": "README.md",
+      "file": "aesop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lean-0003",
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "start_line": 2593,
+      "end_line": 3523,
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Quantifiers-and-Equality/",
+      "title": "https://lean-lang.org/theorem_proving_in_lean4/Quantifiers-and-Equality/",
+      "file": "lean.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

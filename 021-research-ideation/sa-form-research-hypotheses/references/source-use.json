@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "skill": "sa-form-research-hypotheses",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "003891cb2b68d7f5a25c10bfee5781a0d02d6d719f8b721c01ed6c0f205dc49e"
+    },
+    {
+      "source_id": "botorch:29",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/botorch.txt",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 1,
+      "end_line": 86,
+      "source_label": "docs/objectives.md",
+      "excerpt_sha256": "9767c04a42b32871fb32a25b14ac9c82a39f87e621ebdedf4fa4f9db649b6a35",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "botorch:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/botorch.txt",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 893,
+      "end_line": 1079,
+      "source_label": "docs/acquisition.md",
+      "excerpt_sha256": "f14485568d30570ecd25dd11bd430386c43a0a33121742d7d20310514ef8712e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gpytorch:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/gpytorch.txt",
+      "source_sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "start_line": 9950,
+      "end_line": 10646,
+      "source_label": "gpytorch/kernels/kernel.py",
+      "excerpt_sha256": "cca2fd09d7babe702652192a957f68c7a461496147552316140dfce505ffa07a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

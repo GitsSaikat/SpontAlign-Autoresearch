@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Kafka offsets and rebalances"
+  short_description: "Manage Kafka offsets and rebalances"
+  default_prompt: "Use $sa-de-manage-kafka-offsets to consume events with a source-to-sink checkpoint policy that supports safe replay."

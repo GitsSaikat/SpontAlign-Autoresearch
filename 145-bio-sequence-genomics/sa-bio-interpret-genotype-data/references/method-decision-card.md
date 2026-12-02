@@ -1,0 +1,3 @@
+# Scientific decision card: Sequences and coordinates
+
+Record reference accession/assembly, alphabet, genetic code, strand, ploidy and missing calls. Test a one-base interval, empty/boundary interval, reverse strand, spliced feature and multiallelic site. Coordinate systems can be zero-based half-open or one-based closed; convert explicitly and preserve originals. VCF position and a Python slicing index need not mean the same thing. Alignment scoring and ambiguity conventions affect similarity. Homology and transferred annotations do not establish conserved function. Pysam/cyvcf2 interfaces share htslib provenance; two wrappers are not independent biological evidence.

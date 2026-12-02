@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-compare-protocol-trust",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0179",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2408,
+      "end_line": 2480,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/quantum/bbm92.py",
+      "excerpt_sha256": "120b5fa8344d7a4f1ad5a29863dd1dbefbbdb189b1ce3786c721d1d33466a780",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0173",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2300,
+      "end_line": 2340,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/quantum/bb84_single_photon.py",
+      "excerpt_sha256": "5fd2a9cd51b675dc319b0d11fa729547b1b3bb1e7ffe42c82d57eadf1f48ccae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0151",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1899,
+      "end_line": 2001,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/quantum/bb84.py",
+      "excerpt_sha256": "b462929b7076fcbce906c4a849bf66dcf21cf77a84035057afbfedbaa2e33a63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0023",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1206,
+      "end_line": 1418,
+      "source_label": "3.2.7 Key Rate Modules",
+      "excerpt_sha256": "805dcecca0cabba5fd9b463499436ad4672344c6dcd4663e6104766d9685bf5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1302",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 22886,
+      "end_line": 22889,
+      "source_label": "Link between parameters estimation and secret key rate calculations",
+      "excerpt_sha256": "f27c7b961e09bdc73f6bb16f78bc03669bce36c66db73610fe259a040d2c2d57",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0460",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 8573,
+      "end_line": 8577,
+      "source_label": "EntanglementSwappingB.create(cls, owner: Node, name: str, hold_memo: Memory, **kwargs) -> 'EntanglementSwappingB'",
+      "excerpt_sha256": "14e07346896b340b78eb9bbde2dd35326e29a116457a612e23e9e1693ab69846"
+    },
+    {
+      "source_id": "sequence-0224",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 4487,
+      "end_line": 4492,
+      "source_label": "Two Node Entanglement Distribution",
+      "excerpt_sha256": "e9ae6711bf8894d81cc64a8910bb5bb9edb6ae848c42ad03f4380946d5f536b5"
+    }
+  ]
+}

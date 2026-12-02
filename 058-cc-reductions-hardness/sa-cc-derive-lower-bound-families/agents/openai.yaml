@@ -1,0 +1,4 @@
+interface:
+  display_name: "Derive model-specific lower bounds"
+  short_description: "Derive model-specific lower bounds"
+  default_prompt: "Use $sa-cc-derive-lower-bound-families to construct and validate lower-bound arguments for a precisely stated computation model."

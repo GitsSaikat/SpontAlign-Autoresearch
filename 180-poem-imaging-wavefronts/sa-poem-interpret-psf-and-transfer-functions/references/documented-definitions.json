@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "prysm:4",
+      "url": "https://prysm.readthedocs.io/en/latest/tutorials/First%20Diffraction%20Model.html",
+      "file": "prysm.txt",
+      "source_sha256": "d90a7c36b736574d6ab35ba46e716063b548c1b8294ced6dd110ad332cb2ff10",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "prysm:3",
+      "url": "https://prysm.readthedocs.io/en/latest/api/otf.html",
+      "file": "prysm.txt",
+      "source_sha256": "d90a7c36b736574d6ab35ba46e716063b548c1b8294ced6dd110ad332cb2ff10",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "poppy:2",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/fresnel.html",
+      "file": "poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "poppy:3",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/api/poppy.FresnelOpticalSystem.html",
+      "file": "poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

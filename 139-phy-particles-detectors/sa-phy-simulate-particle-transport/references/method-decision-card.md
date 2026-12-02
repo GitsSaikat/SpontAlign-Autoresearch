@@ -1,0 +1,3 @@
+# Scientific decision card: Particles and detectors
+
+Define geometry, material, physics list, incident distribution, cuts and random streams. Check energy/momentum accounting with escaped and deposited components. Historical reference outputs are fixtures, not new execution evidence. Separate generated truth, transport, detector response, reconstruction and selection. Preserve ragged event boundaries and event identities. Weighted, signed and correlated events need an explicit variance/likelihood model rather than automatic Poisson counts. Fit nuisance parameters and backgrounds, audit selection and look-elsewhere effects, and test signal models with independent detector/calibration evidence.

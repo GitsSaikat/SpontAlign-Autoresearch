@@ -1,0 +1,48 @@
+✔ every seed name and old path resolve to the documented renamed skill (130.54296ms)
+✔ dry run validates source but creates no destination (48.331571ms)
+✔ install, idempotent update, and uninstall preserve unrelated files (108.512137ms)
+✔ locally modified files block both update and uninstall without data loss (44.607988ms)
+✔ unowned same-name directory is never overwritten (1.408998ms)
+✔ batch preflight detects later conflict before installing earlier skills (26.463961ms)
+✔ symlink destinations are refused (1.071173ms)
+✔ tampered ownership cannot traverse outside the target (0.995398ms)
+✔ dangling unowned symlinks are preserved rather than treated as missing (0.961689ms)
+✔ edited release content fails integrity check (34.04779ms)
+✔ CLI rejects unknown options and supports alias selection without network (157.095778ms)
+✔ all registered bundles install, update, and uninstall in an isolated destination (10652.669492ms)
+✔ generated Python bytecode does not block update or enter installed bundles (96.241815ms)
+✔ all previous release selectors resolve after the authorized revision (517.020572ms)
+✔ social-science names and paths resolve and instrument resources install together (113.221863ms)
+✔ every pre-social-science selector retains its exact target (1222.650708ms)
+✔ data-generation names and paths resolve and feature resources install together (119.915834ms)
+✔ every pre-data-generation selector retains its exact target (1334.008395ms)
+✔ economics selectors resolve and standalone policy resources install together (98.36367ms)
+✔ every pre-economics selector retains its exact target (1500.57276ms)
+✔ finance selectors resolve and institutional policy resources install together (100.499252ms)
+✔ every pre-finance selector retains its exact target (1600.562871ms)
+✔ physics selectors resolve and standalone scientific resources install together (112.467596ms)
+✔ every pre-physics selector retains its exact target (1706.284831ms)
+✔ biology selectors resolve and standalone unit-audit resources install together (108.428299ms)
+✔ every pre-biology selector retains its exact target (1776.030046ms)
+✔ chemistry selectors resolve and standalone thermodynamic resources install together (109.948053ms)
+✔ every pre-chemistry selector retains its exact target (1899.067667ms)
+✔ documented operation scopes and exact definitions survive standalone installation (39.446119ms)
+✔ ML/GPU skills install complete versioned source definitions alongside original aliases (52.211573ms)
+✔ agent and security methods preserve old routes and install parallel source scopes (2193.900374ms)
+✔ journal writing preserves prior routes and installs journal gates with evidence templates (2302.946249ms)
+✔ peer-review skills preserve all prior routes and install isolated role packets with original guidance (2251.77655ms)
+✔ photonics methods preserve prior selectors and install evidence scopes and power auditor together (2257.10664ms)
+✔ components manifest partitions all skills into standalone units with valid entry points and guides (4.324434ms)
+✔ installing a standalone component like qml installs only QML skills without core-ml (587.947553ms)
+✔ CLI components and recommend guide agents to minimal units with manual paths (200.732344ms)
+✔ CLI installation failures print actionable manual zero-install fallback instructions (177.644115ms)
+✔ CLI list respects --local without --agents and filters --target by selectors (858.971144ms)
+✔ recommend filters low-score noise for narrow domain queries (5.133233ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37457.173383

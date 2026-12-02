@@ -1,0 +1,4 @@
+interface:
+  display_name: "Serve models with TensorRT-LLM"
+  short_description: "Serve models with TensorRT-LLM"
+  default_prompt: "Use $sa-serve-tensorrt to Build or configure TensorRT-LLM inference for supported NVIDIA hardware."

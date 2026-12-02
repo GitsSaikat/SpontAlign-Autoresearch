@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "name": "chemistry",
+  "version": "1.0.0",
+  "entry_skill": "sa-chem-lead-discovery",
+  "skills": 71,
+  "categories": [
+    {
+      "path": "156-chem-research-design",
+      "title": "Chemical inquiry, ideation and discriminating studies",
+      "skills": [
+        "sa-chem-lead-discovery",
+        "sa-chem-generate-research-ideas",
+        "sa-chem-build-competing-chemical-mechanisms",
+        "sa-chem-design-chemical-studies",
+        "sa-chem-select-chemical-observables",
+        "sa-chem-audit-chemistry-source-support"
+      ]
+    },
+    {
+      "path": "157-chem-identity-data",
+      "title": "Chemical identity, conventions and measurement lineage",
+      "skills": [
+        "sa-chem-define-chemical-systems",
+        "sa-chem-standardize-chemical-structures",
+        "sa-chem-audit-chemical-units",
+        "sa-chem-construct-chemical-datasets",
+        "sa-chem-audit-chemical-measurement-quality",
+        "sa-chem-map-chemical-representations"
+      ]
+    },
+    {
+      "path": "158-chem-quantum-chemistry",
+      "title": "Electronic structure, stationary points and molecular predictions",
+      "skills": [
+        "sa-chem-specify-electronic-states",
+        "sa-chem-choose-electronic-structure-methods",
+        "sa-chem-compute-comparable-chemical-energies",
+        "sa-chem-study-molecular-stationary-points",
+        "sa-chem-interpret-molecular-vibrations",
+        "sa-chem-study-electronic-excitations",
+        "sa-chem-test-quantum-reaction-paths",
+        "sa-chem-assess-semiempirical-models"
+      ]
+    },
+    {
+      "path": "159-chem-atomistic-dynamics",
+      "title": "Atomistic simulation, sampling and molecular interactions",
+      "skills": [
+        "sa-chem-design-chemical-simulations",
+        "sa-chem-parameterize-chemical-models",
+        "sa-chem-verify-chemical-simulation-numerics",
+        "sa-chem-estimate-chemical-trajectory-observables",
+        "sa-chem-test-chemical-interaction-hypotheses",
+        "sa-chem-study-condensed-phase-chemistry"
+      ]
+    },
+    {
+      "path": "160-chem-free-energy",
+      "title": "Free energies, thermodynamic cycles and sampling evidence",
+      "skills": [
+        "sa-chem-design-free-energy-studies",
+        "sa-chem-estimate-free-energy-differences",
+        "sa-chem-audit-free-energy-corrections",
+        "sa-chem-challenge-free-energy-sampling",
+        "sa-chem-compare-computed-chemical-affinities"
+      ]
+    },
+    {
+      "path": "161-chem-thermodynamics",
+      "title": "Chemical thermodynamics, equilibrium and property models",
+      "skills": [
+        "sa-chem-define-thermodynamic-states",
+        "sa-chem-model-chemical-phase-equilibria",
+        "sa-chem-evaluate-chemical-property-models",
+        "sa-chem-study-chemical-speciation",
+        "sa-chem-audit-thermodynamic-consistency",
+        "sa-chem-infer-chemical-thermodynamic-parameters"
+      ]
+    },
+    {
+      "path": "162-chem-kinetics-mechanisms",
+      "title": "Reaction kinetics, catalytic hypotheses and transport",
+      "skills": [
+        "sa-chem-construct-chemical-kinetic-models",
+        "sa-chem-infer-chemical-rate-parameters",
+        "sa-chem-separate-reaction-and-transport",
+        "sa-chem-test-catalytic-mechanisms",
+        "sa-chem-analyze-chemical-reactor-models",
+        "sa-chem-challenge-kinetic-explanations"
+      ]
+    },
+    {
+      "path": "163-chem-materials-chemistry",
+      "title": "Solid-state, interfacial and diffraction-based chemistry",
+      "skills": [
+        "sa-chem-define-crystalline-chemical-models",
+        "sa-chem-study-solid-state-electronic-structure",
+        "sa-chem-compare-material-phase-stability",
+        "sa-chem-study-lattice-vibrations",
+        "sa-chem-interpret-chemical-diffraction",
+        "sa-chem-study-chemical-interfaces"
+      ]
+    },
+    {
+      "path": "164-chem-analytical-chemistry",
+      "title": "Spectroscopic identification, calibration and chemical quantification",
+      "skills": [
+        "sa-chem-process-chemical-spectra",
+        "sa-chem-interpret-nmr-evidence",
+        "sa-chem-interpret-mass-spectra",
+        "sa-chem-quantify-chemical-analytes",
+        "sa-chem-compare-chemical-structure-hypotheses",
+        "sa-chem-challenge-analytical-discoveries"
+      ]
+    },
+    {
+      "path": "165-chem-electrochemistry",
+      "title": "Electrochemical models, impedance and battery science",
+      "skills": [
+        "sa-chem-define-electrochemical-conventions",
+        "sa-chem-interpret-electrochemical-impedance",
+        "sa-chem-study-battery-models",
+        "sa-chem-infer-electrochemical-parameters",
+        "sa-chem-test-electrochemical-mechanisms"
+      ]
+    },
+    {
+      "path": "166-chem-chemical-learning",
+      "title": "Chemical prediction, optimization and prospective selection",
+      "skills": [
+        "sa-chem-build-chemical-predictors",
+        "sa-chem-evaluate-chemical-generalization",
+        "sa-chem-design-chemical-optimization",
+        "sa-chem-challenge-chemical-model-explanations",
+        "sa-chem-evaluate-chemical-candidate-impact"
+      ]
+    },
+    {
+      "path": "167-chem-validation-discovery",
+      "title": "Chemical verification, replication and discovery confirmation",
+      "skills": [
+        "sa-chem-verify-chemical-reference-cases",
+        "sa-chem-challenge-chemical-findings",
+        "sa-chem-design-orthogonal-chemical-validation",
+        "sa-chem-replicate-chemical-studies",
+        "sa-chem-confirm-chemical-discoveries",
+        "sa-chem-audit-chemical-discovery-evidence"
+      ]
+    }
+  ],
+  "source_manifest": "sources/chemistry/manifest.json",
+  "purpose": "Autonomous chemical inquiry through explicit states/conventions, rival mechanisms, quantitative predictions, verified calculation, calibrated evidence and independent confirmation."
+}

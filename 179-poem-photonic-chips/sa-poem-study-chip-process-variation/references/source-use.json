@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-chip-process-variation",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "sax:2",
+      "role": "definition",
+      "use_for": "study chip process and wavelength variation",
+      "source_file": "sources/photonics/sax.txt",
+      "source_sha256": "2970ff3978cba18c1f6ee11d5c2d2ce77439be815f0fae6405cdb4063ba00053",
+      "start_line": 224,
+      "end_line": 578,
+      "source_label": "neff dispersion - sax",
+      "excerpt_sha256": "d26cf136a9ef26c24b18485f6362c4d01b0744c2e48196b9442ca0e000a760d1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sax:3",
+      "role": "definition",
+      "use_for": "study chip process and wavelength variation",
+      "source_file": "sources/photonics/sax.txt",
+      "source_sha256": "2970ff3978cba18c1f6ee11d5c2d2ce77439be815f0fae6405cdb4063ba00053",
+      "start_line": 1,
+      "end_line": 223,
+      "source_label": "surface models - sax",
+      "excerpt_sha256": "b081d8dede9bd91b9aa51074c57b224af7355e8b3d71dbfe60007c204c8eecf4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phidl:3",
+      "role": "definition",
+      "use_for": "study chip process and wavelength variation",
+      "source_file": "sources/photonics/phidl.txt",
+      "source_sha256": "312ceadca55598bb9cb8724359156ff8572f45ecd269d2319dff7563c39cc219",
+      "start_line": 1,
+      "end_line": 1712,
+      "source_label": "Geometry library — PHIDL  documentation",
+      "excerpt_sha256": "9963bd99c532a263c33ab4da36e028d339df24164d1193e0a93bf35918ea9899",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidy3d:4",
+      "role": "definition",
+      "use_for": "study chip process and wavelength variation",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 1198,
+      "end_line": 2032,
+      "source_label": "Inverse design optimization of a waveguide taper — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "6c66ce47ab51e1abe2bef442b2ecddd215778bad028a6abe3de0aebd850b6ae1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

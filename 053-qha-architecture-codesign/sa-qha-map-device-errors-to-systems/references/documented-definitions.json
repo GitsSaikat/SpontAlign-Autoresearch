@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-map-device-errors-to-systems",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scqubits-0207",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19381,
+      "end_line": 19424,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/noise/depolarization.html",
+      "title": "Flux-bias line noise",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0004",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 503,
+      "end_line": 936,
+      "url": "https://qutip.readthedocs.io/en/stable/apidoc/apidoc.html",
+      "title": "API documentation",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0204",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19243,
+      "end_line": 19287,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/noise/depolarization.html",
+      "title": "Capacitive noise",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0240",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 19180,
+      "end_line": 19228,
+      "url": "https://docs.nanoacademic.com/qtcad/practical_application/GaAs_gated/8-noise/",
+      "title": "8.4. Simulation without noise",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0346",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 22581,
+      "end_line": 22597,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-bloch-redfield.html",
+      "title": "Introduction",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

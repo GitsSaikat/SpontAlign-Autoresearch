@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distill models with grounded evaluation"
+  short_description: "Distill models with grounded evaluation"
+  default_prompt: "Use $sa-distill-models to Train or evaluate a student model using teacher supervision."

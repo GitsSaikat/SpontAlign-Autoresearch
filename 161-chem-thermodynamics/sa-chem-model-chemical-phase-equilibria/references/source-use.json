@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-model-chemical-phase-equilibria",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "thermo:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 102,
+      "end_line": 1109,
+      "source_label": "thermo/flash/flash_vl.py",
+      "excerpt_sha256": "b1c836e3cbae34ab25813b81b7f78fffb6ffb3ca66e5990502dfc75b3226a857",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 5922,
+      "end_line": 16787,
+      "source_label": "thermo/eos.py",
+      "excerpt_sha256": "66b8e8119ecafd34921ba4f24a21f05f45d58ee3e534ae15830695811ce44c24",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "coolprop:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/coolprop.txt",
+      "source_sha256": "ef618c58a82af56fa62706bc570905abc9048f39d3467e0a970cee673b6cae2e",
+      "start_line": 2376,
+      "end_line": 2391,
+      "source_label": "include/PhaseEnvelope.h",
+      "excerpt_sha256": "6e27da7318ca47475827cc3b25f76b93d47ecf324ec53098fa5226f461a39ae2"
+    },
+    {
+      "source_id": "coolprop:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/coolprop.txt",
+      "source_sha256": "ef618c58a82af56fa62706bc570905abc9048f39d3467e0a970cee673b6cae2e",
+      "start_line": 1578,
+      "end_line": 2116,
+      "source_label": "Web/fluid_properties/Mixtures.rst",
+      "excerpt_sha256": "9386af0ae122f648696eaf069f2b61d75ef7fb74f114757c17378203da31a550",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

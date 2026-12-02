@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-lattice-vibrations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "phonopy:25",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/phonopy.txt",
+      "source_sha256": "b9dd59ccfa67111ccb5ca00117d470a9d3aaa463514b456498899ac3222fe468",
+      "start_line": 2601,
+      "end_line": 2792,
+      "source_label": "example/SiO2-CP2K-xyz/gen_supercell_xyz.py",
+      "excerpt_sha256": "98521b9d2bfad9be8637a083d3b0285e9bdefddf6bfbb938a5e5df6cc3726e76",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phonopy:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/phonopy.txt",
+      "source_sha256": "b9dd59ccfa67111ccb5ca00117d470a9d3aaa463514b456498899ac3222fe468",
+      "start_line": 3395,
+      "end_line": 4560,
+      "source_label": "example/Si-QE/supercell-001.out",
+      "excerpt_sha256": "3d7b7aaa95182db31097e6e594583a3c0adbfca8c3d965f050922a9de4cf855c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantum_espresso:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/quantum_espresso.txt",
+      "source_sha256": "2f4620bfad82f1a33b6dc8d8d2ccfd785a444a9e1516cdc24f71e43ffdf3ff77",
+      "start_line": 353,
+      "end_line": 6061,
+      "source_label": "PW/Doc/INPUT_PW.def",
+      "excerpt_sha256": "d47e078af595652b1c8ad175208e1db54539ace1b8103e42e96af79c1274284d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantum_espresso:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/quantum_espresso.txt",
+      "source_sha256": "2f4620bfad82f1a33b6dc8d8d2ccfd785a444a9e1516cdc24f71e43ffdf3ff77",
+      "start_line": 6062,
+      "end_line": 6988,
+      "source_label": "PHonon/Doc/INPUT_PH.def",
+      "excerpt_sha256": "8ca8e973035c33a2b18f0641ad396834219a43968f85dd11da9935928e1d5e29",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cp2k:22",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cp2k.txt",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 4428,
+      "end_line": 4807,
+      "source_label": "docs/methods/sampling/molecular_dynamics.md",
+      "excerpt_sha256": "eeabb2e4463cc5f187a8a40d6d52386db31e340f25a97c47483ed09990e2612c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cp2k:35",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cp2k.txt",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 1608,
+      "end_line": 1876,
+      "source_label": "docs/methods/dft/hartree-fock/ri_kpoints.md",
+      "excerpt_sha256": "44ce0cd34fb76d90f0ba41c8647df9a358392e49fad73be42db733188169ae79",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

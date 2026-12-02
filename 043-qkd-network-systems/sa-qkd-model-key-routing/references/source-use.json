@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-model-key-routing",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qkdnetsim-0058",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1575,
+      "end_line": 1621,
+      "source_label": "Key Relay Function",
+      "excerpt_sha256": "f12b8800a9869cac0737fa0591909080fbc777fa0fe20567f0421798f5f8d2f0"
+    },
+    {
+      "source_id": "qkdnetsim-0053",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1423,
+      "end_line": 1548,
+      "source_label": "Key-Supply Interfaces",
+      "excerpt_sha256": "2228162738b50169f6cff696e9dc18031cdcaff23d66b1ef4e9a2adfc02e2138"
+    },
+    {
+      "source_id": "qkdnetsim-0044",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1134,
+      "end_line": 1198,
+      "source_label": "doc/figures/pdfs/sim-key-relay.pdf",
+      "excerpt_sha256": "f916cc9b719940777ed5110ae2cb8379eb997b63f532f2986575fbd642029231",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0414",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 8028,
+      "end_line": 8042,
+      "source_label": "BBPSSW_BDS.purification_res(self) -> tuple[float, npt.NDArray]",
+      "excerpt_sha256": "ae582b9cfaeb317fa6e2fc519d3ba2120bfcb2e960de2087fff8a838c954fd38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0157",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 3690,
+      "end_line": 3720,
+      "source_label": "Helper classes",
+      "excerpt_sha256": "88ba4817f60bbdc71f806a936526f131a9cca9e7050f007d46c2bd0078b4a8bd"
+    }
+  ]
+}

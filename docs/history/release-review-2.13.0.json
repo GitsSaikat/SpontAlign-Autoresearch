@@ -1,0 +1,34 @@
+{
+  "release": "SpontAlign-Autoresearch 2.13.0",
+  "date": "2026-11-06",
+  "skills": 803,
+  "categories": 143,
+  "physics_skills": 70,
+  "physics_categories": 12,
+  "previous_entry_documents_unchanged": 733,
+  "source_collections_preserved": 53,
+  "source_sections": 1568,
+  "native_files_verified": 159,
+  "exact_excerpts": 379,
+  "structural_and_domain_validators": {
+    "passed": 13,
+    "failed": 0
+  },
+  "installer_tests": {
+    "passed": 24,
+    "failed": 0
+  },
+  "helper_tests": {
+    "run": 75,
+    "passed": 74,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Optional Stim/PyMatching backend unavailable"
+  },
+  "task_applications": {
+    "cavity_numerical_study": "passed bounded response review",
+    "conductivity_experimental_ideation": "passed bounded response review"
+  },
+  "resolved_initial_failure": "Finance native inventory found a non-manifest temporary file absent from both original source and baseline release ZIPs. Removed only that extra file; all original bytes retained. Full validator chain subsequently passed.",
+  "evidence_scope": "Source/native fidelity, repository structure/integrity, selectors, isolated local installer lifecycle, existing helper regressions and two context-isolated fictional task applications. No physics-package execution, actual apparatus operation, empirical confirmation or proven autonomous discovery capability. Cross-platform CI configured, not remotely executed."
+}

@@ -1,0 +1,74 @@
+{
+  "source_pins": {
+    "litellm": [
+      {
+        "component": "main",
+        "repository": "https://github.com/BerriAI/litellm.git",
+        "commit": "0057804dca663cb751cf66a2bd08348d88c79af3",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "1.110.0",
+        "declared_versions": {
+          "package.json": null,
+          "pyproject.toml": "1.110.0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:16.685143+00:00",
+        "package_metadata": {
+          "package.json": {
+            "path": "package.json",
+            "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/package.json",
+            "component": "main",
+            "sha256": "7173bbe6207c6cf7d4d789d9732a8c1261fa79213016a283d41f877d24b1a661",
+            "git_object_id": "be91e4170abf5d0d4d5e5a8724d1c11d1c13bd3a",
+            "retrieved_at": "2026-11-06T20:26:18.511477+00:00",
+            "original": "originals/litellm/main/package.json",
+            "content_status": "external_reference_only"
+          },
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/pyproject.toml",
+            "component": "main",
+            "sha256": "96846f5f74f72f21e80abb7812c38432424e2b09e8b07e045bd231b4192851b7",
+            "git_object_id": "02834f604d2fbfb9546406a9852f6ec9f12a4f69",
+            "retrieved_at": "2026-11-06T20:26:18.525130+00:00",
+            "original": "originals/litellm/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "litellm": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/LICENSE",
+        "component": "main",
+        "sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+        "git_object_id": "3bfef5bae9b48c334acf426d5b7f21bc1913aab9",
+        "retrieved_at": "2026-11-06T20:26:18.471354+00:00",
+        "original": "originals/litellm/main/LICENSE"
+      },
+      {
+        "path": "license_cache.json",
+        "url": "https://github.com/BerriAI/litellm/blob/0057804dca663cb751cf66a2bd08348d88c79af3/license_cache.json",
+        "component": "main",
+        "sha256": "021881e4c63ba353d45efdd10142fed1bf7be94016c10c223337aa1a90d2a02c",
+        "git_object_id": "cd8a54d72a0ff817950e3e7be5b682fca5626407",
+        "retrieved_at": "2026-11-06T20:26:18.495839+00:00",
+        "original": "originals/litellm/main/license_cache.json"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "litellm:1",
+    "litellm:2",
+    "litellm:3",
+    "litellm:6",
+    "litellm:8",
+    "litellm:9"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

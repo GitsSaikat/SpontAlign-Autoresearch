@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solve and validate cost recurrences"
+  short_description: "Solve and validate cost recurrences"
+  default_prompt: "Use $sa-cc-solve-cost-recurrences to derive asymptotic bounds from a recurrence justified by algorithm semantics."

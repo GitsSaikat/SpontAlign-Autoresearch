@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate dialogue and preference datasets"
+  short_description: "Generate dialogue and preference datasets"
+  default_prompt: "Use $sa-dgv-generate-dialogues-and-preferences to construct dialogue and preference examples with explicit quality criteria."

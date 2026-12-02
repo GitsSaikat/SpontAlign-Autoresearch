@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-study-nonresponse-and-attrition",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "40ddecb5170c62e6bf527f7a574bddc6c33cdb6695d283ed8c0a050ab7404841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_label": "man/calibrate.Rd",
+      "excerpt_sha256": "30a473af9bc05f4fbad593a9d925ba135b17ece7d94f0620b99aedc8ea44126e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WeightIt-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/WeightIt.txt",
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "start_line": 1260,
+      "end_line": 1526,
+      "source_label": "man/weightitMSM.Rd",
+      "excerpt_sha256": "d1297b76030891411c58ec586608c40f57570f658de332fb4ecc8495e2b9bd58",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "WeightIt-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/WeightIt.txt",
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "start_line": 1536,
+      "end_line": 1944,
+      "source_label": "vignettes/WeightIt.Rmd",
+      "excerpt_sha256": "49c8cba9b02fb80ac22594cbf9d9050a4c2c33fd20c5cd4e540a00d3daf8a574",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mice-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mice.txt",
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "start_line": 670,
+      "end_line": 1173,
+      "source_label": "man/mice.Rd",
+      "excerpt_sha256": "af17796ca8eaee3f909970d9b3cc927defec586ea20d4e3ff17fc4a7cf614e64",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mice-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mice.txt",
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "start_line": 1577,
+      "end_line": 1992,
+      "source_label": "man/stripplot.mids.Rd",
+      "excerpt_sha256": "0b2bc8442fe8d9aa151dc9b8cfdadc58397bc20f2c9d1ca45765843623b8c4ba",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

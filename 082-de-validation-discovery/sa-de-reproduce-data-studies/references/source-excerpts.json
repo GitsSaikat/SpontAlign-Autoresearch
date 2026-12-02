@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dask-0001",
+      "file": "dask.txt",
+      "title": "docs/source/best-practices.rst",
+      "url": "https://github.com/dask/dask/blob/6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30/docs/source/best-practices.rst",
+      "reported_payload_sha256": "f2f67f8d9fb528f56852045345648312ef9d52153ba621cf67b7a096edd084d6",
+      "commit": "6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30",
+      "exported": "2026-11-04T18:11:50.709273+00:00",
+      "start_line": 21,
+      "end_line": 395,
+      "source_sha256": "2f56dddab3f201f22dd1142f79f643c3589c088a17a271d896b7e689576803d2",
+      "excerpt_start_line": 21,
+      "excerpt_end_line": 56,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dagster-0005",
+      "file": "dagster.txt",
+      "title": "docs/docs/examples/best-practices/partitions-vs-config.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/examples/best-practices/partitions-vs-config.md",
+      "reported_payload_sha256": "2e679e7b17892b39857d702c2c210dc8b2f5b7ceed6b6c000e794df1571c49cb",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 384,
+      "end_line": 464,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 384,
+      "excerpt_end_line": 419,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyspark-0006",
+      "file": "pyspark.txt",
+      "title": "docs/streaming/apis-on-dataframes-and-datasets.md",
+      "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/streaming/apis-on-dataframes-and-datasets.md",
+      "reported_payload_sha256": "bc5e178294b63cd82391446feda2d3297e2f0cfdeb72cf15d6be4cb208d6f5ba",
+      "commit": "668ef05db4b178cfb939d4362b87120429d5b386",
+      "exported": "2026-11-04T18:11:35.324101+00:00",
+      "start_line": 2706,
+      "end_line": 6306,
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "excerpt_start_line": 2737,
+      "excerpt_end_line": 2772,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

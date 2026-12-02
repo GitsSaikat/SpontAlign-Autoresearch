@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-compare-community-diversity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_bio:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 379,
+      "end_line": 392,
+      "source_label": "doc/source/diversity.rst",
+      "excerpt_sha256": "8c6a12ffbe2bf91c7bcf283a8d70219b97619fc23225894c24c94f19589924e7"
+    },
+    {
+      "source_id": "scikit_bio:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 854,
+      "end_line": 1086,
+      "source_label": "skbio/diversity/_phylogenetic.pyx",
+      "excerpt_sha256": "f522dec62b98059dbeace555a298d8be0928fecb045a329edd0cf2f662cb40e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phyloseq:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 1736,
+      "end_line": 2336,
+      "source_label": "vignettes/phyloseq-FAQ.Rmd",
+      "excerpt_sha256": "81358b4fc27531b8c351628c6cd51a50a4885ea587f5ef19a6b938ebd8aa43a1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phyloseq:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 29,
+      "end_line": 556,
+      "source_label": "vignettes/phyloseq-analysis.Rmd",
+      "excerpt_sha256": "92106ea734cd5b966ab418a1b17c29ba0e6c22f24bd433d368e7de18b10293f3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

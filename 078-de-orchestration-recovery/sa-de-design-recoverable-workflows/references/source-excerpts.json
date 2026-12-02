@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dagster-0008",
+      "file": "dagster.txt",
+      "title": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+      "reported_payload_sha256": "2e3075bd37fe4d04adc60674bfb15115e6f7eca2dfe682385178e35ba9ba08ac",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 730,
+      "end_line": 817,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 730,
+      "excerpt_end_line": 765,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "airflow-0003",
+      "file": "airflow.txt",
+      "title": "airflow-core/docs/core-concepts/tasks.rst",
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/tasks.rst",
+      "reported_payload_sha256": "e9f454fbdfd156a7206a8ac76a1740ad0accb585270558cd26d9a4b56f938e96",
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "exported": "2026-11-04T18:11:31.123174+00:00",
+      "start_line": 1173,
+      "end_line": 1728,
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "excerpt_start_line": 1268,
+      "excerpt_end_line": 1303,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

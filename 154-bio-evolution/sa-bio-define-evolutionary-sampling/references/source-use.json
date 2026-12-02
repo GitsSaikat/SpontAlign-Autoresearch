@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-define-evolutionary-sampling",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "biopython:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 8803,
+      "end_line": 9730,
+      "source_label": "Doc/Tutorial/chapter_phylo.rst",
+      "excerpt_sha256": "51125efff81b5e2730da5f1582ad059b3d63245376b5270bd7452792d155d14d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biopython:15",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 4056,
+      "end_line": 4173,
+      "source_label": "Doc/Tutorial/chapter_popgen.rst",
+      "excerpt_sha256": "be849b95d23f2eb8f115d254a48c0b73a7c88b914201c3837bc3784844943633"
+    },
+    {
+      "source_id": "scikit_bio:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 365,
+      "end_line": 378,
+      "source_label": "doc/source/sequence.rst",
+      "excerpt_sha256": "e2ef460ad2ce3c53aee973970f1fc69fd10ff2165d610fe259dc539bb945b164"
+    },
+    {
+      "source_id": "scikit_bio:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 379,
+      "end_line": 392,
+      "source_label": "doc/source/diversity.rst",
+      "excerpt_sha256": "8c6a12ffbe2bf91c7bcf283a8d70219b97619fc23225894c24c94f19589924e7"
+    },
+    {
+      "source_id": "tskit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 37,
+      "end_line": 972,
+      "source_label": "docs/metadata.md",
+      "excerpt_sha256": "1826e12449c630a2ed929f8e93147c4465a2f87ecd2c1e155be29e3431584968",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tskit:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 973,
+      "end_line": 1198,
+      "source_label": "python/tskit/metadata_schema.schema.json",
+      "excerpt_sha256": "eaa98b9575fd82cf185e492b3e654571715fbafc864fa87fc89eb0530653c5d8"
+    }
+  ]
+}

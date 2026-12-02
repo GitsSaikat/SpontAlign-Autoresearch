@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure text diversity and coverage"
+  short_description: "Measure text diversity and coverage"
+  default_prompt: "Use $sa-dgv-measure-text-diversity-and-coverage to evaluate whether generated text covers the intended task distribution."

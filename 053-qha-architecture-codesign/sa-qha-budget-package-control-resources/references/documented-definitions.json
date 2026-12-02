@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-budget-package-control-resources",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "gdsfactory-1816",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 41561,
+      "end_line": 41953,
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/09_pdk_import/",
+      "title": "Add ports from pins",
+      "file": "gdsfactory.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyepr-0210",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11605,
+      "end_line": 11662,
+      "url": "https://pyepr-docs.readthedocs.io/en/latest/_tutorial_notebooks/Tutorial%206.%20EPR%20without%20HFSS%20%E2%80%94%20purely%20numerical%20workflow.html",
+      "title": "2 \u2014 Transmon coupled to a readout resonator",
+      "file": "pyepr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

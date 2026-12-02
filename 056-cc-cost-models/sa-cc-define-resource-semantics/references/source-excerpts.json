@@ -1,0 +1,36 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "isabelle_hol-0002",
+      "file": "isabelle_hol.txt",
+      "title": "NREST theory and cost-model definitions",
+      "url": "https://isa-afp.org/browser_info/current/AFP/NREST/NREST.html",
+      "upstream_payload_sha256": "3bea8092841e8f2138bed008ed64a00416a6cac4f0e0ff932abc293453dd1a8d",
+      "collected": "2026-11-04T15:07:45.832328+00:00",
+      "start_line": 61,
+      "end_line": 1603,
+      "source_sha256": "1170a22ad84c889df1a90689cff4c91e0fc6b1befe615f625c41cdb5cfd3353e",
+      "excerpt_start_line": 61,
+      "excerpt_end_line": 96,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "koat-0001",
+      "file": "koat.txt",
+      "title": "README.md",
+      "url": "https://github.com/aprove-developers/KoAT2-Releases/blob/8f727b94725d8fe23fc867f5560de4cbb5d73bdf/README.md",
+      "upstream_payload_sha256": "3ac66e96d844278f3727ea429c8e02271763e59d21ecdca10a03efa24c30c50c",
+      "collected": "2026-11-04T15:07:45.832724+00:00",
+      "start_line": 19,
+      "end_line": 123,
+      "source_sha256": "ae641cd791ed0593ad2848877087cf4acfa2f4653c77a67f1c776c0f72f09d48",
+      "excerpt_start_line": 105,
+      "excerpt_end_line": 123,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

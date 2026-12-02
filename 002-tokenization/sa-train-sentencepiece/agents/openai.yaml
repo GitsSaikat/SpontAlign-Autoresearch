@@ -1,0 +1,4 @@
+interface:
+  display_name: "Train SentencePiece models"
+  short_description: "Train SentencePiece models"
+  default_prompt: "Use $sa-train-sentencepiece to Train or validate a SentencePiece vocabulary for raw or multilingual text."

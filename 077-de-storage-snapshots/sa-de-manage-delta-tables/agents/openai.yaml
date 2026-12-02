@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Delta research tables"
+  short_description: "Manage Delta research tables"
+  default_prompt: "Use $sa-de-manage-delta-tables to apply supported Delta table operations with explicit version retention and concurrency semantics."

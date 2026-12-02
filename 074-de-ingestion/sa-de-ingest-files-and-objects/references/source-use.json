@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-ingest-files-and-objects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "fsspec-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/fsspec.txt",
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "start_line": 21,
+      "end_line": 493,
+      "source_label": "docs/source/features.rst",
+      "excerpt_sha256": "6915eb82defdf01596e8ea161d87eae5b6661f794547b98bc2d742e3d57dd4b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyarrow.txt",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 1590,
+      "end_line": 2460,
+      "source_label": "docs/source/python/dataset.rst",
+      "excerpt_sha256": "626d2bc82f07664f7798870502ba8ceb5889ffafeb3784a11a429bff9e5d8050",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

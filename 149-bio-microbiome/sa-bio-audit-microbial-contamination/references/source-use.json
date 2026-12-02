@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-microbial-contamination",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "phyloseq:17",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 669,
+      "end_line": 714,
+      "source_label": "man/filterfun_sample.Rd",
+      "excerpt_sha256": "63fe494c39191f2ec0db3ff3d244a27de46a86719973224328a8fd53c93e01a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phyloseq:16",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 629,
+      "end_line": 668,
+      "source_label": "man/sample_sums.Rd",
+      "excerpt_sha256": "3a3d593d77dd4897122ff93989bb4402660b249cc049200294324d3bbd880a5a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dada2:16",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/dada2.txt",
+      "source_sha256": "d47b284e0da66210b0f13c854718c85aeb2892fdbe54ca79a64098281aeeeaa5",
+      "start_line": 757,
+      "end_line": 833,
+      "source_label": "man/mergeSequenceTables.Rd",
+      "excerpt_sha256": "2aef19510a53432cb89af0ba9d4a2d0f8259d0d8a8b1d3a0c5f6b19781f5119d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dada2:12",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/dada2.txt",
+      "source_sha256": "d47b284e0da66210b0f13c854718c85aeb2892fdbe54ca79a64098281aeeeaa5",
+      "start_line": 1292,
+      "end_line": 1429,
+      "source_label": "man/dada.Rd",
+      "excerpt_sha256": "8a3dd4bc7626cc23768273b287664e73a47c5e7f0a9de1f66f00f46faca6eb8f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "339987699ff8c7b7ede93f172a474313def5bba297197ce4573c5ab27f5dc1b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "d2081903272feb3a18c441c46eac0af418f16dc7a09bcb9afc744f236fc07be2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

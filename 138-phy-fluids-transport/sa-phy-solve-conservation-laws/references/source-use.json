@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-conservation-laws",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "clawpack:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/clawpack.txt",
+      "source_sha256": "5b4969c41b716055696ef26696de63ab03094187437e7179a451b8d1c229a8d0",
+      "start_line": 487,
+      "end_line": 740,
+      "source_label": "doc/riemann.rst",
+      "excerpt_sha256": "58acf310dbcb059377bfc0973c04ae5697dcbd567cb6f10b33e696e305976797",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "clawpack:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/clawpack.txt",
+      "source_sha256": "5b4969c41b716055696ef26696de63ab03094187437e7179a451b8d1c229a8d0",
+      "start_line": 741,
+      "end_line": 764,
+      "source_label": "doc/pyclaw/evolve/limiters.rst",
+      "excerpt_sha256": "d8caaa7e2ae9bd54083a6ba23e24eb326a43a7338f669c06abb524090e2dee9a"
+    },
+    {
+      "source_id": "openfoam:42",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 2146,
+      "end_line": 2322,
+      "source_label": "/openfoam/user-guide-v13/boundary-conditions",
+      "excerpt_sha256": "88db3aa7875e01ca1abe6d6a84c1b535efd32234d4bcea2cfd9f66a137535cbb"
+    },
+    {
+      "source_id": "openfoam:46",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 4872,
+      "end_line": 5461,
+      "source_label": "/openfoam/user-guide-v13/derived-boundary-conditions",
+      "excerpt_sha256": "f5d5dc98eec86d0b3563224fe57294f103893cd2779979af52b1ee33f01a7e70",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

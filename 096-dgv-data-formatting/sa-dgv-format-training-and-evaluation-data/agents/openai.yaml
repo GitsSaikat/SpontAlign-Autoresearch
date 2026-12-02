@@ -1,0 +1,4 @@
+interface:
+  display_name: "Format training and evaluation corpora"
+  short_description: "Format training and evaluation corpora"
+  default_prompt: "Use $sa-dgv-format-training-and-evaluation-data to prepare task-specific text and table records with protected evaluation identities."

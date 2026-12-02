@@ -1,0 +1,84 @@
+{
+  "source_pins": {
+    "py_pol": {
+      "requested_url": "https://py-pol.readthedocs.io/en/master/",
+      "resolved_url": "https://py-pol.readthedocs.io/en/master/",
+      "scope": "https://py-pol.readthedocs.io/en/master/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:42.231514+00:00",
+      "reported_versions": [
+        "1.3.0"
+      ]
+    },
+    "pymeasure": {
+      "requested_url": "https://pymeasure.readthedocs.io/en/latest/",
+      "resolved_url": "https://pymeasure.readthedocs.io/en/latest/",
+      "scope": "https://pymeasure.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:15.549008+00:00",
+      "reported_versions": [
+        "0.1.dev560+ge4bdd4a11.d20261030"
+      ]
+    },
+    "pymiesim": {
+      "requested_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "resolved_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "scope": "https://martinpdes.github.io/PyMieSim/docs/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.949891+00:00",
+      "reported_versions": [
+        "6.1.6"
+      ]
+    },
+    "pyscatmech": {
+      "requested_url": "https://pages.nist.gov/pySCATMECH/",
+      "resolved_url": "https://pages.nist.gov/pySCATMECH/",
+      "scope": "https://pages.nist.gov/pySCATMECH/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:45.303884+00:00",
+      "reported_versions": [
+        "0.1.10"
+      ]
+    }
+  },
+  "rights_references": {
+    "py_pol": [],
+    "pymeasure": [
+      "https://pymeasure.readthedocs.io/en/latest/about/license.html"
+    ],
+    "pymiesim": [],
+    "pyscatmech": [
+      "https://pages.nist.gov/pySCATMECH/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "py_pol:5",
+      "url": "https://py-pol.readthedocs.io/en/master/source/examples/advanced/Example_4_Light_polarimetry.html",
+      "original_sha256": "2f4bddd3cffbf596d7517d43a812ff66dac4aaead2f2a10568ac3b16c158008f"
+    },
+    {
+      "id": "pyscatmech:7",
+      "url": "https://pages.nist.gov/pySCATMECH/UsingBRDF.html",
+      "original_sha256": "5cb5ccab827e334908cc439cb2b948e1bfb9fe23660815819cff2ea0fed91919"
+    },
+    {
+      "id": "pymiesim:4",
+      "url": "https://martinpdes.github.io/PyMieSim/docs/latest/workflows/parameter_sweeps.html",
+      "original_sha256": "e94bfde24b5f7c13ffaff5ed8a777ec73e3c89cae37d8a3be69cd1839477997f"
+    },
+    {
+      "id": "pymeasure:4",
+      "url": "https://pymeasure.readthedocs.io/en/latest/api/instruments/anritsu/anritsuMS9740A.html",
+      "original_sha256": "1516cb38d4759378fc4b2bf8b525c92f70ecdf010199d2933e3268d1c4f121c8"
+    }
+  ]
+}

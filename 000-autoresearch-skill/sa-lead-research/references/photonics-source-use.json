@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-lead-research",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "meep:2",
+      "role": "definition",
+      "use_for": "Coordinate a bounded research project or resume an existing investigation across disciplines",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 1,
+      "end_line": 45,
+      "source_label": "Units and Nonlinearity - MEEP Documentation",
+      "excerpt_sha256": "affcfa9a20bc5b0a467af74e32348dfb44d298e505416d04434b7bb2bf0e2cdc",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "meep:8",
+      "role": "definition",
+      "use_for": "Coordinate a bounded research project or resume an existing investigation across disciplines",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 742,
+      "end_line": 2078,
+      "source_label": "Tutorial/Mode Decomposition - MEEP Documentation",
+      "excerpt_sha256": "ff698a1bcd16c1de4c3aef463f9f319287418b062c4feedb4ed8ab252d2179d6",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:6",
+      "role": "definition",
+      "use_for": "Coordinate a bounded research project or resume an existing investigation across disciplines",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 318,
+      "end_line": 675,
+      "source_label": "Basic usage of pyElli — pyElli latest documentation",
+      "excerpt_sha256": "a9bd297545d82abce9be80032ecba6a08ebfe56580556c3ce573dc3271ea0163",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "qcodes:3",
+      "role": "definition",
+      "use_for": "Coordinate a bounded research project or resume an existing investigation across disciplines",
+      "source_file": "sources/photonics/qcodes.txt",
+      "source_sha256": "83df87316fc297b92ef5e2c8993d8e9ca953720dc580633a1eab046f3cc7b0c5",
+      "start_line": 563,
+      "end_line": 992,
+      "source_label": "Simple Example of ParameterWithSetpoints - QCoDeS 0.63.0.dev181 documentation",
+      "excerpt_sha256": "89d4d28b6d03d15e1c17a882398beaf1667927685d59f4103cc51a5939c5a2a2",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

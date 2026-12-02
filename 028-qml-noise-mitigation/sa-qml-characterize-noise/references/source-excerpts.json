@@ -1,0 +1,84 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pennylane-0108",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: QNode with AmplitudeDamping channel on default.mixed",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.12.0.md",
+      "start_line": 2730,
+      "end_line": 2750,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 2742,
+      "excerpt_end_line": 2750,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0028",
+      "file": "qiskit_aer.txt",
+      "title": "Noise Model Examples > Example 2: T1/T2 thermal relaxation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 786,
+      "end_line": 793,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 786,
+      "excerpt_end_line": 793,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0030",
+      "file": "qiskit_aer.txt",
+      "title": "Define Thermal Relaxation Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 802,
+      "end_line": 847,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 802,
+      "excerpt_end_line": 847,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0109",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Create NoiseModel with meas_map for readout noise",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.39.0.md",
+      "start_line": 2751,
+      "end_line": 2778,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 2753,
+      "excerpt_end_line": 2778,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0112",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Convert Qiskit noise model to PennyLane NoiseModel",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.38.0.md",
+      "start_line": 2848,
+      "end_line": 2878,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 2852,
+      "excerpt_end_line": 2878,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0027",
+      "file": "qiskit_aer.txt",
+      "title": "Add All-Qubit Quantum Error to Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 766,
+      "end_line": 785,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 766,
+      "excerpt_end_line": 785,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

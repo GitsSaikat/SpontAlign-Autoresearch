@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construct a QKD proof obligation map"
+  short_description: "Construct a QKD proof obligation map"
+  default_prompt: "Use $sa-qkd-construct-security-proof to connect a QKD implementation to a valid security argument and identify missing obligations."

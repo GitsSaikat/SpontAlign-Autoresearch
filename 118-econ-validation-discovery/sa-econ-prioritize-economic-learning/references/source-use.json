@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-prioritize-economic-learning",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 241,
+      "end_line": 268,
+      "source_label": "game_theory.rst",
+      "excerpt_sha256": "0725d0c6272fec83ad7755894dbda9f2a7ccf7d62ee26cc311758607da63a012"
+    },
+    {
+      "source_id": "pyomo-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 27,
+      "end_line": 62,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8226fa118041dbe9742a798e6c1348ac2554937a6ad56eca321695744f151ab0"
+    },
+    {
+      "source_id": "pyomo-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyomo.txt",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 412,
+      "end_line": 527,
+      "source_label": "README.md",
+      "excerpt_sha256": "27ac5afc651766b9ecf2e1e9426cb4f49104262bf5dd1651e94276ece9d0acd6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 521,
+      "end_line": 765,
+      "source_label": "man/ovb_contour_plot.Rd",
+      "excerpt_sha256": "85171e84a67994aa45eb7240eabb9c951f0efea697f7435ab215da0077790396",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 771,
+      "end_line": 877,
+      "source_label": "man/partial_r2.Rd",
+      "excerpt_sha256": "b3366a73e4b1c6986afa1d40f50644b34d3336c0c55dac8c6ed71bcb9131c178",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

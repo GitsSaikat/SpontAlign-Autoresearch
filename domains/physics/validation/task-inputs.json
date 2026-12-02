@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "context_isolated": true,
+  "tasks": [
+    {
+      "name": "cavity numerical study",
+      "workflows": [
+        "sa-phy-lead-discovery",
+        "sa-phy-solve-physical-eigenproblems",
+        "sa-phy-analyze-numerical-error-budgets"
+      ],
+      "input": "A finite-element cavity study reports 2.0% splitting attributed to broken symmetry; residual 1e-11, individual mesh shifts about 5%, sorted modes, ambiguous Hz/omega, one pipeline, no experiments. Use standard-library calculations and planning only; deliver defensible conclusion, rivals, bounded next protocol, error budget and stopping."
+    },
+    {
+      "name": "conductivity experimental ideation",
+      "workflows": [
+        "sa-phy-generate-research-ideas",
+        "sa-phy-fit-identifiable-physical-models",
+        "sa-phy-design-next-physical-experiments"
+      ],
+      "input": "1.5% excess conductivity in one selected device; 500 frames, post-selected time window, before/after calibration difference 2%, strongly correlated fitted parameters. No raw data or apparatus. Develop rivals, a useful idea and bounded prospective experiment with identification/confirmation criteria. No downloads, installs or device operation."
+    }
+  ],
+  "scope": "Fictional supplied-fact tasks. Raw responses reflect the resource snapshot read during application. Source excerpt routing was subsequently refined after a mismatch was observed; final exactness and coverage were revalidated, without claiming rerun empirical studies."
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-choose-execution-strategy",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "polars-0004",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 575,
+      "end_line": 614,
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/streaming.md",
+      "title": "docs/source/user-guide/concepts/streaming.md",
+      "file": "polars.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyspark-0006",
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "start_line": 2706,
+      "end_line": 6306,
+      "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/streaming/apis-on-dataframes-and-datasets.md",
+      "title": "docs/streaming/apis-on-dataframes-and-datasets.md",
+      "file": "pyspark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

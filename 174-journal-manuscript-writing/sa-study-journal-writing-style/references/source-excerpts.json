@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "excerpts": [
+    {
+      "id": "journal-writing:1",
+      "file": "user-ground-rules.txt",
+      "source_path": "User editorial ground rules",
+      "url": "",
+      "start_line": 1,
+      "end_line": 42,
+      "source_sha256": "3e4645767c23009732cb5a8df1808faa9b95d850beea2879a8ad3fd3777cd618",
+      "role": "definition",
+      "excerpt_sha256": "f1fbb18b782534b053775b979f2594eb7900d968338d28458d74c5372d34c060",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "journal-writing:2",
+      "file": "provided-guide-1.txt",
+      "source_path": "Supplied Next-family author-guide example",
+      "url": "",
+      "start_line": 1,
+      "end_line": 284,
+      "source_sha256": "86274bd93f614b96c635d76f67a37fdb043761bf6a3784849111794a08141eb2",
+      "role": "context",
+      "excerpt_sha256": "6abafda3654747de5bf71dc0e2216314b65a91876a85f0c0e4b06df9aa7a2017",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "journal-writing:3",
+      "file": "provided-guide-2.txt",
+      "source_path": "Supplied Reading and Writing author-guide example",
+      "url": "",
+      "start_line": 1,
+      "end_line": 580,
+      "source_sha256": "3ba58ece2c142dfb27ec2f04f35245c39e01d751c7232385624c9c0a7b803130",
+      "role": "context",
+      "excerpt_sha256": "0f3a362cc21a858eb56f71c37e1807103463ea072aaf7142d970c311dddd7e2d",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

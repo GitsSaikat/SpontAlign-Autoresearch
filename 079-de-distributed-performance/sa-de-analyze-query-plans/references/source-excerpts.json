@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "polars-0008",
+      "file": "polars.txt",
+      "title": "docs/source/user-guide/lazy/query-plan.md",
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/lazy/query-plan.md",
+      "reported_payload_sha256": "ca7331825601597d72b0e993e3cc15501c7bb03f0543e310711b718da4dd160c",
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "exported": "2026-11-04T18:11:14.274030+00:00",
+      "start_line": 1007,
+      "end_line": 1117,
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "excerpt_start_line": 1007,
+      "excerpt_end_line": 1042,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sqlglot-0005",
+      "file": "sqlglot.txt",
+      "title": "sqlglot/optimizer/optimizer.py",
+      "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/sqlglot/optimizer/optimizer.py",
+      "reported_payload_sha256": "ebc8702580794305a8c1184072b3d540d23d7e2da1fc4144a0f48ee709830607",
+      "commit": "bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab",
+      "exported": "2026-11-04T18:11:55.479884+00:00",
+      "start_line": 1193,
+      "end_line": 1236,
+      "source_sha256": "b4d4c5213791bc041a84e1d2809ee38f9287129fe7aae50f1a8d1fa417d9738e",
+      "excerpt_start_line": 1193,
+      "excerpt_end_line": 1228,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyspark-0003",
+      "file": "pyspark.txt",
+      "title": "docs/sql-performance-tuning.md",
+      "url": "https://github.com/apache/spark/blob/668ef05db4b178cfb939d4362b87120429d5b386/docs/sql-performance-tuning.md",
+      "reported_payload_sha256": "a9c1cd76a625189d3a7949217c243ff5bc57275328342291ed1ab2e2fad47615",
+      "commit": "668ef05db4b178cfb939d4362b87120429d5b386",
+      "exported": "2026-11-04T18:11:35.324101+00:00",
+      "start_line": 1133,
+      "end_line": 1979,
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "excerpt_start_line": 1301,
+      "excerpt_end_line": 1336,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

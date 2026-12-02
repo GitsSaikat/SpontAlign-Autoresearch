@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dlt-0002",
+      "file": "dlt.txt",
+      "title": "docs/website/docs/general-usage/merge-loading.md",
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/merge-loading.md",
+      "reported_payload_sha256": "57ddea73d8abff3a7733d631cc926c3aaee05515616453959d496867c6ee3204",
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "exported": "2026-11-04T18:11:21.016102+00:00",
+      "start_line": 199,
+      "end_line": 1421,
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "excerpt_start_line": 199,
+      "excerpt_end_line": 234,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "delta_rs-0007",
+      "file": "delta_rs.txt",
+      "title": "docs/usage/merging-tables.md",
+      "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/merging-tables.md",
+      "reported_payload_sha256": "50f3401377934be2fb9bc585a6d11148679ae1aa59853aacad81fa2a6d7c5f38",
+      "commit": "dc415dc0a0d2467334c6438c6e098b76d54b7b20",
+      "exported": "2026-11-04T18:11:52.128200+00:00",
+      "start_line": 634,
+      "end_line": 1401,
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "excerpt_start_line": 634,
+      "excerpt_end_line": 669,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dbt-0002",
+      "file": "dbt.txt",
+      "title": "website/docs/docs/build/incremental-models-overview.md",
+      "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/incremental-models-overview.md",
+      "reported_payload_sha256": "c5059bfdc295224d924a4f9885290ebe0147538214d23297507a819b073f1c64",
+      "commit": "442ed7f60e646ab1243fc7ed6d6dd73300f17668",
+      "exported": "2026-11-04T18:11:29.725345+00:00",
+      "start_line": 446,
+      "end_line": 506,
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "excerpt_start_line": 482,
+      "excerpt_end_line": 506,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

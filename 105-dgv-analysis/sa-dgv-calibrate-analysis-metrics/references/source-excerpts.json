@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "evaluate-0003",
+      "file": "evaluate.txt",
+      "source_path": "src/evaluate/evaluator/base.py",
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/evaluator/base.py",
+      "reported_payload_sha256": "20347fe3175db37b9b18db2c7b2db0408b8c24dfa379e4e95e91cd3595c56e1c",
+      "start_line": 331,
+      "end_line": 519,
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/evaluate",
+        "ref": "v0.4.6",
+        "commit": "a4fcb45252709bd07fba897afd4575735716664f",
+        "version_identity": "v0.4.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 331,
+      "excerpt_end_line": 380,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evaluate-0004",
+      "file": "evaluate.txt",
+      "source_path": "src/evaluate/loading.py",
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/loading.py",
+      "reported_payload_sha256": "c9469f2dffb398a5b6348869442b49733ab0823e438f7fa4751491903f80803c",
+      "start_line": 528,
+      "end_line": 854,
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/evaluate",
+        "ref": "v0.4.6",
+        "commit": "a4fcb45252709bd07fba897afd4575735716664f",
+        "version_identity": "v0.4.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 528,
+      "excerpt_end_line": 577,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0007",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/faithfulness.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/faithfulness.md",
+      "reported_payload_sha256": "f764e088128237bec5c117a11e0cc76f68f787831d3efaf640495bd1a62ba196",
+      "start_line": 1120,
+      "end_line": 1268,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1120,
+      "excerpt_end_line": 1169,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0005",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/context_precision.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/context_precision.md",
+      "reported_payload_sha256": "b55677bc7f0f4b5633d14780e381124e4d4b5e77ec914b89cec59f6a4ca6ed09",
+      "start_line": 705,
+      "end_line": 961,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 705,
+      "excerpt_end_line": 754,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scipy-0003",
+      "file": "scipy.txt",
+      "source_path": "doc/source/reference/stats.sampling.rst",
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/reference/stats.sampling.rst",
+      "reported_payload_sha256": "17cf58f42a4744550fc38fb3a552fd4a0cad4fb3cb34c89a8a2e4906803bdbb6",
+      "start_line": 155,
+      "end_line": 158,
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 155,
+      "excerpt_end_line": 158,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scipy-0006",
+      "file": "scipy.txt",
+      "source_path": "doc/source/tutorial/stats/resampling.rst",
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/stats/resampling.rst",
+      "reported_payload_sha256": "44866647fc874aca3344ac9c62e2f51d05023b847cf27c505bd541829458856d",
+      "start_line": 251,
+      "end_line": 362,
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 251,
+      "excerpt_end_line": 300,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

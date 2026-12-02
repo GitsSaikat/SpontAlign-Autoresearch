@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-physical-studies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scipy:14",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3390,
+      "end_line": 3448,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/examples/optimize_global_1.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:47",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2656,
+      "end_line": 2689,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/examples/optimize_global_2.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "emcee:4",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 170,
+      "end_line": 892,
+      "url": "https://github.com/dfm/emcee/blob/bf4dbcfbfc4d5bee8047673369cb7f55309dad57/src/emcee/ensemble.py",
+      "file": "emcee.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lmfit:13",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 400,
+      "end_line": 826,
+      "url": "https://github.com/lmfit/lmfit-py/blob/d92d54543764e5ba4006efb13894381d6a8b5174/doc/confidence.rst",
+      "file": "lmfit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lmfit:5",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 980,
+      "end_line": 1123,
+      "url": "https://github.com/lmfit/lmfit-py/blob/d92d54543764e5ba4006efb13894381d6a8b5174/doc/parameters.rst",
+      "file": "lmfit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

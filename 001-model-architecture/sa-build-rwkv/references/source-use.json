@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-build-rwkv",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "architecture-details.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "dc6cf5a7e2ca8454bc3e00e5f3cddd77cd798341c1b5b92c0900c618e8175304"
+    },
+    {
+      "resource": "rwkv7.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "584f2a33490c53586c9b86f2f43c89135a71cbb976bcfef10036f6a2e8c66626"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "4fa797de9b9b6029bb31942d5a743cd78d3c18203e3f920bbe793bd78c2fdd89"
+    },
+    {
+      "resource": "state-management.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "520e312f3d2dcea84962b8303c9c38c708524156c73b3ce73835efbb8f5ccea8"
+    }
+  ]
+}

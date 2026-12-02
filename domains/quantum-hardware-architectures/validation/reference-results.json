@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "LC_frequency_Hz": 5032921210.448703,
+  "transmon": {
+    "f01_GHz": 6.613448853504867,
+    "anharmonicity_GHz": -0.33689310557585017
+  },
+  "well_relative_errors_32_64_128": [
+    0.006778794071054613,
+    0.0017507734394024105,
+    0.0004447380793238566
+  ],
+  "lossless_balanced_coupler_probabilities": [
+    0.5,
+    0.5
+  ],
+  "dispersive_single_mode_Purcell_T1_seconds": 6.366197723675812e-05,
+  "scope": "Tiny analytic/numerical models only; no EM solve, foundry validation, calibrated yield or fabricated-device evidence."
+}

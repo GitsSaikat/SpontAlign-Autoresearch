@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-audit-device-imperfections",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "tno_qkd_key_rate-0134",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1707,
+      "end_line": 1743,
+      "url": "https://github.com/TNO-Quantum/communication.qkd_key_rate/blob/494ad4ca978147734759aece32e82a494028fd5d/src/tno/quantum/communication/qkd_key_rate/quantum/_detector.py",
+      "title": "Detector.__init__(self, name: str, jitter_source: float, jitter_detector: float, dead_time: float, detection_window: float, efficiency_system: float, polarization_drift: float=DEFAULT_POLARIZATION_DRIFT, error_detector: float=DEFAULT_ERROR_DETECTOR, dark_count_frequency: float | None=None, dark_count_rate: float | None=None, detection_frequency: float | None=None, interval: float | None=None, efficiency_detector: float | None=None, efficiency_party: float | None=None) -> None",
+      "file": "tno_qkd_key_rate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

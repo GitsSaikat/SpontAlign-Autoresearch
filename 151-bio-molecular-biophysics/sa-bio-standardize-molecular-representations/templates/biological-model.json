@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "unassessed",
+  "system": null,
+  "mechanism": null,
+  "rival_mechanisms": [],
+  "equations": [],
+  "assumptions": [],
+  "units": [],
+  "parameters": [],
+  "observation_process": null,
+  "independent_units": [],
+  "identifiable_combinations": [],
+  "discriminating_predictions": [],
+  "refuting_result": null,
+  "uncertainty_components": [],
+  "required_uncertainty_fields": [
+    "component",
+    "biological_or_technical_level",
+    "units",
+    "estimation_method",
+    "covariance_or_dependence",
+    "observed_size",
+    "effect_on_claim"
+  ],
+  "validation_evidence": []
+}

@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "checks": {
+    "status": "passed",
+    "code_audit": {
+      "n": 7,
+      "stabilizer_rank": 6,
+      "k": 1,
+      "exact_pauli_distance": 3,
+      "single_pauli_errors_checked": 21,
+      "single_pauli_logical_failures": 0,
+      "logicals_commute_with_stabilizers": true,
+      "logical_commutation_matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "phase_limit": "Binary audit assumes the specified positive independent Steane generators; arbitrary signed redundant generators need a separate minus-identity audit."
+    },
+    "syndrome_zero_can_be_logical_failure": true,
+    "zero_failures_1000_fixed_shots_95pct_upper": 0.002991249545095296,
+    "x_only_code_capacity_logical_failure_p_005": 0.04148633749999997,
+    "scope": "Exact tiny-code checks under declared conventions; not a new code, threshold result, hardware validation, or general distance proof."
+  },
+  "protocol_sha256": "ff20508b9a6e2c17c879d71c3bf79800cd9d338ac4f6f245ae3e391bf780a6a8",
+  "tasks": [
+    {
+      "distance": 3,
+      "rounds": 3,
+      "shots": 1000,
+      "discards": 0,
+      "num_qubits": 26,
+      "num_detectors": 24,
+      "num_observables": 1,
+      "matching_failures": 23,
+      "zero_frame_failures": 101,
+      "matching_rate": {
+        "estimate": 0.023,
+        "wilson_95pct": [
+          0.015374276932992918,
+          0.03427645066222667
+        ],
+        "sampling": "independent fixed-shot binomial; marginal intervals"
+      },
+      "zero_frame_rate": {
+        "estimate": 0.101,
+        "wilson_95pct": [
+          0.08382401065239914,
+          0.12122974261907385
+        ],
+        "sampling": "independent fixed-shot binomial; marginal intervals"
+      },
+      "paired_failure_difference": -0.078,
+      "decoder_build_seconds": 0.000384900000426569,
+      "sampling_seconds": 0.00026423899998917477,
+      "batch_decode_seconds": 0.00047293399984482676,
+      "timing_limit": "Batch time on this CPU; not per-shot online latency or a hardware deadline result.",
+      "model_limit": "Original and decomposed DEMs are retained; graphlike decomposition is not a universal guarantee of independent physical errors."
+    },
+    {
+      "distance": 5,
+      "rounds": 5,
+      "shots": 1000,
+      "discards": 0,
+      "num_qubits": 64,
+      "num_detectors": 120,
+      "num_observables": 1,
+      "matching_failures": 14,
+      "zero_frame_failures": 238,
+      "matching_rate": {
+        "estimate": 0.014,
+        "wilson_95pct": [
+          0.00835757513042392,
+          0.02336203411753566
+        ],
+        "sampling": "independent fixed-shot binomial; marginal intervals"
+      },
+      "zero_frame_rate": {
+        "estimate": 0.238,
+        "wilson_95pct": [
+          0.21263955247557198,
+          0.2653656689708589
+        ],
+        "sampling": "independent fixed-shot binomial; marginal intervals"
+      },
+      "paired_failure_difference": -0.224,
+      "decoder_build_seconds": 0.002201418999902671,
+      "sampling_seconds": 0.0006318020004982827,
+      "batch_decode_seconds": 0.0029971490002935752,
+      "timing_limit": "Batch time on this CPU; not per-shot online latency or a hardware deadline result.",
+      "model_limit": "Original and decomposed DEMs are retained; graphlike decomposition is not a universal guarantee of independent physical errors."
+    }
+  ],
+  "wall_seconds": 0.03328118799981894,
+  "claim_scope": "Small fixed-shot, one-basis synthetic memory comparison; no threshold, full fault-tolerance, or discovery claim.",
+  "next_scientific_decision": "Inspect counts, mapping, and uncertainty before choosing a separately locked explanatory or confirmatory study."
+}

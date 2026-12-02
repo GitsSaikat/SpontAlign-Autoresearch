@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-choose-electronic-structure-methods",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyscf:37",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1301,
+      "end_line": 1530,
+      "url": "https://github.com/pyscf/pyscf.github.io/blob/005f13fd29318a2bb432882fce09fc52e5acfe7f/source/user/dft.rst",
+      "file": "pyscf.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyscf:39",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1077,
+      "end_line": 1300,
+      "url": "https://github.com/pyscf/pyscf.github.io/blob/005f13fd29318a2bb432882fce09fc52e5acfe7f/source/user/cc.rst",
+      "file": "pyscf.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "basis_set_exchange:3",
+      "source_sha256": "97fa48723b0ccd268b7b22d382b22b7432cfd73c9c7070cd395ca02e63ffcb26",
+      "start_line": 512,
+      "end_line": 1292,
+      "url": "https://github.com/MolSSI-BSE/basis_set_exchange/blob/4adaf1372c7101620ca1a9f3130be9ae97fb8f30/basis_set_exchange/api.py",
+      "file": "basis_set_exchange.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "basis_set_exchange:11",
+      "source_sha256": "97fa48723b0ccd268b7b22d382b22b7432cfd73c9c7070cd395ca02e63ffcb26",
+      "start_line": 1293,
+      "end_line": 1458,
+      "url": "https://github.com/MolSSI-BSE/basis_set_exchange/blob/4adaf1372c7101620ca1a9f3130be9ae97fb8f30/basis_set_exchange/references.py",
+      "file": "basis_set_exchange.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

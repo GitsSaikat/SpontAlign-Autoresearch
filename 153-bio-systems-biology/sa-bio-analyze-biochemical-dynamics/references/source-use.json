@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-biochemical-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tellurium:18",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tellurium.txt",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 445,
+      "end_line": 515,
+      "source_label": "docs/_notebooks/core/steadystate_scan.rst",
+      "excerpt_sha256": "5d8e901f763f40597fe98c59382bc8b50c12cce013fbf1f146c9e02ade48c658",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tellurium:19",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/tellurium.txt",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 3693,
+      "end_line": 3735,
+      "source_label": "docs/_notebooks/core/computeSteadyState.rst",
+      "excerpt_sha256": "4e622fa4905ee7b5131d440eb817d385a6c2c74ae17bfafc795d1d2337163bfa"
+    },
+    {
+      "source_id": "pysb:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 321,
+      "end_line": 376,
+      "source_label": "doc/examples/mymodel5.py",
+      "excerpt_sha256": "58790180f8fbe907f2e9d74198ce91bee12d94e61f3631099d6109dfebfced08",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysb:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 42,
+      "end_line": 56,
+      "source_label": "doc/modules/simulator.rst",
+      "excerpt_sha256": "765821395bcab99308fab6958a921d06cdfae5c5c32b65655069c725d2efcf57"
+    },
+    {
+      "source_id": "scipy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "source_label": "doc/source/tutorial/optimize.rst",
+      "excerpt_sha256": "5e6c4a7ea2f99d93a4ec4c35665450ef2de49f8c64deeefb0773e5e4788c7b27",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "43adae12ef1c5a9f71dea8a657e1dff78cb8cb7fadf113049d2bf85c1c9e8585",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

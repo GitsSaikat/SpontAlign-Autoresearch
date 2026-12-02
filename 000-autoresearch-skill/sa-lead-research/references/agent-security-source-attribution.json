@@ -1,0 +1,147 @@
+{
+  "source_pins": {
+    "inspect_ai": [
+      {
+        "component": "main",
+        "repository": "https://github.com/UKGovernmentBEIS/inspect_ai.git",
+        "commit": "3acc0a50e6765f4a857dc72f3c8ab31fba6616ff",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:08.393005+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/pyproject.toml",
+            "component": "main",
+            "sha256": "ff08dfb7c3da33f33c99aad102bdc4b5e4dd6b4d3b23c704b66bbe08c1237178",
+            "git_object_id": "6f515c1f1aa29f02f67b1505294f191d3cfcd691",
+            "retrieved_at": "2026-11-06T20:27:08.937718+00:00",
+            "original": "originals/inspect_ai/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ],
+    "ortools": [
+      {
+        "component": "main",
+        "repository": "https://github.com/google/or-tools.git",
+        "commit": "100f66e6242ab8bf8d32feb8f3bf086db66ae2b5",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {},
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:32.715360+00:00"
+      }
+    ],
+    "pydantic_ai": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pydantic/pydantic-ai.git",
+        "commit": "dddd205cf0cf0f1f785090d2acd4bfad0071ebe9",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null,
+          "pydantic_ai_slim/pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:01.008994+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/pyproject.toml",
+            "component": "main",
+            "sha256": "4ecbc83a8191645e30d416374c9d6da00505424967d13721f578786c0c5610a4",
+            "git_object_id": "fa0dedf37bc39e3e88f849baf8fc6f163392a176",
+            "retrieved_at": "2026-11-06T20:26:01.841032+00:00",
+            "original": "originals/pydantic_ai/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          },
+          "pydantic_ai_slim/pyproject.toml": {
+            "path": "pydantic_ai_slim/pyproject.toml",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/pydantic_ai_slim/pyproject.toml",
+            "component": "main",
+            "sha256": "088a866124e587181724c89035c60c76f9a739b50897d8b2b1268ea528579813",
+            "git_object_id": "93c40fc5bb3979d0900fa2ac5555e462afb01820",
+            "retrieved_at": "2026-11-06T20:26:01.891922+00:00",
+            "original": "originals/pydantic_ai/main/pydantic_ai_slim/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "inspect_ai": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/CITATION.cff",
+        "component": "main",
+        "sha256": "468e79ef52400bd121231338d7146d408c8be27cbcec57dab68ddd54879f1d65",
+        "git_object_id": "5ae4de08eeaf7ead77508e13476a56fd7ec8ac77",
+        "retrieved_at": "2026-11-06T20:27:08.905842+00:00",
+        "original": "originals/inspect_ai/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/LICENSE",
+        "component": "main",
+        "sha256": "c593c2afc81388521eaeb03f0d1a4b01bc3e5147ed9cb16c1f129e5be353b6af",
+        "git_object_id": "72fc87742ef8a944fab4f28fe6231696c62f2fa4",
+        "retrieved_at": "2026-11-06T20:27:08.921657+00:00",
+        "original": "originals/inspect_ai/main/LICENSE"
+      }
+    ],
+    "ortools": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/google/or-tools/blob/100f66e6242ab8bf8d32feb8f3bf086db66ae2b5/LICENSE",
+        "component": "main",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_object_id": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "retrieved_at": "2026-11-06T20:27:34.055864+00:00",
+        "original": "originals/ortools/main/LICENSE"
+      }
+    ],
+    "pydantic_ai": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/CITATION.cff",
+        "component": "main",
+        "sha256": "ba02e88f0348abd40bd091d08b7ffba093b8b15bd0751acd225ccaa1dd906267",
+        "git_object_id": "0b96b14fb974ee58eda3f7b515893097bbc33210",
+        "retrieved_at": "2026-11-06T20:26:01.795692+00:00",
+        "original": "originals/pydantic_ai/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/LICENSE",
+        "component": "main",
+        "sha256": "bc0e89738f36944c8106e1947c3d69631f9c33b8f1bcb60ec4f89d677d2dfcf4",
+        "git_object_id": "1bf1f55e6d1736b499ded961ec6b94bfebb17aec",
+        "retrieved_at": "2026-11-06T20:26:01.817998+00:00",
+        "original": "originals/pydantic_ai/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "inspect_ai:1",
+    "inspect_ai:25",
+    "ortools:13",
+    "ortools:22",
+    "pydantic_ai:1",
+    "pydantic_ai:13"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

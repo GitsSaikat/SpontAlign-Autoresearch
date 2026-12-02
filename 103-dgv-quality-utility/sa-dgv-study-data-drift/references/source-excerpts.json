@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "evidently-0010",
+      "file": "evidently.txt",
+      "source_path": "src/evidently/metrics/data_quality.py",
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/src/evidently/metrics/data_quality.py",
+      "reported_payload_sha256": "aac7161c2234faf557da671fd5725d8f7de08891e13427170ae97862e70afecb",
+      "start_line": 1883,
+      "end_line": 1918,
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1883,
+      "excerpt_end_line": 1918,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evidently-0011",
+      "file": "evidently.txt",
+      "source_path": "src/evidently/metrics/regression.py",
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/src/evidently/metrics/regression.py",
+      "reported_payload_sha256": "c5688230ccade0ae818fa03e96f208a7a69ef1a23d008c8f39e363e11fcc289f",
+      "start_line": 1929,
+      "end_line": 2008,
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1929,
+      "excerpt_end_line": 1978,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scipy-0006",
+      "file": "scipy.txt",
+      "source_path": "doc/source/tutorial/stats/resampling.rst",
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/stats/resampling.rst",
+      "reported_payload_sha256": "44866647fc874aca3344ac9c62e2f51d05023b847cf27c505bd541829458856d",
+      "start_line": 251,
+      "end_line": 362,
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 251,
+      "excerpt_end_line": 300,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scipy-0003",
+      "file": "scipy.txt",
+      "source_path": "doc/source/reference/stats.sampling.rst",
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/reference/stats.sampling.rst",
+      "reported_payload_sha256": "17cf58f42a4744550fc38fb3a552fd4a0cad4fb3cb34c89a8a2e4906803bdbb6",
+      "start_line": 155,
+      "end_line": 158,
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scipy/scipy",
+        "ref": "v1.18.1",
+        "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+        "version_identity": "v1.18.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 155,
+      "excerpt_end_line": 158,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scikit_learn-0013",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/model_evaluation.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/model_evaluation.rst",
+      "reported_payload_sha256": "3079217460fde8562441a4fe89ed86af64fe94dcdc8bdfed00604f2b1cd6a1e9",
+      "start_line": 7665,
+      "end_line": 10907,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 7665,
+      "excerpt_end_line": 7714,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "scikit_learn-0006",
+      "file": "scikit_learn.txt",
+      "source_path": "doc/modules/calibration.rst",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/866c0f51e7560ef0303cbcc5f159df5382ea9e3f/doc/modules/calibration.rst",
+      "reported_payload_sha256": "f18e601081d4c500cb5a9364ea5b68eee83860deeaa21857b87295d71676d88f",
+      "start_line": 1178,
+      "end_line": 1536,
+      "source_sha256": "921262338e8644e9b187962cf2d51224f42b2b411943d9911a627d10d7cd2efe",
+      "source_pin": {
+        "kind": "git",
+        "repository": "scikit-learn/scikit-learn",
+        "ref": "1.9.1",
+        "commit": "866c0f51e7560ef0303cbcc5f159df5382ea9e3f",
+        "version_identity": "1.9.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1178,
+      "excerpt_end_line": 1227,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

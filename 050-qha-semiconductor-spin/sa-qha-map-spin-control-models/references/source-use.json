@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-map-spin-control-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-0970",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 53048,
+      "end_line": 53203,
+      "source_label": "1.10. Observing Rabi oscillations",
+      "excerpt_sha256": "3e4093d50a143f49e710c59cc49db467682f46d37a33f21c00099caeabcfd5c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1298",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 72604,
+      "end_line": 72651,
+      "source_label": "7.5. EDSR—Projection on the 2-level subspace",
+      "excerpt_sha256": "ea0fb4176391bdd8315372364ae92150928726d18d196a91403282853e7cb1f9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0473",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28902,
+      "end_line": 28905,
+      "source_label": "Saving QuTiP Objects and Data Sets",
+      "excerpt_sha256": "fd624c3b58386d324774423e301bca3a00a6432d05f888cd8c5d419fa39ab5e2"
+    },
+    {
+      "source_id": "scqubits-0235",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 20536,
+      "end_line": 20544,
+      "source_label": "Computation and visualization of matrix elements",
+      "excerpt_sha256": "d36511bb290f26ddacf5a6858c1228611649f0856590d8cd0a6eb8b9e376a647",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0241",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 20648,
+      "end_line": 20656,
+      "source_label": "Computation and visualization of matrix elements",
+      "excerpt_sha256": "be01116fbed427671b1515654af7c04e90c7e4a591298135fe1ea2155fc982dc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0457",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28225,
+      "end_line": 28233,
+      "source_label": "qutip-jax: JAX Integration",
+      "excerpt_sha256": "f7a0ffbe11d153c9aeda24fd66b8bc8611be473ef9eff259513fbf78dff93bf4"
+    },
+    {
+      "source_id": "sqcircuit-0036",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 1753,
+      "end_line": 1802,
+      "source_label": "Matrix Elements",
+      "excerpt_sha256": "3aff8ca410a432341bf9f62c23d9b31868d20ccb1efbe04bae21f6bf44bc2aa1"
+    }
+  ]
+}

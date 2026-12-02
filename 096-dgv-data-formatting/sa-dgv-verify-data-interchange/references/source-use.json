@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-data-interchange",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyarrow-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 4078,
+      "end_line": 4944,
+      "source_label": "docs/source/python/dataset.rst",
+      "excerpt_sha256": "199717bc766636cc8e984fccc56239360936828cff2c794e794b7b5b5f302d32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 5974,
+      "end_line": 6578,
+      "source_label": "docs/source/python/parquet/parquet.rst",
+      "excerpt_sha256": "685e4de0601858049ad58a79dc2a0c5fee9ecd5485f523ca15fb0da4f00c60ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandas.txt",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 5348,
+      "end_line": 12092,
+      "source_label": "doc/source/user_guide/io.rst",
+      "excerpt_sha256": "4f6da409fd851028bf0360e8246dabe8078e95a5bacf544e2320008addc141b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandas.txt",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 13208,
+      "end_line": 13961,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "5d40028c17f458a5dfa3a844e118f713abe7c10f8213e401aa1ed0c1df602b0b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 507,
+      "end_line": 728,
+      "source_label": "docs/stable/data/csv/overview.md",
+      "excerpt_sha256": "3f77f672e6308818b3c3032d222329338e100cad6616b311e1efa218374773ec",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 878,
+      "end_line": 1191,
+      "source_label": "docs/stable/data/parquet/overview.md",
+      "excerpt_sha256": "2bf7a5997a8828963d3bbba81ff4f53b379a41fff7e09b5e6d6a2f6fec3147f6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

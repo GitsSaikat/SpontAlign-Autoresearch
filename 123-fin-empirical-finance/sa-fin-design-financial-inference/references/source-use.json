@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-financial-inference",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "arch:38",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 18076,
+      "end_line": 19388,
+      "source_label": "arch/bootstrap/multiple_comparison.py",
+      "excerpt_sha256": "fe78e13541083c940bce801dbee961ca27eb7dfa6bef3c200c44158007ed30d3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:32",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 16619,
+      "end_line": 16690,
+      "source_label": "doc/source/bootstrap/parameter-covariance-estimation.rst",
+      "excerpt_sha256": "16f20ebe5d6c357249eb1394d518db7daafb01d81c4909837d2d1856893cb3a5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 3166,
+      "end_line": 4073,
+      "source_label": "docs/source/statespace.rst",
+      "excerpt_sha256": "84ea36eb56ad293caadbd6f58611c6fb9c8d3ad98a756aba575b1d16a04ed694",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:18",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 4086,
+      "end_line": 4749,
+      "source_label": "examples/python/statespace_news.py",
+      "excerpt_sha256": "dd56e60dcc8bc4bd2e70fbdf1d654dde2b5cd86ccec4e574c0dce535fa5d1720",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 8679,
+      "end_line": 9683,
+      "source_label": "linearmodels/iv/covariance.py",
+      "excerpt_sha256": "2d66396ed4f295eb6e03677bc0fdf57c1446b07b167f218d8a7b2d7e8da66441",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 9696,
+      "end_line": 10885,
+      "source_label": "linearmodels/panel/covariance.py",
+      "excerpt_sha256": "a1f3bc5d68f1f3a24a7cc448fd6e25c92ba763fd94a3116e89973b31a104ac25",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

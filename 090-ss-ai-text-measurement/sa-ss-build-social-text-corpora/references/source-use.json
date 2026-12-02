@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-build-social-text-corpora",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quanteda-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.txt",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 401,
+      "end_line": 569,
+      "source_label": "man/corpus.Rd",
+      "excerpt_sha256": "dc9ea469e88ac256a0ab5bfd4789ff3bf743eeed3e8e106909caa9128837a813",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.txt",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 862,
+      "end_line": 1278,
+      "source_label": "man/tokens.Rd",
+      "excerpt_sha256": "ba1d5958b97cf554634c43da9fe7bacd53d32880099e39fa07b8e1a22015bd44",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textstats-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.textstats.txt",
+      "source_sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "start_line": 177,
+      "end_line": 313,
+      "source_label": "man/textstat_collocations.Rd",
+      "excerpt_sha256": "fd1609de327fe055e732f9bf202b809377148cf0727a21d04b86b8d4a17062fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textstats-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.textstats.txt",
+      "source_sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "start_line": 443,
+      "end_line": 687,
+      "source_label": "man/textstat_simil.Rd",
+      "excerpt_sha256": "9ecf23eef17d2e233db3ca83a242af92cb9804edc956dd37978af3b673c0ff88",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

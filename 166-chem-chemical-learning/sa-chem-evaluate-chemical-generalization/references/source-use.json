@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-evaluate-chemical-generalization",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "chemprop:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemprop.txt",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 3717,
+      "end_line": 3960,
+      "source_label": "docs/source/tutorial/python/data/splitting.ipynb",
+      "excerpt_sha256": "651e78c848e03046ee7a459fb6faa388c3a95b3244de60f0c7f01955de8c22e1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemprop:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemprop.txt",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 5162,
+      "end_line": 5757,
+      "source_label": "examples/uncertainty.ipynb",
+      "excerpt_sha256": "dada68c474e7261649b1e5e534f4a3250e235457503a6223ddba3190ecd8e7f5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "deepchem:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/deepchem.txt",
+      "source_sha256": "97ee96789f518a753aedd9bed942321d2e0a033b2252e407c9382646a5037a47",
+      "start_line": 2775,
+      "end_line": 2805,
+      "source_label": "examples/splitters/scaffold_split.py",
+      "excerpt_sha256": "6976324fdebd8f9e034c324c7cb1d25aafeec0b15ccfee3f0f31e8e5db8f3be4"
+    },
+    {
+      "source_id": "deepchem:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/deepchem.txt",
+      "source_sha256": "97ee96789f518a753aedd9bed942321d2e0a033b2252e407c9382646a5037a47",
+      "start_line": 3090,
+      "end_line": 3134,
+      "source_label": "deepchem/splits/tests/test_scaffold_splitter.py",
+      "excerpt_sha256": "48bdb8666f20eeb1719097e9b92a00384dbdc80b7f8449ba74ed633e5abfff1e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:18",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scikit_learn.txt",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 2696,
+      "end_line": 3087,
+      "source_label": "doc/modules/calibration.rst",
+      "excerpt_sha256": "e265816e852c581dc1bb6354083d30847f8c5ba28f241ae1d05fbdb3fee636a4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:44",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scikit_learn.txt",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 3107,
+      "end_line": 3570,
+      "source_label": "examples/calibration/plot_calibration_multiclass.py",
+      "excerpt_sha256": "e2b320806faac63755db421d3990ee7c8ded230c1231f1a77febc2c59e270835",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

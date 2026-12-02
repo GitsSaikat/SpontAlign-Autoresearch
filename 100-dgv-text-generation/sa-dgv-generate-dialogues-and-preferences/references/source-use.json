@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-dialogues-and-preferences",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "distilabel-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1424,
+      "end_line": 1596,
+      "source_label": "src/distilabel/steps/tasks/quality_scorer.py",
+      "excerpt_sha256": "282fe2476ac005568dbecf0e5fcd4efe9ee6c4456332d4835b96f08035fbabce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0017",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1631,
+      "end_line": 1994,
+      "source_label": "src/distilabel/utils/template.py",
+      "excerpt_sha256": "2639b7cb0914d70fc792bf3345dfba80c054feb0e4d7229d2744a5a99331009a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "transformers-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/transformers.txt",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 2587,
+      "end_line": 3150,
+      "source_label": "src/transformers/generation/stopping_criteria.py",
+      "excerpt_sha256": "acf4d6ec45244e29cee3b8a347dffa4beaecb25fb18797feff60ee4ad0ca6639",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "transformers-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/transformers.txt",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 678,
+      "end_line": 917,
+      "source_label": "docs/source/en/chat_templating.md",
+      "excerpt_sha256": "11347dc8f96846412d4b73059f60e8008c4b9513dfcb23c4255b27970fa92afa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "argilla-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/argilla.txt",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 2936,
+      "end_line": 3637,
+      "source_label": "docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb",
+      "excerpt_sha256": "b757fbd488f1dc2cb790f09fb0998936394d249a7871b76487a2c776c8abe468",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "argilla-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/argilla.txt",
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "start_line": 1510,
+      "end_line": 2007,
+      "source_label": "docs/_source/practical_guides/collect_responses.md",
+      "excerpt_sha256": "81d3eb696f81f2f9fac1c2bf5cc5448c1720712cf81244f4bf80335645686e6a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

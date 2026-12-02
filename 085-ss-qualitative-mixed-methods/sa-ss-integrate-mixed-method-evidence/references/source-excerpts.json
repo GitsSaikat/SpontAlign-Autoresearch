@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "survey-0008",
+      "file": "survey.txt",
+      "source_path": "man/svydesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "reported_payload_sha256": "a757abb0179218ab0353cf4678502dd5de744e0b4915867a6a76116bc4c6156d",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0006",
+      "file": "survey.txt",
+      "source_path": "man/svrepdesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svrepdesign.Rd",
+      "reported_payload_sha256": "62b16fe774e1ad866ed01a7ff1f8428391522b217d05916b051ea7de0cf36c0d",
+      "start_line": 620,
+      "end_line": 828,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 620,
+      "excerpt_end_line": 669,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda-0008",
+      "file": "quanteda.txt",
+      "source_path": "man/tokens.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/tokens.Rd",
+      "reported_payload_sha256": "70127c428ce529a297c9156a7e0d1579e1ebe710621974b01e671af316ca088a",
+      "start_line": 862,
+      "end_line": 1278,
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "excerpt_start_line": 862,
+      "excerpt_end_line": 911,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "quanteda-0004",
+      "file": "quanteda.txt",
+      "source_path": "man/corpus.Rd",
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/corpus.Rd",
+      "reported_payload_sha256": "1f8dc81c941b18e1e04935b15b79777a201040f30a7fa3fb2cf1cc549cd3d80a",
+      "start_line": 401,
+      "end_line": 569,
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "excerpt_start_line": 401,
+      "excerpt_end_line": 450,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lavaan-0006",
+      "file": "lavaan.txt",
+      "source_path": "man/lavOptions.Rd",
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/lavOptions.Rd",
+      "reported_payload_sha256": "8aacca349c4deb9721a0d66fcb724d003b5d2bb1c2dfbc1626242c571397e35e",
+      "start_line": 645,
+      "end_line": 1750,
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "excerpt_start_line": 645,
+      "excerpt_end_line": 694,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lavaan-0007",
+      "file": "lavaan.txt",
+      "source_path": "man/model.syntax.Rd",
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/model.syntax.Rd",
+      "reported_payload_sha256": "71f0c6ab82083f7926fcea99808a70def34b802afe41ea5e83dd3e7cb87a00bb",
+      "start_line": 1760,
+      "end_line": 2464,
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "excerpt_start_line": 1760,
+      "excerpt_end_line": 1809,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

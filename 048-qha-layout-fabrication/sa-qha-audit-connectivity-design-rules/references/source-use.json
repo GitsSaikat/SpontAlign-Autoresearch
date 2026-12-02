@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-audit-connectivity-design-rules",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "gdsfactory-0216",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 6097,
+      "end_line": 6137,
+      "source_label": "get\\_netlist",
+      "excerpt_sha256": "da5bde7bdd3a17cf07313285cb41dd7b345041ca4a82133916b731cdcb3dfe2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory-0037",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 849,
+      "end_line": 885,
+      "source_label": "plot\\_netlist",
+      "excerpt_sha256": "974bdf2bafb3fa4a0d5562e0553abe55e608c55942b4dfd296e8386a8fee08b1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0193",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 11015,
+      "end_line": 11065,
+      "source_label": "kqcircuits.util.netlist\\_extraction",
+      "excerpt_sha256": "565e37fe5bd0442ff2010bc33f2db0d20d2e63df7f8125905a98651dff06c8aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0161",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4724,
+      "end_line": 4727,
+      "source_label": "[Controlling inactive ports](#Controlling-inactive-ports)",
+      "excerpt_sha256": "224e302205788bf660fa12cffa9aba51a636dcaed9158262227d10341f6618e1"
+    },
+    {
+      "source_id": "palace-0140",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4064,
+      "end_line": 4069,
+      "source_label": "[Mixing lumped and wave ports](#Mixing-lumped-and-wave-ports)",
+      "excerpt_sha256": "dd599a5a4d08a900259fe0a56e36ee7df7022f1eb7f349e3929a955804da810f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0590",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 34501,
+      "end_line": 34521,
+      "source_label": "1.4.1. Imports and paths",
+      "excerpt_sha256": "0503e0b6e6e677c47a295ad08066e8f25ef9db6685fbb8bce7633a2dc52dcdbe"
+    },
+    {
+      "source_id": "qtcad-0604",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 34869,
+      "end_line": 34904,
+      "source_label": "2.3.1. Imports and paths",
+      "excerpt_sha256": "ae31f27f0173c1a7dde1bfd9226782510c5fb423200d2f781bb7ac728dab3297",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

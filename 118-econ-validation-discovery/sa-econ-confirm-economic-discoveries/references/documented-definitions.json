@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-confirm-economic-discoveries",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "did-0006",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 1066,
+      "end_line": 1536,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#vignettes/did-basics.Rmd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "did-0005",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 644,
+      "end_line": 1060,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/att_gt.Rd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsforecast-0004",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 694,
+      "end_line": 1368,
+      "url": "https://github.com/Nixtla/statsforecast/blob/264166ec0ddbfd481ee8e0b71e5ca42d2c0676fc/docs/src/core/models.html.md",
+      "file": "statsforecast.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsforecast-0005",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 1374,
+      "end_line": 1605,
+      "url": "https://github.com/Nixtla/statsforecast/blob/264166ec0ddbfd481ee8e0b71e5ca42d2c0676fc/nbs/docs/tutorials/IntermittentData.ipynb",
+      "file": "statsforecast.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quantecon-0003",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 140,
+      "end_line": 235,
+      "url": "https://github.com/QuantEcon/QuantEcon.py/blob/8c85f1b2bdb8410b50093cc9ed0bc2c2155334e9/README.md",
+      "file": "quantecon.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

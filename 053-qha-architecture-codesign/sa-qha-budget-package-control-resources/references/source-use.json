@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-budget-package-control-resources",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "gdsfactory-1816",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 41561,
+      "end_line": 41953,
+      "source_label": "Add ports from pins",
+      "excerpt_sha256": "2aacf9e2f5010c3afb1e47dfc47b25e38fdcc91371b8bef596c880404b434201",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0210",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11605,
+      "end_line": 11662,
+      "source_label": "2 — Transmon coupled to a readout resonator",
+      "excerpt_sha256": "5749d652e1db0dc33dbad7f3948996895ebc5306b63d6e7eea191db4fe7bfa4c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0023",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 348,
+      "end_line": 355,
+      "source_label": "Linux and BSD Binary Packages",
+      "excerpt_sha256": "e2a3a063b41d44fcfaa9093aac5c599de7c04926e2528f8f1e321a6d7d9bfc9e"
+    },
+    {
+      "source_id": "qtcad-0581",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 34334,
+      "end_line": 34365,
+      "source_label": "Device package (superconducting circuits)",
+      "excerpt_sha256": "883ecb25396279afda127ea880081a21328c7c950ff9bae24b3019cfc6b9a86b"
+    },
+    {
+      "source_id": "gdsfactory-1670",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 31939,
+      "end_line": 32022,
+      "source_label": "Instances and ports",
+      "excerpt_sha256": "0917821c0a1e0bb4141dd492a09f54964da56cf5e4059bef0f12b79a163b744f"
+    },
+    {
+      "source_id": "pyepr-0159",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10495,
+      "end_line": 10498,
+      "source_label": "Introduction: The Key Players in Superconducting Qubit Design",
+      "excerpt_sha256": "285785f4cdaf4f8feb018f5dca617245cb9e747f1ff7cdde2378a16a5341aa44"
+    },
+    {
+      "source_id": "palace-0161",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4724,
+      "end_line": 4727,
+      "source_label": "[Controlling inactive ports](#Controlling-inactive-ports)",
+      "excerpt_sha256": "224e302205788bf660fa12cffa9aba51a636dcaed9158262227d10341f6618e1"
+    }
+  ]
+}

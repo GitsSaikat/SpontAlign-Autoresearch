@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-03T22:22:00.077508+00:00",
+  "stage": "synthetic reduced-model pilot",
+  "question": "How do three nominal Josephson energies change transmon frequency, anharmonicity and a declared Purcell estimate after charge-basis refinement?",
+  "competing_explanations": [
+    "Josephson energy changes charge-basis eigenstates and transition frequency.",
+    "An apparent difference could arise from insufficient charge cutoff or Hz/angular-rate mismatch."
+  ],
+  "model": "H/h = 4 EC/h (n-ng)^2 - EJ/h cos(phi), nearest-neighbor charge representation",
+  "EJ_over_h_GHz": [
+    18.0,
+    20.0,
+    22.0
+  ],
+  "EC_over_h_GHz": 0.3,
+  "ng": 0,
+  "charge_cutoffs": [
+    10,
+    15,
+    20
+  ],
+  "convergence_gate_GHz": 1e-08,
+  "reference_resonator_frequency_Hz": 7000000000.0,
+  "coupling_g_over_2pi_Hz": 100000000.0,
+  "resonator_linewidth_kappa_over_2pi_Hz": 1000000.0,
+  "loss_model": "Single-mode dispersive Purcell only; not a total T1 or measured loss model.",
+  "selection": "No optimizer or winning-device claim; fixed three candidates.",
+  "budget": "<=3 designs and <=9 matrix diagonalizations, one local process; no paid services or laboratory actions.",
+  "stopping": "Fixed design/refinement grid; stop interpretation on failed convergence or dispersive validity.",
+  "implementation": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "claim_scope": "Reduced-model parameter tradeoff and numerical checks only; no geometry, fabrication, full coherence, yield or architecture superiority."
+}

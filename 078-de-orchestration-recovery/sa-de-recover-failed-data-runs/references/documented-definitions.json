@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-recover-failed-data-runs",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "airflow-0006",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 2750,
+      "end_line": 3186,
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/tutorial/taskflow.rst",
+      "title": "airflow-core/docs/tutorial/taskflow.rst",
+      "file": "airflow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dagster-0003",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 135,
+      "end_line": 233,
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/deployment/execution/run-retries.md",
+      "title": "docs/docs/deployment/execution/run-retries.md",
+      "file": "dagster.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dlt-0005",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 2755,
+      "end_line": 2921,
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/state.md",
+      "title": "docs/website/docs/general-usage/state.md",
+      "file": "dlt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

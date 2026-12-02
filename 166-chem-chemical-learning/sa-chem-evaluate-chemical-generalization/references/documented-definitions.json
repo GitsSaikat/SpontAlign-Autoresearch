@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-evaluate-chemical-generalization",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "chemprop:14",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 3717,
+      "end_line": 3960,
+      "url": "https://github.com/chemprop/chemprop/blob/1b90e3e2146173f0e28497600f340914273ac256/docs/source/tutorial/python/data/splitting.ipynb",
+      "file": "chemprop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chemprop:17",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 5162,
+      "end_line": 5757,
+      "url": "https://github.com/chemprop/chemprop/blob/1b90e3e2146173f0e28497600f340914273ac256/examples/uncertainty.ipynb",
+      "file": "chemprop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "deepchem:11",
+      "source_sha256": "97ee96789f518a753aedd9bed942321d2e0a033b2252e407c9382646a5037a47",
+      "start_line": 3090,
+      "end_line": 3134,
+      "url": "https://github.com/deepchem/deepchem/blob/455d07f3e17e880a4d980b5b0365e4a02b417e14/deepchem/splits/tests/test_scaffold_splitter.py",
+      "file": "deepchem.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn:18",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 2696,
+      "end_line": 3087,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/71659d6675c353a8de107a3166a8ea60ef223be1/doc/modules/calibration.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn:44",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 3107,
+      "end_line": 3570,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/71659d6675c353a8de107a3166a8ea60ef223be1/examples/calibration/plot_calibration_multiclass.py",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

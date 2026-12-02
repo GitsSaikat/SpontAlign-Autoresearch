@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-identify-cell-states",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scanpy:14",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 510,
+      "end_line": 820,
+      "url": "https://github.com/scverse/scanpy/blob/3c6fce751a95e128eadcc5803825e0457f7eefc6/src/scanpy/tools/_marker_gene_overlap.py",
+      "file": "scanpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scanpy:11",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 2625,
+      "end_line": 3023,
+      "url": "https://github.com/scverse/scanpy/blob/3c6fce751a95e128eadcc5803825e0457f7eefc6/src/scanpy/neighbors/_bbknn.py",
+      "file": "scanpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:19",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 761,
+      "end_line": 849,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/man/FindMultiModalNeighbors.Rd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:20",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/vignettes/multimodal_vignette.Rmd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scran:6",
+      "source_sha256": "ae9905a7d160a698260f749f5065d909fc5d7761f5b8e19ce21e816460e67025",
+      "start_line": 237,
+      "end_line": 409,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/scran_1.40.0.tar.gz#man/findMarkers.Rd",
+      "file": "scran.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scran:7",
+      "source_sha256": "ae9905a7d160a698260f749f5065d909fc5d7761f5b8e19ce21e816460e67025",
+      "start_line": 410,
+      "end_line": 633,
+      "url": "https://bioconductor.org/packages/3.23/bioc/src/contrib/scran_1.40.0.tar.gz#man/scoreMarkers.Rd",
+      "file": "scran.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

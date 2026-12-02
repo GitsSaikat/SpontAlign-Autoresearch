@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "fsspec-0001",
+      "file": "fsspec.txt",
+      "title": "docs/source/features.rst",
+      "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/docs/source/features.rst",
+      "reported_payload_sha256": "e4213a546ddca4b1a869c1c8ca2a7fffc89115207b2c59c7b4bde03e442e3a2e",
+      "commit": "b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe",
+      "exported": "2026-11-04T18:11:23.274695+00:00",
+      "start_line": 21,
+      "end_line": 493,
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "excerpt_start_line": 71,
+      "excerpt_end_line": 106,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pyarrow-0003",
+      "file": "pyarrow.txt",
+      "title": "docs/source/python/dataset.rst",
+      "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/dataset.rst",
+      "reported_payload_sha256": "02e45ee05b5f1d0feafa96031002304fe555505b9afdbb1efb32a02d6fa031f2",
+      "commit": "6bddeb67e992f0c73da27e864bc986955719d7bb",
+      "exported": "2026-11-04T18:11:19.317103+00:00",
+      "start_line": 1590,
+      "end_line": 2460,
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "excerpt_start_line": 2050,
+      "excerpt_end_line": 2085,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-detect-data-contract-drift",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "great_expectations-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/great_expectations.txt",
+      "source_sha256": "777096f3370085aefe5de5dd1815b1c80c321b2bdbed0048ee78e13e175473e0",
+      "start_line": 486,
+      "end_line": 666,
+      "source_label": "great_expectations/core/expectation_validation_result.py",
+      "excerpt_sha256": "7466252abee27e10d33a5f4a9ca37af9425bc569097141ed94987416833d2194",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 2476,
+      "end_line": 2572,
+      "source_label": "docs/source/lazy_validation.md",
+      "excerpt_sha256": "34b51c48398d5d55f16ec71137bd65e26dd4b1b75a9d25b1d1f3dfbb6b37cdf7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploy OpenVINO models"
+  short_description: "Evaluate an OpenVINO deployment under matched accuracy and re"
+  default_prompt: "Use $sa-deploy-openvino-models to evaluate an OpenVINO deployment under matched accuracy and resource requirements; select retained definitions, test a tiny case and record the scientific evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Run metamorphic pipeline tests"
+  short_description: "Run metamorphic pipeline tests"
+  default_prompt: "Use $sa-de-run-metamorphic-data-tests to validate invariants when exact large-output answers are unavailable."

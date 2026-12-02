@@ -1,0 +1,100 @@
+{
+  "source_pins": {
+    "langgraph": [
+      {
+        "component": "main",
+        "repository": "https://github.com/langchain-ai/langgraph.git",
+        "commit": "e5e37b5d70dbfd93c7006bd90a658c6179a95946",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "libs/langgraph/pyproject.toml": "1.2.20"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:01.004726+00:00",
+        "package_metadata": {
+          "libs/langgraph/pyproject.toml": {
+            "path": "libs/langgraph/pyproject.toml",
+            "url": "https://github.com/langchain-ai/langgraph/blob/e5e37b5d70dbfd93c7006bd90a658c6179a95946/libs/langgraph/pyproject.toml",
+            "component": "main",
+            "sha256": "0b7b80664d4d4eb249357171a7aa9aa107c035531b0340b688813cf3956130d9",
+            "git_object_id": "fc0d64d0f84ce4c99ca1417de4b99aef3ce900b6",
+            "retrieved_at": "2026-11-06T20:26:01.386912+00:00",
+            "original": "originals/langgraph/main/libs/langgraph/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      },
+      {
+        "component": "manual",
+        "repository": "https://github.com/langchain-ai/docs.git",
+        "commit": "a9ed1dc928a88f8f7b58ea0886e15970768d44ff",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.1.0",
+        "declared_versions": {
+          "package.json": "1.0.0",
+          "pyproject.toml": "0.1.0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:04.083198+00:00",
+        "package_metadata": {
+          "package.json": {
+            "path": "package.json",
+            "url": "https://github.com/langchain-ai/docs/blob/a9ed1dc928a88f8f7b58ea0886e15970768d44ff/package.json",
+            "component": "manual",
+            "sha256": "75c9347b7413c25cf63473b4121fa8b65595b7813bfa9c6352bd329d1333a60e",
+            "git_object_id": "f148ecc20367b66c81acc664b8283120e850f9c5",
+            "retrieved_at": "2026-11-06T20:26:04.456570+00:00",
+            "original": "originals/langgraph/manual/package.json",
+            "content_status": "external_reference_only"
+          },
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/langchain-ai/docs/blob/a9ed1dc928a88f8f7b58ea0886e15970768d44ff/pyproject.toml",
+            "component": "manual",
+            "sha256": "9bc4ca95a68b20a83bef0bb97986f9dd835fc2d6bdc252fdf32cd4cd3f1e54eb",
+            "git_object_id": "528c2f1da105e744758492d4397515bf6194a355",
+            "retrieved_at": "2026-11-06T20:26:04.464430+00:00",
+            "original": "originals/langgraph/manual/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "langgraph": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/langchain-ai/langgraph/blob/e5e37b5d70dbfd93c7006bd90a658c6179a95946/LICENSE",
+        "component": "main",
+        "sha256": "d9bb52f2e3540d60ff50d8f0f5b6ba649b7fd346948c4c3d086c8afb120763c7",
+        "git_object_id": "fc0602feecdd6748623c852ab534e1ca612673c7",
+        "retrieved_at": "2026-11-06T20:26:01.376501+00:00",
+        "original": "originals/langgraph/main/LICENSE"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/langchain-ai/docs/blob/a9ed1dc928a88f8f7b58ea0886e15970768d44ff/LICENSE",
+        "component": "manual",
+        "sha256": "98af1351ea856e008c835bc89a312905960a318072f950732bf346c741027c7d",
+        "git_object_id": "c38f6f284dc464af69e9f618bc0304d299d0bdf0",
+        "retrieved_at": "2026-11-06T20:26:04.448961+00:00",
+        "original": "originals/langgraph/manual/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "langgraph:6",
+    "langgraph:17",
+    "langgraph:18",
+    "langgraph:19",
+    "langgraph:20",
+    "langgraph:22"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

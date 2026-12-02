@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-prove-uniform-generalization",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0019",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 14193,
+      "end_line": 15325,
+      "source_label": "Mathlib/Probability/Independence/Basic.lean",
+      "excerpt_sha256": "ae87e5325b45d2b766cca06093f9a5a9978d7bf635f10c0c446236ecff3a0d2a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "isabelle_afp-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/isabelle_afp.txt",
+      "source_sha256": "2c46a1e7c1493ed59ec9b8c99f1e00022f14e1f01d250589db331608d38325fd",
+      "start_line": 27,
+      "end_line": 45,
+      "source_label": "https://isa-afp.org/entries/No_Free_Lunch_ML.html",
+      "excerpt_sha256": "976dea0f78dd317bed1eb1e9b0a2eede6d14399a528d7ab6efb17eb1a7d19517",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

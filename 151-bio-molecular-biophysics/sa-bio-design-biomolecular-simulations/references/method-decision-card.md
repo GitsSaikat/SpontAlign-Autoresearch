@@ -1,0 +1,3 @@
+# Scientific decision card: Molecular predictions
+
+Keep stereochemistry, salts, protonation, tautomers, assay conditions and duplicate identities explicit. For simulations record force field, topology, periodicity, ensemble, integrator, equilibration and correlation. More frames do not guarantee more independent configurations. RMSD stability is not observable convergence. Contacts and conformers are structural evidence, not measured affinity or function. Compare independent starts and untargeted observables under stated model assumptions. Predictive compound models require realistic scaffold/time/assay splits, fitted processing only in development data, calibration and an applicability domain. A high score does not establish efficacy or a biological mechanism.

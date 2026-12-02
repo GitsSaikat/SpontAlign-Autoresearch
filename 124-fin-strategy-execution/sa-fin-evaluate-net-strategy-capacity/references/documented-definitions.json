@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-net-strategy-capacity",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hftbacktest:2",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 55,
+      "end_line": 326,
+      "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/README.rst",
+      "file": "hftbacktest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "performanceanalytics:6",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 383,
+      "end_line": 660,
+      "url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz#vignettes/portfolio_returns.Rnw",
+      "file": "performanceanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "performanceanalytics:3",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 161,
+      "end_line": 231,
+      "url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz#man/Return.read.Rd",
+      "file": "performanceanalytics.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

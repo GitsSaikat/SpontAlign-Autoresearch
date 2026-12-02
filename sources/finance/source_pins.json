@@ -1,0 +1,342 @@
+{
+  "rateslib": {
+    "kind": "git",
+    "repository": "attack68/rateslib",
+    "commit": "1c4e6f060e1b251f166221a03323336c295ba68a",
+    "pinned_at": "2026-11-05T00:29:05.095416+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "quantlib": {
+    "kind": "git",
+    "repository": "lballabio/QuantLib",
+    "commit": "07f3ea1c1dc0ed294fa1e30a4a64369371f0b38e",
+    "pinned_at": "2026-11-05T00:29:05.023127+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "rquantlib": {
+    "kind": "cran",
+    "package": "RQuantLib",
+    "version": "0.4.29",
+    "archive_url": "https://cran.r-project.org/src/contrib/RQuantLib_0.4.29.tar.gz",
+    "sha256": "9cd282feabba3439658dafc97c17f7c3dd2f580c94c4b94c94fd48e64c140c79",
+    "pinned_at": "2026-11-05T00:29:18.835450+00:00"
+  },
+  "pyportfolioopt": {
+    "kind": "git",
+    "repository": "robertmartin8/PyPortfolioOpt",
+    "commit": "a6638d2e06dae6f444fd022cfd4b3c528902a85b",
+    "pinned_at": "2026-11-05T00:29:20.829005+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "riskfolio_lib": {
+    "kind": "git",
+    "repository": "dcajasn/Riskfolio-Lib",
+    "commit": "344b899eb72e5636330647f08e3c5d88a8f71a84",
+    "pinned_at": "2026-11-05T00:29:26.510004+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "financepy": {
+    "kind": "git",
+    "repository": "domokane/FinancePy",
+    "commit": "bcf606cc90c54bf3d846f40293c0c16871d05756",
+    "pinned_at": "2026-11-05T00:29:08.689026+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "cvxportfolio": {
+    "kind": "git",
+    "repository": "cvxgrp/cvxportfolio",
+    "commit": "351c782b9b8b395c1a5f886b77e0d55f1bc9396e",
+    "pinned_at": "2026-11-05T00:29:32.644815+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "cvxpy": {
+    "kind": "git",
+    "repository": "cvxpy/cvxpy",
+    "commit": "13a9bcd0127e7092cf658fd96aa632fb9349002c",
+    "pinned_at": "2026-11-05T00:29:44.352930+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "skfolio": {
+    "kind": "git",
+    "repository": "skfolio/skfolio",
+    "commit": "0db206ed812622088cbd33af2e34a0f4762fa71e",
+    "pinned_at": "2026-11-05T00:29:35.024416+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "portfolioanalytics": {
+    "kind": "cran",
+    "package": "PortfolioAnalytics",
+    "version": "2.1.2",
+    "archive_url": "https://cran.r-project.org/src/contrib/PortfolioAnalytics_2.1.2.tar.gz",
+    "sha256": "6d9d5b0a8633b0820a06ebafba1e9ce8664f2b7c320c751aafa037dad65ed974",
+    "pinned_at": "2026-11-05T00:29:48.099919+00:00"
+  },
+  "statsmodels": {
+    "kind": "git",
+    "repository": "statsmodels/statsmodels",
+    "commit": "17510eac7b1f38e4cd3216047fb7413c40aa27cd",
+    "pinned_at": "2026-11-05T00:29:51.833628+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "linearmodels": {
+    "kind": "git",
+    "repository": "bashtage/linearmodels",
+    "commit": "5b85e0d7dc8695cb7761aecfd3e90ef2fd3ddc38",
+    "pinned_at": "2026-11-05T00:29:53.767461+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "arch": {
+    "kind": "git",
+    "repository": "bashtage/arch",
+    "commit": "88d011adcb18966355345dd32557bb0c4879cede",
+    "pinned_at": "2026-11-05T00:29:58.088503+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "rugarch": {
+    "kind": "cran",
+    "package": "rugarch",
+    "version": "1.5-6",
+    "archive_url": "https://alexiosg.r-universe.dev/src/contrib/rugarch_1.5-6.tar.gz",
+    "sha256": "d0d164654339de739d6a3204318d33b1d575857a33c045786f5f5167aa9d2431",
+    "pinned_at": "2026-11-05T00:29:59.281930+00:00"
+  },
+  "rmgarch": {
+    "kind": "cran",
+    "package": "rmgarch",
+    "version": "1.4-3",
+    "archive_url": "https://cran.r-project.org/src/contrib/rmgarch_1.4-3.tar.gz",
+    "sha256": "57231456645be9511218608a307a1cfebfb5bc7ac7832e3852173370d3977d27",
+    "pinned_at": "2026-11-05T00:30:00.468370+00:00"
+  },
+  "highfrequency": {
+    "kind": "cran",
+    "package": "highfrequency",
+    "version": "1.0.3",
+    "archive_url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz",
+    "sha256": "f999ca30bff4c4a9040c1078c36d413cd657037eedd1b1078c8af9316e1fb0c5",
+    "pinned_at": "2026-11-05T00:30:02.239481+00:00"
+  },
+  "performanceanalytics": {
+    "kind": "cran",
+    "package": "PerformanceAnalytics",
+    "version": "2.1.0",
+    "archive_url": "https://cran.r-project.org/src/contrib/PerformanceAnalytics_2.1.0.tar.gz",
+    "sha256": "fc801d39382818cd3a7052326b45d078302aef4d290c85dab83498ed4516d58d",
+    "pinned_at": "2026-11-05T00:30:01.669509+00:00"
+  },
+  "backtesting_py": {
+    "kind": "git",
+    "repository": "kernc/backtesting.py",
+    "commit": "ca2e2611621e472542ba90f7243a1fa06a7d7108",
+    "pinned_at": "2026-11-05T00:30:03.195159+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "ore": {
+    "kind": "git",
+    "repository": "OpenSourceRisk/Engine",
+    "commit": "3d75a69087911a7e2cf1e6882da7bc27135c0762",
+    "pinned_at": "2026-11-05T00:29:05.254171+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "backtrader": {
+    "kind": "git",
+    "repository": "backtrader/backtrader-docs",
+    "commit": "e20cea18b88e1693b65e408f8778cc076ab21a67",
+    "pinned_at": "2026-11-05T00:30:05.505160+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "exchange_calendars": {
+    "kind": "git",
+    "repository": "gerrymanoim/exchange_calendars",
+    "commit": "bbda29fed902374bdb75acab008f421fbd567823",
+    "pinned_at": "2026-11-05T00:30:09.928203+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "hftbacktest": {
+    "kind": "git",
+    "repository": "nkaz001/hftbacktest",
+    "commit": "5f3ec40b2afb764e0fea112f941ed85523ef4e88",
+    "pinned_at": "2026-11-05T00:30:07.118025+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "lightgbm": {
+    "kind": "git",
+    "repository": "microsoft/LightGBM",
+    "commit": "3ee03c26ba8c9e8ddc05fa8687717cae8a7d61d9",
+    "pinned_at": "2026-11-05T00:30:11.779100+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "lifelines": {
+    "kind": "git",
+    "repository": "CamDavidsonPilon/lifelines",
+    "commit": "7a8fc34a013ecd79fa405017b89e1697c1cc6e17",
+    "pinned_at": "2026-11-05T00:30:12.884133+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "vectorbt": {
+    "kind": "git",
+    "repository": "polakowo/vectorbt",
+    "commit": "c923f74c9e4d1e07e626ae9002f7382cd8264833",
+    "pinned_at": "2026-11-05T00:30:04.083824+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "scikit_survival": {
+    "kind": "git",
+    "repository": "sebp/scikit-survival",
+    "commit": "859fb9c2bf68d4446a82b151f0300f6655b690ca",
+    "pinned_at": "2026-11-05T00:30:14.003544+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "chainladder_python": {
+    "kind": "git",
+    "repository": "casact/chainladder-python",
+    "commit": "7157b3fa158a5346ab0c8aa76c37cc725e1a60d2",
+    "pinned_at": "2026-11-05T00:30:13.983193+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "actuar": {
+    "kind": "cran",
+    "package": "actuar",
+    "version": "3.3-7",
+    "archive_url": "https://cran.r-project.org/src/contrib/actuar_3.3-7.tar.gz",
+    "sha256": "00c1667797822f7ec46d10675a09facf8c1aea3c582e0f7223fa6c9bf069f5d8",
+    "pinned_at": "2026-11-05T00:30:15.774672+00:00"
+  },
+  "scikit_learn": {
+    "kind": "git",
+    "repository": "scikit-learn/scikit-learn",
+    "commit": "3c5e5effc5e11309209234507cb768c5fb38971b",
+    "pinned_at": "2026-11-05T00:30:11.299138+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "dsge_jl": {
+    "kind": "git",
+    "repository": "FRBNY-DSGE/DSGE.jl",
+    "commit": "c09dfe881f8809f65b8c0f08a761ec6cc456a6fb",
+    "pinned_at": "2026-11-05T00:30:28.017772+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "networkx": {
+    "kind": "git",
+    "repository": "networkx/networkx",
+    "commit": "e59d71890e745effb3724dc4b5620b23f92e0ee3",
+    "pinned_at": "2026-11-05T00:30:34.095769+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "igraph": {
+    "kind": "git",
+    "repository": "igraph/python-igraph",
+    "commit": "1fff57221429057f8f253c5cd86b892c52e437db",
+    "pinned_at": "2026-11-05T00:30:39.366509+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "wrds": {
+    "kind": "git",
+    "repository": "wharton/wrds",
+    "commit": "5d7bf38de5bd367852b7ccdd05079c1a1820f888",
+    "pinned_at": "2026-11-05T00:30:40.614505+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "dynare": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:14.739414+00:00",
+    "edition": {},
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "sec_edgar": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:41.337584+00:00",
+    "edition": {},
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "hark": {
+    "kind": "git",
+    "repository": "econ-ark/HARK",
+    "commit": "4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767",
+    "pinned_at": "2026-11-05T00:30:28.166739+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "sdmx1": {
+    "kind": "git",
+    "repository": "khaeru/sdmx",
+    "commit": "beaac45bd1e8ad15fb4525d3373d3bacbb3dece0",
+    "pinned_at": "2026-11-05T00:30:42.148933+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "edgartools": {
+    "kind": "git",
+    "repository": "dgunning/edgartools",
+    "commit": "d1fe07091f05f1c9fc094f99b82b251f0359fc5d",
+    "pinned_at": "2026-11-05T00:30:41.245188+00:00",
+    "version_basis": "immutable commit, not necessarily a release"
+  },
+  "french_data_library": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:41.378329+00:00",
+    "edition": {},
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "basel_framework": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:50.690047+00:00",
+    "edition": {
+      "jurisdiction": "BCBS international standard; national implementation must be checked separately",
+      "edition": "content snapshot; chapter effective dates retained, not inferred"
+    },
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "eba_stress": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:52.880698+00:00",
+    "edition": {
+      "jurisdiction": "European Union",
+      "exercise_year": 2025,
+      "document_status": "extract from each document; final/draft not inferred"
+    },
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "fred_alfred": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:43.152549+00:00",
+    "edition": {},
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "ngfs_scenarios": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:55.492876+00:00",
+    "edition": {
+      "jurisdiction": "NGFS international scenario reference",
+      "scenario_vintages": "retain phase/year per document; do not combine vintages",
+      "interpretation": "conditional scenarios, not unconditional forecasts"
+    },
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "ofr_stress": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:55.819701+00:00",
+    "edition": {
+      "jurisdiction": "United States / OFR",
+      "edition": "content snapshot with methodology publication dates"
+    },
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "bis_statistics": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:45.815761+00:00",
+    "edition": {},
+    "version_basis": "per-document content hashes, not an asserted software release"
+  },
+  "ecb_stress": {
+    "kind": "web_snapshot",
+    "snapshot_started_at": "2026-11-05T00:30:54.941351+00:00",
+    "edition": {
+      "jurisdiction": "ECB Banking Supervision",
+      "exercise_years": [
+        2025,
+        2022
+      ],
+      "document_status": "document-specific; climate 2022 kept separate from 2025"
+    },
+    "version_basis": "per-document content hashes, not an asserted software release"
+  }
+}

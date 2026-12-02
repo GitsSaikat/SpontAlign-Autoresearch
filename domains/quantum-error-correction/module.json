@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "name": "quantum-error-correction",
+  "version": "1.0.0",
+  "entry_skill": "sa-qec-lead-discovery",
+  "skills": 34,
+  "categories": [
+    {
+      "path": "030-qec-research-design",
+      "title": "Research questions, hypotheses, and study design",
+      "skills": [
+        "sa-qec-lead-discovery",
+        "sa-qec-form-mechanistic-hypotheses",
+        "sa-qec-lock-study-protocol",
+        "sa-qec-map-literature-assumptions",
+        "sa-qec-audit-source-environment"
+      ]
+    },
+    {
+      "path": "031-qec-code-construction",
+      "title": "Code construction, algebra, and logical structure",
+      "skills": [
+        "sa-qec-validate-stabilizer-algebra",
+        "sa-qec-construct-css-ldpc",
+        "sa-qec-build-topological-experiments",
+        "sa-qec-analyze-distance-logicals",
+        "sa-qec-search-code-structures"
+      ]
+    },
+    {
+      "path": "032-qec-fault-models",
+      "title": "Noise, syndrome extraction, and fault tolerance",
+      "skills": [
+        "sa-qec-specify-noise-access",
+        "sa-qec-design-syndrome-extraction",
+        "sa-qec-audit-detector-error-models",
+        "sa-qec-analyze-fault-propagation",
+        "sa-qec-study-correlations-drift"
+      ]
+    },
+    {
+      "path": "033-qec-decoding",
+      "title": "Decoder design, diagnosis, and learning",
+      "skills": [
+        "sa-qec-decode-matching",
+        "sa-qec-decode-bp-osd",
+        "sa-qec-decode-bp-lsd",
+        "sa-qec-learn-decoders",
+        "sa-qec-design-streaming-decoders",
+        "sa-qec-diagnose-degeneracy"
+      ]
+    },
+    {
+      "path": "034-qec-experiment-execution",
+      "title": "Simulation, sampling, and experiment execution",
+      "skills": [
+        "sa-qec-execute-stim",
+        "sa-qec-run-sinter-studies",
+        "sa-qec-verify-reference-parity",
+        "sa-qec-estimate-rare-failures"
+      ]
+    },
+    {
+      "path": "035-qec-scaling-resources",
+      "title": "Thresholds, scaling, and resource tradeoffs",
+      "skills": [
+        "sa-qec-estimate-thresholds",
+        "sa-qec-analyze-finite-size-scaling",
+        "sa-qec-measure-decoder-resources",
+        "sa-qec-analyze-below-threshold-cost"
+      ]
+    },
+    {
+      "path": "036-qec-validation-discovery",
+      "title": "Validation, explanation, and discovery synthesis",
+      "skills": [
+        "sa-qec-design-causal-ablations",
+        "sa-qec-confirm-findings",
+        "sa-qec-reproduce-qec-results",
+        "sa-qec-audit-proofs-claims",
+        "sa-qec-synthesize-next-discovery"
+      ]
+    }
+  ],
+  "source_manifest": "sources/quantum-error-correction/manifest.json",
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

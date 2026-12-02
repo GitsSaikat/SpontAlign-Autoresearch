@@ -1,0 +1,3 @@
+# Scientific decision card: Bulk omics
+
+For a negative-binomial count model one common convention is Var(Y)=mu+alpha*mu^2; record the package parameterization, library exposure/normalization and design. Preserve raw counts separately from transformed assays. Check design rank, donor pairing, batch and contrast meaning before fitting. TPM and log values are not interchangeable with count inputs. Global shifts and composition can undermine relative normalization; controls need their own stability evidence. Report log-fold effects, uncertainty, filtering and multiplicity, not only a gene list. Enrichment needs the tested gene universe and versioned identifier mapping; it is not proof of pathway activation.

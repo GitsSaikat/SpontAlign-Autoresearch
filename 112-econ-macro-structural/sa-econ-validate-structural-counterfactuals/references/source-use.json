@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-validate-structural-counterfactuals",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyblp-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 3142,
+      "end_line": 3710,
+      "source_label": "simulation.py",
+      "excerpt_sha256": "9d8f7593ade7966c82f4b13ee002e4aa3b2a4804e14802a6170d15e83897903d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyblp-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 3989,
+      "end_line": 4396,
+      "source_label": "optimal_instrument_results.py",
+      "excerpt_sha256": "24555fd2ae27df6145bcde07517a6a5309984567d6f17a86d727a31728f5aa8f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 661,
+      "end_line": 1494,
+      "source_label": "government.md",
+      "excerpt_sha256": "329f9d436c18baefa8ce108793c815851395cf38f1c00f6d853d00c7626e8a09",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 1500,
+      "end_line": 3514,
+      "source_label": "demographics.py",
+      "excerpt_sha256": "d86bbd6ab681d7a2bdae210dcbcc25b1732cb4f9300d866b52ef4c98861ca6e4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence_jacobian-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sequence_jacobian.txt",
+      "source_sha256": "11fc79dea8168cac32fc8f660015edb68f205f1d48a08d68bab747c09ff9be92",
+      "start_line": 142,
+      "end_line": 196,
+      "source_label": "block.py",
+      "excerpt_sha256": "a3682de6cf3118a8af6b41720066db2092804d12dbbe57fe07175580541d00fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence_jacobian-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/sequence_jacobian.txt",
+      "source_sha256": "11fc79dea8168cac32fc8f660015edb68f205f1d48a08d68bab747c09ff9be92",
+      "start_line": 58,
+      "end_line": 118,
+      "source_label": "README.md",
+      "excerpt_sha256": "e7a9616da95959014b431af85c8ac2ccf12050782cabd0b79738fdd0bad7a986"
+    }
+  ]
+}

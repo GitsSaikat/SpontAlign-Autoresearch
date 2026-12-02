@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "name": "photonics",
+  "version": "1.0.0",
+  "skills": 64,
+  "categories": [
+    {
+      "name": "176-poem-research-design",
+      "skills": [
+        "sa-poem-lead-optical-research",
+        "sa-poem-generate-research-directions",
+        "sa-poem-compare-model-hierarchies",
+        "sa-poem-pose-optical-inverse-problems",
+        "sa-poem-plan-optical-compute",
+        "sa-poem-design-optical-discriminants"
+      ]
+    },
+    {
+      "name": "177-poem-materials-conventions",
+      "skills": [
+        "sa-poem-audit-units-and-phasors",
+        "sa-poem-curate-optical-constants",
+        "sa-poem-fit-causal-dispersion",
+        "sa-poem-align-polarization-conventions",
+        "sa-poem-normalize-optical-modes",
+        "sa-poem-extract-mode-area-dispersion"
+      ]
+    },
+    {
+      "name": "178-poem-electromagnetic-devices",
+      "skills": [
+        "sa-poem-resolve-waveguide-modes",
+        "sa-poem-extract-cavity-resonances",
+        "sa-poem-measure-mode-conversion",
+        "sa-poem-interpret-band-and-radiation-data",
+        "sa-poem-study-periodic-diffraction",
+        "sa-poem-audit-optical-power-budgets",
+        "sa-poem-challenge-sources-and-boundaries",
+        "sa-poem-compare-field-discretizations"
+      ]
+    },
+    {
+      "name": "179-poem-photonic-chips",
+      "skills": [
+        "sa-poem-build-parameterized-photonic-layouts",
+        "sa-poem-verify-chip-connectivity",
+        "sa-poem-simulate-compact-optical-circuits",
+        "sa-poem-study-chip-process-variation",
+        "sa-poem-model-multimode-circuit-interfaces",
+        "sa-poem-audit-mask-geometry-precision",
+        "sa-poem-audit-optical-software-interfaces"
+      ]
+    },
+    {
+      "name": "180-poem-imaging-wavefronts",
+      "skills": [
+        "sa-poem-design-wave-optics-sampling",
+        "sa-poem-study-beam-shaping-controls",
+        "sa-poem-study-vector-coherence-effects",
+        "sa-poem-reconstruct-wavefront-aberrations",
+        "sa-poem-interpret-psf-and-transfer-functions",
+        "sa-poem-simulate-turbulent-wavefronts",
+        "sa-poem-connect-ray-and-wave-models"
+      ]
+    },
+    {
+      "name": "181-poem-scattering-polarization",
+      "skills": [
+        "sa-poem-validate-particle-scattering",
+        "sa-poem-compare-layered-optical-stacks",
+        "sa-poem-study-multiple-particle-scattering",
+        "sa-poem-study-anisotropic-optical-stacks",
+        "sa-poem-design-polarization-tomography",
+        "sa-poem-infer-materials-from-optical-data"
+      ]
+    },
+    {
+      "name": "182-poem-fibers-nonlinear-optics",
+      "skills": [
+        "sa-poem-formulate-pulse-propagation",
+        "sa-poem-validate-soliton-supercontinuum-models",
+        "sa-poem-track-mode-dependent-pulse-dispersion",
+        "sa-poem-study-fiber-amplifiers",
+        "sa-poem-evaluate-optical-link-dsp",
+        "sa-poem-discriminate-nonlinear-mechanisms"
+      ]
+    },
+    {
+      "name": "183-poem-quantum-optics",
+      "skills": [
+        "sa-poem-model-open-optical-dynamics",
+        "sa-poem-study-gaussian-optical-states",
+        "sa-poem-sample-linear-optical-circuits",
+        "sa-poem-test-photon-loss-and-distinguishability",
+        "sa-poem-audit-photonic-state-truncation",
+        "sa-poem-compare-classical-quantum-optical-models"
+      ]
+    },
+    {
+      "name": "184-poem-measurement-automation",
+      "skills": [
+        "sa-poem-bind-instruments-to-study-records",
+        "sa-poem-characterize-optical-spectrum-measurements",
+        "sa-poem-calibrate-camera-and-motion-acquisition",
+        "sa-poem-interpret-photon-timing-records",
+        "sa-poem-audit-photon-correlations",
+        "sa-poem-reconstruct-photon-counting-images"
+      ]
+    },
+    {
+      "name": "185-poem-validation-discovery",
+      "skills": [
+        "sa-poem-cross-check-optical-models",
+        "sa-poem-validate-optical-gradients",
+        "sa-poem-optimize-and-confirm-optical-designs",
+        "sa-poem-challenge-fabrication-and-alignment",
+        "sa-poem-rank-optical-discovery-candidates",
+        "sa-poem-close-optical-claim-evidence-records"
+      ]
+    }
+  ],
+  "updated_skills": [
+    "sa-lead-research",
+    "sa-review-research-rigor",
+    "sa-qha-simulate-electromagnetic-devices",
+    "sa-qha-audit-boundaries-materials",
+    "sa-qha-extract-quantum-hamiltonians",
+    "sa-qha-simulate-passive-photonics",
+    "sa-qha-design-photonic-circuits",
+    "sa-qha-optimize-photonic-structures",
+    "sa-qha-model-quantum-optical-interfaces",
+    "sa-qha-audit-photonic-metrics",
+    "sa-phy-simulate-electromagnetic-fields",
+    "sa-phy-study-photonic-bands",
+    "sa-phy-solve-boundary-electromagnetics",
+    "sa-phy-measure-scattering-and-resonances",
+    "sa-phy-design-and-challenge-photonic-structures"
+  ],
+  "source_manifest": "sources/photonics/module-manifest.json",
+  "purpose": "Autonomous physical hypothesis testing through documented optical models, device/circuit calculations and calibrated measurement evidence."
+}

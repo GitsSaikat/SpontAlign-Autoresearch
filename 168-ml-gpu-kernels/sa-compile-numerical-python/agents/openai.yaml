@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compile numerical Python"
+  short_description: "Evaluate Numba compilation and CPU parallelism for a numerica"
+  default_prompt: "Use $sa-compile-numerical-python to evaluate Numba compilation and CPU parallelism for a numerical method; select retained definitions, test a tiny case and record the scientific evidence."

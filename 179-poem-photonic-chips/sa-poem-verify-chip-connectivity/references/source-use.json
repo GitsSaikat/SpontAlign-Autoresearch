@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-verify-chip-connectivity",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "gdsfactory:2",
+      "role": "definition",
+      "use_for": "verify photonic chip connectivity",
+      "source_file": "sources/photonics/gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "start_line": 1,
+      "end_line": 1212,
+      "source_label": "Instances and ports - GDSFactory",
+      "excerpt_sha256": "eaa35aa91d5c5548f332aec7c5ec728ef4e1417e832b97e4b0382e2130ec114a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory:3",
+      "role": "definition",
+      "use_for": "verify photonic chip connectivity",
+      "source_file": "sources/photonics/gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "start_line": 1213,
+      "end_line": 2870,
+      "source_label": "Routing API - GDSFactory",
+      "excerpt_sha256": "c30f60cb0044f0011fa568161b0afc562fa5661c1581d19096d16c6ce4bbfd5a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "klayout_python_api:7",
+      "role": "definition",
+      "use_for": "verify photonic chip connectivity",
+      "source_file": "sources/photonics/klayout_python_api.txt",
+      "source_sha256": "8d5aa0e350ef812522f0aba1a12b5776f488a7cc7065a9c21067537c1aeed76c",
+      "start_line": 462,
+      "end_line": 1125,
+      "source_label": "KLayout Layout Viewer And Editor",
+      "excerpt_sha256": "89a7cfaec62a79966d01750b775a3803c5357a34e6bd1b0e7493af206de7ee0a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "siepic_tools:1",
+      "role": "definition",
+      "use_for": "verify photonic chip connectivity",
+      "source_file": "sources/photonics/siepic_tools.txt",
+      "source_sha256": "508d1e9410ce2f2b9d4dd531bb3c1a0cc58f0c930c385ef84a033caa9eefa624",
+      "start_line": 467,
+      "end_line": 614,
+      "source_label": "GSiP_Transceiver_Tutorial.md",
+      "excerpt_sha256": "1c48d6c6c8c0c21275ac38211321e7d24834361f45d4231615a1397aa627322d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

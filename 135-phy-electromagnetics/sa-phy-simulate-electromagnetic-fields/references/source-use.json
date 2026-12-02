@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-electromagnetic-fields",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep:20",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 2174,
+      "end_line": 2315,
+      "source_label": "python/examples/bend-flux.py",
+      "excerpt_sha256": "3a3d3d6ff5a9f0aadc4858b8acb790d39f475e1dc28b18f6cb64eb1c3561a4ee"
+    },
+    {
+      "source_id": "meep:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 2101,
+      "end_line": 2173,
+      "source_label": "python/examples/pw-source.py",
+      "excerpt_sha256": "f0a0ec1ffd29843b06a5c25a50c661f8a6fb3e2e4d16c9f32ace3705af3a37c0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

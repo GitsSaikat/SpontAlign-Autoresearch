@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-chemical-units",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ase:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 2506,
+      "end_line": 2593,
+      "source_label": "doc/ase/units.rst",
+      "excerpt_sha256": "45d0715700b5c33d56e61256e8ccae02985024057856513dea7bae7d703bef04",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 7689,
+      "end_line": 8004,
+      "source_label": "ase/units.py",
+      "excerpt_sha256": "e12006620a593a42051ab94d79bc0e10aa69494659ffae64450d9cb5244b75fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemicals:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemicals.txt",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 3007,
+      "end_line": 6231,
+      "source_label": "chemicals/viscosity.py",
+      "excerpt_sha256": "85662433a2a87a6117e6008c661afc7203a7cf4e202c257d540d995536238338",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemicals:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/chemicals.txt",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 34,
+      "end_line": 46,
+      "source_label": "docs/chemicals.viscosity.rst",
+      "excerpt_sha256": "133ab12cba7a007badb5c4f96b074eca99de17b3ead568e08c188bd1c6259c4c"
+    }
+  ]
+}

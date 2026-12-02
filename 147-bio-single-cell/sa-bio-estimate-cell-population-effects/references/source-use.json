@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-estimate-cell-population-effects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scvi_tools:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 158,
+      "end_line": 228,
+      "source_label": "docs/user_guide/background/differential_abundance.md",
+      "excerpt_sha256": "6e5818e45b246c95987ae56012bec39565980efd035e474a07bfda6208042f25",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 318,
+      "end_line": 549,
+      "source_label": "docs/user_guide/background/differential_expression.md",
+      "excerpt_sha256": "2b76d75dfa9620ed1eb8640ce0ea62d5735d8948d2ff8c4e769c05c77473549d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgeR:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/edgeR.txt",
+      "source_sha256": "319cd40eb8d049bd7372272f54e0cc1614897b82dc04ed0ba05b6f77dd22f296",
+      "start_line": 32,
+      "end_line": 5738,
+      "source_label": "vignettes/pdf/edgeRUsersGuide.pdf",
+      "excerpt_sha256": "e59afff0264eccd363e6b906d79b34a21eb6227e4f7ee5f677b53791db9f3a01",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgeR:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/edgeR.txt",
+      "source_sha256": "319cd40eb8d049bd7372272f54e0cc1614897b82dc04ed0ba05b6f77dd22f296",
+      "start_line": 6375,
+      "end_line": 6572,
+      "source_label": "man/glmQLFit.Rd",
+      "excerpt_sha256": "dd2e693926e5d230e6b715969247d33b80e6bbe1ae0335b29a1762f0005cadf2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DESeq2:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/DESeq2.txt",
+      "source_sha256": "2da2a22ed475dc4bcce2bb531f4a02d8a071b6c604e2919273594898e1d810f2",
+      "start_line": 31,
+      "end_line": 3013,
+      "source_label": "vignettes/DESeq2.Rmd",
+      "excerpt_sha256": "2469b81d6933f92621d4508c1a017dd9fdbaf8b42a290fd8023c589374e2de2a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DESeq2:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/DESeq2.txt",
+      "source_sha256": "2da2a22ed475dc4bcce2bb531f4a02d8a071b6c604e2919273594898e1d810f2",
+      "start_line": 3042,
+      "end_line": 3082,
+      "source_label": "man/design.Rd",
+      "excerpt_sha256": "13c6136e2fefe0cd718a06f7d6849a080141b22a99169e44344a66d38dacdc43",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

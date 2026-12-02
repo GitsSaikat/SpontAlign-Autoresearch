@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-weighted-physical-events",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "awkward:19",
+      "source_sha256": "dfa06f5898402d4ae76573d363fb986d49c5b47a22ac0c9b54d799737c349b4c",
+      "start_line": 988,
+      "end_line": 1256,
+      "url": "https://github.com/scikit-hep/awkward/blob/29e2b3629f77eed1af97ded8c268303e0d8685aa/docs/user-guide/how-to-math-reducing.md",
+      "file": "awkward.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "awkward:16",
+      "source_sha256": "dfa06f5898402d4ae76573d363fb986d49c5b47a22ac0c9b54d799737c349b4c",
+      "start_line": 131,
+      "end_line": 410,
+      "url": "https://github.com/scikit-hep/awkward/blob/29e2b3629f77eed1af97ded8c268303e0d8685aa/docs/user-guide/how-to-create-missing.md",
+      "file": "awkward.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "uproot:5",
+      "source_sha256": "43890af2e98277fd61e35aba6fdd4edcb78737fbb1ba42f3e9923067e362fc88",
+      "start_line": 341,
+      "end_line": 1317,
+      "url": "https://github.com/scikit-hep/uproot5/blob/7e9b39e9da507c80f69c70494dc20643af0575f5/src/uproot/models/TTree.py",
+      "file": "uproot.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "uproot:7",
+      "source_sha256": "43890af2e98277fd61e35aba6fdd4edcb78737fbb1ba42f3e9923067e362fc88",
+      "start_line": 4071,
+      "end_line": 4392,
+      "url": "https://github.com/scikit-hep/uproot5/blob/7e9b39e9da507c80f69c70494dc20643af0575f5/src/uproot/writing/interpret.py",
+      "file": "uproot.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

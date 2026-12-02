@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-conservation-laws",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "clawpack:7",
+      "source_sha256": "5b4969c41b716055696ef26696de63ab03094187437e7179a451b8d1c229a8d0",
+      "start_line": 487,
+      "end_line": 740,
+      "url": "https://github.com/clawpack/doc/blob/ead8eaec7aa362a06d8b94d890f8d68fc34740ec/doc/riemann.rst",
+      "file": "clawpack.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openfoam:46",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 4872,
+      "end_line": 5461,
+      "url": "https://doc.cfd.direct/openfoam/user-guide-v13/derived-boundary-conditions",
+      "file": "openfoam.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

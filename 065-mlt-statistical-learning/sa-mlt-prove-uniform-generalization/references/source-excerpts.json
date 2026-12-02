@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mathlib-0019",
+      "file": "mathlib.txt",
+      "title": "Mathlib/Probability/Independence/Basic.lean",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Probability/Independence/Basic.lean",
+      "fetched": "2026-11-04T17:14:39.226530+00:00",
+      "version_or_commit": "a84939a26903163e1b98ee002bc94e9563e75c12",
+      "reported_payload_sha256": "93990423a0c169d9e45b19ae98f3f3ada7605d8541577daf815311aa43567769",
+      "start_line": 14193,
+      "end_line": 15325,
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "excerpt_start_line": 14193,
+      "excerpt_end_line": 14228,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "isabelle_afp-0001",
+      "file": "isabelle_afp.txt",
+      "title": "https://isa-afp.org/entries/No_Free_Lunch_ML.html",
+      "url": "https://isa-afp.org/entries/No_Free_Lunch_ML.html",
+      "fetched": "2026-11-04T17:14:26.064384+00:00",
+      "version_or_commit": "Unpinned web documentation",
+      "reported_payload_sha256": "bdbf8631cc08f077fb6c56333ded5ff470fa0ef6b6a74947539621d07f689b3e",
+      "start_line": 27,
+      "end_line": 45,
+      "source_sha256": "2c46a1e7c1493ed59ec9b8c99f1e00022f14e1f01d250589db331608d38325fd",
+      "excerpt_start_line": 27,
+      "excerpt_end_line": 45,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

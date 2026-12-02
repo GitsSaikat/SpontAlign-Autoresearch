@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-compare-field-discretizations",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "ceviche:4",
+      "role": "definition",
+      "use_for": "compare electromagnetic field discretizations",
+      "source_file": "sources/photonics/ceviche.txt",
+      "source_sha256": "4e4b8150b43efad2d2969d1e07918de53657dd533d473544288a5b059d126e10",
+      "start_line": 1,
+      "end_line": 233,
+      "source_label": "fdfd_mf_intro.ipynb",
+      "excerpt_sha256": "5e079861cfb99636c506c7f849441feece04d3dba9aeb8c1de4102df27b58db0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ceviche:5",
+      "role": "definition",
+      "use_for": "compare electromagnetic field discretizations",
+      "source_file": "sources/photonics/ceviche.txt",
+      "source_sha256": "4e4b8150b43efad2d2969d1e07918de53657dd533d473544288a5b059d126e10",
+      "start_line": 234,
+      "end_line": 466,
+      "source_label": "multifrequency_fdfd.ipynb",
+      "excerpt_sha256": "3665e10c12cf982cdf0d1ac3b28126eeb1cda6c32d0093eca0411c324b668987",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep:5",
+      "role": "definition",
+      "use_for": "compare electromagnetic field discretizations",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 349,
+      "end_line": 741,
+      "source_label": "Tutorial/Resonant Modes and Transmission in a Waveguide Cavity - MEEP Documentation",
+      "excerpt_sha256": "19829eca3197907f2b67ea080ffc3e2cb0bbf4442d859531d0fd6b980e377ca9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gplugins:7",
+      "role": "definition",
+      "use_for": "compare electromagnetic field discretizations",
+      "source_file": "sources/photonics/gplugins.txt",
+      "source_sha256": "19c076ea490b299f05490fc53e35e93ef166d825ac4f35e0ddd74b29fcd1d68f",
+      "start_line": 232,
+      "end_line": 453,
+      "source_label": "FDTD Ansys Lumerical - GDSFactory Plugins",
+      "excerpt_sha256": "763e2bbba67545674961b84b0e4ed4ea88538636e5c61d9354ba6787e6a50354",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

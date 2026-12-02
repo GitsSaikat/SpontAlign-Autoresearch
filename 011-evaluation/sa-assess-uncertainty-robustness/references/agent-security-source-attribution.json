@@ -1,0 +1,121 @@
+{
+  "source_pins": {
+    "mapie": [
+      {
+        "component": "main",
+        "repository": "https://github.com/scikit-learn-contrib/MAPIE.git",
+        "commit": "c073876f271d28a05e4c2b53639293ff3a805203",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:23.402894+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/pyproject.toml",
+            "component": "main",
+            "sha256": "24dcbfd0eb54aec35c3990ea6bd890092f2e0214aabe83e41f395415287bbd83",
+            "git_object_id": "202f70d41f95d63fcc1809698c836b7b7be40974",
+            "retrieved_at": "2026-11-06T20:27:23.765830+00:00",
+            "original": "originals/mapie/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ],
+    "pyod": [
+      {
+        "component": "main",
+        "repository": "https://github.com/yzhao062/pyod.git",
+        "commit": "7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:25.892864+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/yzhao062/pyod/blob/7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c/pyproject.toml",
+            "component": "main",
+            "sha256": "eeeb416f83f0398186877b7a3f77da4363f134bc3be7a887cd826b2f4181a495",
+            "git_object_id": "e0d72dd0da855b9bc6ae3712b6c8a84b70817b38",
+            "retrieved_at": "2026-11-06T20:27:26.480641+00:00",
+            "original": "originals/pyod/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "mapie": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/CITATION.cff",
+        "component": "main",
+        "sha256": "d32572198863f1523328b9b7d91f8aca3de9c5cc43dc86ab5ce95f353b1d8d9c",
+        "git_object_id": "95dae699a89deba3ed357086646a690b5deec862",
+        "retrieved_at": "2026-11-06T20:27:23.741495+00:00",
+        "original": "originals/mapie/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/LICENSE",
+        "component": "main",
+        "sha256": "92372faa472615c49bd4255fb56d998644e60b255b1093c7dad969ac70c1a60c",
+        "git_object_id": "b21fc64411494ec1f50371e8b530fd792a84a1d2",
+        "retrieved_at": "2026-11-06T20:27:23.750654+00:00",
+        "original": "originals/mapie/main/LICENSE"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/THIRD_PARTY_NOTICES.md",
+        "component": "main",
+        "sha256": "f3cca56cbe051c6162c8ff1923941e851cc1c3997780e28733787f6be0bb1b11",
+        "git_object_id": "111e328dfc8b580bc12e74475e13d33f074b8aa2",
+        "retrieved_at": "2026-11-06T20:27:23.760318+00:00",
+        "original": "originals/mapie/main/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "pyod": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/yzhao062/pyod/blob/7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c/CITATION.cff",
+        "component": "main",
+        "sha256": "c3eb0d009941f15bf8e0d0f299991267de425a1c77424fde841ee4b73be3fd61",
+        "git_object_id": "e5d688725f58d242681f9a2e8083f4f3ee714aeb",
+        "retrieved_at": "2026-11-06T20:27:26.459470+00:00",
+        "original": "originals/pyod/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/yzhao062/pyod/blob/7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c/LICENSE",
+        "component": "main",
+        "sha256": "2aad003d1faca304e013f82e5088e8cb1c364470d4755e1e2175922a9872bf56",
+        "git_object_id": "96752b2d8d126e754a23df2de084557b538ab8f1",
+        "retrieved_at": "2026-11-06T20:27:26.470787+00:00",
+        "original": "originals/pyod/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "mapie:22",
+    "mapie:24",
+    "mapie:25",
+    "mapie:26",
+    "pyod:4",
+    "pyod:6",
+    "pyod:7"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

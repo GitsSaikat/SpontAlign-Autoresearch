@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze parameterized complexity"
+  short_description: "Analyze parameterized complexity"
+  default_prompt: "Use $sa-cc-analyze-parameterized-complexity to study which structural parameters explain tractability and which claims require parameterized reductions."

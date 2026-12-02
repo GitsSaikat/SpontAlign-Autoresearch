@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-audit-synthetic-disclosure",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "anonymeter-0006",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 732,
+      "end_line": 1012,
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/singling_out_evaluator.py",
+      "file": "anonymeter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anonymeter-0004",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 380,
+      "end_line": 545,
+      "url": "https://github.com/statice/anonymeter/blob/f5c61c592e6353ed402505d7095e9a27bf1b49b9/src/anonymeter/evaluators/inference_evaluator.py",
+      "file": "anonymeter.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthpop-0004",
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "start_line": 158,
+      "end_line": 361,
+      "url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz#man/disclosure.Rd",
+      "file": "synthpop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthpop-0006",
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "start_line": 463,
+      "end_line": 1014,
+      "url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz#man/syn.Rd",
+      "file": "synthpop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate CV-QKD signal processing"
+  short_description: "Validate CV-QKD signal processing"
+  default_prompt: "Use $sa-qkd-validate-cv-dsp to test synchronization, phase recovery, and DSP without evaluation leakage."

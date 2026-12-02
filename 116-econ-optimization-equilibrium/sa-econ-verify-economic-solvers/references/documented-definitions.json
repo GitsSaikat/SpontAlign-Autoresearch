@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-verify-economic-solvers",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyomo-0012",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 1681,
+      "end_line": 1880,
+      "url": "https://github.com/Pyomo/pyomo/blob/a656fd2342dda53cc7b4e53fb1a1dce64a3bf488/examples/doc/samples/case_studies/diet/DietProblem.pdf",
+      "file": "pyomo.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "jump-0007",
+      "source_sha256": "b574c2e3421f138d39f69a773b2a8e798f1662bced4ac0662e9b3cef5b67f2b1",
+      "start_line": 1983,
+      "end_line": 2871,
+      "url": "https://github.com/jump-dev/JuMP.jl/blob/35669eb339a93a7a5b8b7687bc635c2b6ef35252/docs/src/manual/solutions.md",
+      "file": "jump.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gams-0004",
+      "source_sha256": "3a4a966bf6eb7a79d0fb943a428074366a2392b2e4c0291bb20bfc424a0207d4",
+      "start_line": 2576,
+      "end_line": 4099,
+      "url": "https://www.gams.com/53/docs/S_PATH.html",
+      "file": "gams.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gams-0002",
+      "source_sha256": "3a4a966bf6eb7a79d0fb943a428074366a2392b2e4c0291bb20bfc424a0207d4",
+      "start_line": 928,
+      "end_line": 1854,
+      "url": "https://www.gams.com/53/docs/UG_LanguageFeatures.html",
+      "file": "gams.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

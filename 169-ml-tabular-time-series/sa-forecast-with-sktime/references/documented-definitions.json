@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-forecast-with-sktime",
+  "definitions": [
+    {
+      "source_id": "sktime:4",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 6702,
+      "end_line": 9749,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/examples/01_forecasting.ipynb",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sktime:13",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 20616,
+      "end_line": 20967,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/examples/forecasting/window_splitters.ipynb",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sktime:15",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 16149,
+      "end_line": 17329,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/examples/03b_forecasting_transformers_pipelines_tuning.ipynb",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sktime:14",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 25227,
+      "end_line": 25347,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/sktime/split/fh.py",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sktime:16",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 22228,
+      "end_line": 23538,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/sktime/performance_metrics/forecasting/probabilistic/_classes.py",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sktime:41",
+      "source_sha256": "5555112c04e9922fbba2cd1c15c6ae8b1565aed2a1d2745b1b33df5d076a465a",
+      "start_line": 9750,
+      "end_line": 11152,
+      "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/examples/01c_forecasting_hierarchical_global.ipynb",
+      "file": "sktime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

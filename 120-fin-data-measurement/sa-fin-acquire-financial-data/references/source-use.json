@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-acquire-financial-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "wrds:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/wrds.txt",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 242,
+      "end_line": 926,
+      "source_label": "wrds/sql.py",
+      "excerpt_sha256": "72871bc624d58b693e35358af857effd79a395f6524528eee35e4483ac4dfa08",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "wrds:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/wrds.txt",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 61,
+      "end_line": 152,
+      "source_label": "README.md",
+      "excerpt_sha256": "58f8bc96b4ad6ebe73cd452726a986aacb9e3630380ada3b40a70b1e3e7b3a42"
+    },
+    {
+      "source_id": "edgartools:18",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 8429,
+      "end_line": 9471,
+      "source_label": "docs/guides/multi-year-financial-data-api.md",
+      "excerpt_sha256": "6f90bd00e74956a67abaad7a48c8f8fa73e89494da3616df121a1f031e177c20",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 12647,
+      "end_line": 12968,
+      "source_label": "docs/xbrl-querying.md",
+      "excerpt_sha256": "ed456defb5385024e362a3afd882d25fa1d5fb7ab4a736e8e751fa0bcad654b1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmx1:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/sdmx1.txt",
+      "source_sha256": "741023b917c32ba514d0c406714a1e0dbe419ab6985953ec90eaa212fd4ef1e2",
+      "start_line": 449,
+      "end_line": 1156,
+      "source_label": "doc/sources.rst",
+      "excerpt_sha256": "c3eb1d9f139b56e9c4e79f90109b8f3fe2305ff0d292edbfc1f9725aafa57df9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmx1:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/sdmx1.txt",
+      "source_sha256": "741023b917c32ba514d0c406714a1e0dbe419ab6985953ec90eaa212fd4ef1e2",
+      "start_line": 1442,
+      "end_line": 1583,
+      "source_label": "doc/api/format.rst",
+      "excerpt_sha256": "9b208cb0d25218a7767474e0edf2623de107fb2aaf3baac522154e28d99b76d0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "bis_statistics:11",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/bis_statistics.txt",
+      "source_sha256": "8c3b9c2e5bb12f5ec3637c871cbd95ceede065874acc99ffa41ce18833d59465",
+      "start_line": 1875,
+      "end_line": 2071,
+      "source_label": "/help/explore-statistics",
+      "excerpt_sha256": "fd45b82537f38fb2e091503f5b8e582b944ebc33629969d696d91b16110bd683"
+    },
+    {
+      "source_id": "bis_statistics:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/bis_statistics.txt",
+      "source_sha256": "8c3b9c2e5bb12f5ec3637c871cbd95ceede065874acc99ffa41ce18833d59465",
+      "start_line": 1820,
+      "end_line": 1841,
+      "source_label": "/help",
+      "excerpt_sha256": "2a563ce4d19a07b3dcb8c425092aee7db0d057bb8edc11214fdfb993997b8351"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-biomolecular-dynamics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mdanalysis:8",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 2998,
+      "end_line": 3281,
+      "url": "https://github.com/MDAnalysis/mdanalysis/blob/ae9ff4b738606ba1e7c18a8a9b99a8a87eb69f74/package/doc/sphinx/source/documentation_pages/trajectory_transformations.rst",
+      "file": "mdanalysis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdanalysis:48",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 5292,
+      "end_line": 5492,
+      "url": "https://github.com/MDAnalysis/UserGuide/blob/b20b22d2b050238436c76df0f984be7827854bce/doc/source/examples/analysis/alignment_and_rms/pairwise_rmsd.ipynb",
+      "file": "mdanalysis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdtraj:16",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 1257,
+      "end_line": 1611,
+      "url": "https://github.com/mdtraj/mdtraj/blob/432af8f5d89d6cfb4c98226e947f364f7e51ff42/mdtraj/geometry/alignment.py",
+      "file": "mdtraj.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpy:8",
+      "source_sha256": "4d10c6ea2bd88814f605a39b3c8706be9f22419338be47fa64d183b41e327af7",
+      "start_line": 76,
+      "end_line": 399,
+      "url": "https://github.com/numpy/numpy/blob/9a65034ff8e464565b4ef9fa64c5c0663b4af1e2/doc/source/user/basics.broadcasting.rst",
+      "file": "numpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numpy:13",
+      "source_sha256": "4d10c6ea2bd88814f605a39b3c8706be9f22419338be47fa64d183b41e327af7",
+      "start_line": 400,
+      "end_line": 601,
+      "url": "https://github.com/numpy/numpy/blob/9a65034ff8e464565b4ef9fa64c5c0663b4af1e2/doc/source/reference/random/legacy.rst",
+      "file": "numpy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

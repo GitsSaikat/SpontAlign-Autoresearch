@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-consumer-finance-policy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hark:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 1114,
+      "end_line": 1755,
+      "source_label": "examples/ConsHabitModel/HabitConsumerType.ipynb",
+      "excerpt_sha256": "0304c4bbab9d7dbeb3ab1844b2401ef083abd73626aa694c1585688a77684479",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 3734,
+      "end_line": 4087,
+      "source_label": "examples/ConsPortfolioModel/PortfolioConsumerType.ipynb",
+      "excerpt_sha256": "1957f3c4d790495151de5902d4f6626f903c572814f68cbd5ba002d85ad0278e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:62",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 27059,
+      "end_line": 27897,
+      "source_label": "examples/miscellaneous/plot_metadata_routing.py",
+      "excerpt_sha256": "a90c11818755a0af128a2ae6c2d2de43336205e93018fff7be517348a081cfd0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_learn.txt",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 4171,
+      "end_line": 5912,
+      "source_label": "doc/modules/ensemble.rst",
+      "excerpt_sha256": "975c224d519fb2f23ed39a035cfeea40651f61946c701ed5436886da43103c8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eba_stress:1",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/eba_stress.txt",
+      "source_sha256": "0940204cd6072e91d13b9696a27e899b69f52d3597a08626976a497559624eb6",
+      "start_line": 21,
+      "end_line": 59,
+      "source_label": "/risk-and-data-analysis/risk-analysis/eu-wide-stress-testing",
+      "excerpt_sha256": "81eb3f2b92e9a6678e46ccc77a025b3944d8662e3010263c97a8cac077f6c397"
+    }
+  ]
+}

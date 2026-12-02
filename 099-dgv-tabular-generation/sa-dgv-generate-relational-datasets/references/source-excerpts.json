@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "sdv-0007",
+      "file": "sdv.txt",
+      "source_path": "sdv/multi_table/hma.py",
+      "url": "https://github.com/sdv-dev/SDV/blob/64cc8a4539e27ca0dc933212b9ed7769bb55671f/sdv/multi_table/hma.py",
+      "reported_payload_sha256": "b0102292e1ed62e42b68f3dc7b3fd9247ed0a284514cbe379c8e4da7d506c19a",
+      "start_line": 2020,
+      "end_line": 2306,
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDV",
+        "ref": "v2.1.0",
+        "commit": "64cc8a4539e27ca0dc933212b9ed7769bb55671f",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2020,
+      "excerpt_end_line": 2069,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdv-0005",
+      "file": "sdv.txt",
+      "source_path": "sdv/metadata/_single_table.py",
+      "url": "https://github.com/sdv-dev/SDV/blob/64cc8a4539e27ca0dc933212b9ed7769bb55671f/sdv/metadata/_single_table.py",
+      "reported_payload_sha256": "acfc00f423fd1302d7e7f3d30ab52c7b64e5889adc8871328adf8e49a0c29814",
+      "start_line": 791,
+      "end_line": 1351,
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDV",
+        "ref": "v2.1.0",
+        "commit": "64cc8a4539e27ca0dc933212b9ed7769bb55671f",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 791,
+      "excerpt_end_line": 840,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "duckdb-0004",
+      "file": "duckdb.txt",
+      "source_path": "docs/stable/clients/python/relational_api.md",
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/clients/python/relational_api.md",
+      "reported_payload_sha256": "28908ac5efb6d54093a9ccbe66fa4facc395fe6a3b79dbb722a546c1216ab9e1",
+      "start_line": 180,
+      "end_line": 497,
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 180,
+      "excerpt_end_line": 229,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "duckdb-0012",
+      "file": "duckdb.txt",
+      "source_path": "docs/stable/sql/introduction.md",
+      "url": "https://github.com/duckdb/duckdb-web/blob/6a27557ae08530c459d8f850af1cc8a44009113c/docs/stable/sql/introduction.md",
+      "reported_payload_sha256": "fcb6935e9102110893e2efe944a68e2f494b1b1105c1a330f24ac3e1043a5828",
+      "start_line": 1825,
+      "end_line": 2237,
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "source_pin": {
+        "kind": "git",
+        "repository": "duckdb/duckdb-web",
+        "ref": "v1.3",
+        "commit": "6a27557ae08530c459d8f850af1cc8a44009113c",
+        "version_identity": "v1.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1825,
+      "excerpt_end_line": 1874,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdmetrics-0006",
+      "file": "sdmetrics.txt",
+      "source_path": "sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "reported_payload_sha256": "e7ba5a552daa79c156f3be66dee96d9bbfd83c5c9e1a3347039f0b873b95738a",
+      "start_line": 570,
+      "end_line": 658,
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 570,
+      "excerpt_end_line": 619,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sdmetrics-0009",
+      "file": "sdmetrics.txt",
+      "source_path": "sdmetrics/single_table/multi_column_pairs.py",
+      "url": "https://github.com/sdv-dev/SDMetrics/blob/fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99/sdmetrics/single_table/multi_column_pairs.py",
+      "reported_payload_sha256": "7ab3f312069e97db056e06fa35db67d1eeeb12f00a4ec949203175912f352613",
+      "start_line": 750,
+      "end_line": 936,
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/SDMetrics",
+        "ref": "v0.33.0",
+        "commit": "fb7e99106bb5c3cd6237d0b12842a9d7fbfa0a99",
+        "version_identity": "v0.33.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 750,
+      "excerpt_end_line": 799,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

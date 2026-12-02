@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-batch-and-confounding",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandas:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "b70cfcf16a02b609d4ded42e57bef40df85224bc54d744b8ed3db026f5735a15",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "56f4f35cdf0b7968364b8f7381d85c7f6b1ce5f0ed729b0bf96722e3e267f03d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "limma:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/limma.txt",
+      "source_sha256": "b8f2de6417966d9fcec0ad2c6433e27b8d245cd9cd245e5a0fbd03ec98ab2354",
+      "start_line": 36,
+      "end_line": 8470,
+      "source_label": "vignettes/pdf/usersguide.pdf",
+      "excerpt_sha256": "b6f8414d1d276f8086552498dc04761f87e7570ab7200d238453a6ca1e6ddafc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "limma:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/limma.txt",
+      "source_sha256": "b8f2de6417966d9fcec0ad2c6433e27b8d245cd9cd245e5a0fbd03ec98ab2354",
+      "start_line": 8574,
+      "end_line": 8639,
+      "source_label": "man/makeContrasts.Rd",
+      "excerpt_sha256": "1a6b81bf276a361bf9180e65a8ca1a5244442ec3a4350e90322c676880be2c36",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 158,
+      "end_line": 228,
+      "source_label": "docs/user_guide/background/differential_abundance.md",
+      "excerpt_sha256": "081ea564778c3c4da173916b9fb7c63573bbb284fff9db3c50948dfa9ad12e36",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 229,
+      "end_line": 317,
+      "source_label": "docs/user_guide/use_case/multi_gpu_training.md",
+      "excerpt_sha256": "dfecb06b0d5551406cd099b58dfdd2394a30bac60b28e5939b48d88634f077a8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

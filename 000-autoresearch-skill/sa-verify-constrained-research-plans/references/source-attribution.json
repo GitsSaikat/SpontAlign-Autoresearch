@@ -1,0 +1,41 @@
+{
+  "source_pins": {
+    "ortools": [
+      {
+        "component": "main",
+        "repository": "https://github.com/google/or-tools.git",
+        "commit": "100f66e6242ab8bf8d32feb8f3bf086db66ae2b5",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {},
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:32.715360+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "ortools": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/google/or-tools/blob/100f66e6242ab8bf8d32feb8f3bf086db66ae2b5/LICENSE",
+        "component": "main",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_object_id": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "retrieved_at": "2026-11-06T20:27:34.055864+00:00",
+        "original": "originals/ortools/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "ortools:13",
+    "ortools:16",
+    "ortools:21",
+    "ortools:22",
+    "ortools:23",
+    "ortools:24",
+    "ortools:25"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate inference contracts"
+  short_description: "Validate inference contracts"
+  default_prompt: "Use $sa-validate-inference-contracts to Check portable behavior across model-serving backends."

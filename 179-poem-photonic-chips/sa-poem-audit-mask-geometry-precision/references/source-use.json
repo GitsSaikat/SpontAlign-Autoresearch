@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-audit-mask-geometry-precision",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "gdstk:6",
+      "role": "definition",
+      "use_for": "audit mask geometry and design-rule checks",
+      "source_file": "sources/photonics/gdstk.txt",
+      "source_sha256": "869e86fe4a478affad10b401776ad2d463a1cdea0afcad4541226a1446e623a6",
+      "start_line": 107,
+      "end_line": 154,
+      "source_label": "gdstk.boolean — gdstk 1.0.2 documentation",
+      "excerpt_sha256": "955578945f02cf45766d75fedd70e1cf49e07c2f771e9d3874c7383fa7398fe4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdstk:7",
+      "role": "definition",
+      "use_for": "audit mask geometry and design-rule checks",
+      "source_file": "sources/photonics/gdstk.txt",
+      "source_sha256": "869e86fe4a478affad10b401776ad2d463a1cdea0afcad4541226a1446e623a6",
+      "start_line": 89,
+      "end_line": 106,
+      "source_label": "gdstk.gds_units — gdstk 1.0.2 documentation",
+      "excerpt_sha256": "f03758c681194e8c24538cf8cd4d1ca2b155e129778b84b111deb0b93e8d0022",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdstk:8",
+      "role": "definition",
+      "use_for": "audit mask geometry and design-rule checks",
+      "source_file": "sources/photonics/gdstk.txt",
+      "source_sha256": "869e86fe4a478affad10b401776ad2d463a1cdea0afcad4541226a1446e623a6",
+      "start_line": 71,
+      "end_line": 88,
+      "source_label": "gdstk.oas_precision — gdstk 1.0.2 documentation",
+      "excerpt_sha256": "92f2570d2b2a6a36235872978a5aed6076752a7f47e041db7c227cc39a50ff7c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phidl:5",
+      "role": "definition",
+      "use_for": "audit mask geometry and design-rule checks",
+      "source_file": "sources/photonics/phidl.txt",
+      "source_sha256": "312ceadca55598bb9cb8724359156ff8572f45ecd269d2319dff7563c39cc219",
+      "start_line": 1713,
+      "end_line": 1862,
+      "source_label": "Understanding references — PHIDL  documentation",
+      "excerpt_sha256": "58a124560254d387477756efa542c9738a5526830967fe6e439f228138edbfd2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "klayout_python_api:3",
+      "role": "definition",
+      "use_for": "audit mask geometry and design-rule checks",
+      "source_file": "sources/photonics/klayout_python_api.txt",
+      "source_sha256": "8d5aa0e350ef812522f0aba1a12b5776f488a7cc7065a9c21067537c1aeed76c",
+      "start_line": 20,
+      "end_line": 40,
+      "source_label": "KLayout Layout Viewer And Editor",
+      "excerpt_sha256": "2a8e7ca3539df23f1a2b8318342bf741372ee333da385e81ee3b8895b7e2a525",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "klayout_python_api:5",
+      "role": "definition",
+      "use_for": "audit mask geometry and design-rule checks",
+      "source_file": "sources/photonics/klayout_python_api.txt",
+      "source_sha256": "8d5aa0e350ef812522f0aba1a12b5776f488a7cc7065a9c21067537c1aeed76c",
+      "start_line": 1126,
+      "end_line": 2120,
+      "source_label": "KLayout Layout Viewer And Editor",
+      "excerpt_sha256": "7ff317861084467a4a4f3b9ea9a9c2f30622ffb51a33eb90998389f45aa6427c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

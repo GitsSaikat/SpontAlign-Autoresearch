@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-adapt-openpi",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "checkpoints-and-env-map.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "fb964c187d9cea4ce29328a682848c3b6ab5243269feec50e0f0fe88178c71ee"
+    },
+    {
+      "resource": "config-recipes.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "93882b8be3bf74212557675086641d54dc3ce5297f282fc4402bf7b35937c995"
+    },
+    {
+      "resource": "pytorch-gotchas.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0a4305d163e03948175babf9528eef695e99035c3492fd20461a219589b356ec"
+    },
+    {
+      "resource": "remote-client-pattern.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "5e530e4d53a9d4d9935ffe009d3758e069730d6bcad34fc386c116cf9c879043"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e52448d8b7fb4ce5f1d242c8c64be3262ba7b49d9576273e2e4a04a25ea8111b"
+    },
+    {
+      "resource": "training-debugging.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "cfc7c2a7c0cd62965b30721c8f44cc6ce7895cc3fb568d79b7319179c4efa03c"
+    }
+  ]
+}

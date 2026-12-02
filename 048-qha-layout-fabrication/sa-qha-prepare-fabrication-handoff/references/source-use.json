@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-prepare-fabrication-handoff",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "kqcircuits-0341",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 14586,
+      "end_line": 14606,
+      "source_label": "Mask export",
+      "excerpt_sha256": "b2dfe68282ced834b27b0e9c7424dff2d65b71bb760e3e729b48a2f8d35ba62a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0351",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 14950,
+      "end_line": 14986,
+      "source_label": "Exported simulation structure",
+      "excerpt_sha256": "9836d60ebe39e824d187085845b10f58ff8d8c1084affdd6388d033d51bb5dc4"
+    },
+    {
+      "source_id": "gdsfactory-1793",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 40081,
+      "end_line": 40086,
+      "source_label": "Die and mask assembly",
+      "excerpt_sha256": "dab3d3c9750325df2783f568ab380c513a7218d351300e3316d13ce93e3c6022"
+    },
+    {
+      "source_id": "gdsfactory-1668",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 31829,
+      "end_line": 31889,
+      "source_label": "Write GDS / OASIS / STL",
+      "excerpt_sha256": "897c1266f4edbd027cb73345022b38981f94d7882330c6d88bd6d923ae026c45"
+    },
+    {
+      "source_id": "meep-0141",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2203,
+      "end_line": 2206,
+      "source_label": "Does Meep support importing GDS files?",
+      "excerpt_sha256": "6f2708490b6c7112674690ab5f2f21fe54047e3e3a9b1e64cf4a656de46fd216"
+    },
+    {
+      "source_id": "qtcad-0541",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 32361,
+      "end_line": 32411,
+      "source_label": "1.5.5. Running the simulation",
+      "excerpt_sha256": "e5d8d34a0bfae1d0acefd62032192f6ada2267641fde9b6eaac005a4dd148133",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0320",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 9372,
+      "end_line": 9426,
+      "source_label": "GDS Import",
+      "excerpt_sha256": "54931a9d9bcdc064ed139b5bf26528d9cb7cd623cb98232b6e05fc2827b16c08",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

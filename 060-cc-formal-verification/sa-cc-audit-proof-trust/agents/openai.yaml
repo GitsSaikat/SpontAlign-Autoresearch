@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit proof trust and semantic adequacy"
+  short_description: "Audit proof trust and semantic adequacy"
+  default_prompt: "Use $sa-cc-audit-proof-trust to check whether a machine-checked result supports the scientific claim being made."

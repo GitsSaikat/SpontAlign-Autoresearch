@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-design-causal-ablations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1116",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19320,
+      "end_line": 19337,
+      "source_label": "OptimizationResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str, parameters: Dict) -> None",
+      "excerpt_sha256": "c230cac002c732405326e57588818ae6851346808ff0509d2ad408653b9ff0a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0131",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1686,
+      "end_line": 1693,
+      "source_label": "class OptimizationError",
+      "excerpt_sha256": "2241dcf5c02e6d73c1c45b26d9d559b971894687050862a177a3f2e7c68f113d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1039",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 18305,
+      "end_line": 18312,
+      "source_label": "Electronic and shot noise",
+      "excerpt_sha256": "6af740aaf341b9fcacb9a997b2d829b73543c8464b4ae788396a0daf25083c50"
+    },
+    {
+      "source_id": "qosst-1038",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 18295,
+      "end_line": 18304,
+      "source_label": "Electronic noise",
+      "excerpt_sha256": "3f1936a269194e2acde159470e5ff58fa47e717c8e9f0161e5d516534b558a95"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0140",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1778,
+      "end_line": 1796,
+      "source_label": "_fallback_key_rate_estimate(x: NDArray[np.float64], last_x: NDArray[np.float64], last_positive_key_rate: float) -> float",
+      "excerpt_sha256": "a0b64447e67a2ee688e75a06d68cb6eebd6524f22df1656dbb53f532a9e0a473",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0151",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1899,
+      "end_line": 2001,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/quantum/bb84.py",
+      "excerpt_sha256": "b462929b7076fcbce906c4a849bf66dcf21cf77a84035057afbfedbaa2e33a63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0023",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1206,
+      "end_line": 1418,
+      "source_label": "3.2.7 Key Rate Modules",
+      "excerpt_sha256": "805dcecca0cabba5fd9b463499436ad4672344c6dcd4663e6104766d9685bf5d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

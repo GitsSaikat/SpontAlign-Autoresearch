@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-prudential-policy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ecb_stress:15",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 6007,
+      "end_line": 6043,
+      "source_label": "/press/other-publications/publications/html/ssm.faq_2022_climate_risk_stress_test~efc4bfd449.en.html",
+      "excerpt_sha256": "af09276a48a95147766e16bd310bcb5e088959ff2c9ddd825d169298e2117b40"
+    },
+    {
+      "source_id": "ecb_stress:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 216,
+      "end_line": 351,
+      "source_label": "/ecb/pub/pdf/ssm.macrofinancialscenariosclimateriskstresstest2022~bcac934986.en.pdf",
+      "excerpt_sha256": "a287a2e5fafd53a634ff0b8e3ff47aab6e2b91ce26f11b35dab92dd42dec59ea"
+    },
+    {
+      "source_id": "ore:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 21764,
+      "end_line": 31163,
+      "source_label": "Examples/XvaRisk/Input/marketdata.csv",
+      "excerpt_sha256": "c60a28b7637cda2d2a9031052e6fc670deceff5ac0fd655a87daf822356b7c26",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "8fc82aef0fc69d87a0add1c83840ffb1a6612a23d6843a9031793def49c0f7b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "basel_framework:1",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/basel_framework.txt",
+      "source_sha256": "4d97d0ab8fb374adf21001287230470b28e247f13265a136c1f5c917cccb1ef8",
+      "start_line": 21,
+      "end_line": 646,
+      "source_label": "/committees/bcbs/basel-framework",
+      "excerpt_sha256": "1af5ef2ac8b4bade2aa0ec24cb976ed0961bc92e51692c6f6adcafa0d8ad5d0e"
+    }
+  ]
+}

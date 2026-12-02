@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-model-order-execution",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "hftbacktest:10",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 2171,
+      "end_line": 2921,
+      "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/examples/Queue-Based%20Market%20Making%20in%20Large%20Tick%20Size%20Assets.ipynb",
+      "file": "hftbacktest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hftbacktest:9",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 1768,
+      "end_line": 2158,
+      "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/examples/Probability%20Queue%20Models.ipynb",
+      "file": "hftbacktest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "backtrader:14",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 3322,
+      "end_line": 3570,
+      "url": "https://github.com/backtrader/backtrader-docs/blob/e20cea18b88e1693b65e408f8778cc076ab21a67/docs/order.rst",
+      "file": "backtrader.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "backtrader:7",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 1970,
+      "end_line": 2141,
+      "url": "https://github.com/backtrader/backtrader-docs/blob/e20cea18b88e1693b65e408f8778cc076ab21a67/docs/datafeed-develop-csv.rst",
+      "file": "backtrader.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

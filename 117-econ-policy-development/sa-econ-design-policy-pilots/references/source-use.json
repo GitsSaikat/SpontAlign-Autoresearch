@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-policy-pilots",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdpower-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdpower.txt",
+      "source_sha256": "e69b3b6a3c658b2d245d2968c689225dbc92b3d7ac44c10c046a7d17d3931622",
+      "start_line": 235,
+      "end_line": 400,
+      "source_label": "man/rdpower.Rd",
+      "excerpt_sha256": "29d280da677fafe7eb7a73980295d62df7569fd76f04854cc385d48c1edb6ce7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdpower-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/rdpower.txt",
+      "source_sha256": "e69b3b6a3c658b2d245d2968c689225dbc92b3d7ac44c10c046a7d17d3931622",
+      "start_line": 406,
+      "end_line": 649,
+      "source_label": "man/rdsampsi.Rd",
+      "excerpt_sha256": "9fc1accf89a3c34ab2d5b6e7121ae0c865bcf9ce7e23a27c57467102a0f10585",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "econml-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/econml.txt",
+      "source_sha256": "e120d888dfd5f5115bb5cb91339138ab288df5d3cfd44715aa9fbb01797e77a0",
+      "start_line": 1155,
+      "end_line": 1916,
+      "source_label": "dml.rst",
+      "excerpt_sha256": "a651595f6a04b03afc443113f190b9ddd327bcedac44475a7904563d33d57819",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "econml-0002",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/econml.txt",
+      "source_sha256": "e120d888dfd5f5115bb5cb91339138ab288df5d3cfd44715aa9fbb01797e77a0",
+      "start_line": 94,
+      "end_line": 894,
+      "source_label": "README.md",
+      "excerpt_sha256": "58caaf5dc6fd99276c380b1c25c1b350a108d705c57199551fcdabc7fb1255ed"
+    },
+    {
+      "source_id": "survey-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 64,
+      "end_line": 98,
+      "source_label": "inst/CITATION",
+      "excerpt_sha256": "684be0ca9ec27d41499301d506ddecfa8b43fdb0981fe7c0ea1cae38b6bc7b1e"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 131,
+      "end_line": 260,
+      "source_label": "man/brrweights.Rd",
+      "excerpt_sha256": "817bcbe849a6f508605e7b6d903dcc7b2fe9106331b6451fdaee7cea493190ed",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

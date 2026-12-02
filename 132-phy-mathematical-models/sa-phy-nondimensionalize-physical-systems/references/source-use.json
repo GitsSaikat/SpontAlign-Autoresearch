@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-nondimensionalize-physical-systems",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sympy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "source_label": "doc/src/guides/assumptions.rst",
+      "excerpt_sha256": "de9259c9f52dcd0d7c6b7894ab007b4042a3ef7c5e01c880b7aacb269f6bfab0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 3114,
+      "end_line": 3559,
+      "source_label": "doc/src/tutorials/intro-tutorial/calculus.rst",
+      "excerpt_sha256": "bb590758243594a973dba2221ecba899b79f5711b201d8739951efa083f59600",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "source_label": "docs/user/quantity-to.rst",
+      "excerpt_sha256": "2653302db588a02504d96715dcb12765cdd2f2d3c6946cd2f08f097bf56e1039",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 517,
+      "end_line": 618,
+      "source_label": "docs/user/angular_frequency.rst",
+      "excerpt_sha256": "80eba78836130bdb240e4b6136bc7ee0ccd936a61eb569cdbe5f0b1bdc5e99d4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3390,
+      "end_line": 3448,
+      "source_label": "doc/source/tutorial/examples/optimize_global_1.py",
+      "excerpt_sha256": "486bec1231b0a37cd2a70073338dde7c499d7c43f68ccad4f46673ff0db28b00",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:47",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2656,
+      "end_line": 2689,
+      "source_label": "doc/source/tutorial/examples/optimize_global_2.py",
+      "excerpt_sha256": "f4f68b0db07b0015d63c09185f7daadbe64932545c81eeeaf24faa1ce95e960c",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify reconciled QKD correctness"
+  short_description: "Verify reconciled QKD correctness"
+  default_prompt: "Use $sa-qkd-verify-key-correctness to design and test key verification with a quantified failure budget."

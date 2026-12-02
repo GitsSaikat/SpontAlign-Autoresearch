@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-measure-scattering-and-resonances",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "meep:11",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 3605,
+      "end_line": 3816,
+      "url": "https://github.com/NanoComp/meep/blob/93edc0fb9234952b0e224221cd58f007d362a9c3/doc/docs/Python_Tutorials/Material_Dispersion.md",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scuff_em:74",
+      "source_sha256": "a0fa483288cc2c166e9377ead76c04818f4ad918264f3f09409704213adfc2c4",
+      "start_line": 2770,
+      "end_line": 2946,
+      "url": "https://github.com/HomerReid/scuff-em/blob/9c6d0cb7695463af803dee8d04cdae939740cdcc/doc/docs/examples/SiO2Spheres/SiO2Spheres.md",
+      "file": "scuff_em.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:30",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/signal.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

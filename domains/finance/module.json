@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "name": "finance",
+  "version": "1.0.0",
+  "entry_skill": "sa-fin-lead-discovery",
+  "skills": 68,
+  "categories": [
+    {
+      "path": "119-fin-research-design",
+      "title": "Financial inquiry, ideation and study design",
+      "skills": [
+        "sa-fin-lead-discovery",
+        "sa-fin-generate-research-ideas",
+        "sa-fin-build-financial-mechanisms",
+        "sa-fin-design-financial-identification",
+        "sa-fin-design-financial-studies",
+        "sa-fin-map-financial-evidence"
+      ]
+    },
+    {
+      "path": "120-fin-data-measurement",
+      "title": "Point-in-time financial data and measurement",
+      "skills": [
+        "sa-fin-acquire-financial-data",
+        "sa-fin-build-point-in-time-panels",
+        "sa-fin-harmonize-financial-conventions",
+        "sa-fin-audit-financial-universes",
+        "sa-fin-engineer-financial-measures",
+        "sa-fin-audit-finance-source-coverage"
+      ]
+    },
+    {
+      "path": "121-fin-pricing-risk",
+      "title": "Pricing, fixed income and numerical risk",
+      "skills": [
+        "sa-fin-construct-financial-curves",
+        "sa-fin-price-fixed-income-contracts",
+        "sa-fin-price-financial-derivatives",
+        "sa-fin-calibrate-financial-models",
+        "sa-fin-verify-sensitivities-and-hedges",
+        "sa-fin-analyze-exposure-and-xva"
+      ]
+    },
+    {
+      "path": "122-fin-portfolio-allocation",
+      "title": "Portfolio allocation, liabilities and objectives",
+      "skills": [
+        "sa-fin-design-investment-objectives",
+        "sa-fin-estimate-financial-risk-inputs",
+        "sa-fin-optimize-financial-portfolios",
+        "sa-fin-study-rebalancing-and-liquidity",
+        "sa-fin-evaluate-allocation-robustness"
+      ]
+    },
+    {
+      "path": "123-fin-empirical-finance",
+      "title": "Empirical asset pricing, dynamics and inference",
+      "skills": [
+        "sa-fin-estimate-asset-pricing-models",
+        "sa-fin-analyze-financial-time-series",
+        "sa-fin-model-volatility-and-dependence",
+        "sa-fin-measure-financial-performance",
+        "sa-fin-design-financial-inference",
+        "sa-fin-study-market-microstructure"
+      ]
+    },
+    {
+      "path": "124-fin-strategy-execution",
+      "title": "Strategy research, execution and backtest integrity",
+      "skills": [
+        "sa-fin-design-strategy-research",
+        "sa-fin-verify-backtest-accounting",
+        "sa-fin-audit-backtest-leakage",
+        "sa-fin-model-order-execution",
+        "sa-fin-evaluate-net-strategy-capacity",
+        "sa-fin-challenge-strategy-discoveries"
+      ]
+    },
+    {
+      "path": "125-fin-credit-consumers",
+      "title": "Credit, household finance and consumer outcomes",
+      "skills": [
+        "sa-fin-define-credit-outcomes",
+        "sa-fin-estimate-credit-risk",
+        "sa-fin-model-default-and-prepayment-time",
+        "sa-fin-audit-credit-access-and-harm",
+        "sa-fin-study-household-financial-resilience"
+      ]
+    },
+    {
+      "path": "126-fin-insurance-risk",
+      "title": "Insurance, loss distributions and reserving",
+      "skills": [
+        "sa-fin-construct-claims-triangles",
+        "sa-fin-estimate-insurance-reserves",
+        "sa-fin-model-insurance-losses",
+        "sa-fin-quantify-reserve-uncertainty",
+        "sa-fin-evaluate-insurance-institutions"
+      ]
+    },
+    {
+      "path": "127-fin-systemic-institutions",
+      "title": "Institutional resilience and systemic finance",
+      "skills": [
+        "sa-fin-reconstruct-financial-networks",
+        "sa-fin-model-contagion-and-fire-sales",
+        "sa-fin-design-financial-stress-tests",
+        "sa-fin-study-bank-funding-and-liquidity",
+        "sa-fin-evaluate-institutional-resilience"
+      ]
+    },
+    {
+      "path": "128-fin-climate-transition",
+      "title": "Climate finance and transition risk",
+      "skills": [
+        "sa-fin-design-climate-finance-studies",
+        "sa-fin-map-climate-financial-exposures",
+        "sa-fin-simulate-transition-risk",
+        "sa-fin-study-physical-financial-risk",
+        "sa-fin-evaluate-just-financial-transitions"
+      ]
+    },
+    {
+      "path": "129-fin-financial-policy",
+      "title": "Financial policy and institutional improvement",
+      "skills": [
+        "sa-fin-develop-financial-policy",
+        "sa-fin-design-prudential-policy",
+        "sa-fin-design-consumer-finance-policy",
+        "sa-fin-study-incentives-and-governance",
+        "sa-fin-design-financial-inclusion-policy",
+        "sa-fin-compare-financial-policy-incidence",
+        "sa-fin-design-financial-policy-pilots",
+        "sa-fin-communicate-financial-policy-evidence"
+      ]
+    },
+    {
+      "path": "130-fin-validation-discovery",
+      "title": "Independent validation, replication and confirmation",
+      "skills": [
+        "sa-fin-verify-financial-reference-cases",
+        "sa-fin-replicate-financial-research",
+        "sa-fin-challenge-financial-findings",
+        "sa-fin-confirm-financial-discoveries",
+        "sa-fin-prioritize-financial-learning"
+      ]
+    }
+  ],
+  "source_manifest": "sources/finance/manifest.json",
+  "purpose": "Autonomous finance inquiry and evidence-led institutional policy development, evaluated for resilience, useful access, accountability and human outcomes with open empirical conclusions."
+}

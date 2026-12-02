@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "lme4-0010",
+      "file": "lme4.txt",
+      "source_path": "vignettes/lmer.Rnw",
+      "url": "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz#vignettes/lmer.Rnw",
+      "reported_payload_sha256": "254ec8469f1deb315a939069cb2d70d770602c45e99960b9f0612f9d1725a686",
+      "start_line": 2890,
+      "end_line": 5939,
+      "source_sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "excerpt_start_line": 2890,
+      "excerpt_end_line": 2939,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lme4-0009",
+      "file": "lme4.txt",
+      "source_path": "vignettes/glmer.Rnw",
+      "url": "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz#vignettes/glmer.Rnw",
+      "reported_payload_sha256": "d291d57d193afe51a3b169d283575d8f0ced3c1132389e1ef78f2fbe0c2211af",
+      "start_line": 1064,
+      "end_line": 2880,
+      "source_sha256": "66859001a3a26a7309a0b65a7d42e4de045f176f8f5617c2b888cd1d3dc0432a",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "brms-0005",
+      "file": "brms.txt",
+      "source_path": "man/brmsformula.Rd",
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/brmsformula.Rd",
+      "reported_payload_sha256": "8e556133cffcc3c5d1457919868d9ac79f6ff898c828a3ccec26f8c86b1b2fdd",
+      "start_line": 964,
+      "end_line": 1647,
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "excerpt_start_line": 964,
+      "excerpt_end_line": 1013,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "brms-0010",
+      "file": "brms.txt",
+      "source_path": "man/set_prior.Rd",
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/set_prior.Rd",
+      "reported_payload_sha256": "d19c29b04c562ecda06eabbb2a955124e6d0167a33b883f3d5969bdfae1852ce",
+      "start_line": 2135,
+      "end_line": 2562,
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "excerpt_start_line": 2135,
+      "excerpt_end_line": 2184,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "name": "ai-social-science",
+  "version": "1.0.0",
+  "entry_skill": "sa-ss-lead-discovery",
+  "skills": 76,
+  "categories": [
+    {
+      "path": "083-ss-research-design",
+      "title": "Scientific questions, mechanisms, and discovery",
+      "skills": [
+        "sa-ss-lead-discovery",
+        "sa-ss-form-social-mechanisms",
+        "sa-ss-map-constructs-and-estimands",
+        "sa-ss-diagnose-research-designs",
+        "sa-ss-lock-social-study",
+        "sa-ss-audit-social-evidence"
+      ]
+    },
+    {
+      "path": "084-ss-questionnaire-design",
+      "title": "Questionnaires, interview instruments, and pretesting",
+      "skills": [
+        "sa-ss-design-survey-questionnaires",
+        "sa-ss-design-interview-guides",
+        "sa-ss-construct-response-scales",
+        "sa-ss-pretest-question-comprehension",
+        "sa-ss-adapt-multilingual-instruments",
+        "sa-ss-validate-questionnaire-routing",
+        "sa-ss-pilot-survey-instruments",
+        "sa-ss-design-survey-experiments"
+      ]
+    },
+    {
+      "path": "085-ss-qualitative-mixed-methods",
+      "title": "Qualitative inquiry and mixed-method integration",
+      "skills": [
+        "sa-ss-design-qualitative-sampling",
+        "sa-ss-develop-qualitative-codebooks",
+        "sa-ss-trace-social-processes",
+        "sa-ss-analyze-deviant-cases",
+        "sa-ss-integrate-mixed-method-evidence",
+        "sa-ss-audit-qualitative-ai-assistance"
+      ]
+    },
+    {
+      "path": "086-ss-sampling-data",
+      "title": "Sampling, population data, and survey estimation",
+      "skills": [
+        "sa-ss-design-population-samples",
+        "sa-ss-calibrate-survey-weights",
+        "sa-ss-estimate-survey-populations",
+        "sa-ss-harmonize-social-data",
+        "sa-ss-study-nonresponse-and-attrition",
+        "sa-ss-audit-social-data-provenance"
+      ]
+    },
+    {
+      "path": "087-ss-measurement",
+      "title": "Measurement, psychometrics, and missing observations",
+      "skills": [
+        "sa-ss-evaluate-construct-validity",
+        "sa-ss-analyze-scale-reliability",
+        "sa-ss-test-measurement-comparability",
+        "sa-ss-study-item-information",
+        "sa-ss-impute-social-observations",
+        "sa-ss-compare-operationalizations"
+      ]
+    },
+    {
+      "path": "088-ss-causal-policy-evaluation",
+      "title": "Causal identification and policy evaluation",
+      "skills": [
+        "sa-ss-identify-causal-effects",
+        "sa-ss-analyze-randomized-social-studies",
+        "sa-ss-match-and-weight-observational-studies",
+        "sa-ss-evaluate-staggered-policies",
+        "sa-ss-evaluate-threshold-policies",
+        "sa-ss-construct-synthetic-policy-controls",
+        "sa-ss-estimate-heterogeneous-policy-effects",
+        "sa-ss-challenge-causal-assumptions"
+      ]
+    },
+    {
+      "path": "089-ss-statistical-models",
+      "title": "Statistical models, uncertainty, and interpretation",
+      "skills": [
+        "sa-ss-fit-social-outcome-models",
+        "sa-ss-model-hierarchical-social-data",
+        "sa-ss-model-social-event-histories",
+        "sa-ss-fit-bayesian-social-models",
+        "sa-ss-interpret-social-model-contrasts",
+        "sa-ss-compare-social-predictors"
+      ]
+    },
+    {
+      "path": "090-ss-ai-text-measurement",
+      "title": "AI-assisted coding, text analysis, and social measurement",
+      "skills": [
+        "sa-ss-define-ai-social-measures",
+        "sa-ss-build-social-text-corpora",
+        "sa-ss-audit-llm-social-annotations",
+        "sa-ss-study-social-topics",
+        "sa-ss-classify-social-text",
+        "sa-ss-test-synthetic-respondent-validity"
+      ]
+    },
+    {
+      "path": "091-ss-spatial-networks",
+      "title": "Spatial processes and social networks",
+      "skills": [
+        "sa-ss-construct-spatial-social-data",
+        "sa-ss-study-spatial-dependence",
+        "sa-ss-model-spatial-social-processes",
+        "sa-ss-construct-social-networks",
+        "sa-ss-model-social-tie-formation",
+        "sa-ss-study-temporal-social-networks"
+      ]
+    },
+    {
+      "path": "092-ss-social-policy-simulation",
+      "title": "Social mechanisms and policy simulation",
+      "skills": [
+        "sa-ss-design-social-agent-models",
+        "sa-ss-calibrate-social-simulations",
+        "sa-ss-encode-policy-rules",
+        "sa-ss-simulate-policy-reforms",
+        "sa-ss-audit-policy-entity-mappings",
+        "sa-ss-study-distributional-policy-scenarios"
+      ]
+    },
+    {
+      "path": "093-ss-evidence-synthesis",
+      "title": "Evidence synthesis, transport, and policy reasoning",
+      "skills": [
+        "sa-ss-synthesize-social-study-effects",
+        "sa-ss-audit-evidence-selection",
+        "sa-ss-study-social-effect-transport",
+        "sa-ss-integrate-policy-evidence",
+        "sa-ss-design-social-replications",
+        "sa-ss-write-social-discovery-dossiers"
+      ]
+    },
+    {
+      "path": "094-ss-validation-discovery",
+      "title": "Independent validation and discovery confirmation",
+      "skills": [
+        "sa-ss-verify-social-reference-cases",
+        "sa-ss-audit-social-leakage",
+        "sa-ss-challenge-social-findings",
+        "sa-ss-confirm-social-discoveries",
+        "sa-ss-reproduce-social-research",
+        "sa-ss-prioritize-social-discovery-experiments"
+      ]
+    }
+  ],
+  "source_manifest": "sources/ai-social-science/manifest.json",
+  "supported_operation_policy": "Select task-related documented procedures; preserve scientific contracts and verify a tiny compatible case before execution."
+}

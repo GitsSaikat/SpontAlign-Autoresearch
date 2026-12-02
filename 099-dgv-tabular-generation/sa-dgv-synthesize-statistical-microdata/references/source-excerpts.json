@@ -1,0 +1,92 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "synthpop-0006",
+      "file": "synthpop.txt",
+      "source_path": "man/syn.Rd",
+      "url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz#man/syn.Rd",
+      "reported_payload_sha256": "eda5591df385dacf2bb46ab9c1cf0a9da07d7fcd991d7e7ff340ad20bbd6a0c1",
+      "start_line": 463,
+      "end_line": 1014,
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "synthpop",
+        "version": "1.9-3",
+        "source_url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz",
+        "archive_sha256": "65d4146e8ca5ac1236d42a89eec057291f57b1224645e958909f9539b9c54ff5"
+      },
+      "excerpt_start_line": 463,
+      "excerpt_end_line": 512,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthpop-0004",
+      "file": "synthpop.txt",
+      "source_path": "man/disclosure.Rd",
+      "url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz#man/disclosure.Rd",
+      "reported_payload_sha256": "49938e5e12f5f3c12677f53d0bc95ec03ac11b6c96cbcee42a00758ff1d49da7",
+      "start_line": 158,
+      "end_line": 361,
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "source_pin": {
+        "kind": "cran",
+        "package": "synthpop",
+        "version": "1.9-3",
+        "source_url": "https://cran.r-project.org/src/contrib/synthpop_1.9-3.tar.gz",
+        "archive_sha256": "65d4146e8ca5ac1236d42a89eec057291f57b1224645e958909f9539b9c54ff5"
+      },
+      "excerpt_start_line": 158,
+      "excerpt_end_line": 207,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "rdt-0005",
+      "file": "rdt.txt",
+      "source_path": "rdt/transformers/categorical.py",
+      "url": "https://github.com/sdv-dev/RDT/blob/025ddc34f3118528fbc7ffdcafee5067a0a10c39/rdt/transformers/categorical.py",
+      "reported_payload_sha256": "7dc5a43e98bf1ec31a0de6558b69105fa8d51f562309cbbd5e83db6123ff3573",
+      "start_line": 911,
+      "end_line": 1142,
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/RDT",
+        "ref": "v2.1.0",
+        "commit": "025ddc34f3118528fbc7ffdcafee5067a0a10c39",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 911,
+      "excerpt_end_line": 960,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "rdt-0008",
+      "file": "rdt.txt",
+      "source_path": "rdt/transformers/numerical.py",
+      "url": "https://github.com/sdv-dev/RDT/blob/025ddc34f3118528fbc7ffdcafee5067a0a10c39/rdt/transformers/numerical.py",
+      "reported_payload_sha256": "ba7505ff541ec44c4ca10fcae2d4a59a1865043e2ad3f734ff21d19ac0130987",
+      "start_line": 1438,
+      "end_line": 1932,
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/RDT",
+        "ref": "v2.1.0",
+        "commit": "025ddc34f3118528fbc7ffdcafee5067a0a10c39",
+        "version_identity": "v2.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1438,
+      "excerpt_end_line": 1487,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

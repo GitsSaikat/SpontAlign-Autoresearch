@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prevent research data leakage"
+  short_description: "Prevent research data leakage"
+  default_prompt: "Use $sa-de-prevent-research-data-leakage to construct features cohorts and splits using only information permitted at each research decision."

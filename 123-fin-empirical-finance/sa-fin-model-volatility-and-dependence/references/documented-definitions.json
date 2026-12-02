@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-model-volatility-and-dependence",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "arch:6",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 988,
+      "end_line": 1186,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/doc/source/univariate/volatility.rst",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "arch:7",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 1199,
+      "end_line": 1613,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/examples/univariate_volatility_modeling.ipynb",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rugarch:5",
+      "source_sha256": "1cdaca4a6631644e2b68a72c097a5516a4d46900ef709133ba6d82a99bf8f329",
+      "start_line": 185,
+      "end_line": 259,
+      "url": "https://alexiosg.r-universe.dev/src/contrib/rugarch_1.5-6.tar.gz#man/uGARCHspec-class.Rd",
+      "file": "rugarch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rmgarch:10",
+      "source_sha256": "65d252c7a7fc0ba9c6d2be729c1396aa7e194116dc35bc093c94dae00e1e27e5",
+      "start_line": 3102,
+      "end_line": 3300,
+      "url": "https://cran.r-project.org/src/contrib/rmgarch_1.4-3.tar.gz#man/goGARCHfit-class.Rd",
+      "file": "rmgarch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rmgarch:11",
+      "source_sha256": "65d252c7a7fc0ba9c6d2be729c1396aa7e194116dc35bc093c94dae00e1e27e5",
+      "start_line": 3313,
+      "end_line": 3418,
+      "url": "https://cran.r-project.org/src/contrib/rmgarch_1.4-3.tar.gz#man/goGARCHsim-class.Rd",
+      "file": "rmgarch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

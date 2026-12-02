@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-integrate-physical-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "f39d3617bdf8f5d5b9c41830c436a1a1634e381f654bf13eb02bb49413e0e652",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "petsc_petsc4py:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/petsc_petsc4py.txt",
+      "source_sha256": "383c538ef7fa9ec16bbaa418d3a4b9bc95608a41a4f23a15058d7dbf0f4c1028",
+      "start_line": 43,
+      "end_line": 187,
+      "source_label": "src/binding/petsc4py/demo/legacy/ode/orego.py",
+      "excerpt_sha256": "d435ec3b206319bd85d61b99ea6faeb567fc4d061c3564b60369170b9823c64f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "petsc_petsc4py:31",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/petsc_petsc4py.txt",
+      "source_sha256": "383c538ef7fa9ec16bbaa418d3a4b9bc95608a41a4f23a15058d7dbf0f4c1028",
+      "start_line": 1334,
+      "end_line": 1446,
+      "source_label": "src/binding/petsc4py/demo/legacy/ode/rober.py",
+      "excerpt_sha256": "dc107633e77c2672e5114ceb08fff5811776692db9c36c49b2d406c0b95bd8d1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rebound:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/rebound.txt",
+      "source_sha256": "fe15232873b4c99d72e0b2d64ac02f6eb2b8f7daf0a6927405783856c5cdc061",
+      "start_line": 2217,
+      "end_line": 2332,
+      "source_label": "docs/simulationarchive.md",
+      "excerpt_sha256": "dc85a222334585efbeff4729cf11476e83d656c0c13bdcb810ac6cf4df5229cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rebound:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/rebound.txt",
+      "source_sha256": "fe15232873b4c99d72e0b2d64ac02f6eb2b8f7daf0a6927405783856c5cdc061",
+      "start_line": 2560,
+      "end_line": 2815,
+      "source_label": "docs/collisions.md",
+      "excerpt_sha256": "2e3c496545e4c5d0a54c68504e3095c00b6145c6a0bab35fcdef14cc36770a41",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

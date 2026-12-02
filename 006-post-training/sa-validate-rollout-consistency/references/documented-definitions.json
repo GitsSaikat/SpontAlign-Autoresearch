@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "skill": "sa-validate-rollout-consistency",
+  "definitions": [
+    {
+      "source_id": "gymnasium:5",
+      "source_sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "start_line": 1,
+      "end_line": 204,
+      "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/docs/api/vector/autoreset.md",
+      "file": "gymnasium.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gymnasium:24",
+      "source_sha256": "26bf82e33f7dba08f8c0b1e8ff49f248c3efd9f636cbe0885a60a29d4a6951f4",
+      "start_line": 7673,
+      "end_line": 8339,
+      "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/gymnasium/core.py",
+      "file": "gymnasium.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:28",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 1,
+      "end_line": 402,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/docs/source/reference/recurrent_state_lifecycle.rst",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:13",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 1090,
+      "end_line": 1385,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/docs/source/reference/collectors_replay.rst",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

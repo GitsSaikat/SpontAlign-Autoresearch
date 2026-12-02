@@ -1,0 +1,57 @@
+{
+  "source_pins": {
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "refractiveindex_info_dataset": {
+      "repository": "polyanskiy/refractiveindex.info-database",
+      "commit": "e6d15e364f70de1cad8a96a20f75689f2fba8b21",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:09:43.949950+00:00"
+    }
+  },
+  "rights_references": {
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "refractiveindex_info_dataset": [
+      "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "refractiveindex_info_dataset:1",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Si/nk/Aspnes.yml",
+      "original_sha256": "766489862d0d4dc6011e9f078e556a4a24fe79622bec0b1f1a80b297c84ce00d"
+    },
+    {
+      "id": "refractiveindex_info_dataset:2",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/SiO2/nk/Arosa.yml",
+      "original_sha256": "1c04fd275a1d16c46dc6d84d9f4b04e6702f08eb62886559322738dbff921a99"
+    },
+    {
+      "id": "refractiveindex_info_dataset:3",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Au/nk/Babar.yml",
+      "original_sha256": "cd07320e131768da05ba3ce6c9fe25f25152e5c09ebaee5bdb47363151583b11"
+    },
+    {
+      "id": "refractiveindex_info_dataset:4",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Ag/nk/Babar.yml",
+      "original_sha256": "4cf4a2cb203b73992dfce835ee1d1c142d41d4c4da97304a22be2b9f01b8c8e3"
+    },
+    {
+      "id": "pyelli:3",
+      "url": "https://pyelli.readthedocs.io/en/latest/dispersions.html",
+      "original_sha256": "6b6184d70192fc63c9ceb2fbc1c5e13b13c14c83b0384d9df349d5990bac6efd"
+    }
+  ]
+}

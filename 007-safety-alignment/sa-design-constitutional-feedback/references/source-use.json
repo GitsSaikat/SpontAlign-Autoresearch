@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "skill": "sa-design-constitutional-feedback",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d4f80f4843291296e53c73dd2c8099396d01bdd6025f426cbf0b640f56dffa53"
+    }
+  ]
+}

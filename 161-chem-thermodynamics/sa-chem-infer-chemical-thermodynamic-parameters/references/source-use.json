@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-infer-chemical-thermodynamic-parameters",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lmfit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 1974,
+      "end_line": 2116,
+      "source_label": "doc/parameters.rst",
+      "excerpt_sha256": "32df357e798a75b4dd6ecdd1cd03fb00701e454c086e6aed7b9e60ea056f73df",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 5154,
+      "end_line": 6395,
+      "source_label": "lmfit/parameter.py",
+      "excerpt_sha256": "0531c04130a7636880a6771374203c1df56c0633503014191c16f0f96cfdbad8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymc.txt",
+      "source_sha256": "44bf030d3fb17d9e8b84608b42d6abecc16701f18fb1f52916b0d50df9dedce7",
+      "start_line": 7409,
+      "end_line": 7644,
+      "source_label": "examples/case_studies/hierarchical_partial_pooling.ipynb",
+      "excerpt_sha256": "08492447b28c07e49f08504cfdfbbaa5d251da7799594441d65b613800377ad3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymc.txt",
+      "source_sha256": "44bf030d3fb17d9e8b84608b42d6abecc16701f18fb1f52916b0d50df9dedce7",
+      "start_line": 1789,
+      "end_line": 2399,
+      "source_label": "docs/source/learn/core_notebooks/posterior_predictive.ipynb",
+      "excerpt_sha256": "59b79632c1a55c1e278eff24e7293198e85499997bb2b941102a430e1c58e046",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

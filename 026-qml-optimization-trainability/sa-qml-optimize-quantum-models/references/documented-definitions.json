@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-optimize-quantum-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0075",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1960,
+      "end_line": 1984,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/tests/optimize/test_optimize.py",
+      "title": "CODE EXAMPLE: AdamOptimizer with step_and_cost and PauliZ expval",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0076",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1985,
+      "end_line": 2002,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.29.0.md",
+      "title": "CODE EXAMPLE: Using SPSA gradient as a differentiation method",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0072",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1866,
+      "end_line": 1901,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "title": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0077",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2003,
+      "end_line": 2042,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.20.0.md",
+      "title": "DOCUMENTATION: Release 0.20.0 > New features since last release > New and improved quantum-aware optimizers",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

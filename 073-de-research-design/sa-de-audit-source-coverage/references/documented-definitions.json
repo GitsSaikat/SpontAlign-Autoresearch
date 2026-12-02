@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-audit-source-coverage",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyarrow-0002",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 587,
+      "end_line": 1583,
+      "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/data.rst",
+      "title": "docs/source/python/data.rst",
+      "file": "pyarrow.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sqlglot-0006",
+      "source_sha256": "b4d4c5213791bc041a84e1d2809ee38f9287129fe7aae50f1a8d1fa417d9738e",
+      "start_line": 1243,
+      "end_line": 1503,
+      "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/sqlglot/schema.py",
+      "title": "sqlglot/schema.py",
+      "file": "sqlglot.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-evaluate-optical-link-dsp",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "opticommpy:3",
+      "role": "definition",
+      "use_for": "evaluate optical-link models and receiver DSP",
+      "source_file": "sources/photonics/opticommpy.txt",
+      "source_sha256": "fd5c1865bc6889b1b9e3e0430412d304e91108d630509989abd3ff938bd8ddbe",
+      "start_line": 1,
+      "end_line": 63,
+      "source_label": "optic.models.channels.linearFiberChannel — OptiCommPy 0.11.1.dev1+gba150b437 documentation",
+      "excerpt_sha256": "0789fb043d305842c57afd5158818c7dec240a7ba0ff45984686fa55c50b54fb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "opticommpy:7",
+      "role": "definition",
+      "use_for": "evaluate optical-link models and receiver DSP",
+      "source_file": "sources/photonics/opticommpy.txt",
+      "source_sha256": "fd5c1865bc6889b1b9e3e0430412d304e91108d630509989abd3ff938bd8ddbe",
+      "start_line": 87,
+      "end_line": 139,
+      "source_label": "optic.models.devices.coherentReceiver — OptiCommPy 0.11.1.dev1+gba150b437 documentation",
+      "excerpt_sha256": "a8ffb6c6f09405e13c1d73170e1a2cabd25f2ad831db6f0b74c37b6be7a4c5a5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "opticommpy:8",
+      "role": "definition",
+      "use_for": "evaluate optical-link models and receiver DSP",
+      "source_file": "sources/photonics/opticommpy.txt",
+      "source_sha256": "fd5c1865bc6889b1b9e3e0430412d304e91108d630509989abd3ff938bd8ddbe",
+      "start_line": 140,
+      "end_line": 204,
+      "source_label": "optic.models.devices.pdmCoherentReceiver — OptiCommPy 0.11.1.dev1+gba150b437 documentation",
+      "excerpt_sha256": "e95b648f6391172034943718b35221a4701920e731ff814f5ab0f0cd456a4c7e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "opticommpy:5",
+      "role": "definition",
+      "use_for": "evaluate optical-link models and receiver DSP",
+      "source_file": "sources/photonics/opticommpy.txt",
+      "source_sha256": "fd5c1865bc6889b1b9e3e0430412d304e91108d630509989abd3ff938bd8ddbe",
+      "start_line": 205,
+      "end_line": 894,
+      "source_label": "Simulation of coherent WDM transmission — OptiCommPy 0.11.1.dev1+gba150b437 documentation",
+      "excerpt_sha256": "84c11a9864c6a4c0884499e6b5c07670a2721ab3029b2fb60113fe4f481fcf59",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

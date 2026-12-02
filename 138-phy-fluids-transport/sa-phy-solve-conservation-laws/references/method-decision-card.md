@@ -1,0 +1,3 @@
+# Scientific decision card: Fluids and transport
+
+Specify conservation form, equation of state, viscosity/diffusion, forcing and boundary fluxes. Use dimensionless Reynolds, Mach, Peclet or other relevant scales. A stable discretization may add diffusion that changes the phenomenon. Test conservation and positivity, shock locations and entropy-admissible limits; refine CFL/grid and boundary distance. Incompressibility needs pressure nullspace and divergence checks. Diffuse interfaces require interface-width and mobility studies as well as mesh refinement. Separate numerical transport from physical transport. Compare closure predictions on untargeted regimes; calibrating a turbulence closure is not independent confirmation.

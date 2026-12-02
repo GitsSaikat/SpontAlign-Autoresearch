@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-study-take-up-and-incentives",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfisca-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1015,
+      "end_line": 1037,
+      "source_label": "reforms.md",
+      "excerpt_sha256": "ed2a3ff1b994df99d57bad7d71915735cba9f1ab2c58df7e5e0c3aa8062b9129"
+    },
+    {
+      "source_id": "openfisca-0009",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1043,
+      "end_line": 1084,
+      "source_label": "simulation.md",
+      "excerpt_sha256": "04074da8c4fa650bcbbb124a7988ef7e04841b2ef05b5326c7e350739382a0de"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "8d4ae19b24464eeb239eb8c7f1494fcae2add6ce6419305da3cb98051ecd3128",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1382,
+      "end_line": 1658,
+      "source_label": "Differences_Explained.md",
+      "excerpt_sha256": "0f2dbd9683bfc7eae9c07f871db68c632203ebf01ed4c4da66f2ace74221ea71",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "policyengine_us-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 697,
+      "end_line": 710,
+      "source_label": "README.md",
+      "excerpt_sha256": "ed94fb5dca21fbf6592177071386d61b989cb199b253813a7fba0ebdbce0524c"
+    },
+    {
+      "source_id": "policyengine_us-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 716,
+      "end_line": 731,
+      "source_label": "household_size.py",
+      "excerpt_sha256": "1bd63e7aef9855738bc0f66d97a9d85af9668126747977511cef8e8b6a488e22",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify end-to-end delivery semantics"
+  short_description: "Verify end-to-end delivery semantics"
+  default_prompt: "Use $sa-de-verify-delivery-semantics to determine which exactly-once at-least-once or at-most-once claims the whole pipeline supports."

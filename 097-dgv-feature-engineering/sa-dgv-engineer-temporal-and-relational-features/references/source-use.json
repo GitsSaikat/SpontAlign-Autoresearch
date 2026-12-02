@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-engineer-temporal-and-relational-features",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "polars-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 226,
+      "end_line": 439,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "2df2d9a31828e8d74448afd7eef187bbdf78683995f8ea9d7666ed1d4aaf4069",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/polars.txt",
+      "source_sha256": "ce785b199575065da070b351e63213d3e65ec46c8daad6305b586f6c6a370d10",
+      "start_line": 1905,
+      "end_line": 2206,
+      "source_label": "docs/source/user-guide/transformations/joins.md",
+      "excerpt_sha256": "8363292871fc7a321872932f6d2b1290d47e3ef5d7090d5ba31aa422749ae82a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0010",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 1511,
+      "end_line": 1678,
+      "source_label": "docs/stable/guides/sql_features/asof_join.md",
+      "excerpt_sha256": "2d6da784beaf096008a0ec9fa551751f643429482d93afcd8a5a7e925c0b705f"
+    },
+    {
+      "source_id": "duckdb-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 2247,
+      "end_line": 2823,
+      "source_label": "docs/stable/sql/query_syntax/from.md",
+      "excerpt_sha256": "1e8fc9862f30e1829a441222aa7f0b4325c407c7b3fc63b722df915bc344213c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandas.txt",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 5348,
+      "end_line": 12092,
+      "source_label": "doc/source/user_guide/io.rst",
+      "excerpt_sha256": "4f6da409fd851028bf0360e8246dabe8078e95a5bacf544e2320008addc141b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandas.txt",
+      "source_sha256": "30c2345fc6d895a219e069c9f6aa2d82a3e405f201569765e87cb0c3a36d52ff",
+      "start_line": 15566,
+      "end_line": 18388,
+      "source_label": "doc/source/user_guide/timeseries.rst",
+      "excerpt_sha256": "940b571e37cdc03a526b4fd2b130eb66c8384b6e53134ca8ae0dcbac084b88fc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

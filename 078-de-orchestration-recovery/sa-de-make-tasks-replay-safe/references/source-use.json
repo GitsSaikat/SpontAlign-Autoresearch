@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-make-tasks-replay-safe",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "airflow-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/airflow.txt",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 150,
+      "end_line": 1166,
+      "source_label": "airflow-core/docs/core-concepts/dags.rst",
+      "excerpt_sha256": "8be45c2df13f6c7805edc1c0786cd7a629cea52376f2cc59fc9c8eac13eaa6fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqlalchemy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlalchemy.txt",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_label": "doc/build/core/connections.rst",
+      "excerpt_sha256": "00d8b1a26ba9956a491b079a300ec9ddd9cdbd03ed81165e26bdbffe2ad35401",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dlt-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dlt.txt",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 199,
+      "end_line": 1421,
+      "source_label": "docs/website/docs/general-usage/merge-loading.md",
+      "excerpt_sha256": "0fc51aa76d461ee41e75e6b3badd2b27f997bdcee4ef710d0732aca53965700d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

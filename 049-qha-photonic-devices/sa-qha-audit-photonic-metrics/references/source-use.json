@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-audit-photonic-metrics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep-0322",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 9673,
+      "end_line": 9680,
+      "source_label": "When computing the reflection coefficient |S11|2, is it necessary to perform a separate normalization run to obtain the incident fields?",
+      "excerpt_sha256": "7908eff36d8661b0a90a8ee13368e6241ef5d123f5c2a322f18da6a305109ee6"
+    },
+    {
+      "source_id": "scqubits-0435",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 34719,
+      "end_line": 34747,
+      "source_label": "scqubits.Fluxonium.t1\\_inductive",
+      "excerpt_sha256": "199124dc3cf43538c51e192feb6598d9cd96d2dc83811e4e4c2894806de621b9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0443",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 27773,
+      "end_line": 27798,
+      "source_label": "Steadystate correlation function",
+      "excerpt_sha256": "83e53c714531c8865b918b41dfbf25fd88517d51e28f550df7047364f0bbfda7"
+    },
+    {
+      "source_id": "scqubits-0431",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 34575,
+      "end_line": 34604,
+      "source_label": "scqubits.Fluxonium.t1\\_capacitive",
+      "excerpt_sha256": "a949f1b51e34a419a7ac9743eb10ea1f8a8fcd1b16ed34e96804a20e6147eb83",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0594",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 27514,
+      "end_line": 27561,
+      "source_label": "Flux Spectra",
+      "excerpt_sha256": "4982445a75019057d242852d48d1813cdc8692d1bc493d9235f1f8f11f9280fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0192",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11135,
+      "end_line": 11141,
+      "source_label": "Tutorial 5: Generic Junction Potential and Fluxonium EPR",
+      "excerpt_sha256": "03a9dea2c092cd7ceccdc1a54bffc939804ff3050d1365896baa6a92609d2ab9"
+    },
+    {
+      "source_id": "kqcircuits-0052",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 2294,
+      "end_line": 2306,
+      "source_label": "kqcircuits.elements.fluxlines",
+      "excerpt_sha256": "a6ca36982557be23e446a7ff47cd38128400497f8f2d3cb93154b3681e4d207c"
+    }
+  ]
+}

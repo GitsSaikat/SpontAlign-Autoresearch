@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-audit-free-energy-corrections",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfe:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openfe.txt",
+      "source_sha256": "f590e9d5317f18285661b54e299d884bd1202279870254ed9242fbdbc27139e7",
+      "start_line": 605,
+      "end_line": 877,
+      "source_label": "docs/guide/protocols/index.rst",
+      "excerpt_sha256": "6ddd26c544adec898d408f36aa8d07ab9c4565d035e5a3a9a896a5f0f4edbb24"
+    },
+    {
+      "source_id": "openfe:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openfe.txt",
+      "source_sha256": "f590e9d5317f18285661b54e299d884bd1202279870254ed9242fbdbc27139e7",
+      "start_line": 91,
+      "end_line": 604,
+      "source_label": "docs/guide/results/simulation_health.rst",
+      "excerpt_sha256": "db6ce71d058f040bbefb9ea85b34cf7b6db005e879e758d48e708ed775708497"
+    },
+    {
+      "source_id": "alchemlyb:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/alchemlyb.txt",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 498,
+      "end_line": 750,
+      "source_label": "docs/parsing.rst",
+      "excerpt_sha256": "e3ef57d1c01ddf1b0180ac58bf659a7b1cd6c803bfc0d7cf4106019dfaefa3a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "alchemlyb:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/alchemlyb.txt",
+      "source_sha256": "1028715d632e5c36c6ce19b9696eb6c66d2341d2ad024883f800f7b4840f30c6",
+      "start_line": 301,
+      "end_line": 424,
+      "source_label": "docs/convergence.rst",
+      "excerpt_sha256": "0f36ce469ccd1b48de7092e55c0a26ad2a3e2f965e09d91ec9ed5797585d6c57"
+    },
+    {
+      "source_id": "pymbar:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 39,
+      "end_line": 56,
+      "source_label": "docs/mbar.rst",
+      "excerpt_sha256": "fa8ccebaf3544e35011beeddf4d70357f9b30b59628f9f8f6e4751826f9cc1d6"
+    },
+    {
+      "source_id": "pymbar:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymbar.txt",
+      "source_sha256": "a6c119427f4257e476ed7919cc5872035023a22a425efcb6c4dd3e94cca4b9ba",
+      "start_line": 57,
+      "end_line": 244,
+      "source_label": "examples/umbrella-sampling-fes/umbrella-sampling.py",
+      "excerpt_sha256": "86b44e28208c7f42111fa94ccce352375a25bc58e176a0d6d058d552f41799e4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

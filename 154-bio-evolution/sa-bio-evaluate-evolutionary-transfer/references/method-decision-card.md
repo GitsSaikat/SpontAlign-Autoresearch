@@ -1,0 +1,3 @@
+# Scientific decision card: Evolutionary inference
+
+Preserve individual versus haplotype, population structure, sampling time, ascertainment, ploidy and generation-rate conventions. Homologous loci share evolutionary dependence. Separate gene trees, species histories and functional transfer. Population simulation specifies demography, recombination, ancestry and mutation as distinct assumptions. Selected summary statistics can fit multiple histories; test untargeted predictions under matched observation/ascertainment. A diversity anomaly is not uniquely selection. Tskit source coverage here chiefly supports metadata/interval inspection, not arbitrary tree statistics. Conserved sequence does not guarantee conserved regulation or phenotype.

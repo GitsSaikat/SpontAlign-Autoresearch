@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-input-output-footprints",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymrio-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 466,
+      "end_line": 815,
+      "source_label": "math.rst",
+      "excerpt_sha256": "b920ed779151afd0c81245eb6d6df1db44b524aa2c3f1330a7a7b233c0ae2bb2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymrio-0010",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 821,
+      "end_line": 1149,
+      "source_label": "aggregation_examples.py",
+      "excerpt_sha256": "ff5ca36256827bde370f60165eee174d3262a398a06ca5acfbde113fd3be66ef",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

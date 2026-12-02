@@ -1,0 +1,77 @@
+{
+  "source_pins": {
+    "grcwa": {
+      "requested_url": "https://grcwa.readthedocs.io/en/latest/",
+      "resolved_url": "https://grcwa.readthedocs.io/en/latest/",
+      "scope": "https://grcwa.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:12.298140+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "s4": {
+      "requested_url": "https://web.stanford.edu/group/fan/S4/",
+      "resolved_url": "https://web.stanford.edu/group/fan/S4/",
+      "scope": "https://web.stanford.edu/group/fan/S4/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:08.322505+00:00",
+      "reported_versions": [
+        "1.1"
+      ]
+    },
+    "torcwa": {
+      "repository": "kch3782/torcwa",
+      "commit": "51c0d24abcd5f12dbae310614844d108b2dcb8a1",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:07:16.431846+00:00"
+    }
+  },
+  "rights_references": {
+    "grcwa": [],
+    "s4": [
+      "https://web.stanford.edu/group/fan/S4/license.html"
+    ],
+    "torcwa": [
+      "https://github.com/kch3782/torcwa/blob/51c0d24abcd5f12dbae310614844d108b2dcb8a1/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "s4:2",
+      "url": "https://web.stanford.edu/group/fan/S4/tutorial.html",
+      "original_sha256": "77e022ad73fe1093f5c62250f9793ae4b82f0e7c502556dc97b6ca200da1009d"
+    },
+    {
+      "id": "s4:4",
+      "url": "https://web.stanford.edu/group/fan/S4/python_api.html",
+      "original_sha256": "4fd5ca1d20da8d9aad327a562522d7581bfa5005802285c092c1d33f17245090"
+    },
+    {
+      "id": "s4:6",
+      "url": "https://web.stanford.edu/group/fan/S4/units.html",
+      "original_sha256": "2cc425e7aa480e8bde7995a6b65ee73dbb010565361c0fd37e5af7789ee259ad"
+    },
+    {
+      "id": "grcwa:2",
+      "url": "https://grcwa.readthedocs.io/en/latest/readme.html",
+      "original_sha256": "c5ef3b67ce05e67e60583059d30cdea781c16f6b4067f2b7d3035bda94cf68f9"
+    },
+    {
+      "id": "grcwa:3",
+      "url": "https://grcwa.readthedocs.io/en/latest/convention.html",
+      "original_sha256": "6a06502d3aa8d5918dc7aa8d6f0f3b9c5c6927f1a55ec37e35d03d49cf8840b2"
+    },
+    {
+      "id": "torcwa:8",
+      "url": "https://github.com/kch3782/torcwa/blob/51c0d24abcd5f12dbae310614844d108b2dcb8a1/example/Example1.ipynb",
+      "original_sha256": "7c9bb2479b4932998138ef4eebccb8892814b2b01cc78141914522f1819eee0b"
+    }
+  ]
+}

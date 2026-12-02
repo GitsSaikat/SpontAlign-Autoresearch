@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "nemo_curator-0015",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "reported_payload_sha256": "b5c3c2b4e63972accbec3757d739e9c7c0c82976459092367b890c727f999ecc",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2157,
+      "excerpt_end_line": 2206,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0009",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/math/2_text_preprocess.py",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/math/2_text_preprocess.py",
+      "reported_payload_sha256": "8f3732ef2c249f708a052ec97ce8150c2ab31331789058939182205b6e217782",
+      "start_line": 1443,
+      "end_line": 1599,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1443,
+      "excerpt_end_line": 1492,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "transformers-0008",
+      "file": "transformers.txt",
+      "source_path": "docs/source/en/generation_strategies.md",
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/generation_strategies.md",
+      "reported_payload_sha256": "cf819920c69ab4734988aa5f049f4922667ee109e7c2150467b149bfa05df15a",
+      "start_line": 1752,
+      "end_line": 2083,
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/transformers",
+        "ref": "v5.22.1",
+        "commit": "446a570e62b04a89ea001604ada7366baac2ea67",
+        "version_identity": "v5.22.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1752,
+      "excerpt_end_line": 1801,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "transformers-0007",
+      "file": "transformers.txt",
+      "source_path": "docs/source/en/generation_features.md",
+      "url": "https://github.com/huggingface/transformers/blob/446a570e62b04a89ea001604ada7366baac2ea67/docs/source/en/generation_features.md",
+      "reported_payload_sha256": "b825865b43bc39b9d0ac8e1c7ea4c16eec58f703d4452e6067c6d21da0f151bb",
+      "start_line": 1661,
+      "end_line": 1742,
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/transformers",
+        "ref": "v5.22.1",
+        "commit": "446a570e62b04a89ea001604ada7366baac2ea67",
+        "version_identity": "v5.22.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1661,
+      "excerpt_end_line": 1710,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sentence_transformers-0004",
+      "file": "sentence_transformers.txt",
+      "source_path": "docs/cross_encoder/pretrained_models.md",
+      "url": "https://github.com/UKPLab/sentence-transformers/blob/0b6937d55981e3486caf9b64ad2664c9a9edb51d/docs/cross_encoder/pretrained_models.md",
+      "reported_payload_sha256": "a74af9384351d6add8431a7c2401d8881aad3f5d31e8009a5022efe2c5c72406",
+      "start_line": 645,
+      "end_line": 806,
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "source_pin": {
+        "kind": "git",
+        "repository": "UKPLab/sentence-transformers",
+        "ref": "v6.2.0",
+        "commit": "0b6937d55981e3486caf9b64ad2664c9a9edb51d",
+        "version_identity": "v6.2.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 645,
+      "excerpt_end_line": 694,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sentence_transformers-0007",
+      "file": "sentence_transformers.txt",
+      "source_path": "docs/quickstart.rst",
+      "url": "https://github.com/UKPLab/sentence-transformers/blob/0b6937d55981e3486caf9b64ad2664c9a9edb51d/docs/quickstart.rst",
+      "reported_payload_sha256": "4235ef5aab116367ac6d513af541f2856c2cf2756df35cda3749e9c7d77a1af9",
+      "start_line": 843,
+      "end_line": 1263,
+      "source_sha256": "b9f6b45104df0b01ceaa66d81d42e30ffb4217d279d0f4cfa84412f7fff5acae",
+      "source_pin": {
+        "kind": "git",
+        "repository": "UKPLab/sentence-transformers",
+        "ref": "v6.2.0",
+        "commit": "0b6937d55981e3486caf9b64ad2664c9a9edb51d",
+        "version_identity": "v6.2.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 843,
+      "excerpt_end_line": 892,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

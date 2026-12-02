@@ -1,0 +1,68 @@
+{
+  "source_pins": {
+    "perceval": {
+      "requested_url": "https://perceval.quandela.net/docs/v1.3/index.html",
+      "resolved_url": "https://perceval.quandela.net/docs/v1.3/index.html",
+      "scope": "https://perceval.quandela.net/docs/v1.3/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:06.236860+00:00",
+      "reported_versions": []
+    },
+    "piquasso": {
+      "requested_url": "https://piquasso.readthedocs.io/en/latest/",
+      "resolved_url": "https://piquasso.readthedocs.io/en/latest/",
+      "scope": "https://piquasso.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:12.406451+00:00",
+      "reported_versions": []
+    },
+    "the_walrus": {
+      "requested_url": "https://the-walrus.readthedocs.io/en/latest/",
+      "resolved_url": "https://the-walrus.readthedocs.io/en/latest/",
+      "scope": "https://the-walrus.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:07.224875+00:00",
+      "reported_versions": [
+        "0.23.0-dev"
+      ]
+    }
+  },
+  "rights_references": {
+    "perceval": [],
+    "piquasso": [],
+    "the_walrus": []
+  },
+  "selected_sources": [
+    {
+      "id": "perceval:5",
+      "url": "https://perceval.quandela.net/docs/v1.3/examples_boson_sampling.html",
+      "original_sha256": "1d404f53e5570e0f2a74922543a3f9ec56851f310de7b2c5a09dd030943d1be8"
+    },
+    {
+      "id": "perceval:3",
+      "url": "https://perceval.quandela.net/docs/v1.3/reference/simulators/simulator_factory.html",
+      "original_sha256": "5cdf909d28771553c9a5652969fab1e3cb517e7ce92adf81deff686f627f361f"
+    },
+    {
+      "id": "piquasso:2",
+      "url": "https://piquasso.readthedocs.io/en/latest/tutorials/gaussian-boson-sampling.html",
+      "original_sha256": "2b77f23ab79b76b0acd0f0d3b8221d96e551a1de1db977d38c7ff7e7b4ca99b4"
+    },
+    {
+      "id": "piquasso:4",
+      "url": "https://piquasso.readthedocs.io/en/latest/tutorials/gaussian-boson-sampling.ipynb",
+      "original_sha256": "8f0d3b65b9c20d3e99bba288c065257883af7036cd875afef5c869ddf55e0bc4"
+    },
+    {
+      "id": "the_walrus:3",
+      "url": "https://the-walrus.readthedocs.io/en/latest/gbs_sampling.html",
+      "original_sha256": "9288adcbf08318653a522d84ee67c7a525f9e024742981a8a751201b70330521"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate QKD states and constraints"
+  short_description: "Validate QKD states and constraints"
+  default_prompt: "Use $sa-qkd-validate-quantum-constraints to check mathematical validity of states, measurements, covariance matrices, and optimization constraints."

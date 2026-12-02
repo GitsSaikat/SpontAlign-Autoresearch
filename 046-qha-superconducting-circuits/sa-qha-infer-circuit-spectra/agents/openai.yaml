@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infer circuits from spectra"
+  short_description: "Infer circuits from spectra"
+  default_prompt: "Use $sa-qha-infer-circuit-spectra to fit superconducting circuit parameters while testing identifiability and model adequacy."

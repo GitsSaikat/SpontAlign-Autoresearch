@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-parameterize-chemical-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openff:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openff.txt",
+      "source_sha256": "0ca39cab827b56bfa3f1d1741cd544e24ebde17dbfa0093cc81e92eca9ee7e69",
+      "start_line": 7794,
+      "end_line": 13897,
+      "source_label": "openff/toolkit/topology/molecule.py",
+      "excerpt_sha256": "3856b3bbd720fdd939da30254fdfdf25e0ade736c785c49f24e050031f2df566",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openff:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openff.txt",
+      "source_sha256": "0ca39cab827b56bfa3f1d1741cd544e24ebde17dbfa0093cc81e92eca9ee7e69",
+      "start_line": 13898,
+      "end_line": 13924,
+      "source_label": "openff/toolkit/data/test_forcefields/ion_charges.offxml",
+      "excerpt_sha256": "926d69665f61d7d83e7bd5c201efcea6f07f735a8f6e4c332891ede64479ed80"
+    },
+    {
+      "source_id": "openmm:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openmm.txt",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 3095,
+      "end_line": 3301,
+      "source_label": "wrappers/python/openmm/mtsintegrator.py",
+      "excerpt_sha256": "0588d8330766244675bdaaaf23a57019e8ed9636267c94b7b9401b1ae891659c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openmm:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openmm.txt",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 597,
+      "end_line": 2874,
+      "source_label": "wrappers/python/tests/TestForceField.py",
+      "excerpt_sha256": "e74c9d2274c20b0db882a7a46969fde34f05e9ce52854807fa5a9de6d91df5a7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gromacs:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/gromacs.txt",
+      "source_sha256": "a332684f9da2c3622f12d11652493719b9371ee88252968f76c0a4e34c0a7901",
+      "start_line": 870,
+      "end_line": 998,
+      "source_label": "docs/how-to/topology.rst",
+      "excerpt_sha256": "777fa73c909f32234f0d48f2f0d48283f27abd493cae71af9be88ed21356d674",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gromacs:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/gromacs.txt",
+      "source_sha256": "a332684f9da2c3622f12d11652493719b9371ee88252968f76c0a4e34c0a7901",
+      "start_line": 1048,
+      "end_line": 1269,
+      "source_label": "docs/reference-manual/functions/long-range-electrostatics.rst",
+      "excerpt_sha256": "6fc35166610159f9c8ac30421f90962fbcb697ce57ed41a9f7da61a8d61f4020",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

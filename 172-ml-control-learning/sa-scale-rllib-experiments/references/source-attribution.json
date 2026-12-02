@@ -1,0 +1,34 @@
+{
+  "source_pins": {
+    "rllib": [
+      {
+        "component": "main",
+        "repository": "https://github.com/ray-project/ray.git",
+        "commit": "ab7deff3ea40c1a57e586ad613f61019f3af2e12",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:07.008667+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "rllib": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/ray-project/ray/blob/ab7deff3ea40c1a57e586ad613f61019f3af2e12/LICENSE",
+        "component": "main",
+        "sha256": "cc68f9a408c8edf33c900f645846a7d8388a23e4b92a4a9fce7499c372b2acc0",
+        "git_object_id": "c247a8575b35eea321f584a57a67cfa93db6d654",
+        "retrieved_at": "2026-11-06T02:18:08.280875+00:00",
+        "original": "originals/rllib/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,34 @@
+{
+  "source_pins": {
+    "sktime": [
+      {
+        "component": "main",
+        "repository": "https://github.com/sktime/sktime.git",
+        "commit": "db29709473f95d0cedb421c3be0e6d3fe5992ce3",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": "1.2.0",
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": "1.2.0"
+        },
+        "pinned_at": "2026-11-06T02:17:09.164087+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "sktime": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/LICENSE",
+        "component": "main",
+        "sha256": "4f5bdd0f809b9e09f22eab0459a5b8f35fc18fc0207eeadbc2f6107288d2132d",
+        "git_object_id": "e321b92c174d19654c0bf83f6ee73f50b024f92c",
+        "retrieved_at": "2026-11-06T02:17:11.555693+00:00",
+        "original": "originals/sktime/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

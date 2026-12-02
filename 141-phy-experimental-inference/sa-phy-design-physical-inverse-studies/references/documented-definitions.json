@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-physical-inverse-studies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scipy:14",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3390,
+      "end_line": 3448,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/examples/optimize_global_1.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:47",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2656,
+      "end_line": 2689,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/examples/optimize_global_2.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "jax:7",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 234,
+      "end_line": 902,
+      "url": "https://github.com/jax-ml/jax/blob/e636cd68fb26242c9d7a8dafa2b2c5584d93fec5/docs/201/jit.md",
+      "file": "jax.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "jax:9",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 929,
+      "end_line": 1185,
+      "url": "https://github.com/jax-ml/jax/blob/e636cd68fb26242c9d7a8dafa2b2c5584d93fec5/docs/notebooks/vmapped_log_probs.md",
+      "file": "jax.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

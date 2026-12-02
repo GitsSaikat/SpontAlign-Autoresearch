@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-audit-photon-correlations",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "swabian_time_tagger_api:3",
+      "role": "definition",
+      "use_for": "audit photon-correlation measurements",
+      "source_file": "sources/photonics/swabian_time_tagger_api.txt",
+      "source_sha256": "c3da9c8c7855e6317a78addd9f7f02b335a6e43a08853be907c04e93203dbefd",
+      "start_line": 126,
+      "end_line": 493,
+      "source_label": "Fluorescence Correlation Spectroscopy — Time Tagger User Manual 2.22.6.0 documentation",
+      "excerpt_sha256": "4f3f8ec714cbe1ab090a733da159e983af0f73d898905735d74afb0bb0a938ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "swabian_time_tagger_api:8",
+      "role": "definition",
+      "use_for": "audit photon-correlation measurements",
+      "source_file": "sources/photonics/swabian_time_tagger_api.txt",
+      "source_sha256": "c3da9c8c7855e6317a78addd9f7f02b335a6e43a08853be907c04e93203dbefd",
+      "start_line": 922,
+      "end_line": 1390,
+      "source_label": "Time histograms — Time Tagger User Manual 2.22.6.0 documentation",
+      "excerpt_sha256": "26658ebed7f009b6bc3909351315ac97b098e7a0b652921910c2dbea3baab4aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "swabian_time_tagger_api:2",
+      "role": "definition",
+      "use_for": "audit photon-correlation measurements",
+      "source_file": "sources/photonics/swabian_time_tagger_api.txt",
+      "source_sha256": "c3da9c8c7855e6317a78addd9f7f02b335a6e43a08853be907c04e93203dbefd",
+      "start_line": 1,
+      "end_line": 125,
+      "source_label": "Examples — Time Tagger User Manual 2.22.6.0 documentation",
+      "excerpt_sha256": "ec039355ffa2541d7bc238aafb505a3d7315b38ec4d121a7c3bae993a20d7313",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tttrlib:6",
+      "role": "definition",
+      "use_for": "audit photon-correlation measurements",
+      "source_file": "sources/photonics/tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "start_line": 310,
+      "end_line": 406,
+      "source_label": "10.6.3. Micro time histograms — tttrlib v0.27.0",
+      "excerpt_sha256": "4314f3200af92a03d2051d3544e5aec58a6d5155282a77cea3494cabb74843d9",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

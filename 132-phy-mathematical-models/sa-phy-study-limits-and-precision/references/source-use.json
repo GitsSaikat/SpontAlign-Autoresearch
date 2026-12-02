@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-limits-and-precision",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mpmath:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/mpmath.txt",
+      "source_sha256": "eb966902dad7cea0a05be386bbe030d2b8aa865fe6ceee94daf9bcdb6972fccc",
+      "start_line": 60,
+      "end_line": 439,
+      "source_label": "docs/contexts.rst",
+      "excerpt_sha256": "ba0b333e73bec9247add8fa1c5df1246a6562277c814583ec24cf80c8b203db1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mpmath:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mpmath.txt",
+      "source_sha256": "eb966902dad7cea0a05be386bbe030d2b8aa865fe6ceee94daf9bcdb6972fccc",
+      "start_line": 457,
+      "end_line": 502,
+      "source_label": "docs/calculus/integration.rst",
+      "excerpt_sha256": "783589bd8f52fe5d9169135a7a4564373ef426afa03ad4ac66a6e0cadc8f92ee"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "386e3bf6fc8cb4327ce2d48886429a7dc2ec608e0ab19705d94c1868e9c5ec71",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/numpy.txt",
+      "source_sha256": "4af1903c37008177dff5742623070a8433c476027f451c19d9c06fd8662bce26",
+      "start_line": 2501,
+      "end_line": 2824,
+      "source_label": "doc/source/user/basics.broadcasting.rst",
+      "excerpt_sha256": "0b38a1e2cc69c686ae84c2dd2e57bc601c72108219f6cd8060cbb18b60c197f6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/numpy.txt",
+      "source_sha256": "4af1903c37008177dff5742623070a8433c476027f451c19d9c06fd8662bce26",
+      "start_line": 3266,
+      "end_line": 3441,
+      "source_label": "numpy/_core/tests/test_casting_floatingpoint_errors.py",
+      "excerpt_sha256": "502bdded8185dcfe8952cf11837477b51a311200df3214c692a183b2d43444bb",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

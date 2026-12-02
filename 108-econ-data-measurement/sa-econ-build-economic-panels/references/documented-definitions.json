@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-build-economic-panels",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "plm-0007",
+      "source_sha256": "1dcf3285099101622a8f1b641d38bdcc9edef9667854f918797583c2c192aca8",
+      "start_line": 552,
+      "end_line": 728,
+      "url": "https://cran.r-project.org/src/contrib/plm_2.6-7.tar.gz#man/pcdtest.Rd",
+      "file": "plm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "plm-0008",
+      "source_sha256": "1dcf3285099101622a8f1b641d38bdcc9edef9667854f918797583c2c192aca8",
+      "start_line": 734,
+      "end_line": 925,
+      "url": "https://cran.r-project.org/src/contrib/plm_2.6-7.tar.gz#man/pdata.frame.Rd",
+      "file": "plm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tsibble-0004",
+      "source_sha256": "c94b26e15497fb3a7b4d10a231f19f2cecdef4d658072d0499af2ad55c6a9d80",
+      "start_line": 316,
+      "end_line": 368,
+      "url": "https://cran.r-project.org/src/contrib/tsibble_1.2.0.tar.gz#man/has_gaps.Rd",
+      "file": "tsibble.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "eurostat-0007",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 563,
+      "end_line": 611,
+      "url": "https://cran.r-project.org/src/contrib/eurostat_4.1.1.tar.gz#man/eurotime2num.Rd",
+      "file": "eurostat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "eurostat-0008",
+      "source_sha256": "bbeb6ac095745568cbc0216554d7f64d6c35c73a5f8913abdac0ef6ea6fbb5d7",
+      "start_line": 617,
+      "end_line": 1029,
+      "url": "https://cran.r-project.org/src/contrib/eurostat_4.1.1.tar.gz#man/get_eurostat.Rd",
+      "file": "eurostat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

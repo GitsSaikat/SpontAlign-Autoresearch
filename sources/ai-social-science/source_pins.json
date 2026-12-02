@@ -1,0 +1,385 @@
+{
+  "DeclareDesign": {
+    "kind": "cran",
+    "package": "DeclareDesign",
+    "version": "2.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/DeclareDesign_2.0.0.tar.gz",
+    "archive_sha256": "e658f4851dc6a56fc31d87067fa5628a1ede84772ad4d4118b4895208a4eb84b"
+  },
+  "randomizr": {
+    "kind": "cran",
+    "package": "randomizr",
+    "version": "2.0.1",
+    "source_url": "https://cran.r-project.org/src/contrib/randomizr_2.0.1.tar.gz",
+    "archive_sha256": "c39360413d4a8887d5358b44c42dcda0970e125a7b064ad02cf738702867e0b5"
+  },
+  "fabricatr": {
+    "kind": "cran",
+    "package": "fabricatr",
+    "version": "2.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/fabricatr_2.0.0.tar.gz",
+    "archive_sha256": "084512c38d65253bcadeeb9fafdd00c34a11a38ca68e466500153684dbb0f276"
+  },
+  "estimatr": {
+    "kind": "cran",
+    "package": "estimatr",
+    "version": "2.0.1",
+    "source_url": "https://cran.r-project.org/src/contrib/estimatr_2.0.1.tar.gz",
+    "archive_sha256": "fcd5584066480fd472c33fc6048df9d0b7fa24c42d55283111085ab5fe7ac72e"
+  },
+  "survey": {
+    "kind": "cran",
+    "package": "survey",
+    "version": "4.5",
+    "source_url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz",
+    "archive_sha256": "8a2ab01759f9acf6000274255edf00e342dfbf320a39fb76d42594e4d262b519"
+  },
+  "fixest": {
+    "kind": "cran",
+    "package": "fixest",
+    "version": "0.14.2",
+    "source_url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz",
+    "archive_sha256": "17372a789aaf9a3b04e8e0324feaf0f3c3c16f517baeb75e46289340332f0ee9"
+  },
+  "lme4": {
+    "kind": "cran",
+    "package": "lme4",
+    "version": "2.1-0",
+    "source_url": "https://cran.r-project.org/src/contrib/lme4_2.1-0.tar.gz",
+    "archive_sha256": "361d6eba45826b6ff4972eac57d400c4c7198506430418217af693adedd54b4b"
+  },
+  "marginaleffects": {
+    "kind": "cran",
+    "package": "marginaleffects",
+    "version": "1.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz",
+    "archive_sha256": "950c3ca5398d22f2847cca8ec8c00b06c709b57d505eb249382d5addbaa350ff"
+  },
+  "survival": {
+    "kind": "cran",
+    "package": "survival",
+    "version": "3.8-12",
+    "source_url": "https://cran.r-project.org/src/contrib/survival_3.8-12.tar.gz",
+    "archive_sha256": "ebb70d9a4e7e8ad7f886a563184d6f079e64c0591a0bce219ae90967f0bdf994"
+  },
+  "MatchIt": {
+    "kind": "cran",
+    "package": "MatchIt",
+    "version": "4.8.2",
+    "source_url": "https://cran.r-project.org/src/contrib/MatchIt_4.8.2.tar.gz",
+    "archive_sha256": "7e23548ed4c1250a2965b0b44e18d2e2c9885c3884778b0b7b936e8107da6c8a"
+  },
+  "WeightIt": {
+    "kind": "cran",
+    "package": "WeightIt",
+    "version": "2.1.0",
+    "source_url": "https://cran.r-project.org/src/contrib/WeightIt_2.1.0.tar.gz",
+    "archive_sha256": "c8fc198f3292cf4439784462c28965fa031580260439579061c7753d314fb2e7"
+  },
+  "cobalt": {
+    "kind": "cran",
+    "package": "cobalt",
+    "version": "5.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz",
+    "archive_sha256": "b15f4520db40f2dce693028dc06dc4864d2f81746c2a463d52665fe5fdb56a27"
+  },
+  "did": {
+    "kind": "cran",
+    "package": "did",
+    "version": "2.5.1",
+    "source_url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz",
+    "archive_sha256": "d8c09312fff542324640835912cc77de000a705a171288d1738c4a8efc9bbc72"
+  },
+  "rdrobust": {
+    "kind": "cran",
+    "package": "rdrobust",
+    "version": "4.1.1",
+    "source_url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz",
+    "archive_sha256": "3d860f2531154b6de816c6d8836e11018bf70b866757057bd753490e12d8ae33"
+  },
+  "rddensity": {
+    "kind": "cran",
+    "package": "rddensity",
+    "version": "3.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rddensity_3.0.tar.gz",
+    "archive_sha256": "a9c45ab0f6b86ead4d91084db16513d4156b7f59b0472510b63deb5dee6f305d"
+  },
+  "rdpower": {
+    "kind": "cran",
+    "package": "rdpower",
+    "version": "3.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rdpower_3.0.tar.gz",
+    "archive_sha256": "99bb59aa5ef01adc1c69eefb25fe7fd3e9e3003c767f497b79b16229bd83e305"
+  },
+  "rdlocrand": {
+    "kind": "cran",
+    "package": "rdlocrand",
+    "version": "3.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rdlocrand_3.0.tar.gz",
+    "archive_sha256": "31f14db289d4dfbf4cb5712e320148013baeb5e41fbab13cd18b5dd83a6e7496"
+  },
+  "rdmulti": {
+    "kind": "cran",
+    "package": "rdmulti",
+    "version": "2.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/rdmulti_2.0.0.tar.gz",
+    "archive_sha256": "f83e0196e9ca7e7a4d576e0e9fb25ca49a9397af1502ecffb0a1f679c6adef6d"
+  },
+  "synthdid": {
+    "kind": "git",
+    "repository": "synth-inference/synthdid",
+    "ref": null,
+    "commit": "70c1ce3eac58e28c30b67435ca377bb48baa9b8a",
+    "version": "commit:70c1ce3eac58e28c30b67435ca377bb48baa9b8a",
+    "release_tag_available": false
+  },
+  "HonestDiD": {
+    "kind": "cran",
+    "package": "HonestDiD",
+    "version": "0.2.8",
+    "source_url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz",
+    "archive_sha256": "05ff569461a487c14637a02936e84dd65698809453d9b630290c31287ff408fe"
+  },
+  "sensemakr": {
+    "kind": "cran",
+    "package": "sensemakr",
+    "version": "0.1.6",
+    "source_url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz",
+    "archive_sha256": "bf27b92781f4746cdc7b2401d592c674baf0b05286573a936a2b24ccf3ad9be4"
+  },
+  "psych": {
+    "kind": "cran",
+    "package": "psych",
+    "version": "2.6.9",
+    "source_url": "https://cran.r-project.org/src/contrib/psych_2.6.9.tar.gz",
+    "archive_sha256": "81cfacc5254b139323275a35cf0238dbefd23783b6deb3f4e01a40b0f2b2147f"
+  },
+  "lavaan": {
+    "kind": "cran",
+    "package": "lavaan",
+    "version": "0.7-3",
+    "source_url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz",
+    "archive_sha256": "c1e9ecbd01dde0ada6bda11f0f9e84babfefebf06d1ab5887b4bd8d24ebb6787"
+  },
+  "mirt": {
+    "kind": "cran",
+    "package": "mirt",
+    "version": "1.48",
+    "source_url": "https://cran.r-project.org/src/contrib/mirt_1.48.tar.gz",
+    "archive_sha256": "748dc043825630b302eabc483ec8a718de4552ccf53c21c1d6bad8cf0fcb0d28"
+  },
+  "mice": {
+    "kind": "cran",
+    "package": "mice",
+    "version": "3.19.0",
+    "source_url": "https://cran.r-project.org/src/contrib/mice_3.19.0.tar.gz",
+    "archive_sha256": "b87e57d1834043f41afe9e30bba572e4c7227d5bb1973eb477297f298919d221"
+  },
+  "brms": {
+    "kind": "cran",
+    "package": "brms",
+    "version": "2.23.0",
+    "source_url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz",
+    "archive_sha256": "b5f5bb5604ec3f87b3ad99f0da4e6a37d8c5488221e8abe459171340992c37a5"
+  },
+  "metafor": {
+    "kind": "cran",
+    "package": "metafor",
+    "version": "5.2-1",
+    "source_url": "https://cran.r-project.org/src/contrib/metafor_5.2-1.tar.gz",
+    "archive_sha256": "25c421cf52279294b11ab3166adfeb327dd22034a03a46487f081a19a163339b"
+  },
+  "sf": {
+    "kind": "cran",
+    "package": "sf",
+    "version": "1.1-3",
+    "source_url": "https://cran.r-project.org/src/contrib/sf_1.1-3.tar.gz",
+    "archive_sha256": "58b6ac4fc001ca03d358c1c227f86a52a18822e52abb56a25b548b2f8b74cd59"
+  },
+  "statnet": {
+    "kind": "cran",
+    "package": "statnet",
+    "version": "2019.6",
+    "source_url": "https://cran.r-project.org/src/contrib/statnet_2019.6.tar.gz",
+    "archive_sha256": "0903e1a81ed1b6289359cefd12da1424c92456d19e062c3f74197b69e536b29d"
+  },
+  "network": {
+    "kind": "cran",
+    "package": "network",
+    "version": "1.20.0",
+    "source_url": "https://cran.r-project.org/src/contrib/network_1.20.0.tar.gz",
+    "archive_sha256": "55d956be5b4e0f56931fdf1f44ca66c7f1aaafd2b859a01901c2ff248cec851f"
+  },
+  "ergm": {
+    "kind": "cran",
+    "package": "ergm",
+    "version": "4.12.0",
+    "source_url": "https://cran.r-project.org/src/contrib/ergm_4.12.0.tar.gz",
+    "archive_sha256": "eb4aef2dd6fc0fe816f4e25962b13c26eaf6c71bc4c96df43fa090a5f9c363b5"
+  },
+  "tergm": {
+    "kind": "cran",
+    "package": "tergm",
+    "version": "4.2.2",
+    "source_url": "https://cran.r-project.org/src/contrib/tergm_4.2.2.tar.gz",
+    "archive_sha256": "6cd5f8ea0e1c5b08e2eec245342be5b652d9991d98af8df07dffac18a9d45f4f"
+  },
+  "quanteda": {
+    "kind": "cran",
+    "package": "quanteda",
+    "version": "4.5.1",
+    "source_url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz",
+    "archive_sha256": "e12880392e72ee43b9f303114cdbbc86853ca6cc3d41c4bd30fd866812ac9c54"
+  },
+  "quanteda.textstats": {
+    "kind": "cran",
+    "package": "quanteda.textstats",
+    "version": "0.97.2",
+    "source_url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz",
+    "archive_sha256": "36db8f7a19627983ceeefc726a3d7fe0e9ff5685597dab82e2354b4e255ff42f"
+  },
+  "quanteda.textmodels": {
+    "kind": "cran",
+    "package": "quanteda.textmodels",
+    "version": "0.9.10",
+    "source_url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz",
+    "archive_sha256": "1182375c7b16285d748c50227c2ade54b91d9364ed8038521a98879205a01979"
+  },
+  "stm": {
+    "kind": "cran",
+    "package": "stm",
+    "version": "1.3.8",
+    "source_url": "https://cran.r-project.org/src/contrib/stm_1.3.8.tar.gz",
+    "archive_sha256": "4eb67beb587fdafd2a1f87024cdbe5dc3d481e24a7640a14deb9eb9e583c466f"
+  },
+  "WDI": {
+    "kind": "cran",
+    "package": "WDI",
+    "version": "2.8.0",
+    "source_url": "https://cran.r-project.org/src/contrib/WDI_2.8.0.tar.gz",
+    "archive_sha256": "dd6cd05bace1d6f50e5774e0a80da30140da3713a6a09b80635ae60e2212d3fa"
+  },
+  "eurostat": {
+    "kind": "cran",
+    "package": "eurostat",
+    "version": "4.1.1",
+    "source_url": "https://cran.r-project.org/src/contrib/eurostat_4.1.1.tar.gz",
+    "archive_sha256": "8f5a84c260c30406901d2e9bd8d541eb27ceb82b56f25ad48642e87560f43ca3"
+  },
+  "tidycensus": {
+    "kind": "cran",
+    "package": "tidycensus",
+    "version": "2.0.0",
+    "source_url": "https://cran.r-project.org/src/contrib/tidycensus_2.0.0.tar.gz",
+    "archive_sha256": "c8b06fb6448541ea4a9b9479e019b44c2c1f67924a4560a3bdb110d47fa05fbf"
+  },
+  "rdhs": {
+    "kind": "cran",
+    "package": "rdhs",
+    "version": "0.8.1",
+    "source_url": "https://cran.r-project.org/src/contrib/rdhs_0.8.1.tar.gz",
+    "archive_sha256": "679d3bddedb4e12b603e5023b0142243ec5356886b9479e68d338eb8dca24544"
+  },
+  "targets": {
+    "kind": "cran",
+    "package": "targets",
+    "version": "1.12.0",
+    "source_url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz",
+    "archive_sha256": "9ae2e0edd25bf5f34eb97f566e74073fdbe8bd968b43475a964882875fa3a06e"
+  },
+  "renv": {
+    "kind": "cran",
+    "package": "renv",
+    "version": "1.3.1",
+    "source_url": "https://cran.r-project.org/src/contrib/renv_1.3.1.tar.gz",
+    "archive_sha256": "e16281908ddf0ed6f8f6f8ad3f2cc4788af6de04c1ab223517aa1cc9acb30731"
+  },
+  "statsmodels": {
+    "kind": "git",
+    "repository": "statsmodels/statsmodels",
+    "ref": "v0.15.0",
+    "commit": "278ff9950636cdd4939b4055e339a8e681d79cab",
+    "version": "v0.15.0",
+    "release_tag_available": true
+  },
+  "dowhy": {
+    "kind": "git",
+    "repository": "py-why/dowhy",
+    "ref": "v0.14",
+    "commit": "178ecc9c690a02f2801c1f70da2695f5744186cc",
+    "version": "v0.14",
+    "release_tag_available": true
+  },
+  "econml": {
+    "kind": "git",
+    "repository": "py-why/EconML",
+    "ref": "v0.17.0",
+    "commit": "f0fc2e7d39d20e1a9d9201233fb7945e88cab0cc",
+    "version": "v0.17.0",
+    "release_tag_available": true
+  },
+  "geopandas": {
+    "kind": "git",
+    "repository": "geopandas/geopandas",
+    "ref": "v1.2.0",
+    "commit": "199fc53c8a1b87fe4f11d7a8f69f0d1408d9ef71",
+    "version": "v1.2.0",
+    "release_tag_available": true
+  },
+  "libpysal": {
+    "kind": "git",
+    "repository": "pysal/libpysal",
+    "ref": "v4.15.1",
+    "commit": "bd918875ada2612f20ee64c6866cabd2adc7184e",
+    "version": "v4.15.1",
+    "release_tag_available": true
+  },
+  "esda": {
+    "kind": "git",
+    "repository": "pysal/esda",
+    "ref": "v2.10.0",
+    "commit": "6ffd5b66565791cede8703c438c90a819aacd49f",
+    "version": "v2.10.0",
+    "release_tag_available": true
+  },
+  "spreg": {
+    "kind": "git",
+    "repository": "pysal/spreg",
+    "ref": "v1.9.1",
+    "commit": "b1350d4beeba3eec3c7388d2ffc7a71521736196",
+    "version": "v1.9.1",
+    "release_tag_available": true
+  },
+  "mesa": {
+    "kind": "git",
+    "repository": "projectmesa/mesa",
+    "ref": "v3.5.2",
+    "commit": "15746252faefbfd80cd4c19dca59c6adb91b37b0",
+    "version": "v3.5.2",
+    "release_tag_available": true
+  },
+  "openfisca": {
+    "kind": "git",
+    "repository": "openfisca/openfisca-doc",
+    "ref": null,
+    "commit": "35577e3c38b3439695df77dde859ea21a7c99125",
+    "version": "commit:35577e3c38b3439695df77dde859ea21a7c99125",
+    "release_tag_available": false
+  },
+  "policyengine_us": {
+    "kind": "git",
+    "repository": "PolicyEngine/policyengine-us",
+    "ref": "1.44.1",
+    "commit": "cfba583a0b18d4ce97d6a2ffae3a05458b24b745",
+    "version": "1.44.1",
+    "release_tag_available": true
+  },
+  "stan": {
+    "kind": "git",
+    "repository": "stan-dev/docs",
+    "ref": "v2.23",
+    "commit": "ea4aec9eac0dcd66d211fab9269c35f7b4ded053",
+    "version": "v2.23",
+    "release_tag_available": true
+  }
+}

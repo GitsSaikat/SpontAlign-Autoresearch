@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-deploy-openvino-models",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "openvino:8",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 1,
+      "end_line": 468,
+      "source_label": "docs/articles_en/openvino-workflow/torch-compile.rst",
+      "excerpt_sha256": "53f7b0117606cf82df00d80abfa998455207addc33c4639e77be20b23c1121b1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:3",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 829,
+      "end_line": 1070,
+      "source_label": "docs/articles_en/assets/snippets/ov_preprocessing.py",
+      "excerpt_sha256": "ca66334db395ef5c91f789e61928b718357c91db34e0aa8aa26e5958927dd740",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:5",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 2294,
+      "end_line": 2315,
+      "source_label": "docs/articles_en/assets/snippets/dynamic_shape.py",
+      "excerpt_sha256": "d247ae4a785f562f93d638d6d0af222c54da79652866168141f31ee03811ecc6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:17",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 665,
+      "end_line": 828,
+      "source_label": "docs/articles_en/openvino-workflow/running-inference/optimize-inference/precision-control.rst",
+      "excerpt_sha256": "035dd0b045f84579053c508a892d86c4ce0ff728ede6569fbf5551c5f4572c79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 469,
+      "end_line": 664,
+      "source_label": "docs/articles_en/about-openvino/performance-benchmarks.rst",
+      "excerpt_sha256": "578bca37b732429787f4c7d37fa2c914a75dcf88b17c66b28f04e6a1d00eb2a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:25",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 3510,
+      "end_line": 3562,
+      "source_label": "samples/python/hello_query_device/hello_query_device.py",
+      "excerpt_sha256": "0666fcc88fc831e5f39d88b7781f4df056d96ba4c9db5c9a48ec1828f5d35d86",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

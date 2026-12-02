@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-optimize-and-confirm-optical-designs",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "tidy3d:3",
+      "role": "definition",
+      "use_for": "optimize and confirm optical designs",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 340,
+      "end_line": 1197,
+      "source_label": "Inverse design optimization of a mode converter — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "f6ae48a93ba9766203d76fb7f35014060e554e4d31c9ea5271d9a79a031140ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidy3d:4",
+      "role": "definition",
+      "use_for": "optimize and confirm optical designs",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 1198,
+      "end_line": 2032,
+      "source_label": "Inverse design optimization of a waveguide taper — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "6c66ce47ab51e1abe2bef442b2ecddd215778bad028a6abe3de0aebd850b6ae1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gplugins:2",
+      "role": "definition",
+      "use_for": "optimize and confirm optical designs",
+      "source_file": "sources/photonics/gplugins.txt",
+      "source_sha256": "19c076ea490b299f05490fc53e35e93ef166d825ac4f35e0ddd74b29fcd1d68f",
+      "start_line": 108,
+      "end_line": 231,
+      "source_label": "Particle Swarm optimization - GDSFactory Plugins",
+      "excerpt_sha256": "cced12b6fdc7f65ae2b29731a38a9ee2ee7f81dfc1bf3bf47e83650dc0ddd201",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pylumerical_lumapi_lumopt_family:8",
+      "role": "definition",
+      "use_for": "optimize and confirm optical designs",
+      "source_file": "sources/photonics/pylumerical_lumapi_lumopt_family.txt",
+      "source_sha256": "e2ae6248722cf9744c6ecea05564f9c0a38e0d10d8de541c41ef05398a44a5d8",
+      "start_line": 425,
+      "end_line": 958,
+      "source_label": "Inverse design of a Y-branch using lumopt2 — PyLumerical",
+      "excerpt_sha256": "1698a7114793e2fc0b2f0e35236ad4a15f5e4b83149dfecf50c44c2a40552231",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

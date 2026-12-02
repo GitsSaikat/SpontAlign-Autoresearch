@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-interpret-quantum-observables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qutip:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 111,
+      "end_line": 469,
+      "source_label": "doc/guide/dynamics/dynamics-master.rst",
+      "excerpt_sha256": "f104e876e38e86f5c9fcc05a8375bf4a72168033eba4a352352091c1e1c71960",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 470,
+      "end_line": 2154,
+      "source_label": "doc/guide/guide-states.rst",
+      "excerpt_sha256": "ede05f8207ca0bf6ead84367a966dbfc3b2559315dc56936dfec6a472738771a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quspin:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 491,
+      "end_line": 3855,
+      "source_label": "docs/modules/quspin/operators/hamiltonian_core.html",
+      "excerpt_sha256": "9ca4a139562f2b4febcae2cfe0a9b42edda3e9812821053b2cdd8b142c8dc08c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quspin:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 162,
+      "end_line": 443,
+      "source_label": "docs/examples/user-basis_example0.html",
+      "excerpt_sha256": "0f20ccb84ba8517a99b412f65eea5810d25bee2b44bdc17febe121223a41d58e"
+    },
+    {
+      "source_id": "tenpy:12",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/tenpy.txt",
+      "source_sha256": "da63045b0b38408eb3795bf43eee5965222bebbacb48e466cc41ab7652a4fb8c",
+      "start_line": 1397,
+      "end_line": 1479,
+      "source_label": "doc/intro/dmrg-protocol.rst",
+      "excerpt_sha256": "1a2ca0afdfbbe1459d8d8311f4a34eff196c1e94add450c32147fd4d338312b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tenpy:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/tenpy.txt",
+      "source_sha256": "da63045b0b38408eb3795bf43eee5965222bebbacb48e466cc41ab7652a4fb8c",
+      "start_line": 1685,
+      "end_line": 2120,
+      "source_label": "doc/intro/model.rst",
+      "excerpt_sha256": "e3a07eaf4feafe0ac6d5264298ea70a55fb3bf331fc5a6eb2511600f44d249fd",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

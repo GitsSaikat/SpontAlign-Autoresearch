@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-relational-datasets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdv-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 2020,
+      "end_line": 2306,
+      "source_label": "sdv/multi_table/hma.py",
+      "excerpt_sha256": "ead1a3dd50bdda10205c4bfde4e7141a05a21e71d74443880d85f14fafc9720e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdv-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 791,
+      "end_line": 1351,
+      "source_label": "sdv/metadata/_single_table.py",
+      "excerpt_sha256": "a51f476574a12617a7f5e110d6cd4df0207a79f052a216f47ee499ee1a41798f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 180,
+      "end_line": 497,
+      "source_label": "docs/stable/clients/python/relational_api.md",
+      "excerpt_sha256": "d03f1c5aaf31caf39fe507dd6b256299bc15c3a6a14faa47eef0807c5498e918",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "duckdb-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/duckdb.txt",
+      "source_sha256": "9f7565fde61745e3317147e224b17eb6b90a60dcad6d6cfa1a6e63f7ac130dfc",
+      "start_line": 1825,
+      "end_line": 2237,
+      "source_label": "docs/stable/sql/introduction.md",
+      "excerpt_sha256": "1c7590c3d65e391d28c8ae0f7f0c259f917b0ba5eecaacc573a32f22b5d7dcee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 570,
+      "end_line": 658,
+      "source_label": "sdmetrics/reports/multi_table/base_multi_table_report.py",
+      "excerpt_sha256": "17af104992bf246a3a34293fe926e6ea5bcc7fc8fb38d8cc965a97774ddd82fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 750,
+      "end_line": 936,
+      "source_label": "sdmetrics/single_table/multi_column_pairs.py",
+      "excerpt_sha256": "80c9de4597e29760a81c70c8c84c69c98c05d5db98b6ba53e48079c23d95b2a5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

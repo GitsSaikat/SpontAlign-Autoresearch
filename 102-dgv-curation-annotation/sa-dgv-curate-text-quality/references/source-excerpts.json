@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "datatrove-0005",
+      "file": "datatrove.txt",
+      "source_path": "examples/filter_hf_dataset.py",
+      "url": "https://github.com/huggingface/datatrove/blob/1977fbb0f3c163d43cace334b073dda17fa3ef26/examples/filter_hf_dataset.py",
+      "reported_payload_sha256": "608d2a3e95079d0ed51e820af83d177672e8cd38b61e3a2acdd9617ee663020f",
+      "start_line": 1084,
+      "end_line": 1133,
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datatrove",
+        "ref": "v0.10.1",
+        "commit": "1977fbb0f3c163d43cace334b073dda17fa3ef26",
+        "version_identity": "v0.10.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1084,
+      "excerpt_end_line": 1133,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datatrove-0011",
+      "file": "datatrove.txt",
+      "source_path": "src/datatrove/pipeline/readers/csv.py",
+      "url": "https://github.com/huggingface/datatrove/blob/1977fbb0f3c163d43cace334b073dda17fa3ef26/src/datatrove/pipeline/readers/csv.py",
+      "reported_payload_sha256": "65e22c11bef46446811d071bc1d5fb194a4d060564d89680121c851b58100b31",
+      "start_line": 1711,
+      "end_line": 1945,
+      "source_sha256": "33dc8650220813a76ea1d1fba8074359c4abfd96903d802c7c083c6ccab85f73",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datatrove",
+        "ref": "v0.10.1",
+        "commit": "1977fbb0f3c163d43cace334b073dda17fa3ef26",
+        "version_identity": "v0.10.1",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1711,
+      "excerpt_end_line": 1760,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0015",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/text/distributed-data-classification/multilingual-domain-classification.ipynb",
+      "reported_payload_sha256": "b5c3c2b4e63972accbec3757d739e9c7c0c82976459092367b890c727f999ecc",
+      "start_line": 2157,
+      "end_line": 2491,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2157,
+      "excerpt_end_line": 2206,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_curator-0009",
+      "file": "nemo_curator.txt",
+      "source_path": "tutorials/math/2_text_preprocess.py",
+      "url": "https://github.com/NVIDIA-NeMo/Curator/blob/10fba1ea785863872ae6983b580ec6813e72cc79/tutorials/math/2_text_preprocess.py",
+      "reported_payload_sha256": "8f3732ef2c249f708a052ec97ce8150c2ab31331789058939182205b6e217782",
+      "start_line": 1443,
+      "end_line": 1599,
+      "source_sha256": "7bd1eb218c1900ab6ec3347f8cf0c8e1c04d2ff3ddfd09f8d9da361cf14968e6",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/Curator",
+        "ref": "v1.4.0",
+        "commit": "10fba1ea785863872ae6983b580ec6813e72cc79",
+        "version_identity": "v1.4.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1443,
+      "excerpt_end_line": 1492,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evidently-0003",
+      "file": "evidently.txt",
+      "source_path": "examples/cookbook/descriptors.ipynb",
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/examples/cookbook/descriptors.ipynb",
+      "reported_payload_sha256": "9ec0605dbcdc530e86eb062dacbcd7c6cbb740df71aa28f2ccfbce84779228de",
+      "start_line": 481,
+      "end_line": 1079,
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 481,
+      "excerpt_end_line": 530,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evidently-0009",
+      "file": "evidently.txt",
+      "source_path": "src/evidently/descriptors/text_match.py",
+      "url": "https://github.com/evidentlyai/evidently/blob/74f4243e4e20265e2ae61beb5a613f436607a6a3/src/evidently/descriptors/text_match.py",
+      "reported_payload_sha256": "484adf4d29537a3d461db3e11b2a3b896aa91de3720e6872cf845f1483f68a9e",
+      "start_line": 1749,
+      "end_line": 1874,
+      "source_sha256": "f398309a70b47177c5b0478b696e8e22d129598680166f7940926daca9fca318",
+      "source_pin": {
+        "kind": "git",
+        "repository": "evidentlyai/evidently",
+        "ref": "v0.7.23",
+        "commit": "74f4243e4e20265e2ae61beb5a613f436607a6a3",
+        "version_identity": "v0.7.23",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1749,
+      "excerpt_end_line": 1798,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

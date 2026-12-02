@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pantograph-0004",
+      "file": "pantograph.txt",
+      "title": "doc/rationale.md",
+      "url": "https://github.com/leanprover/Pantograph/blob/0789692d65e365c027d171074bf747f1d40328d0/doc/rationale.md",
+      "fetched": "2026-11-04T17:14:45.719767+00:00",
+      "version_or_commit": "0789692d65e365c027d171074bf747f1d40328d0",
+      "reported_payload_sha256": "0a3ef65f56c4ebca8c32e141554f55b7c91da3e881ac4d92b84499ef56a7f288",
+      "start_line": 138,
+      "end_line": 199,
+      "source_sha256": "64558cf223e995e7002df22c916176320f7b4432f6e6540f56e6e59307926484",
+      "excerpt_start_line": 162,
+      "excerpt_end_line": 197,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "aesop-0001",
+      "file": "aesop.txt",
+      "title": "README.md",
+      "url": "https://github.com/leanprover-community/aesop/blob/7d11bfa88558f8d3d90afdf6bd877ed70001498d/README.md",
+      "fetched": "2026-11-04T17:14:51.145806+00:00",
+      "version_or_commit": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+      "reported_payload_sha256": "b092a9fd20cdaf59d719bfdcd9ef3a6cf7dde43bbb4095d730a12e61dc320bf5",
+      "start_line": 27,
+      "end_line": 993,
+      "source_sha256": "5a106ba44e03e13814fbabe676acd96695c7a5507683a873d1fb984d29338a72",
+      "excerpt_start_line": 27,
+      "excerpt_end_line": 62,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

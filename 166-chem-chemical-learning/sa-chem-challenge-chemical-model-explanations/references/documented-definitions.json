@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-challenge-chemical-model-explanations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "chemprop:46",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 106,
+      "end_line": 506,
+      "url": "https://github.com/chemprop/chemprop/blob/1b90e3e2146173f0e28497600f340914273ac256/docs/source/tutorial/cli/train.rst",
+      "file": "chemprop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chemprop:16",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 714,
+      "end_line": 879,
+      "url": "https://github.com/chemprop/chemprop/blob/1b90e3e2146173f0e28497600f340914273ac256/docs/source/tutorial/python/scaling.ipynb",
+      "file": "chemprop.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn:15",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 1420,
+      "end_line": 1779,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/71659d6675c353a8de107a3166a8ea60ef223be1/doc/modules/feature_selection.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

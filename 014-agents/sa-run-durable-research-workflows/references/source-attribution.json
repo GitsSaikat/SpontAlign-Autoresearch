@@ -1,0 +1,126 @@
+{
+  "source_pins": {
+    "temporal": [
+      {
+        "component": "main",
+        "repository": "https://github.com/temporalio/sdk-python.git",
+        "commit": "0b545ef1d11e531d5de40dda40be010f4998ed54",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "1.35.0",
+        "declared_versions": {
+          "pyproject.toml": "1.35.0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:05.288691+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/temporalio/sdk-python/blob/0b545ef1d11e531d5de40dda40be010f4998ed54/pyproject.toml",
+            "component": "main",
+            "sha256": "d8302677ac1c7c5df9fc1d170b7cbec92795e51485b5ba66cdc5a792585ec148",
+            "git_object_id": "db863941d98c81b3916ff7468a371f88a2c3402d",
+            "retrieved_at": "2026-11-06T20:26:05.884884+00:00",
+            "original": "originals/temporal/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      },
+      {
+        "component": "manual",
+        "repository": "https://github.com/temporalio/documentation.git",
+        "commit": "3fcf3f34596030d06979e9e3c68ab4964900b4a9",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.0.0",
+        "declared_versions": {
+          "package.json": "0.0.0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:06.779356+00:00",
+        "package_metadata": {
+          "package.json": {
+            "path": "package.json",
+            "url": "https://github.com/temporalio/documentation/blob/3fcf3f34596030d06979e9e3c68ab4964900b4a9/package.json",
+            "component": "manual",
+            "sha256": "c8ea8f8962460497a192d7d735e6bbee298af848c09dd6fdfbe0ef3f7d2c4993",
+            "git_object_id": "fe48fcce1113d9217d4196e62affda967077763d",
+            "retrieved_at": "2026-11-06T20:26:07.525456+00:00",
+            "original": "originals/temporal/manual/package.json",
+            "content_status": "external_reference_only"
+          }
+        }
+      },
+      {
+        "component": "examples",
+        "repository": "https://github.com/temporalio/samples-python.git",
+        "commit": "c46e6156694e93a12d6e666cec1691fd02a067a7",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.1a1",
+        "declared_versions": {
+          "pyproject.toml": "0.1a1"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:08.402358+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/temporalio/samples-python/blob/c46e6156694e93a12d6e666cec1691fd02a067a7/pyproject.toml",
+            "component": "examples",
+            "sha256": "5c77e35363478aad60944be335f378f6549ddc4c0b1852a103eb4529792ff2ca",
+            "git_object_id": "744e0eb3cc0deee92920175a12c64e3ece3c5fca",
+            "retrieved_at": "2026-11-06T20:26:08.913912+00:00",
+            "original": "originals/temporal/examples/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "temporal": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/temporalio/sdk-python/blob/0b545ef1d11e531d5de40dda40be010f4998ed54/LICENSE",
+        "component": "main",
+        "sha256": "d7706f28d144dabf07e4946553a4d117d1dab5cda6bf34a602959b4a2fa86b38",
+        "git_object_id": "c7f1b9e7e809f4134614fdd5bd1b00c5e3a8df87",
+        "retrieved_at": "2026-11-06T20:26:05.862016+00:00",
+        "original": "originals/temporal/main/LICENSE"
+      },
+      {
+        "path": "LICENSE.md",
+        "url": "https://github.com/temporalio/documentation/blob/3fcf3f34596030d06979e9e3c68ab4964900b4a9/LICENSE.md",
+        "component": "manual",
+        "sha256": "e807d852b395ebd320881f256ac22d15631e0004617fbf8b3450e04651fa0b7a",
+        "git_object_id": "854645b3cfb7514c26d1904b2c7ac284c6d6f17f",
+        "retrieved_at": "2026-11-06T20:26:07.499420+00:00",
+        "original": "originals/temporal/manual/LICENSE.md"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/temporalio/samples-python/blob/c46e6156694e93a12d6e666cec1691fd02a067a7/LICENSE",
+        "component": "examples",
+        "sha256": "d7706f28d144dabf07e4946553a4d117d1dab5cda6bf34a602959b4a2fa86b38",
+        "git_object_id": "c7f1b9e7e809f4134614fdd5bd1b00c5e3a8df87",
+        "retrieved_at": "2026-11-06T20:26:08.893100+00:00",
+        "original": "originals/temporal/examples/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "temporal:2",
+    "temporal:6",
+    "temporal:10",
+    "temporal:11",
+    "temporal:12",
+    "temporal:15",
+    "temporal:19",
+    "temporal:28"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

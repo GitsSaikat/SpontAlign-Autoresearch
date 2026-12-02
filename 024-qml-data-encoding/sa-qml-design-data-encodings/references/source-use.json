@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-design-data-encodings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0032",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 788,
+      "end_line": 799,
+      "source_label": "DOCUMENTATION: Release 0.20.0",
+      "excerpt_sha256": "0126d6966cae0e1eca484fd64576023a85d10f2254d6bfd226de9d54406ac014",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0071",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1844,
+      "end_line": 1865,
+      "source_label": "CODE EXAMPLE: Setting requires_grad for non-differentiable data",
+      "excerpt_sha256": "f88006e01c8c02919e854b18379795b21013158bbbd84eede80acc7c5ee7bea9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0030",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 770,
+      "end_line": 777,
+      "source_label": "DOCUMENTATION: Release 0.9.0 > New templates",
+      "excerpt_sha256": "5cf7a031366a0f08f4323572726fe0ae591119156bb14f7bd120a9041c7acc3e"
+    },
+    {
+      "source_id": "pennylane-0027",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 675,
+      "end_line": 712,
+      "source_label": "CODE EXAMPLE: Sparse StatePrep and QubitUnitary Example",
+      "excerpt_sha256": "a4d5514a97f23a251480fe586a7e1e376d1855bdd3b32f5ccd89a5a9902f5438",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

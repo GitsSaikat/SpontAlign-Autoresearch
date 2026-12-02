@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-estimate-insurance-reserves",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "chainladder_python:17",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 7968,
+      "end_line": 8485,
+      "url": "https://github.com/casact/chainladder-python/blob/7157b3fa158a5346ab0c8aa76c37cc725e1a60d2/chainladder/methods/mack.py",
+      "file": "chainladder_python.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "chainladder_python:7",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 2153,
+      "end_line": 4734,
+      "url": "https://github.com/casact/chainladder-python/blob/7157b3fa158a5346ab0c8aa76c37cc725e1a60d2/chainladder/core/triangle.py",
+      "file": "chainladder_python.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

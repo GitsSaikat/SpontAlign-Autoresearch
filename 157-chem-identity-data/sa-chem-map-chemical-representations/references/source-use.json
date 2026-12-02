@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-map-chemical-representations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 355,
+      "end_line": 878,
+      "source_label": "Code/GraphMol/ChemReactions/Reaction.h",
+      "excerpt_sha256": "9b4341a1eaaa01ff45ec236ba8964fdd9dd761d1ff3789b5df180092986ee969",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdkit:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 879,
+      "end_line": 1064,
+      "source_label": "Code/GraphMol/ChemReactions/SanitizeRxn.h",
+      "excerpt_sha256": "36f183e9e76977446b38427c52e2c27cacb590fd151b78ab20174ac3b4dd3035",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openbabel:23",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openbabel.txt",
+      "source_sha256": "3d7c86920b91e33a10eed893bc09a639577759042d518b9020dd64527e723a1b",
+      "start_line": 406,
+      "end_line": 603,
+      "source_label": "Stereochemistry/stereo.rst",
+      "excerpt_sha256": "99c8fa8884f4c813bb7032c955bda2dadc4da0806097bbfae7e34d0f0f9813b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openbabel:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openbabel.txt",
+      "source_sha256": "3d7c86920b91e33a10eed893bc09a639577759042d518b9020dd64527e723a1b",
+      "start_line": 10281,
+      "end_line": 11457,
+      "source_label": "include/openbabel/stereo/stereo.h",
+      "excerpt_sha256": "3fc79bd0502ea87a79d30509a3ab3b37e0122124282197899284a0f15af617a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openff:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openff.txt",
+      "source_sha256": "0ca39cab827b56bfa3f1d1741cd544e24ebde17dbfa0093cc81e92eca9ee7e69",
+      "start_line": 7794,
+      "end_line": 13897,
+      "source_label": "openff/toolkit/topology/molecule.py",
+      "excerpt_sha256": "3856b3bbd720fdd939da30254fdfdf25e0ade736c785c49f24e050031f2df566",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openff:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/openff.txt",
+      "source_sha256": "0ca39cab827b56bfa3f1d1741cd544e24ebde17dbfa0093cc81e92eca9ee7e69",
+      "start_line": 135,
+      "end_line": 460,
+      "source_label": "docs/users/molecule_conversion.md",
+      "excerpt_sha256": "632f0ac6cb37be219f51c59e4bdad5d33b144b1533b78775921226aff714ac79"
+    }
+  ]
+}

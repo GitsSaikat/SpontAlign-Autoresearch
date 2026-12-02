@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "MatchIt-0011",
+      "file": "MatchIt.txt",
+      "source_path": "vignettes/estimating-effects.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/MatchIt_4.8.2.tar.gz#vignettes/estimating-effects.Rmd",
+      "reported_payload_sha256": "32e19d9386bad8b2763feecb61b745c18b3d555e7a4cb0dd2dd54e965fa85f5d",
+      "start_line": 2510,
+      "end_line": 3391,
+      "source_sha256": "190c69429589890efc059a120bd0e8a3e82188284c5f23181cd8403e0d2e9ae6",
+      "excerpt_start_line": 2510,
+      "excerpt_end_line": 2559,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "MatchIt-0010",
+      "file": "MatchIt.txt",
+      "source_path": "vignettes/assessing-balance.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/MatchIt_4.8.2.tar.gz#vignettes/assessing-balance.Rmd",
+      "reported_payload_sha256": "3c97e10eb020a41da7872a3a3636b305f2658d9dcd6b7037eb0afb661a0f6aa7",
+      "start_line": 2192,
+      "end_line": 2500,
+      "source_sha256": "190c69429589890efc059a120bd0e8a3e82188284c5f23181cd8403e0d2e9ae6",
+      "excerpt_start_line": 2192,
+      "excerpt_end_line": 2241,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "WeightIt-0004",
+      "file": "WeightIt.txt",
+      "source_path": "man/method_glm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/WeightIt_2.1.0.tar.gz#man/method_glm.Rd",
+      "reported_payload_sha256": "3dc61fb7850f3ad281aa4eb2be098adf29080e14f98e2fc2e5b3e8a397313cb8",
+      "start_line": 537,
+      "end_line": 868,
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "excerpt_start_line": 537,
+      "excerpt_end_line": 586,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "WeightIt-0006",
+      "file": "WeightIt.txt",
+      "source_path": "man/weightit.Rd",
+      "url": "https://cran.r-project.org/src/contrib/WeightIt_2.1.0.tar.gz#man/weightit.Rd",
+      "reported_payload_sha256": "2526756ee0a5c8139d459c33e0b78b9b5e3dc5f3354224bf8e0f96e8febd2d12",
+      "start_line": 944,
+      "end_line": 1250,
+      "source_sha256": "f3d0c9a706b7270347e73e500b101289338d1eace7669abbc29dba985f9748ba",
+      "excerpt_start_line": 944,
+      "excerpt_end_line": 993,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cobalt-0004",
+      "file": "cobalt.txt",
+      "source_path": "man/bal.tab.Rd",
+      "url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz#man/bal.tab.Rd",
+      "reported_payload_sha256": "2a6ceb3b93780bf3b185a264bf6763d411f7303833d890c20a0d366a6da39e6b",
+      "start_line": 394,
+      "end_line": 576,
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "excerpt_start_line": 394,
+      "excerpt_end_line": 443,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "cobalt-0007",
+      "file": "cobalt.txt",
+      "source_path": "vignettes/love.plot.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/cobalt_5.0.0.tar.gz#vignettes/love.plot.Rmd",
+      "reported_payload_sha256": "b3db44c2edb29f340de7bb4007162ee7b4a22c9f56e68b9913d5a48048bc3cf0",
+      "start_line": 889,
+      "end_line": 1268,
+      "source_sha256": "537c39462409b473b39ee49cb34f81d95b0a3a717b271b545824dd8adddfab8d",
+      "excerpt_start_line": 889,
+      "excerpt_end_line": 938,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

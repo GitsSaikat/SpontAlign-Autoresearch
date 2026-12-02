@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate synthetic-data utility on real data"
+  short_description: "Evaluate synthetic-data utility on real data"
+  default_prompt: "Use $sa-dgv-evaluate-real-data-utility to test whether synthetic data supports a specified real-data task."

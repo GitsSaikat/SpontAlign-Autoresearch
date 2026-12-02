@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-optimize-quantum-geometry",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0080",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2106,
+      "end_line": 2149,
+      "source_label": "DOCUMENTATION: Release 0.21.0 > Speedier quantum natural gradient ⚡",
+      "excerpt_sha256": "9c0544f1fc754833e0689eff3caf9ebb227d74c73d4f665e4a6f70fa43d20484",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0086",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2233,
+      "end_line": 2243,
+      "source_label": "DOCUMENTATION: Gradients and training",
+      "excerpt_sha256": "9807fac981e5d07d0b829e550180b5fa00b01c4aad1f43136af076e45c21f2bd"
+    },
+    {
+      "source_id": "pennylane-0065",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1665,
+      "end_line": 1700,
+      "source_label": "CODE EXAMPLE: Optimize hybrid workflow with QNGOptimizerQJIT and qml.qjit",
+      "excerpt_sha256": "e54aba86f989b27b66d8380ec422b5a323a7e736e8a656b59c66f62779f4bb45",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0069",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1801,
+      "end_line": 1824,
+      "source_label": "DOCUMENTATION: NumPy interface > Quantum gradients > Differentiable and non-differentiable arguments",
+      "excerpt_sha256": "5683f452e751f5b4b18a0794159c4e62414cd1a6c28141465f12ba5e06a57a43",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Scientific decision card: Proteomic measurements
+
+Separate spectrum, peptide, protein-group and biological levels. False-discovery control at one identification level does not automatically transfer to another. Record database, modifications, acquisition, mass/retention tolerances, shared peptides and control samples. An aligned peak can be a different analyte; identification and quantification are separate. Missing intensity may be censoring, stochastic detection or absence. Model biological units, technical runs, pairing and batch, and challenge normalization/imputation. Cross-layer RNA/protein agreement or disagreement requires alternative turnover, composition and assay explanations before a regulation claim.

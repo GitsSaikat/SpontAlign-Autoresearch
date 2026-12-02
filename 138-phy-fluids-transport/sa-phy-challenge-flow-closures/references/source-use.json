@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-challenge-flow-closures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfoam:55",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 5835,
+      "end_line": 6305,
+      "source_label": "/openfoam/user-guide-v13/turbulence",
+      "excerpt_sha256": "1fd7687e2e77058953806dff5ea0ba73a0b02af7e8db5ee2ce2ec8cfa5e9e18c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openfoam:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 2571,
+      "end_line": 2757,
+      "source_label": "applications/modules/XiFluid/XiModels/transport/transport.C",
+      "excerpt_sha256": "fd574e2e7bc84cdedd92a5fc67da8ed29b17f0cee6eecc6cc25b95c4247414f2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dedalus:19",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/dedalus.txt",
+      "source_sha256": "5480ce3b0b2b9f63aa3ac479408504dd4fed0f1d987f28b6ad84d9fd759c9254",
+      "start_line": 890,
+      "end_line": 909,
+      "source_label": "docs/pages/examples/images/kdv_burgers.pdf",
+      "excerpt_sha256": "e39619d437352bca72f3430029858a0e323df8650d63ab9eea24979cc3298b57"
+    },
+    {
+      "source_id": "dedalus:26",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dedalus.txt",
+      "source_sha256": "5480ce3b0b2b9f63aa3ac479408504dd4fed0f1d987f28b6ad84d9fd759c9254",
+      "start_line": 910,
+      "end_line": 929,
+      "source_label": "docs/pages/examples/images/poisson.pdf",
+      "excerpt_sha256": "784906e7c9cc237cd1f4acf65a5bfa89a05edece90ddfd475f7a2c040c477d6b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

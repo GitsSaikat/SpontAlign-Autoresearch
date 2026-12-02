@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pyarrow-0002",
+      "file": "pyarrow.txt",
+      "title": "docs/source/python/data.rst",
+      "url": "https://github.com/apache/arrow/blob/6bddeb67e992f0c73da27e864bc986955719d7bb/docs/source/python/data.rst",
+      "reported_payload_sha256": "ee4095a2b4d3101e9459f5101d8d9ead887115068850714a86bb964ec5d84597",
+      "commit": "6bddeb67e992f0c73da27e864bc986955719d7bb",
+      "exported": "2026-11-04T18:11:19.317103+00:00",
+      "start_line": 587,
+      "end_line": 1583,
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "excerpt_start_line": 712,
+      "excerpt_end_line": 747,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sqlglot-0006",
+      "file": "sqlglot.txt",
+      "title": "sqlglot/schema.py",
+      "url": "https://github.com/tobymao/sqlglot/blob/bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab/sqlglot/schema.py",
+      "reported_payload_sha256": "766562153b8244edf0c6e5169ef6cf829b3827f7c9ae61727fd0ae831ec682fd",
+      "commit": "bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab",
+      "exported": "2026-11-04T18:11:55.479884+00:00",
+      "start_line": 1243,
+      "end_line": 1503,
+      "source_sha256": "b4d4c5213791bc041a84e1d2809ee38f9287129fe7aae50f1a8d1fa417d9738e",
+      "excerpt_start_line": 1243,
+      "excerpt_end_line": 1278,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

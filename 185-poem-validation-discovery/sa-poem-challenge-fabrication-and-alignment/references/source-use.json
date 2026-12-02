@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-challenge-fabrication-and-alignment",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "phidl:6",
+      "role": "definition",
+      "use_for": "challenge fabrication and alignment robustness",
+      "source_file": "sources/photonics/phidl.txt",
+      "source_sha256": "312ceadca55598bb9cb8724359156ff8572f45ecd269d2319dff7563c39cc219",
+      "start_line": 1863,
+      "end_line": 2265,
+      "source_label": "Routing — PHIDL  documentation",
+      "excerpt_sha256": "97dd7bd140b43ab1e57c357a629c51a0bc9115fbd74fede27305d2b1bd041d52",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory:3",
+      "role": "definition",
+      "use_for": "challenge fabrication and alignment robustness",
+      "source_file": "sources/photonics/gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "start_line": 1213,
+      "end_line": 2870,
+      "source_label": "Routing API - GDSFactory",
+      "excerpt_sha256": "c30f60cb0044f0011fa568161b0afc562fa5661c1581d19096d16c6ce4bbfd5a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sax:2",
+      "role": "definition",
+      "use_for": "challenge fabrication and alignment robustness",
+      "source_file": "sources/photonics/sax.txt",
+      "source_sha256": "2970ff3978cba18c1f6ee11d5c2d2ce77439be815f0fae6405cdb4063ba00053",
+      "start_line": 224,
+      "end_line": 578,
+      "source_label": "neff dispersion - sax",
+      "excerpt_sha256": "d26cf136a9ef26c24b18485f6362c4d01b0744c2e48196b9442ca0e000a760d1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "torchoptics:7",
+      "role": "definition",
+      "use_for": "challenge fabrication and alignment robustness",
+      "source_file": "sources/photonics/torchoptics.txt",
+      "source_sha256": "cfd1329b9d0355bc20e9aee2d3bf2eb6dc04f6b84f749be5e7035fd1385c0910",
+      "start_line": 25,
+      "end_line": 190,
+      "source_label": "Shaping Fields Using Phase-Only Modulators — TorchOptics",
+      "excerpt_sha256": "45b72fcda745227925a11b223f431f36024c07b275ff14c4774a4e65b630c444",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:5",
+      "role": "definition",
+      "use_for": "challenge fabrication and alignment robustness",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 82,
+      "end_line": 280,
+      "source_label": "Custom fitting example — pyElli latest documentation",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

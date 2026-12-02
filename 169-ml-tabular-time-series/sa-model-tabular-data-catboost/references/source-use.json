@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-model-tabular-data-catboost",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "catboost:37",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 1131,
+      "end_line": 1597,
+      "source_label": "catboost/docs/en/concepts/python-reference_catboostclassifier.md",
+      "excerpt_sha256": "193fa599c38e8b2c2fd7929eba9ca3b911047bc951210cbabe99266733048516",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "catboost:62",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 2096,
+      "end_line": 2509,
+      "source_label": "catboost/docs/en/concepts/python-reference_catboostregressor.md",
+      "excerpt_sha256": "86aa94c3e7627613bfe745f1bebee20f11954dd4f06e3edf42224ac98127fd93",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "catboost:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 2510,
+      "end_line": 3154,
+      "source_label": "catboost/docs/en/concepts/python-reference_pool.md",
+      "excerpt_sha256": "a4b1ba226d57edffab3a9677b1ca2533a2b12270d68d8d14cfac91aa46198948",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "catboost:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 4416,
+      "end_line": 4465,
+      "source_label": "catboost/docs/en/features/categorical-features.md",
+      "excerpt_sha256": "d5204352880d928d04c7c9bdb04a0c1ea756948787e2eb813c2eb5f4d319345f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "catboost:23",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 1598,
+      "end_line": 2095,
+      "source_label": "catboost/docs/en/concepts/parameter-tuning.md",
+      "excerpt_sha256": "b1c5ec18653bf0c2a0fb191debbb532f45b6a9fd6f8ccb0019d7266a4d7ad753",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "catboost:22",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 7955,
+      "end_line": 8055,
+      "source_label": "catboost/docs/en/features/cross-validation.md",
+      "excerpt_sha256": "580717a5864125a7ef9bb12fce85af40c155d5dc81d537b012bb4d69d38b3e6a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "catboost:27",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/catboost.txt",
+      "source_sha256": "c98d350efe9f9e60b6ab9d05654990b61d6af0f241cfedd5fbca291db2fba4aa",
+      "start_line": 7890,
+      "end_line": 7954,
+      "source_label": "catboost/docs/en/concepts/shap-values.md",
+      "excerpt_sha256": "131cde5dfbc4034ab8bbe3d4bf5b34a8f05328edfafccfbf5a8f999be7736a08",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

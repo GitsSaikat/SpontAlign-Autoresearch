@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-interpret-data-analysis-findings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "statsmodels-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 3142,
+      "end_line": 3634,
+      "source_label": "statsmodels/stats/multitest.py",
+      "excerpt_sha256": "43c2b10409f20658d9fb45da7490650db627cc312b0da9f6dc6aec1398836cfb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 1348,
+      "end_line": 1872,
+      "source_label": "docs/source/tsa.rst",
+      "excerpt_sha256": "4db30ebbdfc155d4a91c7a674afa205b54ce274127eb7d1822eaaa20b23027df",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 681,
+      "end_line": 740,
+      "source_label": "sdmetrics/single_column/statistical/category_coverage.py",
+      "excerpt_sha256": "73dbcf4939635acc03749d80fb0b26f0662f11a7972c291ffaf165e39ab16c63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdmetrics-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdmetrics.txt",
+      "source_sha256": "468d7e141aeecd635d344f91c7c8d6716a39656941009471879c86565183abf1",
+      "start_line": 946,
+      "end_line": 1203,
+      "source_label": "sdmetrics/timeseries/detection.py",
+      "excerpt_sha256": "08881b691d1e327b98ec1e4859e446866fa34514f7fce4f85eb28167be8635cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 168,
+      "end_line": 205,
+      "source_label": "doc/source/tutorial/stats.rst",
+      "excerpt_sha256": "740777246b57e36f6a395b238ab441cd0d6ccf9b9cbc3872dbbbb1a07ebe53d9"
+    }
+  ]
+}

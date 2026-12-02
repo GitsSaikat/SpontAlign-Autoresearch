@@ -1,0 +1,24 @@
+{
+  "name": "spontalign-autoresearch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "SpontAlign-Autoresearch source library",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GitsSaikat/SpontAlign-AutoResearch.git"
+  },
+  "homepage": "https://github.com/GitsSaikat/SpontAlign-AutoResearch#readme",
+  "bugs": {
+    "url": "https://github.com/GitsSaikat/SpontAlign-AutoResearch/issues"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/run-validate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "GitsSaikat"
+}

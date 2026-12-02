@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-evaluate-staggered-policies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "did-0006",
+      "source_sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "start_line": 1061,
+      "end_line": 1732,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#vignettes/did-basics.Rmd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "did-0005",
+      "source_sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "start_line": 640,
+      "end_line": 1051,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/att_gt.Rd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0006",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 1125,
+      "end_line": 1967,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feols.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fixest-0010",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 2430,
+      "end_line": 2640,
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/sunab.Rd",
+      "file": "fixest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "HonestDiD-0006",
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "start_line": 321,
+      "end_line": 535,
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults_relativeMagnitudes.Rd",
+      "file": "HonestDiD.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "HonestDiD-0005",
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "start_line": 217,
+      "end_line": 311,
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults.Rd",
+      "file": "HonestDiD.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-orthogonal-validation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pysb:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 89,
+      "end_line": 123,
+      "source_label": "pysb/examples/expression_observables.py",
+      "excerpt_sha256": "c41d4a157fe0ae057a811d8f33a5333a5c0fad261e51bb5918e9517e92fe8196"
+    },
+    {
+      "source_id": "pysb:15",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 210,
+      "end_line": 248,
+      "source_label": "doc/examples/mymodel4.py",
+      "excerpt_sha256": "44802972d341cf413786cea9882425dd05d52e273816dfcaef1f97eab3150684"
+    },
+    {
+      "source_id": "scipy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4885,
+      "end_line": 7039,
+      "source_label": "doc/source/tutorial/optimize.rst",
+      "excerpt_sha256": "ea18f7b47859730e3ae6ecd40c623df4f32ab3aba0f466df13d1ea181dde0379",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:24",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 7126,
+      "end_line": 7178,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "43adae12ef1c5a9f71dea8a657e1dff78cb8cb7fadf113049d2bf85c1c9e8585",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 10499,
+      "end_line": 12255,
+      "source_label": "doc/source/user_guide/groupby.rst",
+      "excerpt_sha256": "339987699ff8c7b7ede93f172a474313def5bba297197ce4573c5ab27f5dc1b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pandas.txt",
+      "source_sha256": "3eaedc1eecf60a635a559f58dd8e05ceaaaf716400c1fe640a90ca95d03b5f94",
+      "start_line": 7867,
+      "end_line": 8630,
+      "source_label": "doc/source/user_guide/missing_data.rst",
+      "excerpt_sha256": "d2081903272feb3a18c441c46eac0af418f16dc7a09bcb9afc744f236fc07be2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

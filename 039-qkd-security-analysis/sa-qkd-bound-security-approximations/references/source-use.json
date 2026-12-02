@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-bound-security-approximations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openqkdsecurity-0028",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1794,
+      "end_line": 3244,
+      "source_label": "4.2 Diagnosing Common Problems",
+      "excerpt_sha256": "8041610d4563b12a0796d50a95e776ac50865ea846563277452e0f79daa75421",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0595",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 10676,
+      "end_line": 10690,
+      "source_label": "density_partial_trace(state: tuple[tuple[complex]], indices: tuple[int], num_systems: int, truncation: int=1) -> np.ndarray",
+      "excerpt_sha256": "8e1847ef9d8829299ab16e0bfb6b1b647f9f9cbcb6199cb0dd6b8de9f3da57d0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1205",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 20693,
+      "end_line": 20701,
+      "source_label": "FrequencyCutoffToneUpdater.number_of_rounds(self) -> int",
+      "excerpt_sha256": "4ecf7a1f44512bc79024ba69095b025b77b68c9433f06a63853bae407e7da441"
+    },
+    {
+      "source_id": "qosst-1206",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 20702,
+      "end_line": 20710,
+      "source_label": "FrequencyCutoffToneUpdater.update(self) -> Dict",
+      "excerpt_sha256": "989ead20923d00babdfb7d78356fc6e97f56a61e31b86e54564394e09de6b383"
+    },
+    {
+      "source_id": "qosst-1207",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 20711,
+      "end_line": 20720,
+      "source_label": "FrequencyCutoffToneUpdater.name(self) -> str",
+      "excerpt_sha256": "533de5ed4daf86a3442be225c3e24a1e0e286e7022bbefbd82bf29720660c1d0"
+    },
+    {
+      "source_id": "sequence-0598",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 10715,
+      "end_line": 10731,
+      "source_label": "pretty_ket(vector, precision: int=4, tolerance: float=EPSILON) -> str",
+      "excerpt_sha256": "fd54d7c7cb9ddb4d2ee1e4a73a2c34612d3c263cdb4e33c47abc85a97d73b061",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0593",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 10626,
+      "end_line": 10645,
+      "source_label": "measure_entangled_state_with_cache_fock_density(state: tuple[tuple[complex]], system_index: int, num_systems: int, povms: tuple[tuple[tuple[complex]]], truncation: int=1) -> tuple[list[np.ndarray], list[float]]",
+      "excerpt_sha256": "ff4d51f35e3091e0f95f136088ca7e45cded355c6086f025e602b915d8c46eab",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

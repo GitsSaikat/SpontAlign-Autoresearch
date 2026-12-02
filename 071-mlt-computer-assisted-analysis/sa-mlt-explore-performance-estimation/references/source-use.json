@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-explore-performance-estimation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pepit-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 27,
+      "end_line": 734,
+      "source_label": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "excerpt_sha256": "2b8bc7931be47e012a1fdaffa851c5e27726d2edbfd4dd3abc8068b904269a21",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

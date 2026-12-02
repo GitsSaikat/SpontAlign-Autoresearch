@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build TorchRL learning loops"
+  short_description: "Construct and verify a TorchRL learning loop with explicit tr"
+  default_prompt: "Use $sa-build-torchrl-learning-loops to construct and verify a TorchRL learning loop with explicit trajectory semantics; select retained definitions, test a tiny case and record the scientific evidence."

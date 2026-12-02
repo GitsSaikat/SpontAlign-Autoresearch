@@ -1,0 +1,61 @@
+{
+  "source_pins": {
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "sax": {
+      "requested_url": "https://gdsfactory.github.io/sax/",
+      "resolved_url": "https://gdsfactory.github.io/sax/",
+      "scope": "https://gdsfactory.github.io/sax/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:33.934968+00:00",
+      "reported_versions": []
+    },
+    "tmm": {
+      "repository": "sbyrnes321/tmm",
+      "commit": "9c265c20e2c5f75b5ac46d63ab466665948eb821",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:36.174098+00:00"
+    }
+  },
+  "rights_references": {
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "sax": [
+      "https://github.com/gdsfactory/sax/blob/main/LICENSE"
+    ],
+    "tmm": [
+      "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/LICENSE.txt"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6"
+    },
+    {
+      "id": "tmm:3",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "original_sha256": "a8bdd61e913c826e1ca39b4714c5d828c5a7e6ae7120e686ecff37ad7292598f"
+    },
+    {
+      "id": "sax:5",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/02_all_pass_filter/",
+      "original_sha256": "d40e0cc9818af68fbca6be2094f962b01783ad786af8dc0864418baf0978bfbb"
+    }
+  ]
+}

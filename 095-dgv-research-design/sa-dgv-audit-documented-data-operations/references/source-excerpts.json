@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "datasets-0005",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/features/features.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/features/features.py",
+      "reported_payload_sha256": "1dfadc8657f0968d38079b5e1a3e13a4a1580eaeba2325e02cc24271e20e6e17",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 741,
+      "excerpt_end_line": 790,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "datasets-0007",
+      "file": "datasets.txt",
+      "source_path": "src/datasets/splits.py",
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/splits.py",
+      "reported_payload_sha256": "73a700891bf9e328347105cd4bc725f8d2d733a43db512a2a770e5ff1d80e5de",
+      "start_line": 1739,
+      "end_line": 2052,
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/datasets",
+        "ref": "5.1.0",
+        "commit": "efe6ea4f88260b1a5066f28a9c90d82365a29f42",
+        "version_identity": "5.1.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1739,
+      "excerpt_end_line": 1788,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_data_designer-0005",
+      "file": "nemo_data_designer.txt",
+      "source_path": "packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "reported_payload_sha256": "9449a7e46b31f9e3e0b000b965c6dcddbdb7150103b20c97412db3b4e3642261",
+      "start_line": 1037,
+      "end_line": 1299,
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/DataDesigner",
+        "ref": "v0.10.0",
+        "commit": "4d311265a7247e8be9d9acb7c5b2991be4f59204",
+        "version_identity": "v0.10.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1037,
+      "excerpt_end_line": 1086,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_data_designer-0003",
+      "file": "nemo_data_designer.txt",
+      "source_path": "docs/assets/recipes/code_generation/text_to_sql.py",
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/docs/assets/recipes/code_generation/text_to_sql.py",
+      "reported_payload_sha256": "25ea797dba60b5b0a10c5f2da7bb696184728f6828610cf488cb06169b27c4a7",
+      "start_line": 479,
+      "end_line": 813,
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/DataDesigner",
+        "ref": "v0.10.0",
+        "commit": "4d311265a7247e8be9d9acb7c5b2991be4f59204",
+        "version_identity": "v0.10.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 479,
+      "excerpt_end_line": 528,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evaluate-0004",
+      "file": "evaluate.txt",
+      "source_path": "src/evaluate/loading.py",
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/loading.py",
+      "reported_payload_sha256": "c9469f2dffb398a5b6348869442b49733ab0823e438f7fa4751491903f80803c",
+      "start_line": 528,
+      "end_line": 854,
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/evaluate",
+        "ref": "v0.4.6",
+        "commit": "a4fcb45252709bd07fba897afd4575735716664f",
+        "version_identity": "v0.4.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 528,
+      "excerpt_end_line": 577,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "evaluate-0003",
+      "file": "evaluate.txt",
+      "source_path": "src/evaluate/evaluator/base.py",
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/evaluator/base.py",
+      "reported_payload_sha256": "20347fe3175db37b9b18db2c7b2db0408b8c24dfa379e4e95e91cd3595c56e1c",
+      "start_line": 331,
+      "end_line": 519,
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "source_pin": {
+        "kind": "git",
+        "repository": "huggingface/evaluate",
+        "ref": "v0.4.6",
+        "commit": "a4fcb45252709bd07fba897afd4575735716664f",
+        "version_identity": "v0.4.6",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 331,
+      "excerpt_end_line": 380,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

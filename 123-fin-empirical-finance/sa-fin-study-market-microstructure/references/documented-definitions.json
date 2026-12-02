@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-study-market-microstructure",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "highfrequency:4",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 354,
+      "end_line": 445,
+      "url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz#man/tradesCleanupUsingQuotes.Rd",
+      "file": "highfrequency.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "highfrequency:5",
+      "source_sha256": "e4e8af637db6387719fa83bb3e702002dae18bf22419d74dd9350c5853d021be",
+      "start_line": 458,
+      "end_line": 519,
+      "url": "https://cran.r-project.org/src/contrib/highfrequency_1.0.3.tar.gz#man/matchTradesQuotes.Rd",
+      "file": "highfrequency.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hftbacktest:10",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 2171,
+      "end_line": 2921,
+      "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/examples/Queue-Based%20Market%20Making%20in%20Large%20Tick%20Size%20Assets.ipynb",
+      "file": "hftbacktest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hftbacktest:9",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 1768,
+      "end_line": 2158,
+      "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/examples/Probability%20Queue%20Models.ipynb",
+      "file": "hftbacktest.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-next-biological-experiments",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pysb:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 42,
+      "end_line": 56,
+      "source_label": "doc/modules/simulator.rst",
+      "excerpt_sha256": "d2680b09578c26671539e61218973e52a28444df42ec06378a270fc83a7d45c6"
+    },
+    {
+      "source_id": "pysb:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 57,
+      "end_line": 71,
+      "source_label": "doc/modules/modeltests.rst",
+      "excerpt_sha256": "d03543af2437a22560cf9be6c4b45b4996bbb23eac4e056d09635a493719113d"
+    },
+    {
+      "source_id": "pymc:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pymc.txt",
+      "source_sha256": "726ea0b3a22a92c2bf84cd2ccb1fb1d6c0622c898f1d7f573fc77587c4726be4",
+      "start_line": 7174,
+      "end_line": 7427,
+      "source_label": "examples/case_studies/hierarchical_partial_pooling.ipynb",
+      "excerpt_sha256": "bb106801324ff7c0815ea570185b7cac5a4ff8dd27db8396b3df5ae0f2992671",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pymc.txt",
+      "source_sha256": "726ea0b3a22a92c2bf84cd2ccb1fb1d6c0622c898f1d7f573fc77587c4726be4",
+      "start_line": 672,
+      "end_line": 1338,
+      "source_label": "docs/source/learn/core_notebooks/posterior_predictive.ipynb",
+      "excerpt_sha256": "071c434445497406ed95411b32845f4027c8f537e4d246ebfe5629c96f486f53",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 2769,
+      "end_line": 2808,
+      "source_label": "doc/source/tutorial/stats/hypothesis_tests.rst",
+      "excerpt_sha256": "c07fba80cfda3ccbd0205f243431613f2d1e3a1f538e9104fb313729304bec9d"
+    },
+    {
+      "source_id": "scipy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "source_label": "doc/source/tutorial/stats/probability_distributions.rst",
+      "excerpt_sha256": "e0ddce80965cb19ffcad9c86a9f0706f4910b0f2447be85df55a6064a448792f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

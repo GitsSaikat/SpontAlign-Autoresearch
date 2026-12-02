@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-process-variation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyepr-0158",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10481,
+      "end_line": 10494,
+      "source_label": "Tutorial 3: Circuit QED Parameters — Josephson Junctions, Transmons, and Unit Conversions",
+      "excerpt_sha256": "a085b00013d29c2085e3ee41e8f93c386c42add8f6482df018f69ce16990de29",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyepr-0176",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10764,
+      "end_line": 10793,
+      "source_label": "Summary: Connecting Circuit Parameters to the EPR Workflow",
+      "excerpt_sha256": "3b1dc615119a8aaaefe460a616ff9c1ee787b85cb0402308bb2d2ae6c1cf4199",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0575",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 33804,
+      "end_line": 33857,
+      "source_label": "3.5.1. Preamble, file paths, and base simulation parameters",
+      "excerpt_sha256": "79abb889f728d99ec23aa59812e39c19cef3699ab7fb22d80dae46de1a9e66cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0606",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 34934,
+      "end_line": 34939,
+      "source_label": "2.4. Extracting geometry parameters from a layout file",
+      "excerpt_sha256": "de6058ccdd0f61b7d3a30b420298daedb2ea16b91e04cade0de3d31e7f16fed8"
+    },
+    {
+      "source_id": "sqcircuit-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 607,
+      "end_line": 657,
+      "source_label": "Junction",
+      "excerpt_sha256": "e1e8ff2d19ad788b14a08d7bc153d80c3ab82b3a9feee9b001e01ad589895c39",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0163",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17912,
+      "end_line": 17919,
+      "source_label": "Branch types and parameters:",
+      "excerpt_sha256": "6a7e86bc7a3dcee08478c17f26c212717acdc5813e31d001e882a05455a6b169",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0178",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5208,
+      "end_line": 5218,
+      "source_label": "[Tuning parameters](#Tuning-parameters)",
+      "excerpt_sha256": "5013b28390fcf928dfffa634b1cf0edfbc891684d670b597daf07b6a01023df3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

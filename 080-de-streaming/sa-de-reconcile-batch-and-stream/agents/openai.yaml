@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reconcile batch and streaming results"
+  short_description: "Reconcile batch and streaming results"
+  default_prompt: "Use $sa-de-reconcile-batch-and-stream to compare bounded-reference and streaming outputs under aligned event-time and update semantics."

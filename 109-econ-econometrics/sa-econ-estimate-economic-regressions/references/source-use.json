@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-estimate-economic-regressions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "statsmodels-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 2707,
+      "end_line": 2995,
+      "source_label": "ols.py",
+      "excerpt_sha256": "1dc2ded9d4b0c01596fadec999f97dd3b1c2f723d263cb77585d15ee359f7510",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0011",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsmodels.txt",
+      "source_sha256": "010af773beec0e2208564663756e18ccc71d921da9184a4cb70fe5a3b3311c17",
+      "start_line": 2589,
+      "end_line": 2701,
+      "source_label": "influence_glm_logit.py",
+      "excerpt_sha256": "d1727ed6e86fb1b27898d6fab99d203ac0b71ec7da9abe9bfb7b55ac7efa2532",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/fixest.txt",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 372,
+      "end_line": 1124,
+      "source_label": "man/feglm.Rd",
+      "excerpt_sha256": "f0be2d2ed210cfff92d63ee52dbe158edb3641ee0adb12f76829103a11a73662",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/fixest.txt",
+      "source_sha256": "894deb807af8a7bb55e3abeef9c9817232c55d94cf6abdd0b57419649bab03ae",
+      "start_line": 1130,
+      "end_line": 1977,
+      "source_label": "man/feols.Rd",
+      "excerpt_sha256": "d222302ea5c1d72a01d00ea0ade3b3c92d380a527c78977e8805a97ab29d3731",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1688,
+      "end_line": 2364,
+      "source_label": "man/predictions.Rd",
+      "excerpt_sha256": "f8e6b08327f8db25ff311350e0b89479cbbff6fac18145a57ca56376648a0172",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "2257a2a973f29ea780c8ea6509b13160921ece7e74ca8423d0eb752fba81b45f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

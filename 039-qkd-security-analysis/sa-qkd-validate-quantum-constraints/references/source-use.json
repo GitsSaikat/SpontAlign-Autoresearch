@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-validate-quantum-constraints",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openqkdsecurity-0024",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1419,
+      "end_line": 1544,
+      "source_label": "3.2.8 Math Solver Modules",
+      "excerpt_sha256": "cc2e3ffe05698bf8d3f89b6964fa943894ccf557308c6e925bdd9b5be7016eb9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1420",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 25659,
+      "end_line": 25691,
+      "source_label": "Simulator.covariance(self) -> Tuple[float, float, float]",
+      "excerpt_sha256": "fbe783f5d25397c0c4d6cc159a730de01b8217b2d60730ce23a80e4bfc3ab4c5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0528",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 9556,
+      "end_line": 9564,
+      "source_label": "QuantumManagerDensity.reorder_qubits_ascending_keys(self, state: DensityState) -> None",
+      "excerpt_sha256": "ff31c813181b53d2d8a42eed365ed4c6da7366cd302c042d5e0b0bae8fe4f95f"
+    },
+    {
+      "source_id": "sequence-0531",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 9594,
+      "end_line": 9602,
+      "source_label": "class QuantumManagerDensityFock",
+      "excerpt_sha256": "c807019071083c9b3cb672ff8fbe0889e8254a1374af0caeb3cb758f0b31bf66",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0522",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 9464,
+      "end_line": 9474,
+      "source_label": "QuantumManagerDensity.new(self, state: OneDimensionInput | TwoDimensionInput=((1 + 0j, 0j), (0j, 0j))) -> int",
+      "excerpt_sha256": "1ab2a7b4245bdd38c809a6a118cac62e410040f32fc8980efdef036a6d899a0a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0021",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1131,
+      "end_line": 1175,
+      "source_label": "3.2.5 Description Modules",
+      "excerpt_sha256": "d509352631a2de62877a5134e8bb422930fd6205c0689581afacdb5ecdd62902",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 183,
+      "end_line": 334,
+      "source_label": "2.1 Basic Layout",
+      "excerpt_sha256": "0404fa573151b65fce8e9a20a97ed5f58b48ed0de0f6dcefba57f3515df42f00",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit QKD sources and environments"
+  short_description: "Audit QKD sources and environments"
+  default_prompt: "Use $sa-qkd-audit-source-environment to resolve documentation, API, dependency, and backend applicability before QKD execution."

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-verify-economic-accounting",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymrio-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 27,
+      "end_line": 50,
+      "source_label": "CITATION",
+      "excerpt_sha256": "5cea55e67f61b83af06bd69b06a8296cb3f3d18b833c29e6705803a7fbe0e59c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymrio-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 329,
+      "end_line": 367,
+      "source_label": "pymrio.ClassificationData.rst",
+      "excerpt_sha256": "3f534c761b791b5c06a7f918011637e3e07245876ddd1d45130ccf7c31f9f28f"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "82fb90964baf51788330dbd120b4cd29d66e57fac2728a976abf3e179f615b5b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1097,
+      "end_line": 1309,
+      "source_label": "records.md",
+      "excerpt_sha256": "7b53f548560214882b6c80a9f205533588bb2fb1d5dba915f78cbc29ba8cf90f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 140,
+      "end_line": 235,
+      "source_label": "README.md",
+      "excerpt_sha256": "2adcfbbe62172937426a32b94d7f918a7a09c3d1a8d709c9f79e6f12bd3c39b6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

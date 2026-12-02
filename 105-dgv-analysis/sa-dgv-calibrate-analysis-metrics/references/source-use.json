@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-calibrate-analysis-metrics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "evaluate-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evaluate.txt",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 331,
+      "end_line": 519,
+      "source_label": "src/evaluate/evaluator/base.py",
+      "excerpt_sha256": "c27a6a4351567eb29e746e968065f1c608012aceb6db84e899cbde1ca8e064b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evaluate-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evaluate.txt",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 528,
+      "end_line": 854,
+      "source_label": "src/evaluate/loading.py",
+      "excerpt_sha256": "43bfa3a8f95e6ac9dc542189daa13f2fc44253bdd0cdcb4fbd63fd179e35df84",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 1120,
+      "end_line": 1268,
+      "source_label": "docs/concepts/metrics/available_metrics/faithfulness.md",
+      "excerpt_sha256": "a24f3938d43e59f7a6b6ab1634438758d13559b12ce44c7a2e7c73e10843a77c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ragas-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ragas.txt",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 705,
+      "end_line": 961,
+      "source_label": "docs/concepts/metrics/available_metrics/context_precision.md",
+      "excerpt_sha256": "e0301e1955e82dd446271d40ff9cd4ed5952dcfcbb8c475814f659f503ba39df",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 155,
+      "end_line": 158,
+      "source_label": "doc/source/reference/stats.sampling.rst",
+      "excerpt_sha256": "cc4d507a6504d36ae8589d4e56a357b17ea13d2064c16f38cef8f14706dacba5"
+    },
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

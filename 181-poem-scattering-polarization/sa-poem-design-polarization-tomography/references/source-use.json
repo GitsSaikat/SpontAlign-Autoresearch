@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-design-polarization-tomography",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "py_pol:5",
+      "role": "definition",
+      "use_for": "design polarization and optical-element tomography",
+      "source_file": "sources/photonics/py_pol.txt",
+      "source_sha256": "a2c9359cf91986fbaac5ac0b7a00107a8d42c329856017efd34295b74359a81d",
+      "start_line": 825,
+      "end_line": 1307,
+      "source_label": "2.2. Example 4: Light polarimetry — Python polarization 1.3.0 documentation",
+      "excerpt_sha256": "d9de7b4a4187a0356a2b4f27f165ff0a426cd7e6f3f1e5f6ed2b1ef711dac4ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "py_pol:6",
+      "role": "definition",
+      "use_for": "design polarization and optical-element tomography",
+      "source_file": "sources/photonics/py_pol.txt",
+      "source_sha256": "a2c9359cf91986fbaac5ac0b7a00107a8d42c329856017efd34295b74359a81d",
+      "start_line": 1308,
+      "end_line": 1712,
+      "source_label": "2.3. Example 5: Optical elements polarimetry — Python polarization 1.3.0 documentation",
+      "excerpt_sha256": "85d7632c1093cc758a575833bbc0e97a12cef7d2096142e67abab088c9f85d7d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "py_pol:2",
+      "role": "definition",
+      "use_for": "design polarization and optical-element tomography",
+      "source_file": "sources/photonics/py_pol.txt",
+      "source_sha256": "a2c9359cf91986fbaac5ac0b7a00107a8d42c329856017efd34295b74359a81d",
+      "start_line": 419,
+      "end_line": 824,
+      "source_label": "1.1. Example 1: Malus law — Python polarization 1.3.0 documentation",
+      "excerpt_sha256": "477183a2d17e3eaedc4fe4e93df0bdb0533ea5b5d5ea2aa79ccf709cbbcbcb2d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscatmech:5",
+      "role": "definition",
+      "use_for": "design polarization and optical-element tomography",
+      "source_file": "sources/photonics/pyscatmech.txt",
+      "source_sha256": "f091ed5eb3e9a06e498e178e48bb13be10898219455e0725b1d913dcc68875bf",
+      "start_line": 408,
+      "end_line": 1098,
+      "source_label": "Using the Mueller module — pySCATMECH 0.1.10 documentation",
+      "excerpt_sha256": "1a80d4b40d0b593c9b2aa056af1a4e9ea1135fa26991a96dbd9e1138ea5f6696",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pypolar:5",
+      "role": "definition",
+      "use_for": "design polarization and optical-element tomography",
+      "source_file": "sources/photonics/pypolar.txt",
+      "source_sha256": "91aa54afc8e4a0260acefaf79bf78bea5b4248de89da49bdf91409a9ad6db216",
+      "start_line": 227,
+      "end_line": 721,
+      "source_label": "Mueller Matrix Examples — pypolar 1.2.0 documentation",
+      "excerpt_sha256": "c10f5a61b570e91906a2ef4e5c6ab5ff567db3a155136c5381b70f577b0c5c34",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

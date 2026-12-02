@@ -1,0 +1,70 @@
+{
+  "source_pins": {
+    "aotools": {
+      "requested_url": "https://aotools.readthedocs.io/en/latest/",
+      "resolved_url": "https://aotools.readthedocs.io/en/latest/",
+      "scope": "https://aotools.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:30.127224+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "poppy": {
+      "requested_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "resolved_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "scope": "https://poppy-optics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:17.189453+00:00",
+      "reported_versions": []
+    },
+    "prysm": {
+      "requested_url": "https://prysm.readthedocs.io/en/latest/",
+      "resolved_url": "https://prysm.readthedocs.io/en/latest/",
+      "scope": "https://prysm.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:23.254796+00:00",
+      "reported_versions": [
+        "0.22"
+      ]
+    }
+  },
+  "rights_references": {
+    "aotools": [],
+    "poppy": [],
+    "prysm": []
+  },
+  "selected_sources": [
+    {
+      "id": "prysm:7",
+      "url": "https://prysm.readthedocs.io/en/latest/api/polynomials.html",
+      "original_sha256": "af281120a8c63376e15916b5df93fedc87a7b3286e89c8e7abe2cb5c73bd3716"
+    },
+    {
+      "id": "prysm:6",
+      "url": "https://prysm.readthedocs.io/en/latest/api/io.html",
+      "original_sha256": "3668452f3ac3689d9bb122ed4d490be72d1a0a9b60d2e2ee982512152c98a136"
+    },
+    {
+      "id": "poppy:4",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/api/poppy.ScalarOpticalPathDifference.html",
+      "original_sha256": "51ece3e980dec5e620fe53518f9c816a29bd444beefbdfafd9870667add5e442"
+    },
+    {
+      "id": "poppy:5",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/api/poppy.TiltOpticalPathDifference.html",
+      "original_sha256": "75b85b06787a20b64b4c08f1d13efca55956eda2fa591297929b2d56a087a206"
+    },
+    {
+      "id": "aotools:7",
+      "url": "https://aotools.readthedocs.io/en/latest/_modules/aotools/functions/zernike.html",
+      "original_sha256": "6ed70be687c96afc00b75438d0f60d2b006dd374b0b4b30fb09b1aa5243ba6aa"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-study-spatial-dependence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "libpysal-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/libpysal.txt",
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "start_line": 436,
+      "end_line": 1066,
+      "source_label": "libpysal/weights/distance.py",
+      "excerpt_sha256": "f1c84031e45aeb993d19c974df10e1ff003333ea26bf1891165a83b891fb5425",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "libpysal-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/libpysal.txt",
+      "source_sha256": "aa6ab6eaddef0718a91fdb4224b2c4544acfd778f589acd1b7d1e14e774cf037",
+      "start_line": 279,
+      "end_line": 287,
+      "source_label": "docs/source/user-guide/weights/intro.md",
+      "excerpt_sha256": "c7a5a8e9ac2581b0c89c89de6e7e8b88e772636c4a1ebbc093da23f94deb3ba0"
+    },
+    {
+      "source_id": "esda-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/ai-social-science/esda.txt",
+      "source_sha256": "753ede3fec174644cdfbf565bd682d0d5010c7b1195a5b444e2c3483f5d9174a",
+      "start_line": 277,
+      "end_line": 303,
+      "source_label": "docs/source/user-guide/local.md",
+      "excerpt_sha256": "98603363d5e8f5e625e73c938bb01d3e03952a598d4efdb132fc7e2c1318659d"
+    },
+    {
+      "source_id": "esda-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/esda.txt",
+      "source_sha256": "753ede3fec174644cdfbf565bd682d0d5010c7b1195a5b444e2c3483f5d9174a",
+      "start_line": 416,
+      "end_line": 2104,
+      "source_label": "esda/moran.py",
+      "excerpt_sha256": "a1ea4b928897680c311f84f78dd8784cc3658b176b0b3dfe692a9d070fa55a0a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spreg-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/spreg.txt",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 1608,
+      "end_line": 2037,
+      "source_label": "spreg/ols.py",
+      "excerpt_sha256": "91ee49609feb6e48a11fe7cbaae0db66eb478707956866896d12d9d39383073d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spreg-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/spreg.txt",
+      "source_sha256": "356eae15741d75d307ca60fe2c80c0340df3905b25a4a91b8226253968d79b9e",
+      "start_line": 582,
+      "end_line": 1597,
+      "source_label": "spreg/diagnostics.py",
+      "excerpt_sha256": "0402d4a75f37f02043c1450f49a775d29dfc2b6ca4a623489e1e6188f66b95ea",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

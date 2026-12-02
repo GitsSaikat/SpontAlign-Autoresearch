@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose economic model specifications"
+  short_description: "Diagnose economic model specifications"
+  default_prompt: "Use $sa-econ-diagnose-economic-specifications to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

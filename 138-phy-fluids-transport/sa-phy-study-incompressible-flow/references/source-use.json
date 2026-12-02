@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-incompressible-flow",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfoam:24",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 1787,
+      "end_line": 1890,
+      "source_label": "src/motionSolvers/velocity/velocityMotionSolver.C",
+      "excerpt_sha256": "9db4212d54c6b5ff98e61a630304dc7b39eb51cbf972d4106bdb4980a3cc04d6"
+    },
+    {
+      "source_id": "openfoam:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/openfoam.txt",
+      "source_sha256": "6d4ce94b4c5f31865a733a9c4ef9b6d92eb2e7394a7a7809145643c1fde56021",
+      "start_line": 2875,
+      "end_line": 3149,
+      "source_label": "src/functionObjects/field/pressure/pressure.C",
+      "excerpt_sha256": "146238d9044d20536ffb00f5dafd9c6a4cdb5eb2d9796229479696bd727ab803",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 2737,
+      "end_line": 3558,
+      "source_label": "python/demo/demo_stokes.py",
+      "excerpt_sha256": "27cb3ed864ee812d43d9e868b8de4edb2c82b637c9aa9b3a5b7bd2f62ab5c738",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 928,
+      "end_line": 1302,
+      "source_label": "python/demo/demo_cahn-hilliard.py",
+      "excerpt_sha256": "27c28d34417e9186980189eea04e9547c0ef7d457703fa29c0d18ea84bea0347",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

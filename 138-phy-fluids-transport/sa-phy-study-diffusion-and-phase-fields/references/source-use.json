@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-diffusion-and-phase-fields",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "fipy:25",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/fipy.txt",
+      "source_sha256": "a85d811c4028a921c54e644a5ea7a6104eb81aed5ab447051b76ac7233e69587",
+      "start_line": 543,
+      "end_line": 553,
+      "source_label": "docs/source/figures/examples/cahnHilliard/.gitignore",
+      "excerpt_sha256": "e6cc3e5cd8cd24ab56646f2e47913c30ca33296fa979a6631c02f53f247b4fd7"
+    },
+    {
+      "source_id": "fipy:31",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/fipy.txt",
+      "source_sha256": "a85d811c4028a921c54e644a5ea7a6104eb81aed5ab447051b76ac7233e69587",
+      "start_line": 565,
+      "end_line": 575,
+      "source_label": "docs/source/figures/examples/cahnHilliard/mesh3D.pdf",
+      "excerpt_sha256": "89dcd0c7ce50036fa20202237872a8bbc7f3b0bd341546e0e8427998deac16a4"
+    },
+    {
+      "source_id": "dolfinx:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 928,
+      "end_line": 1302,
+      "source_label": "python/demo/demo_cahn-hilliard.py",
+      "excerpt_sha256": "176d4a048c39566ef540824a6504d1dcc717e707b7c041211078528b48716e9e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "source_label": "cpp/demo/mixed_poisson/main.cpp",
+      "excerpt_sha256": "54bf9c64e179e2851d0477f4f183528b64444fa3c3274a12fb5505e119e747c6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

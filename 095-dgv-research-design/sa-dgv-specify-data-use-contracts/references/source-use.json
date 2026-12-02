@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-specify-data-use-contracts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandera-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 534,
+      "end_line": 1476,
+      "source_label": "docs/source/dataframe_models.md",
+      "excerpt_sha256": "3f186c20a6481b891fe62b01a701a79bf1cd3f386efe4c3d04e8972c4484369b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 213,
+      "end_line": 524,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "35374b457e7154805a67d5a12a0936f0081451c5713332c848790da910963651",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_label": "docs/concepts/models.md",
+      "excerpt_sha256": "99b8c33de0937c0ee31684d8d50ef79d2238d93529fd6b579b30bb6d748706ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 4133,
+      "end_line": 5051,
+      "source_label": "docs/concepts/validators.md",
+      "excerpt_sha256": "8f7f6020a15559c3796b218aa62557c8b5b2067a8dbfc1bbc993ffeb88a7bc3e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdv-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 2396,
+      "end_line": 2821,
+      "source_label": "sdv/sequential/par.py",
+      "excerpt_sha256": "76e757b2254043e43ed2f50a1d99fe91be3fe02b80c089bb2bcf832cfc331c8c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdv-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 1361,
+      "end_line": 2010,
+      "source_label": "sdv/metadata/metadata.py",
+      "excerpt_sha256": "5dae376610a7651a1665232a740c1c6d2e748ab831b598f7254f31f1a9282240",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

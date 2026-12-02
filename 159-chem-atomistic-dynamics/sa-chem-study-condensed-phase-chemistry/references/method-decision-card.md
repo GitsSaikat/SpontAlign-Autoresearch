@@ -1,0 +1,3 @@
+# Scientific decision card: Atomistic dynamics
+
+Specify force field/topology/chemical state, ensemble, units, boundaries and the actual observable. Verify small systems and numerical invariants with external work/thermostats interpreted correctly. Refine timestep, tolerance and electrostatics separately; thermostat stability can hide errors. Inspect equilibration, autocorrelation, finite size and independent starts. Contact persistence and RMSD are not binding free energy or general convergence. Transport estimates need correct periodic unwrapping and window sensitivity. Two tools sharing a force field and data can share systematic errors.

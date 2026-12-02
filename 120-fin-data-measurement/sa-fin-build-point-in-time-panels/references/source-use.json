@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-build-point-in-time-panels",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "wrds:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/wrds.txt",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 242,
+      "end_line": 926,
+      "source_label": "wrds/sql.py",
+      "excerpt_sha256": "5c7129dbd7790ff62e559c23fe868fa8876975b8138f756a769ae821ce7322a8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "wrds:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/wrds.txt",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 61,
+      "end_line": 152,
+      "source_label": "README.md",
+      "excerpt_sha256": "58f8bc96b4ad6ebe73cd452726a986aacb9e3630380ada3b40a70b1e3e7b3a42"
+    },
+    {
+      "source_id": "edgartools:13",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 4384,
+      "end_line": 7345,
+      "source_label": "edgar/_filings.py",
+      "excerpt_sha256": "cad5236eaac0c2477d8e47f4ac359630f94cab255f16a05e7347833c0d29ddb5"
+    },
+    {
+      "source_id": "edgartools:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 3349,
+      "end_line": 4049,
+      "source_label": "docs/api/filings.md",
+      "excerpt_sha256": "6dbba34e71b0c8859c66ecf88346df3c1390c3d3904f23a3bdcf58ae27c5c57b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "exchange_calendars:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/exchange_calendars.txt",
+      "source_sha256": "66fdf60e98a5831a835adb951f071b9725ff9f134068ce75853b0a6f0a12d501",
+      "start_line": 792,
+      "end_line": 1059,
+      "source_label": "docs/tutorials/sessions.ipynb",
+      "excerpt_sha256": "a4606e73eb0cb7331d41b0ce38c7bef1b3fa5dafeef14c4cd1223aef6389ecef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "exchange_calendars:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/exchange_calendars.txt",
+      "source_sha256": "66fdf60e98a5831a835adb951f071b9725ff9f134068ce75853b0a6f0a12d501",
+      "start_line": 2427,
+      "end_line": 2924,
+      "source_label": "docs/tutorials/minutes.ipynb",
+      "excerpt_sha256": "b4c616146cb83f0825b1dad156051075e3abf5b20e0634f14842f8fd9a85dd05",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

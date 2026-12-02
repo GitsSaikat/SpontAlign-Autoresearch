@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-audit-synthetic-disclosure",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "anonymeter-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 732,
+      "end_line": 1012,
+      "source_label": "src/anonymeter/evaluators/singling_out_evaluator.py",
+      "excerpt_sha256": "fc32343ca1da8ee68ea51c05b4608072c7ccf1d1a3732b23f72fcfbf39246ed5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "anonymeter-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/anonymeter.txt",
+      "source_sha256": "35a7813470917347fe9144fff1c5165a2b685b9aacf51c9586d265af751b9258",
+      "start_line": 380,
+      "end_line": 545,
+      "source_label": "src/anonymeter/evaluators/inference_evaluator.py",
+      "excerpt_sha256": "e5e4d23e8874ac7e54a401be08b52eba6b5f1f83b7f9a7f20ff4d59aa45ccb2e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthpop-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthpop.txt",
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "start_line": 158,
+      "end_line": 361,
+      "source_label": "man/disclosure.Rd",
+      "excerpt_sha256": "9975783043b76dc363a0a439959072582d38c1a8711d14f3d1df3f05def5338a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthpop-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthpop.txt",
+      "source_sha256": "1bef774d1a4d1468dd717c057dd87bd767fcd4921eeeb02db1f4ea9711f9298a",
+      "start_line": 463,
+      "end_line": 1014,
+      "source_label": "man/syn.Rd",
+      "excerpt_sha256": "ca5a3581a51f1ec265b0e33670519fdef4cccd9c79d7ade226916bd6c79a76e3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

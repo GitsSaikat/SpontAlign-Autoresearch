@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-verify-social-reference-cases",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "survey-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_label": "man/svydesign.Rd",
+      "excerpt_sha256": "40ddecb5170c62e6bf527f7a574bddc6c33cdb6695d283ed8c0a050ab7404841",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/survey.txt",
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "start_line": 1297,
+      "end_line": 1539,
+      "source_label": "man/svyglm.Rd",
+      "excerpt_sha256": "32329d53fe4be0c8c177c498bf50724ac4ee8a75f41eeb4a82029c35247f9854",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "estimatr-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/estimatr.txt",
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "start_line": 1007,
+      "end_line": 1863,
+      "source_label": "vignettes/mathematical-notes.Rmd",
+      "excerpt_sha256": "ffd3051630bd9c5ef62266452afa7e12b61d2dd93829261a0493c3a60c69144f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "estimatr-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/estimatr.txt",
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "start_line": 671,
+      "end_line": 814,
+      "source_label": "man/lm_lin.Rd",
+      "excerpt_sha256": "2a169b90d2b9e7bc6407460efc516c9d60249b100e15f26a77a1ed693aa250d7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 1318,
+      "end_line": 1837,
+      "source_label": "man/tar_target.Rd",
+      "excerpt_sha256": "464d04270b6597afe8e5c191aeb4373068e400bb68139e02a2524bfdb0dbb715",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_label": "man/tar_option_set.Rd",
+      "excerpt_sha256": "e8667a24f28720a7559a8fa8d3d967bb52cb6a15d90a348cca14bb5749b32b5b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

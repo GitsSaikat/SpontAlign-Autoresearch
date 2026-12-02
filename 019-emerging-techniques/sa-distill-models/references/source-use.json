@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-distill-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "minillm.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d250e8aeef2ce81c040015f6c315851c969a0a2b512fe32cfd25437393dcf865"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ddcd3d184b3e62c5e03e3406b7b7eb8988369d0cad39b0af86dab87333b68a8c"
+    }
+  ]
+}

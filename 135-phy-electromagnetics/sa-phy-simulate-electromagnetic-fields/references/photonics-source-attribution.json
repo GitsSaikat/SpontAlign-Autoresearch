@@ -1,0 +1,48 @@
+{
+  "source_pins": {
+    "ceviche": {
+      "repository": "fancompute/ceviche",
+      "commit": "dcb8587c46e8e64b281004c3dee02a8ecd139721",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:07:17.668605+00:00"
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "ceviche": [
+      "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/LICENSE"
+    ],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:6",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Eigenmode_Source/",
+      "original_sha256": "273954985cbecfb81dd2624d22af4eb8328e058261d71df5f897d172e57acf4c"
+    },
+    {
+      "id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6"
+    },
+    {
+      "id": "ceviche:5",
+      "url": "https://github.com/fancompute/ceviche/blob/dcb8587c46e8e64b281004c3dee02a8ecd139721/examples/multifrequency_fdfd.ipynb",
+      "original_sha256": "484f42fbda0b821d8279c5842c70ab74104f3308233fe141319d55c43555db33"
+    }
+  ]
+}

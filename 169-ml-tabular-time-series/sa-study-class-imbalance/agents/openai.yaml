@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study class imbalance"
+  short_description: "Compare imbalance treatments without changing the evaluation "
+  default_prompt: "Use $sa-study-class-imbalance to compare imbalance treatments without changing the evaluation population; select retained definitions, test a tiny case and record the scientific evidence."

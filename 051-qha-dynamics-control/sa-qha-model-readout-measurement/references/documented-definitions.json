@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-readout-measurement",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyepr-0210",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 11605,
+      "end_line": 11662,
+      "url": "https://pyepr-docs.readthedocs.io/en/latest/_tutorial_notebooks/Tutorial%206.%20EPR%20without%20HFSS%20%E2%80%94%20purely%20numerical%20workflow.html",
+      "title": "2 \u2014 Transmon coupled to a readout resonator",
+      "file": "pyepr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0465",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28552,
+      "end_line": 28620,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/guide-measurement.html",
+      "title": "Obtaining measurement statistics(Projective)",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0054",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 2318,
+      "end_line": 2358,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.elements.hanger_resonator.html",
+      "title": "kqcircuits.elements.hanger\\_resonator",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

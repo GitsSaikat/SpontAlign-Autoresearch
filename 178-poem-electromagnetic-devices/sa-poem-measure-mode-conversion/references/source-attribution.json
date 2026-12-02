@@ -1,0 +1,73 @@
+{
+  "source_pins": {
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "sax": {
+      "requested_url": "https://gdsfactory.github.io/sax/",
+      "resolved_url": "https://gdsfactory.github.io/sax/",
+      "scope": "https://gdsfactory.github.io/sax/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:33.934968+00:00",
+      "reported_versions": []
+    },
+    "tidy3d": {
+      "requested_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "resolved_url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "scope": "https://docs.flexcompute.com/projects/tidy3d/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.487179+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "sax": [
+      "https://github.com/gdsfactory/sax/blob/main/LICENSE"
+    ],
+    "tidy3d": [
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/api/_autosummary/tidy3d.web.refresh_licenses.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/configuration/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/index.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/license.html",
+      "https://docs.flexcompute.com/projects/tidy3d/en/latest/extras/third_party_licenses.html",
+      "https://img.shields.io/github/license/flexcompute/tidy3d"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:6",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Eigenmode_Source/",
+      "original_sha256": "273954985cbecfb81dd2624d22af4eb8328e058261d71df5f897d172e57acf4c"
+    },
+    {
+      "id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6"
+    },
+    {
+      "id": "tidy3d:3",
+      "url": "https://docs.flexcompute.com/projects/tidy3d/en/latest/notebooks/Autograd3InverseDesign.html",
+      "original_sha256": "cabb25de78537455abd11412e344cf69217a4a16e40faaa7c80f385f8ccfc22e"
+    },
+    {
+      "id": "sax:7",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/04_multimode_simulations/",
+      "original_sha256": "9d83fa467e4ac276ed7c2f2251025ee6726d938e7cd3384f992acc9634d2e5df"
+    }
+  ]
+}

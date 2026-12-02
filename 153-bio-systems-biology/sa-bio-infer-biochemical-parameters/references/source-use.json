@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-infer-biochemical-parameters",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tellurium:16",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tellurium.txt",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 3778,
+      "end_line": 3858,
+      "source_label": "docs/_notebooks/core/parameter_scan.rst",
+      "excerpt_sha256": "499f9f0c1492c464a4c2fd2d0177c6bc1c7dabae2125fe5c80cb40f1f219ef0b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tellurium:61",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tellurium.txt",
+      "source_sha256": "f483b11b7ba4d05303ff3dce601bddc79fa7cce8a9a56d272e06449327a55000",
+      "start_line": 3736,
+      "end_line": 3777,
+      "source_label": "docs/_notebooks/core/plot2DParameterScan.rst",
+      "excerpt_sha256": "b492ec58fbc60a352f96e888ab78b6ff82fbd5fcfc444f2dbd2109f7cbfaab43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysb:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 158,
+      "end_line": 181,
+      "source_label": "doc/examples/mymodel2.py",
+      "excerpt_sha256": "62b9e878169278cd0cfd731dbe40e9353ad381f2a8a0245a7f905b65ee9ad10c"
+    },
+    {
+      "source_id": "pysb:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 182,
+      "end_line": 209,
+      "source_label": "doc/examples/mymodel3.py",
+      "excerpt_sha256": "9910fbedf9bbf3fe95fa8d2421c63188ced5ae5b34cb6140ee73a98eb19f0076"
+    },
+    {
+      "source_id": "pymc:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pymc.txt",
+      "source_sha256": "726ea0b3a22a92c2bf84cd2ccb1fb1d6c0622c898f1d7f573fc77587c4726be4",
+      "start_line": 7174,
+      "end_line": 7427,
+      "source_label": "examples/case_studies/hierarchical_partial_pooling.ipynb",
+      "excerpt_sha256": "8397cd878e3fbb6325a2da7b843cf474581f4d35c47234a2cac3f970a8e939b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pymc.txt",
+      "source_sha256": "726ea0b3a22a92c2bf84cd2ccb1fb1d6c0622c898f1d7f573fc77587c4726be4",
+      "start_line": 672,
+      "end_line": 1338,
+      "source_label": "docs/source/learn/core_notebooks/posterior_predictive.ipynb",
+      "excerpt_sha256": "cac91e43d689dafa957a590ed03cc1ced85adae335a8c41b8256440157016da2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

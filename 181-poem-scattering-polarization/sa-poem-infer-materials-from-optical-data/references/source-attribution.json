@@ -1,0 +1,74 @@
+{
+  "source_pins": {
+    "pyelli": {
+      "requested_url": "https://pyelli.readthedocs.io/en/latest/",
+      "resolved_url": "https://pyelli.readthedocs.io/en/latest/",
+      "scope": "https://pyelli.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:40.511559+00:00",
+      "reported_versions": []
+    },
+    "pymiesim": {
+      "requested_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "resolved_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "scope": "https://martinpdes.github.io/PyMieSim/docs/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.949891+00:00",
+      "reported_versions": [
+        "6.1.6"
+      ]
+    },
+    "pyscatmech": {
+      "requested_url": "https://pages.nist.gov/pySCATMECH/",
+      "resolved_url": "https://pages.nist.gov/pySCATMECH/",
+      "scope": "https://pages.nist.gov/pySCATMECH/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:45.303884+00:00",
+      "reported_versions": [
+        "0.1.10"
+      ]
+    }
+  },
+  "rights_references": {
+    "pyelli": [
+      "https://pyelli.readthedocs.io/en/latest/license.html"
+    ],
+    "pymiesim": [],
+    "pyscatmech": [
+      "https://pages.nist.gov/pySCATMECH/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "pyelli:5",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_03_custom_fitting.html",
+      "original_sha256": "0a566de96be3595003cf3d591931aec7a91b9e3bebb9382db6f80dc6593a0f78"
+    },
+    {
+      "id": "pyelli:6",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_01_basic_usage.html",
+      "original_sha256": "56bed8e6c1b3048df6641044c6cf733f0c5b31a9e98691fce03b0d791d7cb8e4"
+    },
+    {
+      "id": "pyelli:3",
+      "url": "https://pyelli.readthedocs.io/en/latest/dispersions.html",
+      "original_sha256": "6b6184d70192fc63c9ceb2fbc1c5e13b13c14c83b0384d9df349d5990bac6efd"
+    },
+    {
+      "id": "pymiesim:5",
+      "url": "https://martinpdes.github.io/PyMieSim/docs/latest/workflows/inverse_fitting.html",
+      "original_sha256": "3f75caca3ba731545aabe4def664cbccfc8c73a4e2448d3e5d4da00eabd44251"
+    },
+    {
+      "id": "pyscatmech:7",
+      "url": "https://pages.nist.gov/pySCATMECH/UsingBRDF.html",
+      "original_sha256": "5cb5ccab827e334908cc439cb2b948e1bfb9fe23660815819cff2ea0fed91919"
+    }
+  ]
+}

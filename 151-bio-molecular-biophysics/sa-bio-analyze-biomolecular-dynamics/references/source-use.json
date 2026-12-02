@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-analyze-biomolecular-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mdanalysis:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdanalysis.txt",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 2998,
+      "end_line": 3281,
+      "source_label": "package/doc/sphinx/source/documentation_pages/trajectory_transformations.rst",
+      "excerpt_sha256": "79f0abe70b9bee47dc4b794f3fe01461d034234b5e22e2387515ab625673c67b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:48",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdanalysis.txt",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 5292,
+      "end_line": 5492,
+      "source_label": "doc/source/examples/analysis/alignment_and_rms/pairwise_rmsd.ipynb",
+      "excerpt_sha256": "4aed632d9da6cb5ce9d0c42fe60abc2b3e4557b242e972fbcf0acea91cdfa7ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/mdtraj.txt",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 1257,
+      "end_line": 1611,
+      "source_label": "mdtraj/geometry/alignment.py",
+      "excerpt_sha256": "c3881c5c2063203cb45d8d03f2e71aacfb5a77bea76da627dceda55daaff4d0c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mdtraj.txt",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 518,
+      "end_line": 592,
+      "source_label": "docs/load_functions.rst",
+      "excerpt_sha256": "280d0f08394fa957a7bbf1d78af64321d7066d5080d002af080faa07ec64bbed"
+    },
+    {
+      "source_id": "numpy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/numpy.txt",
+      "source_sha256": "4d10c6ea2bd88814f605a39b3c8706be9f22419338be47fa64d183b41e327af7",
+      "start_line": 76,
+      "end_line": 399,
+      "source_label": "doc/source/user/basics.broadcasting.rst",
+      "excerpt_sha256": "cff7b231dbea1c90f13fb08fb70d57075558a1dfa4df61711d28c0e42ba0b645",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpy:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/numpy.txt",
+      "source_sha256": "4d10c6ea2bd88814f605a39b3c8706be9f22419338be47fa64d183b41e327af7",
+      "start_line": 400,
+      "end_line": 601,
+      "source_label": "doc/source/reference/random/legacy.rst",
+      "excerpt_sha256": "a47a3b6aa279a09f0425b984e61931cb7f00ee879ce6b062cd0f5df280a3060e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

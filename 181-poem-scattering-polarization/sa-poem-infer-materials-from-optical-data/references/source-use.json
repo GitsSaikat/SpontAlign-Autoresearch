@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-infer-materials-from-optical-data",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "pyelli:5",
+      "role": "definition",
+      "use_for": "infer material parameters from optical data",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 82,
+      "end_line": 280,
+      "source_label": "Custom fitting example — pyElli latest documentation",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:6",
+      "role": "definition",
+      "use_for": "infer material parameters from optical data",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 318,
+      "end_line": 675,
+      "source_label": "Basic usage of pyElli — pyElli latest documentation",
+      "excerpt_sha256": "a9bd297545d82abce9be80032ecba6a08ebfe56580556c3ce573dc3271ea0163",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:3",
+      "role": "definition",
+      "use_for": "infer material parameters from optical data",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 676,
+      "end_line": 1395,
+      "source_label": "Dispersions — pyElli latest documentation",
+      "excerpt_sha256": "2763ccf4ddf847618078e3d52d412c6be17f403370f89beb64641123aa82a7f8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymiesim:5",
+      "role": "definition",
+      "use_for": "infer material parameters from optical data",
+      "source_file": "sources/photonics/pymiesim.txt",
+      "source_sha256": "44d0093a79a9da11518154ed0536c6afd2ce7583dcbea7051c59403ed70e991b",
+      "start_line": 310,
+      "end_line": 568,
+      "source_label": "Inverse parameter fitting — PyMieSim 6.1.6 documentation",
+      "excerpt_sha256": "4e77c20ae1d7828e19e0e1f58e82a10d7bba4f4c84c7730ee9d1c94547e621f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscatmech:7",
+      "role": "definition",
+      "use_for": "infer material parameters from optical data",
+      "source_file": "sources/photonics/pyscatmech.txt",
+      "source_sha256": "f091ed5eb3e9a06e498e178e48bb13be10898219455e0725b1d913dcc68875bf",
+      "start_line": 94,
+      "end_line": 407,
+      "source_label": "Using the BRDF module — pySCATMECH 0.1.10 documentation",
+      "excerpt_sha256": "121189ede7428c833c36fdb9c6b1f49b5e9730ce2f567681c756f206a4c4c8c8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

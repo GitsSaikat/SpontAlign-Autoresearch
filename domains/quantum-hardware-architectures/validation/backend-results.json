@@ -1,0 +1,77 @@
+[
+  {
+    "backend": "scqubits",
+    "version": "4.3.1",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "actual four-level eigenspectrum",
+        "independent charge-basis matrix",
+        "GHz convention"
+      ],
+      "max_transition_difference_GHz": 7.105427357601002e-14,
+      "scope": "A single transmon convention check, not a fabricated device or general circuit verification."
+    }
+  },
+  {
+    "backend": "qutip",
+    "version": "5.3.1",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "amplitude damping versus analytic population decay",
+        "trace",
+        "positivity",
+        "sqrt(rate) collapse coefficient"
+      ],
+      "time_unit": "microseconds",
+      "gamma_per_microsecond": 0.05,
+      "max_population_error": 4.392652908080663e-11,
+      "scope": "Two-level Markovian API/numerical check, not a calibrated noise model or gate measurement."
+    }
+  },
+  {
+    "backend": "gdsfactory",
+    "version": "9.51.0",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "declared port centers/widths",
+        "GDS export/reimport with KLayout",
+        "10 x 0.5 micrometer geometry/layer/area"
+      ],
+      "area_square_micrometers": 5.0,
+      "scope": "Generic-PDK synthetic geometry only; no foundry DRC/LVS, fabrication signoff, photonic field calculation or connectivity proof."
+    }
+  },
+  {
+    "backend": "kqcircuits",
+    "status": "unexecuted",
+    "scope": "Source-informed workflow only; no compiled/optional/licensed backend or physical device execution is claimed by this checker."
+  },
+  {
+    "backend": "sqcircuit",
+    "status": "unexecuted",
+    "scope": "Source-informed workflow only; no compiled/optional/licensed backend or physical device execution is claimed by this checker."
+  },
+  {
+    "backend": "pyepr",
+    "status": "unexecuted",
+    "scope": "Source-informed workflow only; no compiled/optional/licensed backend or physical device execution is claimed by this checker."
+  },
+  {
+    "backend": "palace",
+    "status": "unexecuted",
+    "scope": "Source-informed workflow only; no compiled/optional/licensed backend or physical device execution is claimed by this checker."
+  },
+  {
+    "backend": "meep",
+    "status": "unexecuted",
+    "scope": "Source-informed workflow only; no compiled/optional/licensed backend or physical device execution is claimed by this checker."
+  },
+  {
+    "backend": "qtcad",
+    "status": "unexecuted",
+    "scope": "Source-informed workflow only; no compiled/optional/licensed backend or physical device execution is claimed by this checker."
+  }
+]

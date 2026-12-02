@@ -1,0 +1,4 @@
+interface:
+  display_name: "Inject controlled pipeline failures"
+  short_description: "Inject controlled pipeline failures"
+  default_prompt: "Use $sa-de-inject-data-pipeline-failures to test recovery and completeness claims through isolated reproducible faults."

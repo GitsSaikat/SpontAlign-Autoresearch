@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-population-genetic-simulations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "msprime:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/msprime.txt",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 801,
+      "end_line": 3968,
+      "source_label": "docs/ancestry.md",
+      "excerpt_sha256": "f16fb78ee3779f5d8c19a1d3cc2bdccc971ad88a4fec0649b7ef16a678ebb409",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "msprime:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/msprime.txt",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 5283,
+      "end_line": 7384,
+      "source_label": "docs/demography.md",
+      "excerpt_sha256": "903b6b00516747d254d5762a7542ffb434611f0c360131f04c9f4dbf9a8f05f3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tskit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 37,
+      "end_line": 972,
+      "source_label": "docs/metadata.md",
+      "excerpt_sha256": "298f3f82e127c0ae4c0dc19e9bdabfde1e2d82efc4594a26b034c3517b832fb1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tskit:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 1811,
+      "end_line": 3132,
+      "source_label": "python/tskit/metadata.py",
+      "excerpt_sha256": "8f3407571be96a9a486c9321750f08e5912e186b231616b738b9333b63e749a8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

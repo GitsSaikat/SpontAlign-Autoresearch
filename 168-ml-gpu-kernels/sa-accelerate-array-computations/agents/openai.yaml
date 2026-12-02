@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accelerate array computations"
+  short_description: "Test whether CuPy array operations improve a numerical worklo"
+  default_prompt: "Use $sa-accelerate-array-computations to test whether CuPy array operations improve a numerical workload; select retained definitions, test a tiny case and record the scientific evidence."

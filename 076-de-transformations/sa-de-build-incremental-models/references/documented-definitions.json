@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-build-incremental-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dbt-0002",
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "start_line": 446,
+      "end_line": 506,
+      "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/incremental-models-overview.md",
+      "title": "website/docs/docs/build/incremental-models-overview.md",
+      "file": "dbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dlt-0001",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 21,
+      "end_line": 192,
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/examples/incremental_loading.md",
+      "title": "docs/website/docs/examples/incremental_loading.md",
+      "file": "dlt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

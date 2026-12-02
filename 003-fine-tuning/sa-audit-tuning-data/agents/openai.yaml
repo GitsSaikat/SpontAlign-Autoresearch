@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit fine-tuning data"
+  short_description: "Audit fine-tuning data research workflow"
+  default_prompt: "Use $sa-audit-tuning-data to Validate fine-tuning examples and supervision before training."

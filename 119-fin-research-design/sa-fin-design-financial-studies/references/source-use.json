@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-design-financial-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "arch:22",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 11130,
+      "end_line": 13577,
+      "source_label": "arch/bootstrap/base.py",
+      "excerpt_sha256": "5ddb36ba13030894a17b15094be2d4a152b34f1abdcc3c4addfe396259be755a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:38",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 18076,
+      "end_line": 19388,
+      "source_label": "arch/bootstrap/multiple_comparison.py",
+      "excerpt_sha256": "fe78e13541083c940bce801dbee961ca27eb7dfa6bef3c200c44158007ed30d3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 11824,
+      "end_line": 12777,
+      "source_label": "src/skfolio/model_selection/_validation.py",
+      "excerpt_sha256": "3c2e24b591cf09b7f55f21289ff9b931a5d8841f3e5a5746e8798245ee86c2b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "skfolio:2",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/skfolio.txt",
+      "source_sha256": "5262dea0a5e949edeab5f8852fcfe438f25abb2c46ea59ba7e7acf888d54378c",
+      "start_line": 62,
+      "end_line": 1012,
+      "source_label": "README.rst",
+      "excerpt_sha256": "0fdd61b7306f80a42746243c9e22735589e829fd34702a27e23da0c13d9cd8cf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:42",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 11652,
+      "end_line": 12078,
+      "source_label": "examples/incomplete/wls_extended.py",
+      "excerpt_sha256": "c2f10ec577c9668aab14e67d5932f23a144f03efd79ac89567a21495a5ce85b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 10115,
+      "end_line": 10600,
+      "source_label": "examples/python/statespace_forecasting.py",
+      "excerpt_sha256": "f8969cadb928b697bc5865e90292819aaa5caa9fbe104e58ccf162ea7067ac1a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

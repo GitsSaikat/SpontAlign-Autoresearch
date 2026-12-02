@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "excerpts": [
+    {
+      "id": "waveprop:2",
+      "file": "waveprop.txt",
+      "source_path": "bandlimiting_angular_spectrum.py",
+      "url": "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/examples/bandlimiting_angular_spectrum.py",
+      "start_line": 1,
+      "end_line": 81,
+      "source_sha256": "e000b8ff997b93925ae65d0a72e2bdc3e192e64c5720355a2b228af835638548",
+      "original_sha256": "93856dd5e80f37940a7045d37fc51c2958e1c6480e9559b651ecf0a11f3b688a",
+      "original_file": "originals/waveprop/93856dd5e80f37940a7045d37fc51c2958e1c6480e9559b651ecf0a11f3b688a.py",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "9c4aff1a49285ac264a59c0d43067b6027059dab2cbfc82678610cb07fbf5a9b",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "waveprop:3",
+      "file": "waveprop.txt",
+      "source_path": "off_axis.py",
+      "url": "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/examples/off_axis.py",
+      "start_line": 82,
+      "end_line": 187,
+      "source_sha256": "e000b8ff997b93925ae65d0a72e2bdc3e192e64c5720355a2b228af835638548",
+      "original_sha256": "7a315f1ae88269fc7a517354fb7cb75f4bc4fa6178c1484a4888f4cac1c1a141",
+      "original_file": "originals/waveprop/7a315f1ae88269fc7a517354fb7cb75f4bc4fa6178c1484a4888f4cac1c1a141.py",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "abb66ca6dfb95040ba7dd88a38b4511ad0ebd9ccc81d9a0506e2e3e4aa250945",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "poppy:2",
+      "file": "poppy.txt",
+      "source_path": "Fresnel Propagation \u2014 poppy vdev",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/fresnel.html",
+      "start_line": 272,
+      "end_line": 401,
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "original_sha256": "386938ecc7e882586e1b545532036fc0e62f3ef561078c3a11852a84dbb6a97a",
+      "original_file": "originals/poppy/386938ecc7e882586e1b545532036fc0e62f3ef561078c3a11852a84dbb6a97a.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "7f83a54e2f99b2ef8c9fbccac4150860c6d116557954c8378c731c77abdac890",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "aotools:4",
+      "file": "aotools.txt",
+      "source_path": "Normalised Fourier Transforms \u2014 AOtools 1.0.6+34.gb8324e1.dirty documentation",
+      "url": "https://aotools.readthedocs.io/en/latest/fft.html",
+      "start_line": 1,
+      "end_line": 83,
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "original_sha256": "337bb128b80c72df967deec8c00095fa63ffc507cc8a427bb8fe02a74d0b6a98",
+      "original_file": "originals/aotools/337bb128b80c72df967deec8c00095fa63ffc507cc8a427bb8fe02a74d0b6a98.html",
+      "role": "definition",
+      "role_reason": "Substantive retained API, method, data or worked example",
+      "excerpt_sha256": "819c54cf479e29ce072342c073b5f7e99f69fb7f2050236a51ee224009bd0d06",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

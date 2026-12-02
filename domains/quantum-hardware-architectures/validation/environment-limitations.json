@@ -1,0 +1,14 @@
+{
+  "environment": "Python 3.12 venv with access to preinstalled primary-runtime packages; added packages reside inside that venv, base runtime was not altered.",
+  "initial_install": "Wheel-only combined scqubits/QuTiP/GDSFactory dependency resolution failed; pinned GDSFactory 9.51.0 with normal dependency resolution succeeded separately.",
+  "initial_api_check": "GDSFactory straight() rejected a direct layer keyword; corrected by a declared strip cross-section after inspecting the installed API. Initial output preserved.",
+  "unexecuted": [
+    "KQCircuits",
+    "SQcircuit",
+    "pyEPR",
+    "Palace",
+    "Meep",
+    "QTCAD"
+  ],
+  "scope": "No licensed solver activation, full EM/FEM/FDTD solve, fabrication, laboratory operation or calibrated process-yield study."
+}

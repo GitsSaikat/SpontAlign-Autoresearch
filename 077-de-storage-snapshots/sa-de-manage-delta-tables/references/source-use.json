@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-manage-delta-tables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "delta_rs-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/delta_rs.txt",
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "start_line": 40,
+      "end_line": 81,
+      "source_label": "docs/api/schema.md",
+      "excerpt_sha256": "4e8367fe1598ab9195a4dddbe458d00c25ec7b36363b411e33c69b50c68c73d3"
+    }
+  ]
+}

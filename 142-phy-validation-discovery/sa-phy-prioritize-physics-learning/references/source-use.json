@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-prioritize-physics-learning",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 3114,
+      "end_line": 3559,
+      "source_label": "doc/src/tutorials/intro-tutorial/calculus.rst",
+      "excerpt_sha256": "bb590758243594a973dba2221ecba899b79f5711b201d8739951efa083f59600",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "source_label": "doc/src/guides/assumptions.rst",
+      "excerpt_sha256": "de9259c9f52dcd0d7c6b7894ab007b4042a3ef7c5e01c880b7aacb269f6bfab0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "emcee:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/emcee.txt",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 37,
+      "end_line": 59,
+      "source_label": "docs/user/autocorr.rst",
+      "excerpt_sha256": "6167aafea09249c33b58d1be0b7bfdf1098da97bf34a7073e5fb9cb266908517"
+    },
+    {
+      "source_id": "emcee:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/emcee.txt",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 170,
+      "end_line": 892,
+      "source_label": "src/emcee/ensemble.py",
+      "excerpt_sha256": "6e373a33e04a18e3a96200ddd2047d8e4c065e80432a5ffcbabbf27eca337697",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

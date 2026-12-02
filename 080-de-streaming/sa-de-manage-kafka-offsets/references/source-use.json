@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-manage-kafka-offsets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "confluent_kafka-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/confluent_kafka.txt",
+      "source_sha256": "37071d0665c018fc9ef3fadc1f12bcc9ed1e163c2645133b06f9ffcccceed99b",
+      "start_line": 1330,
+      "end_line": 1557,
+      "source_label": "docs/kip-932-share-consumer.md",
+      "excerpt_sha256": "50120c13cccbf8c80e9424f77044a08aa4db201ed53a54f51d705d3573e3d347",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

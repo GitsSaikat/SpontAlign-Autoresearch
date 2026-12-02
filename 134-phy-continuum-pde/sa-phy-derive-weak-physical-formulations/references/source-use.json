@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-derive-weak-physical-formulations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dolfinx:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 3559,
+      "end_line": 4370,
+      "source_label": "python/demo/demo_scattering-boundary-conditions.py",
+      "excerpt_sha256": "2c9b117878410705a50d01f630bf3b1e1588380c3fcfefc592b79ff4d46bc84b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "source_label": "cpp/demo/mixed_poisson/main.cpp",
+      "excerpt_sha256": "dea5bcfe072970cf6a5afa483d50c600165afb82aa81adc8945ed6c443be84ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 3114,
+      "end_line": 3559,
+      "source_label": "doc/src/tutorials/intro-tutorial/calculus.rst",
+      "excerpt_sha256": "4a1f7716bd98221856bf9b23f1ac64ef74b8a7bab8da3ef1644e5ae72e58779c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sympy.txt",
+      "source_sha256": "25d535f3c8090b037e157e9f3b10066e690598405c2a776d23f7fbaf68146df0",
+      "start_line": 6158,
+      "end_line": 7589,
+      "source_label": "doc/src/guides/assumptions.rst",
+      "excerpt_sha256": "c404fddf0334d3268430c48021bfbe02dd74be66f1be11c354b69739a2a41131",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dealii:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dealii.txt",
+      "source_sha256": "a490f43b73560932b8a0065aadfade8c247d80a528933a8cd708e48a4341b1a2",
+      "start_line": 4410,
+      "end_line": 4936,
+      "source_label": "examples/step-3/doc/intro.dox",
+      "excerpt_sha256": "39e5cdf0ffbb06eb74c28b4d7cf2998ca6e37fa7f0b793783554d21a71489dbf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dealii:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dealii.txt",
+      "source_sha256": "a490f43b73560932b8a0065aadfade8c247d80a528933a8cd708e48a4341b1a2",
+      "start_line": 4937,
+      "end_line": 5558,
+      "source_label": "examples/step-6/doc/results.dox",
+      "excerpt_sha256": "7cbcbb006116cf9ccb7e06208a9d1360a5fcf2b542124059a9059977114c9119",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

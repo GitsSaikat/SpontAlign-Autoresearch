@@ -1,0 +1,94 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "presidio-0002",
+      "file": "presidio.txt",
+      "source_path": "docs/analyzer/adding_recognizers.md",
+      "url": "https://github.com/microsoft/presidio/blob/211afc337241aee8bf495f282e83ef639a5d015f/docs/analyzer/adding_recognizers.md",
+      "reported_payload_sha256": "dd2ee17061577991eae01ddff4362be5710b252937736b7398858e39b6f18518",
+      "start_line": 57,
+      "end_line": 335,
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "source_pin": {
+        "kind": "git",
+        "repository": "microsoft/presidio",
+        "ref": "2.2.366",
+        "commit": "211afc337241aee8bf495f282e83ef639a5d015f",
+        "version_identity": "2.2.366",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 57,
+      "excerpt_end_line": 106,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "presidio-0009",
+      "file": "presidio.txt",
+      "source_path": "docs/samples/python/example_structured.ipynb",
+      "url": "https://github.com/microsoft/presidio/blob/211afc337241aee8bf495f282e83ef639a5d015f/docs/samples/python/example_structured.ipynb",
+      "reported_payload_sha256": "0aa6279b9e1640ead7178b345be92890b75c4c07869e32df3d37b704b7372645",
+      "start_line": 885,
+      "end_line": 1099,
+      "source_sha256": "93cee65955a33962a270c56f7142fe2e415d55130db7381dd2f246123d140e11",
+      "source_pin": {
+        "kind": "git",
+        "repository": "microsoft/presidio",
+        "ref": "2.2.366",
+        "commit": "211afc337241aee8bf495f282e83ef639a5d015f",
+        "version_identity": "2.2.366",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 885,
+      "excerpt_end_line": 934,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0007",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/models.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "reported_payload_sha256": "3d8210fe984cec759df225703ef9159c744bcc3063b15e7c8fd5ca74afb1f502",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 472,
+      "excerpt_end_line": 521,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0008",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/serialization.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/serialization.md",
+      "reported_payload_sha256": "9693f9ee9d6cbdf954f92ed6df3d2a9581286a53cf466dd3f0e76fb0914a1f46",
+      "start_line": 2333,
+      "end_line": 3302,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2333,
+      "excerpt_end_line": 2382,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-build-economic-mechanisms",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantecon-0001",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 27,
+      "end_line": 115,
+      "source_label": "CITATION.cff",
+      "excerpt_sha256": "8edd29e6a1fb9568a256b7535560836f8cedb76f9d3808ca7fdca61381108951"
+    },
+    {
+      "source_id": "quantecon-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 241,
+      "end_line": 268,
+      "source_label": "game_theory.rst",
+      "excerpt_sha256": "0725d0c6272fec83ad7755894dbda9f2a7ccf7d62ee26cc311758607da63a012"
+    },
+    {
+      "source_id": "hark-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "source_label": "ConsumptionSavingModels.pdf",
+      "excerpt_sha256": "3827469273d0b3f346e1df4d4efad533b8efdef38b8e16f759348421d7b94bae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 2421,
+      "end_line": 2668,
+      "source_label": "LifecycleModel.ipynb",
+      "excerpt_sha256": "84c1366034138a7bcba972e812a807120b9c182e578603686430a2cf571f8c8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyblp-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 219,
+      "end_line": 600,
+      "source_label": "background.rst",
+      "excerpt_sha256": "78d32412e3e946aaa123fd3148a601b636fc48cf09afc5a60cd2746ffb646a85",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyblp-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pyblp.txt",
+      "source_sha256": "4f672d5130f1eb5040064c1296720f5be273235b30fb9724a23d6b1a24f60240",
+      "start_line": 3142,
+      "end_line": 3710,
+      "source_label": "simulation.py",
+      "excerpt_sha256": "9d8f7593ade7966c82f4b13ee002e4aa3b2a4804e14802a6170d15e83897903d",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

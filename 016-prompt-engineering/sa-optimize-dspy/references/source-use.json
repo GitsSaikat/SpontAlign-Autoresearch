@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-optimize-dspy",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "examples.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ae428d97e808660788c6dd9338f3f351ea117c13a3d95dc364b5abd404f9bc45"
+    },
+    {
+      "resource": "modules.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "cb26d4ed61197e42dc037c4eb65e7aed230d65e3b8f9141a108d8c41a181d09d"
+    },
+    {
+      "resource": "optimizers.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0c0df32930210862f7874b829ab907d1c1e8fb07277544c244a983ad56fd278b"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "fe1cf3272dec86f11e45a8d57b09d06f331f6df1f31c5d21fcd81407193e2c9e"
+    }
+  ]
+}

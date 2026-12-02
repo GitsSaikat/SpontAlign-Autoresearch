@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate design gradients and sensitivities"
+  short_description: "Validate design gradients and sensitivities"
+  default_prompt: "Use $sa-qha-validate-hardware-gradients to check parameter derivatives before using them for hardware optimization or inference."

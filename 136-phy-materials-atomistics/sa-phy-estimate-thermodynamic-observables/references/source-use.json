@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-estimate-thermodynamic-observables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lammps:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lammps.txt",
+      "source_sha256": "9b4e50fd2a4bd86cf63fac769aa30e3fffdd849fb0ccc5bd086a01a807deb4c1",
+      "start_line": 5534,
+      "end_line": 5928,
+      "source_label": "doc/src/compute.rst",
+      "excerpt_sha256": "f9728c944fd5d6b7afb7cda21e5e7da1f36d6835ef53f29162f04621564479b4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lammps:15",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/lammps.txt",
+      "source_sha256": "9b4e50fd2a4bd86cf63fac769aa30e3fffdd849fb0ccc5bd086a01a807deb4c1",
+      "start_line": 4066,
+      "end_line": 4146,
+      "source_label": "doc/src/Howto_barostat.rst",
+      "excerpt_sha256": "114eb1a547e92819567e898e8bf93fc70a74e88ddc7c8eccb979d434c3e54928"
+    },
+    {
+      "source_id": "ase:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1078,
+      "end_line": 1714,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "9b9cd0880536fbe0b13effacc5b3bd0dd7363452bd738802a8e3f7d5a9be4921",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:25",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/ase.txt",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1750,
+      "end_line": 1838,
+      "source_label": "doc/ase/units.rst",
+      "excerpt_sha256": "49e2b58426d9aecd2df50d4996bb5015dcff63803d4386b10b554cbe608a08c6"
+    },
+    {
+      "source_id": "scipy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "176e59dd2eae610d972f960f8738045add651f2acbb649e836d2ac66dbf174c7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:54",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2866,
+      "end_line": 2905,
+      "source_label": "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py",
+      "excerpt_sha256": "6eb6c540df3651e93d47afa7f51401ab70e26762ff0a76c00f7699041b9f52ee"
+    }
+  ]
+}

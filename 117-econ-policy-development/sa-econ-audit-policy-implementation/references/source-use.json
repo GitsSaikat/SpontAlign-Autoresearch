@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-audit-policy-implementation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openfisca-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1163,
+      "end_line": 1180,
+      "source_label": "populations.rst",
+      "excerpt_sha256": "630369b0bfae7db336abb00d5622f328d51f277cfcf3ec8eaf6524b340c508e7"
+    },
+    {
+      "source_id": "openfisca-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/openfisca.txt",
+      "source_sha256": "85a1039f309ae53ef910b71fd0e2a28fc9eaeb685c84416c7688ccbbdc1ac911",
+      "start_line": 1187,
+      "end_line": 1422,
+      "source_label": "tracer.rst",
+      "excerpt_sha256": "ebcaa33922c328452584c72e028de60aee4f708152fa6b3d9b75c34d38290c0b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "policyengine_us-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 737,
+      "end_line": 880,
+      "source_label": "tax_unit_id.py",
+      "excerpt_sha256": "ae970f11fe231ecfe9b410fa78861adf7769d2b8a27a47d6d10e5f67adce5acb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "policyengine_us-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/policyengine_us.txt",
+      "source_sha256": "d8fc3885e01f3e4b10e5679d33fd6c1c08a56850e8b7d6393ca24b1c847f02bd",
+      "start_line": 716,
+      "end_line": 731,
+      "source_label": "household_size.py",
+      "excerpt_sha256": "1bd63e7aef9855738bc0f66d97a9d85af9668126747977511cef8e8b6a488e22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 1070,
+      "end_line": 1317,
+      "source_label": "man/svyglm.Rd",
+      "excerpt_sha256": "9fdda97dcb19447497dc031e51688cce4f61daf63b46b8d19b233ab9268f7b7d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 131,
+      "end_line": 260,
+      "source_label": "man/brrweights.Rd",
+      "excerpt_sha256": "ac041e61d8ecf6f02dacc559b7789c2cf0a7ac290499011c79b4d4e66346cdeb",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

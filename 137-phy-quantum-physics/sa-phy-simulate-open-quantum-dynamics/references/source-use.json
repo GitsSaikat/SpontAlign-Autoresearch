@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-simulate-open-quantum-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qutip:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 111,
+      "end_line": 469,
+      "source_label": "doc/guide/dynamics/dynamics-master.rst",
+      "excerpt_sha256": "78b3bf55335dd186373b226a7d8b27c352b3a36998b3077cfa876f257c2751eb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/qutip.txt",
+      "source_sha256": "5c3dd0d6b295f8168d13e353485e3f32535aead49e82b0bcf53cd517f3aebc52",
+      "start_line": 470,
+      "end_line": 2154,
+      "source_label": "doc/guide/guide-states.rst",
+      "excerpt_sha256": "16db28603a782896324d8b5452074b3777962fee890add7087a8e074046779a1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

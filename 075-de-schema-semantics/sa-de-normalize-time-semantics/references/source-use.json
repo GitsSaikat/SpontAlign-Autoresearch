@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-normalize-time-semantics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandas-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandas.txt",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 3854,
+      "end_line": 10624,
+      "source_label": "doc/source/user_guide/io.rst",
+      "excerpt_sha256": "4ed99283553522f9e0275d741708f12c85b292063a3cdabcc9841451f6ff0cc7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyarrow.txt",
+      "source_sha256": "605b076ba1f39ad9ac8e86ef47da8532578749b3be333ab01ccec4a4ff56ffa2",
+      "start_line": 587,
+      "end_line": 1583,
+      "source_label": "docs/source/python/data.rst",
+      "excerpt_sha256": "a3cdb4f135d702526dd2f9adea48df2e29ec1a38669b4c2be3e52c3884a5e993",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

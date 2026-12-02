@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-create-parametric-layouts",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "kqcircuits-0362",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15363,
+      "end_line": 15412,
+      "url": "https://iqm-finland.github.io/KQCircuits/user_guide/simulation/simulation_objects.html",
+      "title": "Ports",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gdsfactory-1816",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 41561,
+      "end_line": 41953,
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/09_pdk_import/",
+      "title": "Add ports from pins",
+      "file": "gdsfactory.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0099",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 5593,
+      "end_line": 5638,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.masks.mask_export.html",
+      "title": "kqcircuits.masks.mask\\_export",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

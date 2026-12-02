@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-audit-connectivity-design-rules",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "gdsfactory-0216",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 6097,
+      "end_line": 6137,
+      "url": "https://gdsfactory.github.io/gdsfactory/api/",
+      "title": "get\\_netlist",
+      "file": "gdsfactory.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gdsfactory-0037",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 849,
+      "end_line": 885,
+      "url": "https://gdsfactory.github.io/gdsfactory/api/",
+      "title": "plot\\_netlist",
+      "file": "gdsfactory.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0193",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 11015,
+      "end_line": 11065,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.util.netlist_extraction.html",
+      "title": "kqcircuits.util.netlist\\_extraction",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "palace-0140",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 4064,
+      "end_line": 4069,
+      "url": "https://awslabs.github.io/palace/stable/examples/coaxial/",
+      "title": "[Mixing lumped and wave ports](#Mixing-lumped-and-wave-ports)",
+      "file": "palace.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0604",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 34869,
+      "end_line": 34904,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/transport/josephson_junction_variability_layout/",
+      "title": "2.3.1. Imports and paths",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

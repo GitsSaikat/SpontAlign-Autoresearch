@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-quantum-many-body-states",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quspin:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 3916,
+      "end_line": 4017,
+      "source_label": "docs/basis.html",
+      "excerpt_sha256": "f00df46ecb3d71b84c18b39a0b8d10a544caa6c17e6d80bcc13fe73f6778b3bb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quspin:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/quspin.txt",
+      "source_sha256": "afa298d2c2ebde3958b1d73566386ac5a75c34edba9113d9e2d618d1966cb344",
+      "start_line": 162,
+      "end_line": 443,
+      "source_label": "docs/examples/user-basis_example0.html",
+      "excerpt_sha256": "0f20ccb84ba8517a99b412f65eea5810d25bee2b44bdc17febe121223a41d58e"
+    },
+    {
+      "source_id": "tenpy:12",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/tenpy.txt",
+      "source_sha256": "da63045b0b38408eb3795bf43eee5965222bebbacb48e466cc41ab7652a4fb8c",
+      "start_line": 1397,
+      "end_line": 1479,
+      "source_label": "doc/intro/dmrg-protocol.rst",
+      "excerpt_sha256": "e664aeb9516f6da5b6b99fd92a787301f96849b148e8acf39de81afcf8918473",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tenpy:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/tenpy.txt",
+      "source_sha256": "da63045b0b38408eb3795bf43eee5965222bebbacb48e466cc41ab7652a4fb8c",
+      "start_line": 3738,
+      "end_line": 4963,
+      "source_label": "tenpy/algorithms/dmrg.py",
+      "excerpt_sha256": "f945519946addb3520dd4c54e88541509e9c1927e60f863e2d983c3aca07715a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "itensors:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/itensors.txt",
+      "source_sha256": "88652eddc6f10a3e598676da44d90abe2fa71b7611bf475ed4092b7e2e6551c3",
+      "start_line": 262,
+      "end_line": 828,
+      "source_label": "docs/src/examples/ITensor.md",
+      "excerpt_sha256": "793430699914a2d8f626a1cd666513000414be5e12f9c637e9723308b239fd9a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "itensors:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/itensors.txt",
+      "source_sha256": "88652eddc6f10a3e598676da44d90abe2fa71b7611bf475ed4092b7e2e6551c3",
+      "start_line": 985,
+      "end_line": 1132,
+      "source_label": "docs/src/ITensorType.md",
+      "excerpt_sha256": "ee608f59e3d6f10ce08ed3f22777806d1d2cd1cc9cc2907e155e15c8db62ffa2"
+    },
+    {
+      "source_id": "itensormps:33",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/itensormps.txt",
+      "source_sha256": "e9cd7d47a2d1e7e2e63520769615dfb5cb165f798d4e161d3034815be959f5b1",
+      "start_line": 1190,
+      "end_line": 1325,
+      "source_label": "docs/src/tutorials/DMRG.md",
+      "excerpt_sha256": "f0a0529c121b2d1800350ec580d19be1cc63bfee5f317f7bf086571b90ecd9f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "itensormps:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/itensormps.txt",
+      "source_sha256": "e9cd7d47a2d1e7e2e63520769615dfb5cb165f798d4e161d3034815be959f5b1",
+      "start_line": 262,
+      "end_line": 823,
+      "source_label": "docs/src/examples/DMRG.md",
+      "excerpt_sha256": "388ca13b2f8cabb440f68795231b88fd4edcc8fe472f57352db00854b95f34ae",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

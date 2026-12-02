@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-design-qualitative-sampling",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quanteda-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.txt",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 862,
+      "end_line": 1278,
+      "source_label": "man/tokens.Rd",
+      "excerpt_sha256": "ba1d5958b97cf554634c43da9fe7bacd53d32880099e39fa07b8e1a22015bd44",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.txt",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 401,
+      "end_line": 569,
+      "source_label": "man/corpus.Rd",
+      "excerpt_sha256": "dc9ea469e88ac256a0ab5bfd4789ff3bf743eeed3e8e106909caa9128837a813",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_label": "man/tar_option_set.Rd",
+      "excerpt_sha256": "e8667a24f28720a7559a8fa8d3d967bb52cb6a15d90a348cca14bb5749b32b5b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 272,
+      "end_line": 532,
+      "source_label": "man/tar_make.Rd",
+      "excerpt_sha256": "ad84efce576d8e4d98860e5a1c5946a5dc7b114f007bb4c6cc9c12d9c60dc352",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

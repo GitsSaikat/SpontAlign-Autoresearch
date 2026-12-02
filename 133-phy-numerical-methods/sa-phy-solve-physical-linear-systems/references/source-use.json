@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-solve-physical-linear-systems",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "petsc_petsc4py:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/petsc_petsc4py.txt",
+      "source_sha256": "383c538ef7fa9ec16bbaa418d3a4b9bc95608a41a4f23a15058d7dbf0f4c1028",
+      "start_line": 1447,
+      "end_line": 1549,
+      "source_label": "src/binding/petsc4py/demo/legacy/bratu2d/bratu2d.py",
+      "excerpt_sha256": "b995082b890a761b049efb66631724392ada5667ea76d910b07082f491667273",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "petsc_petsc4py:41",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/petsc_petsc4py.txt",
+      "source_sha256": "383c538ef7fa9ec16bbaa418d3a4b9bc95608a41a4f23a15058d7dbf0f4c1028",
+      "start_line": 2533,
+      "end_line": 2733,
+      "source_label": "src/binding/petsc4py/demo/legacy/petsc-examples/ksp/ex23.py",
+      "excerpt_sha256": "dd3b99b9d467c9e8797c013c438e9740658a531bcfb7022b12c91c7d96254e0d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "5805b151acd84938b97fd344eca12c78559110689e7a399cdcfd68947da1c284",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:44",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 3694,
+      "end_line": 3796,
+      "source_label": "doc/source/tutorial/examples/newton_krylov_preconditioning.py",
+      "excerpt_sha256": "a37437f01003ca81f2bc7212085dc353bec123ddc2cacedbf4c1123c485557a0",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

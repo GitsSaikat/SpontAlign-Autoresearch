@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-bind-instruments-to-study-records",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "pyvisa:2",
+      "role": "definition",
+      "use_for": "bind optical instruments to study records",
+      "source_file": "sources/photonics/pyvisa.txt",
+      "source_sha256": "8835302e00ce6e933f004f49a456b05b825f6f5968ba071f3b5b11ee25273390",
+      "start_line": 1,
+      "end_line": 157,
+      "source_label": "Resource Manager — PyVISA 1.16.3.dev20+ga5b56ab85 documentation",
+      "excerpt_sha256": "a615317bb0d813cb8585d32cb31a9516795ea43e9e0f7b02be5f4328bc6234f6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyvisa:5",
+      "role": "definition",
+      "use_for": "bind optical instruments to study records",
+      "source_file": "sources/photonics/pyvisa.txt",
+      "source_sha256": "8835302e00ce6e933f004f49a456b05b825f6f5968ba071f3b5b11ee25273390",
+      "start_line": 172,
+      "end_line": 254,
+      "source_label": "A more complex example — PyVISA 1.16.3.dev20+ga5b56ab85 documentation",
+      "excerpt_sha256": "c868b4f9d8c0c28b40a43fb99d184377a73b680d0f559bda1d28e117ed3011de",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyvisa:6",
+      "role": "definition",
+      "use_for": "bind optical instruments to study records",
+      "source_file": "sources/photonics/pyvisa.txt",
+      "source_sha256": "8835302e00ce6e933f004f49a456b05b825f6f5968ba071f3b5b11ee25273390",
+      "start_line": 363,
+      "end_line": 566,
+      "source_label": "Resources — PyVISA 1.16.3.dev20+ga5b56ab85 documentation",
+      "excerpt_sha256": "81c36dc3af9d0621b4a44a1cfbbbc8f52240d69273c45a5249d610d3e63d32e3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qcodes:3",
+      "role": "definition",
+      "use_for": "bind optical instruments to study records",
+      "source_file": "sources/photonics/qcodes.txt",
+      "source_sha256": "83df87316fc297b92ef5e2c8993d8e9ca953720dc580633a1eab046f3cc7b0c5",
+      "start_line": 563,
+      "end_line": 992,
+      "source_label": "Simple Example of ParameterWithSetpoints - QCoDeS 0.63.0.dev181 documentation",
+      "excerpt_sha256": "89d4d28b6d03d15e1c17a882398beaf1667927685d59f4103cc51a5939c5a2a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qcodes:5",
+      "role": "definition",
+      "use_for": "bind optical instruments to study records",
+      "source_file": "sources/photonics/qcodes.txt",
+      "source_sha256": "83df87316fc297b92ef5e2c8993d8e9ca953720dc580633a1eab046f3cc7b0c5",
+      "start_line": 207,
+      "end_line": 562,
+      "source_label": "A ParameterWithSetpoints Example with Dual Setpoints - QCoDeS 0.63.0.dev181 documentation",
+      "excerpt_sha256": "74bac48c15bcb8bdfe95c14cf69a26720dcbf7173368d36f1722b012bb712507",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

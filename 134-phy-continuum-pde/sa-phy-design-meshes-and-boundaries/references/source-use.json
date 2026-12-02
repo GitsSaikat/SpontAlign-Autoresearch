@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-meshes-and-boundaries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "gmsh:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/gmsh.txt",
+      "source_sha256": "ce6d58f2a9b2db6af381e2250406bddd0260552cf8b76a9971af11647b10b9cd",
+      "start_line": 5048,
+      "end_line": 6331,
+      "source_label": "doc/texinfo/opt_mesh.texi",
+      "excerpt_sha256": "cf43a255ba2e2bbc73d4dd578554c3d0f0744de6fb58806cb909d1d787192011",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gmsh:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/gmsh.txt",
+      "source_sha256": "ce6d58f2a9b2db6af381e2250406bddd0260552cf8b76a9971af11647b10b9cd",
+      "start_line": 701,
+      "end_line": 768,
+      "source_label": "examples/api/tube_boundary_layer.py",
+      "excerpt_sha256": "632eaed57d8f1438194cbd78f34da45fc6118ca0bff760ef1afe6ef59029eb56"
+    },
+    {
+      "source_id": "dolfinx:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 3559,
+      "end_line": 4370,
+      "source_label": "python/demo/demo_scattering-boundary-conditions.py",
+      "excerpt_sha256": "2c9b117878410705a50d01f630bf3b1e1588380c3fcfefc592b79ff4d46bc84b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dolfinx:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/dolfinx.txt",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 5335,
+      "end_line": 7423,
+      "source_label": "python/dolfinx/mesh.py",
+      "excerpt_sha256": "0fd52a34f5ec724c6f5e91384ce20093b83f5f4984de1460e324183c43f798b0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mfem:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mfem.txt",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 3536,
+      "end_line": 3641,
+      "source_label": "data/star.mesh",
+      "excerpt_sha256": "30ff70e4f3406f535a3d5e3154e9726bdcd9388e31986f1b8f566eb7a9608cf8"
+    },
+    {
+      "source_id": "mfem:18",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mfem.txt",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 3687,
+      "end_line": 3802,
+      "source_label": "data/periodic-hexagon.mesh",
+      "excerpt_sha256": "a70e6f660eff2af3ab126acf0d5ed26e42e53312ae427cc47f336aeef547bffa"
+    }
+  ]
+}

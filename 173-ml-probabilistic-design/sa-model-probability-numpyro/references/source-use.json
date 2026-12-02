@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-model-probability-numpyro",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "numpyro:2",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numpyro.txt",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 14016,
+      "end_line": 14761,
+      "source_label": "numpyro/primitives.py",
+      "excerpt_sha256": "f2af61a85ad4563396d403a3c2745909b3f25363a83236cc9b8820619d1728d0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpyro:5",
+      "role": "context",
+      "use_for": "Read for scientific and API context.",
+      "source_file": "sources/ml-gpu/numpyro.txt",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 1655,
+      "end_line": 1787,
+      "source_label": "docs/source/handlers.rst",
+      "excerpt_sha256": "8592e96d87e5d78927e94647d904a922d3b4642dd038d797003b415a8db2c98f"
+    },
+    {
+      "source_id": "numpyro:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numpyro.txt",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 1915,
+      "end_line": 2126,
+      "source_label": "examples/gp.py",
+      "excerpt_sha256": "8e6160ae303104aa6a012d771975a671cdd26bbac3efc36da75f69773dabb08f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpyro:12",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numpyro.txt",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 2446,
+      "end_line": 4864,
+      "source_label": "numpyro/infer/autoguide.py",
+      "excerpt_sha256": "a897e5b3147412de2b839e55dd390656229d5665c230ca7cce59aa73f840a3fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "numpyro:20",
+      "role": "context",
+      "use_for": "Read for scientific and API context.",
+      "source_file": "sources/ml-gpu/numpyro.txt",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 1873,
+      "end_line": 1914,
+      "source_label": "docs/source/diagnostics.rst",
+      "excerpt_sha256": "b9f2d9df108a195fdc9371b9be828060d486e8a9e5a624bf889ab50af4ddddef"
+    },
+    {
+      "source_id": "numpyro:42",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/numpyro.txt",
+      "source_sha256": "21589ae6d498beb698f3837d52a103094ce040532c9c1b9d1fe5a16901c6dfc2",
+      "start_line": 14762,
+      "end_line": 15676,
+      "source_label": "numpyro/util.py",
+      "excerpt_sha256": "0706970f6b24c7be63e957f5b34eafaaccc6ac116f9615a5402ac2c646734a85",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

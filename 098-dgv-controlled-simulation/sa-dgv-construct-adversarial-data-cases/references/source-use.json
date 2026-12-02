@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-construct-adversarial-data-cases",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hypothesis-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 1868,
+      "end_line": 2062,
+      "source_label": "hypothesis/src/hypothesis/stateful.py",
+      "excerpt_sha256": "892f235919fb2334eeeba7850b7ac9a1ebc295fe2dfa7480fe1bd53c19b1b318",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hypothesis-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/hypothesis.txt",
+      "source_sha256": "8010bf1984194ef4ee47787991c2b170a0b212c27f50600f9664904aeca07f2a",
+      "start_line": 780,
+      "end_line": 1241,
+      "source_label": "hypothesis/src/hypothesis/_settings.py",
+      "excerpt_sha256": "a3f5a6e5a557393edd911ac12e68da5e3d8eb779aec09dfd15094190673d4588",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simstudy-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 607,
+      "end_line": 1125,
+      "source_label": "vignettes/simstudy.Rmd",
+      "excerpt_sha256": "7f81f39cd96f36ebc15564662611656a8ec80122a8cdc9a97372ebe6ab3af2fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simstudy-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 315,
+      "end_line": 406,
+      "source_label": "man/genCorGen.Rd",
+      "excerpt_sha256": "a1f0d58ad149e0eb57ce8fa44ddf75148a66a04bab5eb4470cfdf6d5df0a57f7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jsonschema-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "source_sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "start_line": 664,
+      "end_line": 1053,
+      "source_label": "docs/referencing.rst",
+      "excerpt_sha256": "547e6e4d46eeaf0a717b847c94f0f7d0166b624bf5841d1224eef6c57f5bd4a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jsonschema-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "source_sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "start_line": 248,
+      "end_line": 654,
+      "source_label": "docs/errors.rst",
+      "excerpt_sha256": "2c53dee1979160cacd3deea473a92e3f518e164f49e8a7ad147d157eb953061f"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "status": "completed",
+  "protocol_sha256": "cd433892efa7576a7435eef6f8877bd7629786ec7d3b4c0c2981bd85c6eceda9",
+  "matrix_evaluations": 9,
+  "results": [
+    {
+      "EJ_over_h_GHz": 18.0,
+      "refinement": [
+        {
+          "charge_cutoff": 10,
+          "levels_GHz": [
+            -14.79050709284208,
+            -8.533510804733384,
+            -2.616037033464972,
+            2.9255606604530797
+          ],
+          "f01_GHz": 6.256996288108697,
+          "anharmonicity_GHz": -0.3395225168402849
+        },
+        {
+          "charge_cutoff": 15,
+          "levels_GHz": [
+            -14.790507092842127,
+            -8.533510804733528,
+            -2.616037033466865,
+            2.925560660435826
+          ],
+          "f01_GHz": 6.256996288108599,
+          "anharmonicity_GHz": -0.3395225168419369
+        },
+        {
+          "charge_cutoff": 20,
+          "levels_GHz": [
+            -14.790507092842152,
+            -8.533510804733488,
+            -2.616037033466975,
+            2.9255606604358477
+          ],
+          "f01_GHz": 6.256996288108663,
+          "anharmonicity_GHz": -0.33952251684215007
+        }
+      ],
+      "last_transition_change_GHz": 8.526512829121202e-14,
+      "convergence_passed": true,
+      "Purcell_T1_seconds": 0.00011974928313593021,
+      "Purcell_status": "within declared dispersive-ratio gate",
+      "interpretation": "Nominal reduced-model result; other loss mechanisms, process distributions and control/readout effects are not evaluated."
+    },
+    {
+      "EJ_over_h_GHz": 20.0,
+      "refinement": [
+        {
+          "charge_cutoff": 10,
+          "levels_GHz": [
+            -16.612639177854756,
+            -9.999190324349476,
+            -3.7226345764126787,
+            2.1834563859153215
+          ],
+          "f01_GHz": 6.613448853505281,
+          "anharmonicity_GHz": -0.33689310556848184
+        },
+        {
+          "charge_cutoff": 15,
+          "levels_GHz": [
+            -16.612639177854764,
+            -9.999190324350039,
+            -3.7226345764211404,
+            2.1834563858367906
+          ],
+          "f01_GHz": 6.613448853504725,
+          "anharmonicity_GHz": -0.3368931055758253
+        },
+        {
+          "charge_cutoff": 20,
+          "levels_GHz": [
+            -16.61263917785486,
+            -9.999190324349993,
+            -3.7226345764209774,
+            2.1834563858367315
+          ],
+          "f01_GHz": 6.613448853504867,
+          "anharmonicity_GHz": -0.33689310557585017
+        }
+      ],
+      "last_transition_change_GHz": 2.575717417130363e-13,
+      "convergence_passed": true,
+      "Purcell_T1_seconds": 9.064870915599185e-05,
+      "Purcell_status": "within declared dispersive-ratio gate",
+      "interpretation": "Nominal reduced-model result; other loss mechanisms, process distributions and control/readout effects are not evaluated."
+    },
+    {
+      "EJ_over_h_GHz": 22.0,
+      "refinement": [
+        {
+          "charge_cutoff": 10,
+          "levels_GHz": [
+            -18.443473606897246,
+            -11.491087351892594,
+            -4.873413146821466,
+            1.3784188384156872
+          ],
+          "f01_GHz": 6.952386255004653,
+          "anharmonicity_GHz": -0.33471204993352544
+        },
+        {
+          "charge_cutoff": 15,
+          "levels_GHz": [
+            -18.443473606897317,
+            -11.491087351894704,
+            -4.873413146853256,
+            1.3784188381165832
+          ],
+          "f01_GHz": 6.952386255002613,
+          "anharmonicity_GHz": -0.33471204996116555
+        },
+        {
+          "charge_cutoff": 20,
+          "levels_GHz": [
+            -18.443473606897292,
+            -11.491087351894857,
+            -4.873413146853292,
+            1.378418838116708
+          ],
+          "f01_GHz": 6.952386255002436,
+          "anharmonicity_GHz": -0.3347120499608707
+        }
+      ],
+      "last_transition_change_GHz": 1.7763568394002505e-13,
+      "convergence_passed": true,
+      "Purcell_T1_seconds": 6.672924390614529e-05,
+      "Purcell_status": "within declared dispersive-ratio gate",
+      "interpretation": "Nominal reduced-model result; other loss mechanisms, process distributions and control/readout effects are not evaluated."
+    }
+  ],
+  "wall_seconds": 0.007121393000488752,
+  "claim_status": "bounded simulation evidence; no discovery or measured performance claim",
+  "next_decision": "Choose a discriminating coupling/loss or process-sensitivity question, validate its physical model, then lock a separately budgeted study."
+}

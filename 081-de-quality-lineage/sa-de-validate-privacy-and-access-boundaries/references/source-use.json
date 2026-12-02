@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-validate-privacy-and-access-boundaries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "fsspec-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/fsspec.txt",
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "start_line": 21,
+      "end_line": 493,
+      "source_label": "docs/source/features.rst",
+      "excerpt_sha256": "b59581d406011b16001309a1950eccee825a3d96c14436c2f8f4c21b2a9e3a9f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqlalchemy-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/sqlalchemy.txt",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 2947,
+      "end_line": 3657,
+      "source_label": "doc/build/core/engines.rst",
+      "excerpt_sha256": "1159b610e0810362e2ae626edb3a5704368062bf6db47da449a831b27d44f54b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openlineage-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/openlineage.txt",
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "start_line": 2750,
+      "end_line": 2759,
+      "source_label": "website/docs/integrations/spark/configuration/transport.md",
+      "excerpt_sha256": "227bf09902777c6f6d6716b6dc4d449b38dfe31e87c55a3655a4572afa5c0121"
+    }
+  ]
+}

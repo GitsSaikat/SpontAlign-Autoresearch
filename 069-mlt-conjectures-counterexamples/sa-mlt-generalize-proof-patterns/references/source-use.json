@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-generalize-proof-patterns",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lean-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/lean.txt",
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "start_line": 8017,
+      "end_line": 9104,
+      "source_label": "https://lean-lang.org/theorem_proving_in_lean4/Type-Classes/",
+      "excerpt_sha256": "a603c84c111fbaa2a990184341dccd192303bd2efc7dede90504f1d9503a9a89",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "leansearchclient-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/leansearchclient.txt",
+      "source_sha256": "decbb6faa2c5d2cf3e29392855c6e59cadd39c8c451916c9ce7579f2d1a033f7",
+      "start_line": 27,
+      "end_line": 129,
+      "source_label": "README.md",
+      "excerpt_sha256": "6c00e4abf8e90d2e36f4673195e74e9a9bd94053eea1f207503d2bf1069dbd49",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 6636,
+      "end_line": 7444,
+      "source_label": "Mathlib/Analysis/Normed/Module/Basic.lean",
+      "excerpt_sha256": "1154d88943e26d08ca891dd3f63fedbe4bd645cb9f0b9845b94fa01dbd2aa8ea",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

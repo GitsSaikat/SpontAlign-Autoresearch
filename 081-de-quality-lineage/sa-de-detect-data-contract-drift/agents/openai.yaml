@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detect data and contract drift"
+  short_description: "Detect data and contract drift"
+  default_prompt: "Use $sa-de-detect-data-contract-drift to distinguish source semantic changes from expected variation and pipeline faults."

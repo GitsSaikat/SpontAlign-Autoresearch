@@ -1,0 +1,59 @@
+{
+  "source_pins": {
+    "harvesters": {
+      "requested_url": "https://harvesters.readthedocs.io/en/latest/",
+      "resolved_url": "https://harvesters.readthedocs.io/en/latest/",
+      "scope": "https://harvesters.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:22.692558+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "pylablib": {
+      "requested_url": "https://pylablib.readthedocs.io/en/latest/",
+      "resolved_url": "https://pylablib.readthedocs.io/en/latest/",
+      "scope": "https://pylablib.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:19.213257+00:00",
+      "reported_versions": [
+        "1.4.5"
+      ]
+    }
+  },
+  "rights_references": {
+    "harvesters": [],
+    "pylablib": []
+  },
+  "selected_sources": [
+    {
+      "id": "pylablib:8",
+      "url": "https://pylablib.readthedocs.io/en/latest/devices/cameras_basics.html",
+      "original_sha256": "050bd573fb1c3b4ede8d8aacb2743dc65367a25b2fdb1177426ff1dac26c30cb"
+    },
+    {
+      "id": "pylablib:5",
+      "url": "https://pylablib.readthedocs.io/en/latest/devices/Andor.html",
+      "original_sha256": "7d8c0c063b4b24f1ed5780c847321027f80770d4d869e08b2bbc7b5ac92d6115"
+    },
+    {
+      "id": "pylablib:4",
+      "url": "https://pylablib.readthedocs.io/en/latest/devices/stages_root.html",
+      "original_sha256": "793044a9db598232c95938519c4fedb851c80f8fb70b91d28ab7125f760b94fb"
+    },
+    {
+      "id": "harvesters:2",
+      "url": "https://harvesters.readthedocs.io/en/latest/reference/harvester_core.html",
+      "original_sha256": "b00cb1b311b6d85040abdc3439236f3a3c9084f0438f2ed11b66f3e4da237e43"
+    },
+    {
+      "id": "harvesters:3",
+      "url": "https://harvesters.readthedocs.io/en/latest/TUTORIAL.html",
+      "original_sha256": "31d599b3e0e248bde3d14a29c25d0bf31da82c68bee718d70876e6cb28afd2b4"
+    }
+  ]
+}

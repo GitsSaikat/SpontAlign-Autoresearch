@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-data-quality-checks",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandera-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 21,
+      "end_line": 335,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "7b4b272a44bc2a06f363a8c2abfd498194eb239f506a3e86e9a6364df1e6e89b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "great_expectations-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/great_expectations.txt",
+      "source_sha256": "777096f3370085aefe5de5dd1815b1c80c321b2bdbed0048ee78e13e175473e0",
+      "start_line": 486,
+      "end_line": 666,
+      "source_label": "great_expectations/core/expectation_validation_result.py",
+      "excerpt_sha256": "7466252abee27e10d33a5f4a9ca37af9425bc569097141ed94987416833d2194",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dagster-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 21,
+      "end_line": 73,
+      "source_label": "docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+      "excerpt_sha256": "e9cf82631ad84caa71eda9cc7bfe2149b4303c7d7af2e95790822d4e5bd23dd3"
+    }
+  ]
+}

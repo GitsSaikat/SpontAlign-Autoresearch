@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-generate-research-directions",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "femwell:4",
+      "role": "definition",
+      "use_for": "generate optical research directions",
+      "source_file": "sources/photonics/femwell.txt",
+      "source_sha256": "1da877525f8ad14b6626295a32e49082af6d036765a71f9ff7822f7e54b1f6c0",
+      "start_line": 516,
+      "end_line": 657,
+      "source_label": "Dispersion — Femwell",
+      "excerpt_sha256": "fd43087019a2f648be6cb57f52d8f82a7958f095d28d0fb54cb51a0937a74a79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep:5",
+      "role": "definition",
+      "use_for": "generate optical research directions",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 349,
+      "end_line": 741,
+      "source_label": "Tutorial/Resonant Modes and Transmission in a Waveguide Cavity - MEEP Documentation",
+      "excerpt_sha256": "19829eca3197907f2b67ea080ffc3e2cb0bbf4442d859531d0fd6b980e377ca9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "torchoptics:7",
+      "role": "definition",
+      "use_for": "generate optical research directions",
+      "source_file": "sources/photonics/torchoptics.txt",
+      "source_sha256": "cfd1329b9d0355bc20e9aee2d3bf2eb6dc04f6b84f749be5e7035fd1385c0910",
+      "start_line": 25,
+      "end_line": 190,
+      "source_label": "Shaping Fields Using Phase-Only Modulators — TorchOptics",
+      "excerpt_sha256": "45b72fcda745227925a11b223f431f36024c07b275ff14c4774a4e65b630c444",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:1",
+      "role": "definition",
+      "use_for": "generate optical research directions",
+      "source_file": "sources/photonics/refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "start_line": 24,
+      "end_line": 91,
+      "source_label": "Aspnes.yml",
+      "excerpt_sha256": "05815a81e6d778c60274952aafbdb4a67edb02f1ff7512071c22a004f765c432",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

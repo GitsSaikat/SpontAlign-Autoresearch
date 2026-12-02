@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-study-chemical-interfaces",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ase:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 2038,
+      "end_line": 2463,
+      "source_label": "doc/ase/constraints.rst",
+      "excerpt_sha256": "2c43d71eb235f1273c59b4b9b6c1272a767addc324ba93d5bde1c2315b5078f1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 7647,
+      "end_line": 7688,
+      "source_label": "ase/gui/constraints.py",
+      "excerpt_sha256": "0c8eaaf51db433991e4fc315f5e63e405ad5be56c40a1aea3eef4a241c7143c2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 879,
+      "end_line": 1251,
+      "source_label": "src/pymatgen/analysis/interfaces/zsl.py",
+      "excerpt_sha256": "6efa84b7ab4deaa3d6b70181617ab76722176f3bbabf753810412819012ced38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatgen:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pymatgen.txt",
+      "source_sha256": "4f88b26c31a2dd132e5ada6dce6ac90067dbbb5e8952bde3201842d846d6052f",
+      "start_line": 746,
+      "end_line": 878,
+      "source_label": "src/pymatgen/cli/pmg_structure.py",
+      "excerpt_sha256": "28685284fab3d8683f15bf9c070a0d9a943a0772d119bd0dc622f2cd1691eb05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cp2k:21",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cp2k.txt",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 1075,
+      "end_line": 1607,
+      "source_label": "docs/methods/optimization/geometry_and_cell_opt.md",
+      "excerpt_sha256": "8cb9ce569fc1657d57a87563d8afa763c5a435a64aa0fe2de49dcfd54d6a2b22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cp2k:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cp2k.txt",
+      "source_sha256": "57ef142ef8372cb217457bb24407286b92f50e412372afe8c35717d7ac26f16e",
+      "start_line": 7367,
+      "end_line": 7556,
+      "source_label": "docs/getting-started/foreword-and-faq.md",
+      "excerpt_sha256": "65b6501291d35e97784ec9f8d0992979fab7fcb119991bceb857c11d5967b120",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

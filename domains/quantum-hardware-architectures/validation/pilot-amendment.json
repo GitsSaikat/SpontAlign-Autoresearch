@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-11-03T22:24:39.451505+00:00",
+  "original": "work/qha_transmon_pilot",
+  "observation": "At a 7 GHz resonator all three designs passed basis refinement but violated |g/Delta|<=0.1; Purcell numbers were correctly withheld.",
+  "change_before_new_run": "Use a 9 GHz reference resonator to study the intended dispersive regime. Preserve the 7 GHz records and expose both values in the script interface.",
+  "scope": "Prospective diagnostic model revision, not independent confirmation, fitted loss calibration or a discovered optimum.",
+  "planned_new_output": "work/qha_transmon_pilot_valid_regime",
+  "total_pilot_matrix_evaluations_across_both_runs": 18
+}

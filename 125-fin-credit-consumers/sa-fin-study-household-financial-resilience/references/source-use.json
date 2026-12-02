@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-study-household-financial-resilience",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "hark:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 1888,
+      "end_line": 1985,
+      "source_label": "examples/Calibration/Income_calibrations.ipynb",
+      "excerpt_sha256": "4c6dfcb0ba9a5276ce61ecd491bcd8cdaf92c23312fb314bec20df153e83ce4c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 2026,
+      "end_line": 2803,
+      "source_label": "HARK/Calibration/Income/IncomeTools.py",
+      "excerpt_sha256": "48347dc652609ead91f04cb8fd2aad2eca78d1ebd5f1f3c5a846db5f831b7341",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lifelines:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 127,
+      "end_line": 176,
+      "source_label": "examples/left_censoring_experiments.py",
+      "excerpt_sha256": "14e1d61ec7314b7552fb28c83d47ddf92a61ca01ed38f6a32f6bf4c7421b82b7"
+    },
+    {
+      "source_id": "lifelines:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 189,
+      "end_line": 315,
+      "source_label": "examples/Solving a mixture of exponentials and binning using interval censoring.ipynb",
+      "excerpt_sha256": "8e9ac8ce2ba775823bc6644a9c65252a31c353740280d5bf8dfa501ad64cb141",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 1842,
+      "end_line": 2342,
+      "source_label": "examples/python/robust_models_1.py",
+      "excerpt_sha256": "542d7666bbfa98f07c21dc58c60e020eb52ce2137e1d2418708a38059d279728",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:42",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 11652,
+      "end_line": 12078,
+      "source_label": "examples/incomplete/wls_extended.py",
+      "excerpt_sha256": "89e3b932070fa3c1290c9ba824609b58ac2b46fae021e9c0697fbe29d2f3d653",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

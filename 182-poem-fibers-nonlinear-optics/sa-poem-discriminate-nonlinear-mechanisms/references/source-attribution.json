@@ -1,0 +1,68 @@
+{
+  "source_pins": {
+    "gnlse_python": {
+      "requested_url": "https://gnlse.readthedocs.io/en/latest/",
+      "resolved_url": "https://gnlse.readthedocs.io/en/latest/",
+      "scope": "https://gnlse.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:52.295020+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "luna_jl": {
+      "requested_url": "https://lupo-lab.com/Luna.jl/stable/",
+      "resolved_url": "https://lupo-lab.com/Luna.jl/stable/",
+      "scope": "https://lupo-lab.com/Luna.jl/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:45.529676+00:00",
+      "reported_versions": []
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "gnlse_python": [
+      "https://choosealicense.com/licenses/mit/"
+    ],
+    "luna_jl": [],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:2",
+      "url": "https://meep.readthedocs.io/en/stable/Units_and_Nonlinearity/",
+      "original_sha256": "8f06de26b6c018497c263b0469c4f82e52da7805fa6b6b30812710cf902d3c05"
+    },
+    {
+      "id": "luna_jl:2",
+      "url": "https://lupo-lab.com/Luna.jl/stable/model/nonlinear_responses.html",
+      "original_sha256": "35678101848ff96caf9db6beb6fa40dedc8ca0a4b979396ec9ac0266c0b4583a"
+    },
+    {
+      "id": "luna_jl:8",
+      "url": "https://lupo-lab.com/Luna.jl/stable/modules/Nonlinear.html",
+      "original_sha256": "1ed56ae0c418506f62e876939b4e23c4a577eb89fb7cd55177b48ddd24a61523"
+    },
+    {
+      "id": "gnlse_python:4",
+      "url": "https://gnlse.readthedocs.io/en/latest/examples/example_dispersive_wave.html",
+      "original_sha256": "fd534b80673978227c52c248587fe8b66faf966148f72cb27b347a4dc85e8ff6"
+    }
+  ]
+}

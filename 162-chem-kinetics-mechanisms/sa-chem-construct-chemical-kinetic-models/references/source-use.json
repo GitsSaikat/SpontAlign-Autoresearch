@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-construct-chemical-kinetic-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cantera:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 496,
+      "end_line": 1424,
+      "source_label": "doc/sphinx/yaml/reactions.md",
+      "excerpt_sha256": "7a7b55d77467432ba74f0bbd6f7f3bde32e6625b0537d828ca1a744f3b7ec285",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cantera:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 1512,
+      "end_line": 1700,
+      "source_label": "samples/python/kinetics/custom_reactions.py",
+      "excerpt_sha256": "b82a6607226b4cbf3b5afc4b0ec15bc7954db9be06b65076b238a24b6299768f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rmg_py:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rmg_py.txt",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 38770,
+      "end_line": 40694,
+      "source_label": "rmgpy/reaction.py",
+      "excerpt_sha256": "b694f3b4bbf28924f4d612489b479afce66fd0850f01066616c991a70fe17c81",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rmg_py:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rmg_py.txt",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 42598,
+      "end_line": 45705,
+      "source_label": "rmgpy/data/thermo.py",
+      "excerpt_sha256": "e1cecfbecb12909b0425b7e72d5221a433730e114c9e5eef6099116db3256323",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-study-bank-funding-and-liquidity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "6e03776c6e5407cb292fe8d1deed138fc6522f7da8735700c5da911f201d4f8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:45",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 45398,
+      "end_line": 45414,
+      "source_label": "Docs/UserGuide/examples/mpl_nocollateral_epe.pdf",
+      "excerpt_sha256": "311284d1a8f6b35965a8cc45b9f1496d8e0e4c475e0924aca76d45af56829acf"
+    },
+    {
+      "source_id": "ecb_stress:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 4834,
+      "end_line": 5452,
+      "source_label": "/activities/srep/2025/html/ssm.srep202511_supervisorymethodology2025.en.html",
+      "excerpt_sha256": "75af30a8fdd689d46a4cd37e981763b92aa260737d3110acc159edcc06a6f1f9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ecb_stress:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 6056,
+      "end_line": 6738,
+      "source_label": "/ecb/pub/pdf/ssm.Report_2025_CCR-ES_202508.en.pdf",
+      "excerpt_sha256": "25ce8ab8ed35eb8d0088f70d32980583ea603ee477d64eb467a9bb2cee5e34c4"
+    },
+    {
+      "source_id": "dynare:1",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/dynare.txt",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 21,
+      "end_line": 244,
+      "source_label": "/manual/",
+      "excerpt_sha256": "528297f35a9ec7ef2e6cce3d97a0562cb9aa1e832920a59de328653f036cae14",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dynare:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/dynare.txt",
+      "source_sha256": "85aedd1d175ae4da00425e9bfa1af47c1139aacbbddb7b06cc3bf91c6fce17a8",
+      "start_line": 257,
+      "end_line": 17362,
+      "source_label": "/manual/the-model-file.html",
+      "excerpt_sha256": "53bb0fcdf4a8d46593212681f07e81585849510df6f2cf0ccbe5f7255d712fb8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

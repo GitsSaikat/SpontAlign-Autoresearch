@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-lock-data-study",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dask-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/dask.txt",
+      "source_sha256": "2f56dddab3f201f22dd1142f79f643c3589c088a17a271d896b7e689576803d2",
+      "start_line": 21,
+      "end_line": 395,
+      "source_label": "docs/source/best-practices.rst",
+      "excerpt_sha256": "41d78ef295d63e8523fe793ef8d8b5fb86b4e8e4b78bb834f92c547e4e923f3a"
+    },
+    {
+      "source_id": "dagster-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 240,
+      "end_line": 377,
+      "source_label": "docs/docs/examples/best-practices/partition-backfill-strategies.md",
+      "excerpt_sha256": "51aad5b8b3123f86e479a162496f020d2ceba3072557df5680b8d6af162d3b6c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 1294,
+      "end_line": 2167,
+      "source_label": "docs/source/dataframe_schemas.md",
+      "excerpt_sha256": "d201e341f3d858747cc574325e362166c565387bae5d8a1bebf2dde003d21686",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

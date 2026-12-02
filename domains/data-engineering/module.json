@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "name": "data-engineering",
+  "version": "1.0.0",
+  "entry_skill": "sa-de-lead-discovery",
+  "skills": 60,
+  "categories": [
+    {
+      "path": "073-de-research-design",
+      "title": "Research questions, data strategy, and study design",
+      "skills": [
+        "sa-de-lead-discovery",
+        "sa-de-form-data-hypotheses",
+        "sa-de-specify-data-contracts",
+        "sa-de-audit-source-coverage",
+        "sa-de-lock-data-study",
+        "sa-de-select-minimal-data-stack"
+      ]
+    },
+    {
+      "path": "074-de-ingestion",
+      "title": "Source acquisition and incremental ingestion",
+      "skills": [
+        "sa-de-profile-source-interfaces",
+        "sa-de-ingest-paginated-apis",
+        "sa-de-design-incremental-loads",
+        "sa-de-extract-consistent-databases",
+        "sa-de-ingest-files-and-objects",
+        "sa-de-reconcile-source-changes"
+      ]
+    },
+    {
+      "path": "075-de-schema-semantics",
+      "title": "Schemas, identity, time, and data semantics",
+      "skills": [
+        "sa-de-design-identity-and-grain",
+        "sa-de-validate-types-and-nulls",
+        "sa-de-normalize-time-semantics",
+        "sa-de-harmonize-units-and-categories",
+        "sa-de-manage-schema-evolution",
+        "sa-de-prevent-research-data-leakage"
+      ]
+    },
+    {
+      "path": "076-de-transformations",
+      "title": "Transformations, SQL, and analytical models",
+      "skills": [
+        "sa-de-build-dataframe-transformations",
+        "sa-de-audit-join-cardinality",
+        "sa-de-design-sql-analytical-models",
+        "sa-de-validate-sql-dialect-transfers",
+        "sa-de-build-incremental-models",
+        "sa-de-validate-aggregations-and-windows"
+      ]
+    },
+    {
+      "path": "077-de-storage-snapshots",
+      "title": "Storage, table evolution, and reproducible snapshots",
+      "skills": [
+        "sa-de-design-columnar-layouts",
+        "sa-de-freeze-research-snapshots",
+        "sa-de-manage-iceberg-tables",
+        "sa-de-manage-delta-tables",
+        "sa-de-publish-datasets-atomically",
+        "sa-de-study-retention-and-replay"
+      ]
+    },
+    {
+      "path": "078-de-orchestration-recovery",
+      "title": "Orchestration, backfills, and failure recovery",
+      "skills": [
+        "sa-de-design-recoverable-workflows",
+        "sa-de-make-tasks-replay-safe",
+        "sa-de-plan-partitions-and-backfills",
+        "sa-de-manage-pipeline-state",
+        "sa-de-coordinate-transactions-and-concurrency",
+        "sa-de-recover-failed-data-runs"
+      ]
+    },
+    {
+      "path": "079-de-distributed-performance",
+      "title": "Distributed execution and performance studies",
+      "skills": [
+        "sa-de-choose-execution-strategy",
+        "sa-de-analyze-query-plans",
+        "sa-de-control-partitions-and-skew",
+        "sa-de-control-memory-and-spill",
+        "sa-de-benchmark-data-systems",
+        "sa-de-study-data-system-scalability"
+      ]
+    },
+    {
+      "path": "080-de-streaming",
+      "title": "Streaming, event time, and delivery semantics",
+      "skills": [
+        "sa-de-specify-event-streams",
+        "sa-de-design-event-time-windows",
+        "sa-de-manage-kafka-offsets",
+        "sa-de-design-stateful-streaming",
+        "sa-de-verify-delivery-semantics",
+        "sa-de-reconcile-batch-and-stream"
+      ]
+    },
+    {
+      "path": "081-de-quality-lineage",
+      "title": "Data quality, lineage, and evidence integrity",
+      "skills": [
+        "sa-de-design-data-quality-checks",
+        "sa-de-audit-missingness-and-selection",
+        "sa-de-detect-data-contract-drift",
+        "sa-de-record-research-lineage",
+        "sa-de-audit-dataset-provenance",
+        "sa-de-validate-privacy-and-access-boundaries"
+      ]
+    },
+    {
+      "path": "082-de-validation-discovery",
+      "title": "Independent validation and discovery synthesis",
+      "skills": [
+        "sa-de-verify-independent-data-references",
+        "sa-de-run-metamorphic-data-tests",
+        "sa-de-inject-data-pipeline-failures",
+        "sa-de-reproduce-data-studies",
+        "sa-de-confirm-data-discoveries",
+        "sa-de-synthesize-data-discoveries"
+      ]
+    }
+  ],
+  "source_manifest": "sources/data-engineering/manifest.json",
+  "supported_operation_policy": "Select operations from the bundled task references and verify a tiny case before the study."
+}

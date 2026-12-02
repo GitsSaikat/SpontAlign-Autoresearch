@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-audit-biological-source-support",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mudata:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mudata.txt",
+      "source_sha256": "1a2967e3d081b5e389dd8873502b524844e8d7d8caa9389ac80193275065f04c",
+      "start_line": 300,
+      "end_line": 445,
+      "source_label": "README.md",
+      "excerpt_sha256": "d59c8a0977a53c6fee6833dfd1793f04fa32ce921e5a8bb61724beef34d7565c"
+    },
+    {
+      "source_id": "tskit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 37,
+      "end_line": 972,
+      "source_label": "docs/metadata.md",
+      "excerpt_sha256": "1826e12449c630a2ed929f8e93147c4465a2f87ecd2c1e155be29e3431584968",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tskit:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/tskit.txt",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 973,
+      "end_line": 1198,
+      "source_label": "python/tskit/metadata_schema.schema.json",
+      "excerpt_sha256": "eaa98b9575fd82cf185e492b3e654571715fbafc864fa87fc89eb0530653c5d8"
+    },
+    {
+      "source_id": "cyvcf2:2",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cyvcf2.txt",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 266,
+      "end_line": 493,
+      "source_label": "README.md",
+      "excerpt_sha256": "dfd0046b109ad3dfb618d1dc62951ca004d122c9bd1c598197ca09c15a952782",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cyvcf2:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/cyvcf2.txt",
+      "source_sha256": "897c980dfa45a7c038e0ddf09d5a0b5a0c3f02f6d13d5294d1e8ced735099faf",
+      "start_line": 147,
+      "end_line": 265,
+      "source_label": "cyvcf2/tests/test_writer.py",
+      "excerpt_sha256": "cf247b7c6567addef778f1ac067241e21f5e96dbd9053e4670941446fecb1841",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

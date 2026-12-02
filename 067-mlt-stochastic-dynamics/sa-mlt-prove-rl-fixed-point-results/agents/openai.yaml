@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove reinforcement-learning fixed-point results"
+  short_description: "Prove reinforcement-learning fixed-point results"
+  default_prompt: "Use $sa-mlt-prove-rl-fixed-point-results to derive Bellman and iteration guarantees under a specified MDP and norm."

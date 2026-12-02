@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distribute training with Accelerate"
+  short_description: "Distribute training with Accelerate"
+  default_prompt: "Use $sa-distribute-accelerate to Adapt a PyTorch training workflow using Hugging Face Accelerate."

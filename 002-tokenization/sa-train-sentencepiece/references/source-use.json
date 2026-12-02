@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-sentencepiece",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "algorithms.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "2a997f68d9a365510efa6c671862dc59aa44a3e9aa5cf6de05297540ba0adb1c"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "f4f1deddff2b48b6c1cf3d8821f0fa0a1ba10a325c350f936ff74cc04d4091e8"
+    },
+    {
+      "resource": "training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "168d2b9fcabf3a11d0980d6fa83bbea39a2b32effce76f97e1987e792d83b8b8"
+    }
+  ]
+}

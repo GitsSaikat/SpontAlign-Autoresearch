@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-verify-backtest-accounting",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "backtesting_py:7",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 1539,
+      "end_line": 1772,
+      "url": "https://github.com/kernc/backtesting.py/blob/ca2e2611621e472542ba90f7243a1fa06a7d7108/doc/examples/Quick%20Start%20User%20Guide.py",
+      "file": "backtesting_py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "backtesting_py:8",
+      "source_sha256": "3e8c22219e78cd8e214ac61616276ea99faae3aec7b9bb0edbd665826d2ce020",
+      "start_line": 1785,
+      "end_line": 2184,
+      "url": "https://github.com/kernc/backtesting.py/blob/ca2e2611621e472542ba90f7243a1fa06a7d7108/doc/examples/Quick%20Start%20User%20Guide.ipynb",
+      "file": "backtesting_py.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "backtrader:20",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 4535,
+      "end_line": 4649,
+      "url": "https://github.com/backtrader/backtrader-docs/blob/e20cea18b88e1693b65e408f8778cc076ab21a67/docs/commission-schemes/strategy-with-commission.py",
+      "file": "backtrader.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "backtrader:16",
+      "source_sha256": "28878d2708875d4a1b446eaa1958f10e41a410acc627789abc91c6082c46b5fa",
+      "start_line": 3794,
+      "end_line": 4075,
+      "url": "https://github.com/backtrader/backtrader-docs/blob/e20cea18b88e1693b65e408f8778cc076ab21a67/docs/order_target/order_target.rst",
+      "file": "backtrader.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "vectorbt:11",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 4761,
+      "end_line": 5178,
+      "url": "https://github.com/polakowo/vectorbt/blob/c923f74c9e4d1e07e626ae9002f7382cd8264833/vectorbt/portfolio/orders.py",
+      "file": "vectorbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "vectorbt:2",
+      "source_sha256": "872b865638184853cf39529312d82cbeeba37f38c9936bcaa7f5de391c07b0bb",
+      "start_line": 249,
+      "end_line": 657,
+      "url": "https://github.com/polakowo/vectorbt/blob/c923f74c9e4d1e07e626ae9002f7382cd8264833/README.md",
+      "file": "vectorbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

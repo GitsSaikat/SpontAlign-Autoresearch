@@ -1,0 +1,1408 @@
+{
+  "sa-orchestrate-research": {
+    "path": "000-autoresearch-skill/sa-orchestrate-research",
+    "sha256": "a701f221eb67a3590b2f386e8f04a78ada40c37629949b0d4d1904c32ee82a86",
+    "aliases": [
+      "000-autoresearch-skill",
+      "autoresearch"
+    ]
+  },
+  "sa-train-litgpt": {
+    "path": "001-model-architecture/sa-train-litgpt",
+    "sha256": "df3bbc0eb186552d5b18192accdfa9037782500dd2ed41a5dd9bb74d1f0eee48",
+    "aliases": [
+      "001-model-architecture/litgpt",
+      "implementing-llms-litgpt",
+      "litgpt"
+    ]
+  },
+  "sa-build-mamba": {
+    "path": "001-model-architecture/sa-build-mamba",
+    "sha256": "efd3e7be6d08cee9987496092b857b245166ec495d3093c6e0863020cf41cedf",
+    "aliases": [
+      "001-model-architecture/mamba",
+      "mamba",
+      "mamba-architecture"
+    ]
+  },
+  "sa-experiment-nanogpt": {
+    "path": "001-model-architecture/sa-experiment-nanogpt",
+    "sha256": "02e955e16bffcce213cdc49fd93416bb04a241da0eda1db888abde2083b417a2",
+    "aliases": [
+      "001-model-architecture/nanogpt",
+      "nanogpt"
+    ]
+  },
+  "sa-build-rwkv": {
+    "path": "001-model-architecture/sa-build-rwkv",
+    "sha256": "249c6800cf8aee6a36e4461d4f981c537d07b423756ceaaa78c7fe593da5311d",
+    "aliases": [
+      "001-model-architecture/rwkv",
+      "rwkv",
+      "rwkv-architecture"
+    ]
+  },
+  "sa-pretrain-torchtitan": {
+    "path": "001-model-architecture/sa-pretrain-torchtitan",
+    "sha256": "7c89fb3ed87cc03dd2b8c5a1cb9c6e07d44d4f62d5edee88f13c600f7486836f",
+    "aliases": [
+      "001-model-architecture/torchtitan",
+      "distributed-llm-pretraining-torchtitan",
+      "torchtitan"
+    ]
+  },
+  "sa-train-hf-tokenizer": {
+    "path": "002-tokenization/sa-train-hf-tokenizer",
+    "sha256": "625ffa95834fc0382a4c50cb8e54ef449c36a66166aa59013dfe27aa5a684575",
+    "aliases": [
+      "002-tokenization/huggingface-tokenizers",
+      "huggingface-tokenizers"
+    ]
+  },
+  "sa-train-sentencepiece": {
+    "path": "002-tokenization/sa-train-sentencepiece",
+    "sha256": "40dcf17f2272f16bc3c058760c36e17cf16674ed87d4d2729d9ec9d8da6af884",
+    "aliases": [
+      "002-tokenization/sentencepiece",
+      "sentencepiece"
+    ]
+  },
+  "sa-finetune-axolotl": {
+    "path": "003-fine-tuning/sa-finetune-axolotl",
+    "sha256": "f826ccd7f831f23d42e0fc101507c31c51081bcb0167b24c4fab006fc32d5d42",
+    "aliases": [
+      "003-fine-tuning/axolotl",
+      "axolotl"
+    ]
+  },
+  "sa-finetune-llamafactory": {
+    "path": "003-fine-tuning/sa-finetune-llamafactory",
+    "sha256": "a144c80f6b282cef9acd852f69478df06887825043ff5b5511bea18ab4f85e1b",
+    "aliases": [
+      "003-fine-tuning/llama-factory",
+      "llama-factory"
+    ]
+  },
+  "sa-adapt-model-peft": {
+    "path": "003-fine-tuning/sa-adapt-model-peft",
+    "sha256": "bdf5504f4f07276109967d0a19eaded378cd781a531a8fb0c76ca02609477e0b",
+    "aliases": [
+      "003-fine-tuning/peft",
+      "peft",
+      "peft-fine-tuning"
+    ]
+  },
+  "sa-finetune-unsloth": {
+    "path": "003-fine-tuning/sa-finetune-unsloth",
+    "sha256": "0a07cfff9d6ab719bbc3227820e9262f27670eee8db8306d443aab1943cc09cf",
+    "aliases": [
+      "003-fine-tuning/unsloth",
+      "unsloth"
+    ]
+  },
+  "sa-trace-model-nnsight": {
+    "path": "004-mechanistic-interpretability/sa-trace-model-nnsight",
+    "sha256": "910e84925ae09ab460c096222c165825312a2656656fad99279bc5dae2013e2e",
+    "aliases": [
+      "004-mechanistic-interpretability/nnsight",
+      "nnsight",
+      "nnsight-remote-interpretability"
+    ]
+  },
+  "sa-intervene-pyvene": {
+    "path": "004-mechanistic-interpretability/sa-intervene-pyvene",
+    "sha256": "2db549299ba1a08ed9ff9e4bd96e1cdc14972438dd50cfa8ef78b558cf2279ab",
+    "aliases": [
+      "004-mechanistic-interpretability/pyvene",
+      "pyvene",
+      "pyvene-interventions"
+    ]
+  },
+  "sa-analyze-sparse-features": {
+    "path": "004-mechanistic-interpretability/sa-analyze-sparse-features",
+    "sha256": "2663566906d4687fd53412451eec46ceaaa13ab9fb9f1fa4dcc8ef79f61523b2",
+    "aliases": [
+      "004-mechanistic-interpretability/saelens",
+      "saelens",
+      "sparse-autoencoder-training"
+    ]
+  },
+  "sa-inspect-transformerlens": {
+    "path": "004-mechanistic-interpretability/sa-inspect-transformerlens",
+    "sha256": "da7e920faf771155afeee188a853e8fdbe1dc7d5473e2704c8126ea83f135027",
+    "aliases": [
+      "004-mechanistic-interpretability/transformer-lens",
+      "transformer-lens",
+      "transformer-lens-interpretability"
+    ]
+  },
+  "sa-curate-nemo": {
+    "path": "005-data-processing/sa-curate-nemo",
+    "sha256": "fe17cdcfc32d22bec67449205672be2c6f2a09ea11a52de9a0d1d27030e36e7b",
+    "aliases": [
+      "005-data-processing/nemo-curator",
+      "nemo-curator"
+    ]
+  },
+  "sa-process-ray-data": {
+    "path": "005-data-processing/sa-process-ray-data",
+    "sha256": "ba7143d522c1c2056f33d95a3e340620abbde64db44bd663b1a02c8b377d4a69",
+    "aliases": [
+      "005-data-processing/ray-data",
+      "ray-data"
+    ]
+  },
+  "sa-train-grpo": {
+    "path": "006-post-training/sa-train-grpo",
+    "sha256": "af9f12d6240641d1ddad7b833d831b657e3fbd6b460d5c949956f609a5e371ed",
+    "aliases": [
+      "006-post-training/grpo-rl-training",
+      "grpo-rl-training"
+    ]
+  },
+  "sa-train-miles": {
+    "path": "006-post-training/sa-train-miles",
+    "sha256": "71156d93026c21b9a28ef513e0ae359e6ebf1fcf0a1ea2ff25da4833ed201dd3",
+    "aliases": [
+      "006-post-training/miles",
+      "miles",
+      "miles-rl-training"
+    ]
+  },
+  "sa-train-openrlhf": {
+    "path": "006-post-training/sa-train-openrlhf",
+    "sha256": "ddae2c262faeed2a2a443e1d14125cf98ea56a96859703feddc4c23ef6e8f67c",
+    "aliases": [
+      "006-post-training/openrlhf",
+      "openrlhf",
+      "openrlhf-training"
+    ]
+  },
+  "sa-train-simpo": {
+    "path": "006-post-training/sa-train-simpo",
+    "sha256": "b4acaf7b801670c2297dd66e24bbfd0e2d64495d9fb76edc0b763701fc766c02",
+    "aliases": [
+      "006-post-training/simpo",
+      "simpo",
+      "simpo-training"
+    ]
+  },
+  "sa-train-slime": {
+    "path": "006-post-training/sa-train-slime",
+    "sha256": "defc047f8dc24e712a4f516bbb31628c2c2252017d1a4053b2b40c54a4da00cf",
+    "aliases": [
+      "006-post-training/slime",
+      "slime",
+      "slime-rl-training"
+    ]
+  },
+  "sa-train-torchforge": {
+    "path": "006-post-training/sa-train-torchforge",
+    "sha256": "fb479b74c2f21ad903dc9a6718ffc8eec1fb07db6f0d1055b9a0bf74505fa188",
+    "aliases": [
+      "006-post-training/torchforge",
+      "torchforge",
+      "torchforge-rl-training"
+    ]
+  },
+  "sa-train-trl": {
+    "path": "006-post-training/sa-train-trl",
+    "sha256": "a1963a1b5f26b8adc126bc0495cac58e05d515b681fe447f4d1f2ed8cc2a596f",
+    "aliases": [
+      "006-post-training/trl-fine-tuning",
+      "fine-tuning-with-trl",
+      "trl-fine-tuning"
+    ]
+  },
+  "sa-train-verl": {
+    "path": "006-post-training/sa-train-verl",
+    "sha256": "aaeaf4f4364a0ae9e4808c289242378d452f7130ceb3d2de6130c84afab65091",
+    "aliases": [
+      "006-post-training/verl",
+      "verl",
+      "verl-rl-training"
+    ]
+  },
+  "sa-design-constitutional-feedback": {
+    "path": "007-safety-alignment/sa-design-constitutional-feedback",
+    "sha256": "3a02c9825bb4d19a0475c399f3690fc6c900f63756a0ca799ece13ac30be9b64",
+    "aliases": [
+      "007-safety-alignment/constitutional-ai",
+      "constitutional-ai"
+    ]
+  },
+  "sa-evaluate-llamaguard": {
+    "path": "007-safety-alignment/sa-evaluate-llamaguard",
+    "sha256": "07f6c8653cb955d0bca6cbe8b66f50d943e0343265ef4100407217c526957550",
+    "aliases": [
+      "007-safety-alignment/llamaguard",
+      "llamaguard"
+    ]
+  },
+  "sa-configure-nemo-rails": {
+    "path": "007-safety-alignment/sa-configure-nemo-rails",
+    "sha256": "b28ee71784f9f6fdfae1cc6bd4f7fe479c3c700486cb024337e15a5d142234e0",
+    "aliases": [
+      "007-safety-alignment/nemo-guardrails",
+      "nemo-guardrails"
+    ]
+  },
+  "sa-detect-prompt-injection": {
+    "path": "007-safety-alignment/sa-detect-prompt-injection",
+    "sha256": "654aad14e6120c6883e0c22ce673d0d584d3dfabc643dfcf4ddc773d45178310",
+    "aliases": [
+      "007-safety-alignment/prompt-guard",
+      "prompt-guard"
+    ]
+  },
+  "sa-distribute-accelerate": {
+    "path": "008-distributed-training/sa-distribute-accelerate",
+    "sha256": "44205b256d28404156365cee2266eff7deab72b93706c6f3e5a9b42a90d3f2c3",
+    "aliases": [
+      "008-distributed-training/accelerate",
+      "accelerate",
+      "huggingface-accelerate"
+    ]
+  },
+  "sa-scale-deepspeed": {
+    "path": "008-distributed-training/sa-scale-deepspeed",
+    "sha256": "88dccc9cef921fbde3221400f5ef56d576b5ff826b300aea1a40ef7ca361561b",
+    "aliases": [
+      "008-distributed-training/deepspeed",
+      "deepspeed"
+    ]
+  },
+  "sa-scale-megatron": {
+    "path": "008-distributed-training/sa-scale-megatron",
+    "sha256": "e77854dbd95961862d85e69eb790bc01b7bb8b028f0d4846ebc40148d75f296e",
+    "aliases": [
+      "008-distributed-training/megatron-core",
+      "megatron-core",
+      "training-llms-megatron"
+    ]
+  },
+  "sa-shard-pytorch-fsdp2": {
+    "path": "008-distributed-training/sa-shard-pytorch-fsdp2",
+    "sha256": "7d8c1a2296ba40aaafcc841da394ba6402503ebcddf38bd2e97d1bc3c42fcc28",
+    "aliases": [
+      "008-distributed-training/pytorch-fsdp2",
+      "pytorch-fsdp2"
+    ]
+  },
+  "sa-train-lightning": {
+    "path": "008-distributed-training/sa-train-lightning",
+    "sha256": "ef07706d91194279d3cfe9df0fb3615eb0a796bd118fe5a3c72ba4ecbb159314",
+    "aliases": [
+      "008-distributed-training/pytorch-lightning",
+      "pytorch-lightning"
+    ]
+  },
+  "sa-orchestrate-ray-train": {
+    "path": "008-distributed-training/sa-orchestrate-ray-train",
+    "sha256": "eb44941f67c47c24993c3550cdafed2084fb3a2d5fb49ff38ce6db79834233b9",
+    "aliases": [
+      "008-distributed-training/ray-train",
+      "ray-train"
+    ]
+  },
+  "sa-provision-lambda": {
+    "path": "009-infrastructure/sa-provision-lambda",
+    "sha256": "d06b4ff2af103bea93a061a11908fe41329efe0cc074e53d955ffb919b40e7c6",
+    "aliases": [
+      "009-infrastructure/lambda-labs",
+      "lambda-labs",
+      "lambda-labs-gpu-cloud"
+    ]
+  },
+  "sa-execute-modal": {
+    "path": "009-infrastructure/sa-execute-modal",
+    "sha256": "372a406f31415ad9f976b9f3c943a7e5e9dc2a7ea254640b6203be04c86ee2d3",
+    "aliases": [
+      "009-infrastructure/modal",
+      "modal",
+      "modal-serverless-gpu"
+    ]
+  },
+  "sa-schedule-skypilot": {
+    "path": "009-infrastructure/sa-schedule-skypilot",
+    "sha256": "598d034604beaf9df02015e86444066d0af2a131c922b61937e6af08905e6ea0",
+    "aliases": [
+      "009-infrastructure/skypilot",
+      "skypilot",
+      "skypilot-multi-cloud-orchestration"
+    ]
+  },
+  "sa-quantize-awq": {
+    "path": "010-optimization/sa-quantize-awq",
+    "sha256": "edaec7688185dcefa8c0eb7b8f06819782fb0b4c463717bb51f48cbd6262158f",
+    "aliases": [
+      "010-optimization/awq",
+      "awq",
+      "awq-quantization"
+    ]
+  },
+  "sa-quantize-bitsandbytes": {
+    "path": "010-optimization/sa-quantize-bitsandbytes",
+    "sha256": "7670d8b84586d024b576c00c8288bfb90fdb73ac34172b24adced3629d48037c",
+    "aliases": [
+      "010-optimization/bitsandbytes",
+      "bitsandbytes",
+      "quantizing-models-bitsandbytes"
+    ]
+  },
+  "sa-optimize-attention": {
+    "path": "010-optimization/sa-optimize-attention",
+    "sha256": "59b738b0b68c113420cd84103caa55b735095ed903d007b62f639a064988ec28",
+    "aliases": [
+      "010-optimization/flash-attention",
+      "flash-attention",
+      "optimizing-attention-flash"
+    ]
+  },
+  "sa-convert-gguf": {
+    "path": "010-optimization/sa-convert-gguf",
+    "sha256": "9c731f74507bfdd097d983448902081f460f4ee5f6041a9cb045e7f5594c4da6",
+    "aliases": [
+      "010-optimization/gguf",
+      "gguf",
+      "gguf-quantization"
+    ]
+  },
+  "sa-quantize-gptq": {
+    "path": "010-optimization/sa-quantize-gptq",
+    "sha256": "0224796763285f9ffc375b29fa98fc76dcd4f07683c37be0ddf48db2e0f9c10b",
+    "aliases": [
+      "010-optimization/gptq",
+      "gptq"
+    ]
+  },
+  "sa-quantize-hqq": {
+    "path": "010-optimization/sa-quantize-hqq",
+    "sha256": "682ec9d2a06a0c70196cc0af90bcdc693d3ad5d79a86b5eac99817fc9545c4c1",
+    "aliases": [
+      "010-optimization/hqq",
+      "hqq",
+      "hqq-quantization"
+    ]
+  },
+  "sa-diagnose-training": {
+    "path": "010-optimization/sa-diagnose-training",
+    "sha256": "12b4c501b4a4a3973e7dd82c153fa9473e86a7d19e3211c0fa1ba4b67c8ce266",
+    "aliases": [
+      "010-optimization/ml-training-recipes",
+      "ml-training-recipes"
+    ]
+  },
+  "sa-evaluate-code-models": {
+    "path": "011-evaluation/sa-evaluate-code-models",
+    "sha256": "b2f76e7ea3be4503cf54fa73c2d747c72ff8357cb30ea5c44a62549c6ff9f221",
+    "aliases": [
+      "011-evaluation/bigcode-evaluation-harness",
+      "bigcode-evaluation-harness",
+      "evaluating-code-models"
+    ]
+  },
+  "sa-evaluate-lm-harness": {
+    "path": "011-evaluation/sa-evaluate-lm-harness",
+    "sha256": "43886b3b734cfc7ddc752d028dc642934798912e65b68a1a08df6f75bb54efc6",
+    "aliases": [
+      "011-evaluation/lm-evaluation-harness",
+      "evaluating-llms-harness",
+      "lm-evaluation-harness"
+    ]
+  },
+  "sa-evaluate-nemo": {
+    "path": "011-evaluation/sa-evaluate-nemo",
+    "sha256": "b069d760fe34418f6068fe1ebf13a213c54011e8e6ecdbdee8a1bb5b9fdd4574",
+    "aliases": [
+      "011-evaluation/nemo-evaluator",
+      "nemo-evaluator",
+      "nemo-evaluator-sdk"
+    ]
+  },
+  "sa-serve-llamacpp": {
+    "path": "012-inference-serving/sa-serve-llamacpp",
+    "sha256": "64098536069611f9d94b309dfde535c4e65084ce9933d4315412f887f8eb3b5f",
+    "aliases": [
+      "012-inference-serving/llama-cpp",
+      "llama-cpp"
+    ]
+  },
+  "sa-serve-sglang": {
+    "path": "012-inference-serving/sa-serve-sglang",
+    "sha256": "b337129e40e831709234115b1a60f90cabdc1473e03b3b70104cf08c61bd6fc6",
+    "aliases": [
+      "012-inference-serving/sglang",
+      "sglang"
+    ]
+  },
+  "sa-serve-tensorrt": {
+    "path": "012-inference-serving/sa-serve-tensorrt",
+    "sha256": "cdd6331520c8fc09557d16e5fd32523dd321f4de0ce624dedda59481090b2911",
+    "aliases": [
+      "012-inference-serving/tensorrt-llm",
+      "tensorrt-llm"
+    ]
+  },
+  "sa-serve-vllm": {
+    "path": "012-inference-serving/sa-serve-vllm",
+    "sha256": "9f3522acafc77242641ecacf2235d4413a3e6363c9c41bd221900cf4c05ed28b",
+    "aliases": [
+      "012-inference-serving/vllm",
+      "serving-llms-vllm",
+      "vllm"
+    ]
+  },
+  "sa-track-mlflow": {
+    "path": "013-mlops/sa-track-mlflow",
+    "sha256": "42431347378819d43ea6621afe15cb28cb02bcb4798cf76c1ed934359193f753",
+    "aliases": [
+      "013-mlops/mlflow",
+      "mlflow"
+    ]
+  },
+  "sa-track-swanlab": {
+    "path": "013-mlops/sa-track-swanlab",
+    "sha256": "86b25b739dfa3a425e6a26b1dafd0ca2dea0c1c73ebe3ad97ba2ce8ac2985b16",
+    "aliases": [
+      "013-mlops/swanlab",
+      "experiment-tracking-swanlab",
+      "swanlab"
+    ]
+  },
+  "sa-inspect-tensorboard": {
+    "path": "013-mlops/sa-inspect-tensorboard",
+    "sha256": "0ec942d66c46d9dba09172cdb15af430de3e5233d1b6aa77ff30aeebdc80434b",
+    "aliases": [
+      "013-mlops/tensorboard",
+      "tensorboard"
+    ]
+  },
+  "sa-track-wandb": {
+    "path": "013-mlops/sa-track-wandb",
+    "sha256": "a6151db2ca3bbf10876a13707bcf6f7331c3daf2d28d2d1625a49ab349821b9d",
+    "aliases": [
+      "013-mlops/weights-and-biases",
+      "weights-and-biases"
+    ]
+  },
+  "sa-evolve-agent-policies": {
+    "path": "014-agents/sa-evolve-agent-policies",
+    "sha256": "a62495559e22e8ae89fb14941e6b97beb4880cebe72435ab64a315aa682827f2",
+    "aliases": [
+      "014-agents/a-evolve",
+      "a-evolve",
+      "evolving-ai-agents"
+    ]
+  },
+  "sa-build-autogpt-workflows": {
+    "path": "014-agents/sa-build-autogpt-workflows",
+    "sha256": "cc99f1a1c2216df87af6bfb7e8863251b78f6af749fcc4355290b3d44197b346",
+    "aliases": [
+      "014-agents/autogpt",
+      "autogpt",
+      "autogpt-agents"
+    ]
+  },
+  "sa-coordinate-crewai": {
+    "path": "014-agents/sa-coordinate-crewai",
+    "sha256": "75bbaa362be79e3a0b39e020cc2bfa4d6c0d6fd81652649cd2214f86e03b2c2d",
+    "aliases": [
+      "014-agents/crewai",
+      "crewai",
+      "crewai-multi-agent"
+    ]
+  },
+  "sa-build-langchain-agents": {
+    "path": "014-agents/sa-build-langchain-agents",
+    "sha256": "cc3d2205fd22302905b52e996d6ea8123a7e724d003d207737a814a5fd6e1cb3",
+    "aliases": [
+      "014-agents/langchain",
+      "langchain"
+    ]
+  },
+  "sa-build-llamaindex-research": {
+    "path": "014-agents/sa-build-llamaindex-research",
+    "sha256": "120d76940bd16ef97379978ccd486a5e2813594dcaca0c6843f6d33d82afe497",
+    "aliases": [
+      "014-agents/llamaindex",
+      "llamaindex"
+    ]
+  },
+  "sa-index-chroma": {
+    "path": "015-rag/sa-index-chroma",
+    "sha256": "1e32097d2103ada44ff2936ea16b25652361383b22397bf5c44b259498e07610",
+    "aliases": [
+      "015-rag/chroma",
+      "chroma"
+    ]
+  },
+  "sa-index-faiss": {
+    "path": "015-rag/sa-index-faiss",
+    "sha256": "d9f602a5f7b452126bba5b80e3d8241dbcb46bc380c072f7eef7a5c806cefc3b",
+    "aliases": [
+      "015-rag/faiss",
+      "faiss"
+    ]
+  },
+  "sa-index-pinecone": {
+    "path": "015-rag/sa-index-pinecone",
+    "sha256": "f8e75f74b03c65a823306d0f56d9fb0d2bed57c9840c1a8acecbae70ed18881c",
+    "aliases": [
+      "015-rag/pinecone",
+      "pinecone"
+    ]
+  },
+  "sa-index-qdrant": {
+    "path": "015-rag/sa-index-qdrant",
+    "sha256": "8f5f6c6b987791044c60e5fda86515f3ac65bc16af1708d1631ece657e3be08b",
+    "aliases": [
+      "015-rag/qdrant",
+      "qdrant",
+      "qdrant-vector-search"
+    ]
+  },
+  "sa-embed-sentence-transformers": {
+    "path": "015-rag/sa-embed-sentence-transformers",
+    "sha256": "73069c9557d120b79723eff6824ec89d4c5ec17765bdfbd25d09dfcc38e19e3d",
+    "aliases": [
+      "015-rag/sentence-transformers",
+      "sentence-transformers"
+    ]
+  },
+  "sa-optimize-dspy": {
+    "path": "016-prompt-engineering/sa-optimize-dspy",
+    "sha256": "d42eb42f7cbbe6dac99ed87d7b303bc9ca18af2fcb3ccc75888017a4118efa2e",
+    "aliases": [
+      "016-prompt-engineering/dspy",
+      "dspy"
+    ]
+  },
+  "sa-constrain-guidance": {
+    "path": "016-prompt-engineering/sa-constrain-guidance",
+    "sha256": "607910dc5b82142faac0f0672a52d2ee80d3508a1c170f5eb0bdb101a89a72c4",
+    "aliases": [
+      "016-prompt-engineering/guidance",
+      "guidance"
+    ]
+  },
+  "sa-extract-instructor": {
+    "path": "016-prompt-engineering/sa-extract-instructor",
+    "sha256": "886c8841ae951f661d723beb649f0df8c6233229751da62d29803dc3bc0cfad8",
+    "aliases": [
+      "016-prompt-engineering/instructor",
+      "instructor"
+    ]
+  },
+  "sa-constrain-outlines": {
+    "path": "016-prompt-engineering/sa-constrain-outlines",
+    "sha256": "50543ff694c678df91021fbb5665d1eedd5287e438ab9ed9516e40032b8e7af1",
+    "aliases": [
+      "016-prompt-engineering/outlines",
+      "outlines"
+    ]
+  },
+  "sa-trace-langsmith": {
+    "path": "017-observability/sa-trace-langsmith",
+    "sha256": "e3c63d22ffab4c193518aaf70413c683c9ad84057112f7c8d53b5ad3de4327e9",
+    "aliases": [
+      "017-observability/langsmith",
+      "langsmith",
+      "langsmith-observability"
+    ]
+  },
+  "sa-trace-phoenix": {
+    "path": "017-observability/sa-trace-phoenix",
+    "sha256": "b247623e9a7f41eb9a184e5cbe96bf90a46f2e24822d6b99c9ecd26eae3a51e5",
+    "aliases": [
+      "017-observability/phoenix",
+      "phoenix",
+      "phoenix-observability"
+    ]
+  },
+  "sa-generate-audiocraft": {
+    "path": "018-multimodal/sa-generate-audiocraft",
+    "sha256": "5facbbbed29f766a106de58c5067be22b40073a572f165c345aa2b1513e6f484",
+    "aliases": [
+      "018-multimodal/audiocraft",
+      "audiocraft",
+      "audiocraft-audio-generation"
+    ]
+  },
+  "sa-analyze-blip2": {
+    "path": "018-multimodal/sa-analyze-blip2",
+    "sha256": "5d953308d4e46f4938d321e882aa4753aeff4abda312dc2ec25995dfb5554817",
+    "aliases": [
+      "018-multimodal/blip-2",
+      "blip-2",
+      "blip-2-vision-language"
+    ]
+  },
+  "sa-compare-clip": {
+    "path": "018-multimodal/sa-compare-clip",
+    "sha256": "5af558d900122e1ab5b629f1b8d41fb774a251a9e48bc6f763a26e8ac85f7a5b",
+    "aliases": [
+      "018-multimodal/clip",
+      "clip"
+    ]
+  },
+  "sa-evaluate-cosmos": {
+    "path": "018-multimodal/sa-evaluate-cosmos",
+    "sha256": "04d4350acb673444bf7882f528a554cd3af1f9b646569870c6c0692d6480bc0e",
+    "aliases": [
+      "018-multimodal/cosmos-policy",
+      "cosmos-policy",
+      "evaluating-cosmos-policy"
+    ]
+  },
+  "sa-evaluate-llava": {
+    "path": "018-multimodal/sa-evaluate-llava",
+    "sha256": "0bc6b49f3fa61efc4ec47d329d99987591d4207f842e4af342b24f69c5dc5e49",
+    "aliases": [
+      "018-multimodal/llava",
+      "llava"
+    ]
+  },
+  "sa-adapt-openpi": {
+    "path": "018-multimodal/sa-adapt-openpi",
+    "sha256": "8306511248e0bded3e87597251eebecd9e7c525f5e21564a2a1d85ed30a6c34e",
+    "aliases": [
+      "018-multimodal/openpi",
+      "fine-tuning-serving-openpi",
+      "openpi"
+    ]
+  },
+  "sa-adapt-openvla-oft": {
+    "path": "018-multimodal/sa-adapt-openvla-oft",
+    "sha256": "66933f8faab155ff380f8dac2ef228e8ddbc0cb64fbfbdb14cfb29afa8f430b2",
+    "aliases": [
+      "018-multimodal/openvla-oft",
+      "fine-tuning-openvla-oft",
+      "openvla-oft"
+    ]
+  },
+  "sa-segment-sam": {
+    "path": "018-multimodal/sa-segment-sam",
+    "sha256": "6b0ccaebf5563fd511fc29c3e249c05ba58aa5a217425493ebf1c7b76eaa67eb",
+    "aliases": [
+      "018-multimodal/segment-anything",
+      "segment-anything",
+      "segment-anything-model"
+    ]
+  },
+  "sa-generate-diffusion-assets": {
+    "path": "018-multimodal/sa-generate-diffusion-assets",
+    "sha256": "3d7ff58359a7c4ae3900c236c0c895a73f9d3c779022e0f29741c6cdce5c2e31",
+    "aliases": [
+      "018-multimodal/stable-diffusion",
+      "stable-diffusion",
+      "stable-diffusion-image-generation"
+    ]
+  },
+  "sa-transcribe-whisper": {
+    "path": "018-multimodal/sa-transcribe-whisper",
+    "sha256": "291ae207b5e62d78be5cc24a45f2c1a9ffa9723f60f480ece2b0217a4daa518f",
+    "aliases": [
+      "018-multimodal/whisper",
+      "whisper"
+    ]
+  },
+  "sa-distill-models": {
+    "path": "019-emerging-techniques/sa-distill-models",
+    "sha256": "a7fa77e140a7d0ae2ff2b43f75f8691eefc081363359c963442a510eba4a59b4",
+    "aliases": [
+      "019-emerging-techniques/knowledge-distillation",
+      "knowledge-distillation"
+    ]
+  },
+  "sa-extend-context": {
+    "path": "019-emerging-techniques/sa-extend-context",
+    "sha256": "e615184242e4b1e8919e78e30990202f8c45fb885b30a498509b66ea0c3a2036",
+    "aliases": [
+      "019-emerging-techniques/long-context",
+      "long-context"
+    ]
+  },
+  "sa-merge-models": {
+    "path": "019-emerging-techniques/sa-merge-models",
+    "sha256": "efca048854bb6d9a8ff3cbffce9b7d401c7121f7238efdd0476544ba94f80559",
+    "aliases": [
+      "019-emerging-techniques/model-merging",
+      "model-merging"
+    ]
+  },
+  "sa-prune-models": {
+    "path": "019-emerging-techniques/sa-prune-models",
+    "sha256": "bc419ff75ab2ce201783cf86dd54857460870082599b5c4691d4ab059e79c75a",
+    "aliases": [
+      "019-emerging-techniques/model-pruning",
+      "model-pruning"
+    ]
+  },
+  "sa-train-mixture-experts": {
+    "path": "019-emerging-techniques/sa-train-mixture-experts",
+    "sha256": "7b2e245df5f620a41b2e84d29802f6cf38074b09b4bd9e96325834874bb7107d",
+    "aliases": [
+      "019-emerging-techniques/moe-training",
+      "moe-training"
+    ]
+  },
+  "sa-evaluate-speculative-decoding": {
+    "path": "019-emerging-techniques/sa-evaluate-speculative-decoding",
+    "sha256": "d71c4823bc38900a1435c53adb248904bb11dc413d0bdad6650bc5220895a3a0",
+    "aliases": [
+      "019-emerging-techniques/speculative-decoding",
+      "speculative-decoding"
+    ]
+  },
+  "sa-plot-research-evidence": {
+    "path": "020-ml-paper-writing/sa-plot-research-evidence",
+    "sha256": "b53fa98d6bd17cabac2878ec2a3b6cb69d888562fad589d1e362803449b762a3",
+    "aliases": [
+      "020-ml-paper-writing/academic-plotting",
+      "academic-plotting"
+    ]
+  },
+  "sa-write-evidence-manuscripts": {
+    "path": "020-ml-paper-writing/sa-write-evidence-manuscripts",
+    "sha256": "d0869393e462ea68f7c002c54b13ca55fbddb5af6e80d3f880b68570a2b140d8",
+    "aliases": [
+      "020-ml-paper-writing/ml-paper-writing",
+      "ml-paper-writing"
+    ]
+  },
+  "sa-present-research": {
+    "path": "020-ml-paper-writing/sa-present-research",
+    "sha256": "a70a7e999d68f38b578f56ab6a072b24607096cc91b6f5c551e7c2ced400cbeb",
+    "aliases": [
+      "020-ml-paper-writing/presenting-conference-talks",
+      "presenting-conference-talks"
+    ]
+  },
+  "sa-write-systems-manuscripts": {
+    "path": "020-ml-paper-writing/sa-write-systems-manuscripts",
+    "sha256": "4cd63d3483f4aaaeff9d90bb3b5c74ffe6cfc38a7d29aaa9ac2d7e6566a8d07d",
+    "aliases": [
+      "020-ml-paper-writing/systems-paper-writing",
+      "systems-paper-writing"
+    ]
+  },
+  "sa-form-research-hypotheses": {
+    "path": "021-research-ideation/sa-form-research-hypotheses",
+    "sha256": "3271e7ca9fce950ac97ac116809cf9a21fdd6e05773ce2164e81a8cc2a16ec86",
+    "aliases": [
+      "021-research-ideation/brainstorming-research-ideas",
+      "brainstorming-research-ideas"
+    ]
+  },
+  "sa-reframe-research-problems": {
+    "path": "021-research-ideation/sa-reframe-research-problems",
+    "sha256": "58c95029383ad5f00451f8c73dc1c119e1f9d7af844019505a36d14263e15878",
+    "aliases": [
+      "021-research-ideation/creative-thinking-for-research",
+      "creative-thinking-for-research"
+    ]
+  },
+  "sa-compile-research-artifacts": {
+    "path": "022-agent-native-research-artifact/sa-compile-research-artifacts",
+    "sha256": "cbb7913eb96234a8a690ba5ccbfb0fb950739660c6ce888db85189fa45eb3437",
+    "aliases": [
+      "022-agent-native-research-artifact/compiler",
+      "ara-compiler",
+      "compiler"
+    ]
+  },
+  "sa-record-research-provenance": {
+    "path": "022-agent-native-research-artifact/sa-record-research-provenance",
+    "sha256": "7b76a71846d47f9306d0eeace33882c98a22cfcbc50bb55d30245990c3aacc67",
+    "aliases": [
+      "022-agent-native-research-artifact/research-manager",
+      "ara-research-manager",
+      "research-manager"
+    ]
+  },
+  "sa-review-research-rigor": {
+    "path": "022-agent-native-research-artifact/sa-review-research-rigor",
+    "sha256": "48977483d8a722f1be42e2634ad9228eefd1aa712ef12294d6df26a6be3ba0ef",
+    "aliases": [
+      "022-agent-native-research-artifact/rigor-reviewer",
+      "ara-rigor-reviewer",
+      "rigor-reviewer"
+    ]
+  },
+  "sa-design-study-protocols": {
+    "path": "000-autoresearch-skill/sa-design-study-protocols",
+    "sha256": "130543c822e26e34241de1a200d4a67d757fac2780af075d1acb1b43f841d3a4",
+    "aliases": []
+  },
+  "sa-resume-bounded-research": {
+    "path": "000-autoresearch-skill/sa-resume-bounded-research",
+    "sha256": "b0a1c281ede1cd4c8f65bb8f51b3cba97905665938d2610807e882591957c470",
+    "aliases": []
+  },
+  "sa-specify-model-interfaces": {
+    "path": "001-model-architecture/sa-specify-model-interfaces",
+    "sha256": "0bd20d3e73248a129d19b61fa2ed9105dd1ef8b8159f9cd709be613b8550dc30",
+    "aliases": []
+  },
+  "sa-compare-model-architectures": {
+    "path": "001-model-architecture/sa-compare-model-architectures",
+    "sha256": "6ffe18340cea58bdae105fb5cd74b58e0d9c56b481a03161ee1f9c7c949ec15f",
+    "aliases": []
+  },
+  "sa-audit-tokenization": {
+    "path": "002-tokenization/sa-audit-tokenization",
+    "sha256": "a77bdab3dff76e817250c0ac75375e85e710d480361262df84de487068afdffa",
+    "aliases": []
+  },
+  "sa-migrate-tokenizer-model": {
+    "path": "002-tokenization/sa-migrate-tokenizer-model",
+    "sha256": "63fca3860af681d79e8d73294ca5e62b6d0ecb6f949ac3991e2b7f492d0821b7",
+    "aliases": []
+  },
+  "sa-audit-tuning-data": {
+    "path": "003-fine-tuning/sa-audit-tuning-data",
+    "sha256": "41c40d3947ed75dddfc01c1f5e02926aeb38a619de5443a7fac0ef6b2bccf60f",
+    "aliases": []
+  },
+  "sa-evaluate-tuning-regressions": {
+    "path": "003-fine-tuning/sa-evaluate-tuning-regressions",
+    "sha256": "9759308e3f9e0d434210c9f8a83b6e458cf6a7e8dfe8cb00e535767ffd21db55",
+    "aliases": []
+  },
+  "sa-design-intervention-controls": {
+    "path": "004-mechanistic-interpretability/sa-design-intervention-controls",
+    "sha256": "88dc5d90eeeb6d5ea69f5f46dee64975047d5552ecb9947c38736d6c01ecc425",
+    "aliases": []
+  },
+  "sa-validate-feature-interpretations": {
+    "path": "004-mechanistic-interpretability/sa-validate-feature-interpretations",
+    "sha256": "16fb8817b1aa5c7583ee340c0f960ee4511b6deba4e21aff1e2125925e13ebeb",
+    "aliases": []
+  },
+  "sa-validate-data-contracts": {
+    "path": "005-data-processing/sa-validate-data-contracts",
+    "sha256": "ed0bcdc040e884bc0e16463ea96169844629da50a21b39282e8faa35d619af0b",
+    "aliases": []
+  },
+  "sa-audit-splits-leakage": {
+    "path": "005-data-processing/sa-audit-splits-leakage",
+    "sha256": "14e4e8290d5e1a71b825cf8112add5429fb0458ee469e9452423536727d14603",
+    "aliases": []
+  },
+  "sa-audit-reward-functions": {
+    "path": "006-post-training/sa-audit-reward-functions",
+    "sha256": "a45193f101cb8f421e1429dda951778557d4129425aa389ad67a4d2e783166f5",
+    "aliases": []
+  },
+  "sa-validate-rollout-consistency": {
+    "path": "006-post-training/sa-validate-rollout-consistency",
+    "sha256": "c30510f21cce9bb3c637ffdd581281da9d94697a43bb32531d3cdbf13d00007c",
+    "aliases": []
+  },
+  "sa-review-research-data-ethics": {
+    "path": "007-safety-alignment/sa-review-research-data-ethics",
+    "sha256": "2f2f7dc7d7c6d76b86712db47618e669d521651976b6d2bab67373ac677b8629",
+    "aliases": []
+  },
+  "sa-red-team-research-tools": {
+    "path": "007-safety-alignment/sa-red-team-research-tools",
+    "sha256": "4b9d9be43683330ed98880df8d5c69d0874d4e62602458f988e0dfe916099203",
+    "aliases": []
+  },
+  "sa-verify-distributed-equivalence": {
+    "path": "008-distributed-training/sa-verify-distributed-equivalence",
+    "sha256": "f52ecf45d3f714bc5599af560478cea20bab716dfa6bec745669152262437ead",
+    "aliases": []
+  },
+  "sa-test-checkpoint-recovery": {
+    "path": "008-distributed-training/sa-test-checkpoint-recovery",
+    "sha256": "926be5cf50a6174e1e0d345d5e32717e6b27721592a20fe7050937416668d3a9",
+    "aliases": []
+  },
+  "sa-plan-compute-budgets": {
+    "path": "009-infrastructure/sa-plan-compute-budgets",
+    "sha256": "0ba99ac8641bb30dc48a8bf660f10a9738583ae73c1737ccd8f6d8b1e507a112",
+    "aliases": []
+  },
+  "sa-package-research-environments": {
+    "path": "009-infrastructure/sa-package-research-environments",
+    "sha256": "70d5bdc1edfdc5294177773c0286221cbe7106b0ae7cda5b9a4a2a5c01405e0a",
+    "aliases": []
+  },
+  "sa-profile-research-workloads": {
+    "path": "010-optimization/sa-profile-research-workloads",
+    "sha256": "674f4df77a6abf908ac76f1cfa343feb0763f05d652dc5381d08dfb256fdbf21",
+    "aliases": []
+  },
+  "sa-plan-efficient-search": {
+    "path": "010-optimization/sa-plan-efficient-search",
+    "sha256": "9c183edcdc8996a9182db0d56c84c67fc6f98047b3b12e720b2f3cbd48066e41",
+    "aliases": []
+  },
+  "sa-design-evaluation-protocols": {
+    "path": "011-evaluation/sa-design-evaluation-protocols",
+    "sha256": "492999f7f714df4b4c0976ae3efaf01466e451700b8f50a5a0a640144b4102fa",
+    "aliases": []
+  },
+  "sa-assess-uncertainty-robustness": {
+    "path": "011-evaluation/sa-assess-uncertainty-robustness",
+    "sha256": "65b1d6542190bde7b0956924d6f04d763049a59a104aca13358db759d5808f55",
+    "aliases": []
+  },
+  "sa-benchmark-inference": {
+    "path": "012-inference-serving/sa-benchmark-inference",
+    "sha256": "8983c7d1f495b57809a1ac8ccbfb06bf882f7dbac577b5294e7b9552ce9066e5",
+    "aliases": []
+  },
+  "sa-validate-inference-contracts": {
+    "path": "012-inference-serving/sa-validate-inference-contracts",
+    "sha256": "2486c4d258cdb0c54584a88c89f1927612baaf34c9db148aa282da8ef7f1a5a0",
+    "aliases": []
+  },
+  "sa-version-research-artifacts": {
+    "path": "013-mlops/sa-version-research-artifacts",
+    "sha256": "61d65bf11bf66d718ca82923aef5e34b9214cb6c07de506b6c5dc66c22b6dcdc",
+    "aliases": []
+  },
+  "sa-export-portable-results": {
+    "path": "013-mlops/sa-export-portable-results",
+    "sha256": "8dfab27040ae32b0e81027cda6d600d44e89f408bdf6fdb8447c875f4be50fe7",
+    "aliases": []
+  },
+  "sa-specify-tool-contracts": {
+    "path": "014-agents/sa-specify-tool-contracts",
+    "sha256": "b65252627d458e33b672c06eec9bff3f7e59bed7082d1c5df65b8a7079c90a00",
+    "aliases": []
+  },
+  "sa-evaluate-research-agents": {
+    "path": "014-agents/sa-evaluate-research-agents",
+    "sha256": "7e54590d264cc70ccc798b28215fe09f9a54bf5c7cc341c2e869360567ada5cf",
+    "aliases": []
+  },
+  "sa-build-hybrid-retrieval": {
+    "path": "015-rag/sa-build-hybrid-retrieval",
+    "sha256": "ba85550560ecfbbae7220e250a8dc795fc12229f85b9f0c8a731424374a32c04",
+    "aliases": []
+  },
+  "sa-verify-retrieved-evidence": {
+    "path": "015-rag/sa-verify-retrieved-evidence",
+    "sha256": "9736650665ffa5537ece89e7d8e15e24fb3dd150d2fd5757dc23f4acf4b348c0",
+    "aliases": []
+  },
+  "sa-version-research-prompts": {
+    "path": "016-prompt-engineering/sa-version-research-prompts",
+    "sha256": "9d2e90164c80181591d2aef7abc941071bb03f7a0497c73886ec82271549b522",
+    "aliases": []
+  },
+  "sa-validate-structured-extractions": {
+    "path": "016-prompt-engineering/sa-validate-structured-extractions",
+    "sha256": "86f26fe7dfe58b8f210161110a719dfa5f699b757139471115d149324f63d472",
+    "aliases": []
+  },
+  "sa-trace-evidence-lineage": {
+    "path": "017-observability/sa-trace-evidence-lineage",
+    "sha256": "795ad99ba1b9957cc1eb3f8b2a5398288e97e8cdd689d71801e0164f4e23c5ce",
+    "aliases": []
+  },
+  "sa-monitor-research-jobs": {
+    "path": "017-observability/sa-monitor-research-jobs",
+    "sha256": "22236e97a86dcea4d1d80d63586632ef187bbf5bcb45fb5b17aae6ab40ec68c6",
+    "aliases": []
+  },
+  "sa-validate-multimodal-alignment": {
+    "path": "018-multimodal/sa-validate-multimodal-alignment",
+    "sha256": "b9ab88c61f7594786b13a465cdeb7e88aa6ba1ee1ac86211bc072f9a9987d7f9",
+    "aliases": []
+  },
+  "sa-audit-synthetic-data": {
+    "path": "018-multimodal/sa-audit-synthetic-data",
+    "sha256": "35e7ae7875fe9601411657b0e907e836cc7a8db633114ff64a56cc6f4625f1f3",
+    "aliases": []
+  },
+  "sa-assess-method-transfer": {
+    "path": "019-emerging-techniques/sa-assess-method-transfer",
+    "sha256": "15b8872ba2fe6ef1da16fb7ec2ff87a49486149c96deacdb8ee467909d85fc81",
+    "aliases": []
+  },
+  "sa-evaluate-method-compositions": {
+    "path": "019-emerging-techniques/sa-evaluate-method-compositions",
+    "sha256": "6555f4be97328d7d90c9af54c43186863acecc48405820e71e5260ab3b173773",
+    "aliases": []
+  },
+  "sa-verify-research-citations": {
+    "path": "020-ml-paper-writing/sa-verify-research-citations",
+    "sha256": "f5e6da3b0b7291fae982c50a820725a1214e7bec0f1302e66e1038dd27550d18",
+    "aliases": []
+  },
+  "sa-prepare-research-submissions": {
+    "path": "020-ml-paper-writing/sa-prepare-research-submissions",
+    "sha256": "de747c72c5cc940e6ef7a42084602102219d16c1764509b349b6ffeee1311165",
+    "aliases": []
+  },
+  "sa-map-research-literature": {
+    "path": "021-research-ideation/sa-map-research-literature",
+    "sha256": "c429a82150ac9dd4a6967ea6b50f7a0b9e3db786bed71f527378e0e9efe8347d",
+    "aliases": []
+  },
+  "sa-prioritize-informative-studies": {
+    "path": "021-research-ideation/sa-prioritize-informative-studies",
+    "sha256": "b623147686589f7dbaf4bdcf99368a0cbc5e3dbc3778ff6fc42884fc9fcf29fe",
+    "aliases": []
+  },
+  "sa-maintain-claim-evidence-links": {
+    "path": "022-agent-native-research-artifact/sa-maintain-claim-evidence-links",
+    "sha256": "c4f3c1f857c4874206758b906ded5b47cf692d9c0eb8cf3dfb890b2f94fb8a19",
+    "aliases": []
+  },
+  "sa-assess-evidence-change-impact": {
+    "path": "022-agent-native-research-artifact/sa-assess-evidence-change-impact",
+    "sha256": "e4d17c8e8e39f0cbfc6b2b86dbaf831e807658744b4f3cfbf23d4f62388b73f8",
+    "aliases": []
+  },
+  "sa-qml-orchestrate-discovery": {
+    "path": "023-qml-research-design/sa-qml-orchestrate-discovery",
+    "sha256": "35a7510da34fe6aaa931bc641eb2c8ae0b0f47cb5d947483f69f92cad634c1e5",
+    "aliases": []
+  },
+  "sa-qml-form-mechanistic-hypotheses": {
+    "path": "023-qml-research-design/sa-qml-form-mechanistic-hypotheses",
+    "sha256": "9b721f8fb0863772d4c61f78437922a1ba550760d82c1ea384de99be02c83e22",
+    "aliases": []
+  },
+  "sa-qml-lock-study-protocol": {
+    "path": "023-qml-research-design/sa-qml-lock-study-protocol",
+    "sha256": "e8d50547018f9800c228404e376737282b77a86558eed4d235b051bc1d65acd5",
+    "aliases": []
+  },
+  "sa-qml-audit-theory-assumptions": {
+    "path": "023-qml-research-design/sa-qml-audit-theory-assumptions",
+    "sha256": "c8b99fc6338213c22c019f6a9a3043c918796b0cf6850462b8467fd92103a233",
+    "aliases": []
+  },
+  "sa-qml-audit-source-environment": {
+    "path": "023-qml-research-design/sa-qml-audit-source-environment",
+    "sha256": "de5e1c5eedbe0532961d9b1f23256b9f010ddada2333219927753b61b72d47f3",
+    "aliases": []
+  },
+  "sa-qml-prepare-classical-data": {
+    "path": "024-qml-data-encoding/sa-qml-prepare-classical-data",
+    "sha256": "1fd9179946d31e5988402223cd6ffc96bbe5f448acddce534ce39dcb7061f88e",
+    "aliases": []
+  },
+  "sa-qml-generate-quantum-data": {
+    "path": "024-qml-data-encoding/sa-qml-generate-quantum-data",
+    "sha256": "6b494bbac6c9d5b79e8bdc38157b50523a11e407e9ee32fd3db3cdd155970fd6",
+    "aliases": []
+  },
+  "sa-qml-design-data-encodings": {
+    "path": "024-qml-data-encoding/sa-qml-design-data-encodings",
+    "sha256": "962007279cb647481be770d46707f1cb05279866b139875b2eec0fe2a1dcddcb",
+    "aliases": []
+  },
+  "sa-qml-design-measurements": {
+    "path": "024-qml-data-encoding/sa-qml-design-measurements",
+    "sha256": "1f911a8af1cbea6854e74432bc4e55bd10de3333baeea56c82b12b65ee3ff087",
+    "aliases": []
+  },
+  "sa-qml-quantify-shot-uncertainty": {
+    "path": "024-qml-data-encoding/sa-qml-quantify-shot-uncertainty",
+    "sha256": "f091c536ef75e997a2ce2e9a704d267f47a268a735ccc43d844e020cbb9ab5e6",
+    "aliases": []
+  },
+  "sa-qml-build-variational-models": {
+    "path": "025-qml-models/sa-qml-build-variational-models",
+    "sha256": "649ddc2aae697de9e3f04be55143cd95ecbc13af3db06b06baf085fce54545eb",
+    "aliases": []
+  },
+  "sa-qml-build-quantum-kernels": {
+    "path": "025-qml-models/sa-qml-build-quantum-kernels",
+    "sha256": "a50a2b103345f1743c22f5d3bc5fa7533b3b388f97544eb3f7b54c3dd68068b7",
+    "aliases": []
+  },
+  "sa-qml-build-hybrid-networks": {
+    "path": "025-qml-models/sa-qml-build-hybrid-networks",
+    "sha256": "a84d872789b998e03103c0707e18ae1f82b76e704618f74b8247a6d0fbccf5b1",
+    "aliases": []
+  },
+  "sa-qml-learn-quantum-systems": {
+    "path": "025-qml-models/sa-qml-learn-quantum-systems",
+    "sha256": "f2bd23f7c7d104564fb53c39cfa3b096c4ae92ea51c7ab428bded2f3f7940135",
+    "aliases": []
+  },
+  "sa-qml-build-quantum-generators": {
+    "path": "025-qml-models/sa-qml-build-quantum-generators",
+    "sha256": "34cfc52c460393d0880d2f0e28a49020b2985163205778345784885c52d254e4",
+    "aliases": []
+  },
+  "sa-qml-verify-quantum-gradients": {
+    "path": "026-qml-optimization-trainability/sa-qml-verify-quantum-gradients",
+    "sha256": "cc02f49e73f3712acb833e17095f043a2d415f58ffe7a57e0c4fb17131d2dbff",
+    "aliases": []
+  },
+  "sa-qml-optimize-quantum-models": {
+    "path": "026-qml-optimization-trainability/sa-qml-optimize-quantum-models",
+    "sha256": "5e6e3ca901c703ef0063ef18e1ca9962f8da7ebc1b0bc502579db25f019fe1ad",
+    "aliases": []
+  },
+  "sa-qml-diagnose-trainability": {
+    "path": "026-qml-optimization-trainability/sa-qml-diagnose-trainability",
+    "sha256": "d5cad69c7adb9d68371e70251e0058a3a6cd8eda36410c13149e3be1371ed030",
+    "aliases": []
+  },
+  "sa-qml-study-expressivity": {
+    "path": "026-qml-optimization-trainability/sa-qml-study-expressivity",
+    "sha256": "76aae5322c5301d0d87bb6fab2056246775d1e866078fdffd6a3fea032fa48af",
+    "aliases": []
+  },
+  "sa-qml-optimize-quantum-geometry": {
+    "path": "026-qml-optimization-trainability/sa-qml-optimize-quantum-geometry",
+    "sha256": "2b68e1954e709ade50cd4e22ff3f01666f6c8130bb144b706e518fd472f711b4",
+    "aliases": []
+  },
+  "sa-qml-execute-pennylane": {
+    "path": "027-qml-execution/sa-qml-execute-pennylane",
+    "sha256": "99886a1c68e5ba7a6176202a49bb6bfae9ec4d36bfdc5c0e6fcd718542d2a05c",
+    "aliases": []
+  },
+  "sa-qml-execute-aer": {
+    "path": "027-qml-execution/sa-qml-execute-aer",
+    "sha256": "efc06ab99cbc7ef66d8a525d0f5fb58b971314a9511323623beb8d274ee63fed",
+    "aliases": []
+  },
+  "sa-qml-verify-backend-parity": {
+    "path": "027-qml-execution/sa-qml-verify-backend-parity",
+    "sha256": "a21a02e9d5527b12b8c9569bcf60adf6a6fa23105e9187db821c308d6ee18d53",
+    "aliases": []
+  },
+  "sa-qml-compile-profile-circuits": {
+    "path": "027-qml-execution/sa-qml-compile-profile-circuits",
+    "sha256": "4b12fd4f8fe0c9332681f1c643db2b08aab522ca1bc14f7f208ba6c4ba4b83a9",
+    "aliases": []
+  },
+  "sa-qml-plan-hardware-runs": {
+    "path": "027-qml-execution/sa-qml-plan-hardware-runs",
+    "sha256": "5e851ab08be0bb0b4766b52f54bed18a51254bc61818a16d37a9dea8517db0e7",
+    "aliases": []
+  },
+  "sa-qml-characterize-noise": {
+    "path": "028-qml-noise-mitigation/sa-qml-characterize-noise",
+    "sha256": "3136875b87e17a7533e20babb156433ea5a90e5e6fe0b61db0ba018da3408aac",
+    "aliases": []
+  },
+  "sa-qml-build-mitiq-executors": {
+    "path": "028-qml-noise-mitigation/sa-qml-build-mitiq-executors",
+    "sha256": "70ef75fd5baa10484fbfb3b2c27c37a37fde1ed9fda602ed609d2bdf1be9dd42",
+    "aliases": []
+  },
+  "sa-qml-evaluate-zne": {
+    "path": "028-qml-noise-mitigation/sa-qml-evaluate-zne",
+    "sha256": "cdd0b501945ce1f425cb8de7e0a753677708855228e1b4c3e88ea3b972e4f0ae",
+    "aliases": []
+  },
+  "sa-qml-evaluate-pec": {
+    "path": "028-qml-noise-mitigation/sa-qml-evaluate-pec",
+    "sha256": "da9178bc75cf170881d864fdf93e66e17ebdfa180b0245ac5af561a3865fc841",
+    "aliases": []
+  },
+  "sa-qml-compare-mitigation-strategies": {
+    "path": "028-qml-noise-mitigation/sa-qml-compare-mitigation-strategies",
+    "sha256": "479e9a83667df6ecfa97c68e069dd01b8816dd5a6a3b39596ecf3acb978ff371",
+    "aliases": []
+  },
+  "sa-qml-benchmark-classical-controls": {
+    "path": "029-qml-evaluation-discovery/sa-qml-benchmark-classical-controls",
+    "sha256": "abd3d9368f1977ddebbbc8d2fc94b351d2171e047169f1616d557522d3b509d0",
+    "aliases": []
+  },
+  "sa-qml-design-causal-ablations": {
+    "path": "029-qml-evaluation-discovery/sa-qml-design-causal-ablations",
+    "sha256": "23a5c6b827d6d8e412dd8ae0788471bf9f2aeb6c41271a1e10631b09d7c98808",
+    "aliases": []
+  },
+  "sa-qml-confirm-qml-findings": {
+    "path": "029-qml-evaluation-discovery/sa-qml-confirm-qml-findings",
+    "sha256": "c39ce5994081f3714136161b8584687c31199c03f7052894ed51a8adcac9ab67",
+    "aliases": []
+  },
+  "sa-qml-audit-quantum-advantage": {
+    "path": "029-qml-evaluation-discovery/sa-qml-audit-quantum-advantage",
+    "sha256": "3a24cc473f048164c2a361f1c4d6ee1872dc462c70ac363025fe003d76f9d746",
+    "aliases": []
+  },
+  "sa-qml-synthesize-next-discovery": {
+    "path": "029-qml-evaluation-discovery/sa-qml-synthesize-next-discovery",
+    "sha256": "b9225c4e908ba42bda8b7ff1a0727a17896dcd49a29090c1c3320368919a932c",
+    "aliases": []
+  },
+  "sa-qec-orchestrate-discovery": {
+    "path": "030-qec-research-design/sa-qec-orchestrate-discovery",
+    "sha256": "53e194e2259cace20ec26e1e4b86d9baefb45b9b502ffc7be5b5398eb74f5f7a",
+    "aliases": []
+  },
+  "sa-qec-form-mechanistic-hypotheses": {
+    "path": "030-qec-research-design/sa-qec-form-mechanistic-hypotheses",
+    "sha256": "557b200696e9ea7f03a7ea6166dd7b89fff1a775792eb070b95d04b18ed1e45b",
+    "aliases": []
+  },
+  "sa-qec-lock-study-protocol": {
+    "path": "030-qec-research-design/sa-qec-lock-study-protocol",
+    "sha256": "0fe6c76bf92fe4db0c84d65582e3be1f9abdb686dfba256b7b2960b82537e1af",
+    "aliases": []
+  },
+  "sa-qec-map-literature-assumptions": {
+    "path": "030-qec-research-design/sa-qec-map-literature-assumptions",
+    "sha256": "039f1deb3e0ebc3bd3f8872fcc2bcf6aefb83c0037515e4e40539ce94f91ce2d",
+    "aliases": []
+  },
+  "sa-qec-audit-source-environment": {
+    "path": "030-qec-research-design/sa-qec-audit-source-environment",
+    "sha256": "11c95893dae3cdb915391f727f2b36f287da510a450546b454b8a7bcc310f17a",
+    "aliases": []
+  },
+  "sa-qec-validate-stabilizer-algebra": {
+    "path": "031-qec-code-construction/sa-qec-validate-stabilizer-algebra",
+    "sha256": "f1c4a616fc0912ce2f63e14fe2ca6aaa37e1b99568d5113dae8718c555d78144",
+    "aliases": []
+  },
+  "sa-qec-construct-css-ldpc": {
+    "path": "031-qec-code-construction/sa-qec-construct-css-ldpc",
+    "sha256": "090589063b42cede7f0075987c4be3ab82a944badee7e59c88ce80c6b52911b9",
+    "aliases": []
+  },
+  "sa-qec-build-topological-experiments": {
+    "path": "031-qec-code-construction/sa-qec-build-topological-experiments",
+    "sha256": "a78af541cfd007a6c148a6e438b318fd656210cc16528c5af16df5a62cc70959",
+    "aliases": []
+  },
+  "sa-qec-analyze-distance-logicals": {
+    "path": "031-qec-code-construction/sa-qec-analyze-distance-logicals",
+    "sha256": "9204a30d9b113705d1a5bcfc981d17bb980aea36ed60bc8ece9a38956afaab01",
+    "aliases": []
+  },
+  "sa-qec-search-code-structures": {
+    "path": "031-qec-code-construction/sa-qec-search-code-structures",
+    "sha256": "acf1c281583a85c5b694746a3a6c8439860d5aa40ffbc171267ac76383435e03",
+    "aliases": []
+  },
+  "sa-qec-specify-noise-access": {
+    "path": "032-qec-fault-models/sa-qec-specify-noise-access",
+    "sha256": "08316ada049455f1ca64f9948b76583387caf8c04243401bc17de1468d4625c0",
+    "aliases": []
+  },
+  "sa-qec-design-syndrome-extraction": {
+    "path": "032-qec-fault-models/sa-qec-design-syndrome-extraction",
+    "sha256": "c64309da9610894ed3cb3cdae77ee41332d787c97b3cc8540155e1123ab56fad",
+    "aliases": []
+  },
+  "sa-qec-audit-detector-error-models": {
+    "path": "032-qec-fault-models/sa-qec-audit-detector-error-models",
+    "sha256": "56594bbea62629db72ec965498392d75e7f0d18f9dabb93e371b3380ff48a361",
+    "aliases": []
+  },
+  "sa-qec-analyze-fault-propagation": {
+    "path": "032-qec-fault-models/sa-qec-analyze-fault-propagation",
+    "sha256": "10005936195d9f83fa5137ea7150108a879391eea43bfffa470b6cb74ddefba2",
+    "aliases": []
+  },
+  "sa-qec-study-correlations-drift": {
+    "path": "032-qec-fault-models/sa-qec-study-correlations-drift",
+    "sha256": "5d64b086f6209aa3e6b11323cae4709ab0b4abd117b34ac1fa0f132a2eabd1b3",
+    "aliases": []
+  },
+  "sa-qec-decode-matching": {
+    "path": "033-qec-decoding/sa-qec-decode-matching",
+    "sha256": "d6c997c00d139777a7134fd4ee56fd1198732c12a122bfeb6dceb273100aeef2",
+    "aliases": []
+  },
+  "sa-qec-decode-bp-osd": {
+    "path": "033-qec-decoding/sa-qec-decode-bp-osd",
+    "sha256": "64ab2be5b47fb81a3c6dc230060ae808566f68edfdac6261ab282a0bdd9d9848",
+    "aliases": []
+  },
+  "sa-qec-decode-bp-lsd": {
+    "path": "033-qec-decoding/sa-qec-decode-bp-lsd",
+    "sha256": "412c58be2be2266843a965d90913e339254ee29089f307e431328b83be5bc9c9",
+    "aliases": []
+  },
+  "sa-qec-learn-decoders": {
+    "path": "033-qec-decoding/sa-qec-learn-decoders",
+    "sha256": "364e80bee3c3c3966d4e298f342522924a06f1c145a6df166d73284b422d45c5",
+    "aliases": []
+  },
+  "sa-qec-design-streaming-decoders": {
+    "path": "033-qec-decoding/sa-qec-design-streaming-decoders",
+    "sha256": "fb80de2b2b16a9b1424da09f9d4aa81f4f694e9cc8bd92aa07dd25e2c6d2989e",
+    "aliases": []
+  },
+  "sa-qec-diagnose-degeneracy": {
+    "path": "033-qec-decoding/sa-qec-diagnose-degeneracy",
+    "sha256": "8e32872f06b5a1068d81f21b8cbd6edbfac6f74397796912277e477ea14dcfac",
+    "aliases": []
+  },
+  "sa-qec-execute-stim": {
+    "path": "034-qec-experiment-execution/sa-qec-execute-stim",
+    "sha256": "d18797fd05b463aad4180294f2d446d172aa04b256b24102dcdaeeef7574a9a9",
+    "aliases": []
+  },
+  "sa-qec-run-sinter-studies": {
+    "path": "034-qec-experiment-execution/sa-qec-run-sinter-studies",
+    "sha256": "c7f9867b7b52b973d8574ec502a7985648a83e5b087c8cde26a05146fa0d56d1",
+    "aliases": []
+  },
+  "sa-qec-verify-reference-parity": {
+    "path": "034-qec-experiment-execution/sa-qec-verify-reference-parity",
+    "sha256": "2be61109f55642a351de14fd660f61200468c3a9279e3c91a12cdd692a77af54",
+    "aliases": []
+  },
+  "sa-qec-estimate-rare-failures": {
+    "path": "034-qec-experiment-execution/sa-qec-estimate-rare-failures",
+    "sha256": "e94177e7755d49915960cec4ee96f20e3f507505a5eaf23b99859cc301cacd59",
+    "aliases": []
+  },
+  "sa-qec-estimate-thresholds": {
+    "path": "035-qec-scaling-resources/sa-qec-estimate-thresholds",
+    "sha256": "62007702c18cc88e9a1d6855a4cdf7f0f6c0314ffcec5e9b6a04e9b4f60fc204",
+    "aliases": []
+  },
+  "sa-qec-analyze-finite-size-scaling": {
+    "path": "035-qec-scaling-resources/sa-qec-analyze-finite-size-scaling",
+    "sha256": "560bf99affac039fe47b64f4d89becc56b70e7edf51ba88037fd13f881838a85",
+    "aliases": []
+  },
+  "sa-qec-measure-decoder-resources": {
+    "path": "035-qec-scaling-resources/sa-qec-measure-decoder-resources",
+    "sha256": "2bcc76e6e4845233cc4f484880647605c541c14954ea38c4d33c0fb9933f81bb",
+    "aliases": []
+  },
+  "sa-qec-analyze-below-threshold-cost": {
+    "path": "035-qec-scaling-resources/sa-qec-analyze-below-threshold-cost",
+    "sha256": "83cbe48138d88a0d483e06835656ec5bafacd59a402e3242ae583a968dba0e06",
+    "aliases": []
+  },
+  "sa-qec-design-causal-ablations": {
+    "path": "036-qec-validation-discovery/sa-qec-design-causal-ablations",
+    "sha256": "13c71d54845c1f103fdd9d23fab20eb55070fead72588ac32ffec6ca332c4d28",
+    "aliases": []
+  },
+  "sa-qec-confirm-findings": {
+    "path": "036-qec-validation-discovery/sa-qec-confirm-findings",
+    "sha256": "2c3cacaa9174881d84a3e9bc979be3da1d337c68e19ea3b6ed290999fefd48b3",
+    "aliases": []
+  },
+  "sa-qec-reproduce-qec-results": {
+    "path": "036-qec-validation-discovery/sa-qec-reproduce-qec-results",
+    "sha256": "5998f0562536be22e1cac239c63e699c967b0f6cfdea92a6d09b7e09a9f9e8bc",
+    "aliases": []
+  },
+  "sa-qec-audit-proofs-claims": {
+    "path": "036-qec-validation-discovery/sa-qec-audit-proofs-claims",
+    "sha256": "32f4e977ef3081ecfa7b7dc75246342b352917537f88ac79e455aef97314c87c",
+    "aliases": []
+  },
+  "sa-qec-synthesize-next-discovery": {
+    "path": "036-qec-validation-discovery/sa-qec-synthesize-next-discovery",
+    "sha256": "a1cc5a975855ded2fa5a5ff347143a18d1d8a08ac40ea186d6011d8dca74c452",
+    "aliases": []
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-optimize-financial-portfolios",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyportfolioopt:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/pyportfolioopt.txt",
+      "source_sha256": "53313cb2c8a6e79fdec2714073b4d5867727128b1ea7ff2cb75f0c8060426c06",
+      "start_line": 2209,
+      "end_line": 2482,
+      "source_label": "pypfopt/efficient_frontier/efficient_cdar.py",
+      "excerpt_sha256": "af6c03790e02a5a3a68f9887ac935db0d67099775f8358a62245642ed23050d1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyportfolioopt:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/pyportfolioopt.txt",
+      "source_sha256": "53313cb2c8a6e79fdec2714073b4d5867727128b1ea7ff2cb75f0c8060426c06",
+      "start_line": 2495,
+      "end_line": 2775,
+      "source_label": "pypfopt/efficient_frontier/efficient_cvar.py",
+      "excerpt_sha256": "d076e2c2c587b13e64b823630edf1bbf5ef293aec453eb58a24269fb3fe2dd28",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "riskfolio_lib:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/riskfolio_lib.txt",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 16067,
+      "end_line": 16392,
+      "source_label": "examples/Tutorial 25 - Constraints on Maximum Number of Assets.ipynb",
+      "excerpt_sha256": "9a643589b609d12a9cb592c6b7923ded4a013b3c4dd3107ae2703bbfe5e91d30",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "riskfolio_lib:25",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/riskfolio_lib.txt",
+      "source_sha256": "9d5cb903babd27fd7cc9e8540af1e4e926672d0584c9f884a9538d58f20f3349",
+      "start_line": 15613,
+      "end_line": 16054,
+      "source_label": "examples/Tutorial 20 - Constraints on Return and Risk Measures.ipynb",
+      "excerpt_sha256": "101fc90405a96975a72613a4e2f842f4e58b8e0b79cab9e74971b787a2b87a98",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cvxpy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/cvxpy.txt",
+      "source_sha256": "44a10ca239bcb9acd8039ce729a570401b5657c5bd0b31be80ca5b9e5693972d",
+      "start_line": 894,
+      "end_line": 991,
+      "source_label": "cvxpy/constraints/cones.py",
+      "excerpt_sha256": "04fd514d70768a77020c5cc44bddbc5b17dc01ea9ad09d7ce6ab03a4d948454d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "cvxpy:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/cvxpy.txt",
+      "source_sha256": "44a10ca239bcb9acd8039ce729a570401b5657c5bd0b31be80ca5b9e5693972d",
+      "start_line": 235,
+      "end_line": 393,
+      "source_label": "README.md",
+      "excerpt_sha256": "0f522ec4143204721ba6f549aaaa425872f46ce6851495539183b2f9b13591ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "portfolioanalytics:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/portfolioanalytics.txt",
+      "source_sha256": "07476006e9e191ce86c9ac66c3bf963c48a9e4a547ccb21473171ad225637e99",
+      "start_line": 1877,
+      "end_line": 3173,
+      "source_label": "R/constraints.R",
+      "excerpt_sha256": "cbf2d6c46100698b70454576ea15876e6c47968a9347e64160ac1e2390d35e60",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "portfolioanalytics:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/portfolioanalytics.txt",
+      "source_sha256": "07476006e9e191ce86c9ac66c3bf963c48a9e4a547ccb21473171ad225637e99",
+      "start_line": 1053,
+      "end_line": 1164,
+      "source_label": "man/add.objective.Rd",
+      "excerpt_sha256": "ce5afee78b773bf5ecc5fc53ae51eefbef02aa27073d1412cc9d276faf625f1b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

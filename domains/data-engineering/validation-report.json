@@ -1,0 +1,44 @@
+{
+  "release": "2.7.0",
+  "domain": "data-engineering",
+  "skills_added": 60,
+  "categories_added": 10,
+  "total_skills": 447,
+  "total_categories": 83,
+  "previous_skill_documents_unchanged": 387,
+  "original_archive_and_21_members_unchanged": true,
+  "documentation_collections": 20,
+  "exported_source_sections": 138,
+  "exact_excerpts": 143,
+  "checks": {
+    "all_eight_library_and_domain_validators": "passed",
+    "installer_tests": {
+      "passed": 13,
+      "failed": 0,
+      "scope": "All registered bundles install, update and uninstall in isolation; conflicts and unrelated files preserved."
+    },
+    "transactional_reference_tests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "transactional_reference_cli": "Executed: rollback before checkpoint and replay after acknowledgment loss passed in one isolated SQLite database."
+  },
+  "forward_tasks": [
+    {
+      "request": "Assess a tied timestamp cursor, checkpoint before write, retries and component idempotence as evidence of complete exactly-once delivery.",
+      "outcome": "Detected loss/replay counterexamples and distinguished timestamp ties, late visibility, source change completeness, outbox commits, sink publication and observable-effect guarantees.",
+      "revisions": "Added concrete cursor predicate, stage commit semantics, structured recovery templates and more relevant Beam/Kafka/Spark source windows."
+    },
+    {
+      "request": "Assess event-time-only features, corrected historical backfills, filtered versus unfiltered workloads and repeated cached timings as accuracy and speed evidence.",
+      "outcome": "Detected availability leakage, changed historical information sets, unequal cohorts/work and lack of independent workloads; designed a semantic-reference and held-out confirmation plan.",
+      "revisions": "Existing leakage/benchmark contracts covered the task; retained explicit DuckDB source gap."
+    }
+  ],
+  "execution_limits": [
+    "No twenty-tool runtime or production/distributed integration executed or certified.",
+    "SQLite reference supports a scoped single-database synthetic guarantee only.",
+    "DuckDB collection has zero exported guides; all missing topics/directives remain explicit.",
+    "Manual attachment to ChatGPT Project Sources remains necessary."
+  ]
+}

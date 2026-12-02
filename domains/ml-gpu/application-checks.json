@@ -1,0 +1,14 @@
+[
+  {
+    "task": "Evaluate a CUDA candidate with compilation and host/device transfer costs",
+    "result": "100 reference calls cost 400 ms; candidate costs 1200 ms. Warm end-to-end costs are equal, so one-time compilation never amortizes under the supplied workload.",
+    "status": "passed",
+    "execution": "Standard-library arithmetic; no GPU execution"
+  },
+  {
+    "task": "Check RL value targets at natural termination and time-limit truncation",
+    "result": "With reward 1, gamma 0.9 and final-state value 10: natural termination target 1; time-limit-only target 10. Same-step autoreset uses the final observation, not the reset observation.",
+    "status": "passed",
+    "execution": "Standard-library transition fixture and retained Gymnasium definitions; no Gymnasium runtime execution"
+  }
+]

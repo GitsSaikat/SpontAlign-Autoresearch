@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "files": {
+    "originals/alchemlyb/repo0/CITATION.cff": {
+      "bytes": 9014,
+      "sha256": "6824d28fe863954d025c8f22d3ab3381b5a907e69fbe6e0573f63640aa361c6e"
+    },
+    "originals/alchemlyb/repo0/LICENSE": {
+      "bytes": 1488,
+      "sha256": "d9588d5882895d89d07386ef08f8b3fdb0ae11e6bfc5ec53b4db51d0036552f0"
+    },
+    "originals/alchemlyb/repo0/docs/convergence.rst": {
+      "bytes": 4467,
+      "sha256": "2f1cc8121405821078f43b86011ac46169a33d2ff8447c7bcee983fc0d6fe9b6"
+    },
+    "originals/alchemlyb/repo0/docs/estimators/alchemlyb.estimators.BAR.rst": {
+      "bytes": 528,
+      "sha256": "0153bb6968e08ce7ab71b2010adeff69cf88008be273c045062a4a25867e84ce"
+    },
+    "originals/alchemlyb/repo0/docs/estimators/alchemlyb.estimators.MBAR.rst": {
+      "bytes": 464,
+      "sha256": "dede342e27e0680c99085207f6a50f52d2a42effad1c60062329c5b3dbdbf83b"
+    },
+    "originals/alchemlyb/repo0/docs/estimators.rst": {
+      "bytes": 746,
+      "sha256": "0fd0b39c735072b717098bc984b7ccc349df773aa778ffffd761072fdf036a75"
+    },
+    "originals/alchemlyb/repo0/docs/images/R_c.png": {
+      "bytes": 59464,
+      "sha256": "98c95eaf8c5a40d72d9b9bc95899c1ccc9347c0840fcafae368a6e439d24888d"
+    },
+    "originals/alchemlyb/repo0/docs/images/dF_t.png": {
+      "bytes": 47224,
+      "sha256": "c3741c12ddef31accb6b9dda4c86d1981d410dd4f4f6f770b60715e5c74db4dc"
+    },
+    "originals/alchemlyb/repo0/docs/images/dF_t_block_average.png": {
+      "bytes": 44332,
+      "sha256": "2f47fc6a11dd638f14a16b01e7ace709b846775155344647b71f43df2f7552ac"
+    },
+    "originals/alchemlyb/repo0/docs/parsing.rst": {
+      "bytes": 11670,
+      "sha256": "cd947e2ac9728718405f33381f13cd4d609a1b162eceae90875751fe462a26c6"
+    },
+    "originals/alchemlyb/repo0/docs/visualisation/alchemlyb.visualisation.plot_mbar_overlap_matrix.rst": {
+      "bytes": 670,
+      "sha256": "d3208e017904465ec0567f3d85fd6643f5194310776c9f1a06f888fccba6fb84"
+    },
+    "originals/alchemlyb/repo0/pyproject.toml": {
+      "bytes": 3266,
+      "sha256": "4ef4ca93d6f9ab8f18fb0f82e7df5aab7c5723f7b78a32468b15df05266ff9d9"
+    },
+    "originals/alchemlyb/repo0/src/alchemlyb/estimators/bar_.py": {
+      "bytes": 6706,
+      "sha256": "08a19f5f0413e737ddb30dd5b4b03c7270e17ca454e1aa9b64446c12b7fe6451"
+    },
+    "originals/alchemlyb/repo0/src/alchemlyb/estimators/mbar_.py": {
+      "bytes": 9274,
+      "sha256": "bf76bb7f0280546cc8cdf8df22aa9f0b3409127ce2a27811d7913011a92db1be"
+    },
+    "originals/alchemlyb/repo0/src/alchemlyb/parsing/gmx.py": {
+      "bytes": 19568,
+      "sha256": "d4f9d51e20aa5c728a571d97789d92cd0c7e448262d2fd9264124e4a07e9fc12"
+    },
+    "originals/alchemlyb/repo0/src/alchemlyb/parsing/util.py": {
+      "bytes": 3374,
+      "sha256": "15bf2a4f74872b0b3fd465bbcad5c148463d8ba25bc7f82d4f8d2ab1e243de02"
+    },
+    "originals/ase/repo0/COPYING": {
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    "originals/ase/repo0/COPYING.LESSER": {
+      "bytes": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    "originals/ase/repo0/LICENSE": {
+      "bytes": 609,
+      "sha256": "8ca76f9c8c2293e7563ac648d94770c2319d56be588eb190c5f0f9564c92d663"
+    },
+    "originals/ase/repo0/ase/calculators/fd.py": {
+      "bytes": 7012,
+      "sha256": "36a1b6ca187dfea3aeb17f7a483a63340f68017e07a73a5e77a1ef3e5f6b5cc6"
+    },
+    "originals/ase/repo0/ase/gui/constraints.py": {
+      "bytes": 1042,
+      "sha256": "d264a1b483999f5677e49be466381e6ba631714d6c7f4828a88544191dc79d32"
+    },
+    "originals/ase/repo0/ase/io/trajectory.py": {
+      "bytes": 17694,
+      "sha256": "0df96bf89beccf4225cbb8ff123da638a293232e122eb3df9b182cda5866b0d8"
+    },
+    "originals/ase/repo0/ase/mep/neb.py": {
+      "bytes": 47459,
+      "sha256": "508848020cb71d2b90323c4b23f48a592a6573511ea14af6fbf40f0f1c204597"
+    },
+    "originals/ase/repo0/ase/optimize/ode.py": {
+      "bytes": 7409,
+      "sha256": "136fac7e315cd210134c7a88f9a107a6d401dba2e97d68fdfc79b0085b2a8cc4"
+    },
+    "originals/ase/repo0/ase/units.py": {
+      "bytes": 8851,
+      "sha256": "5161e52b592f6d118fa0d1044e137fa60ac07a4641c380d8fc8e37358548b4c2"
+    },
+    "originals/ase/repo0/doc/ase/atoms.py": {
+      "bytes": 375,
+      "sha256": "c1b8bf20622edcee6463dfee3a7e60281157afb251cb8f0a0514606e98e99f08"
+    },
+    "originals/ase/repo0/doc/ase/calculators/fd.rst": {
+      "bytes": 153,
+      "sha256": "27d7965f6d31373e474a0402024a293227cc425b408a6159e13a3c6c727bbe58"
+    },
+    "originals/ase/repo0/doc/ase/constraints.rst": {
+      "bytes": 13329,
+      "sha256": "1ffb131b719c30d343745386f81c404fc436f748d8a7d1765c43677cd7a1dbc6"
+    },
+    "originals/ase/repo0/doc/ase/fix_symmetry_example.py": {
+      "bytes": 2058,
+      "sha256": "8d667db373856b30a8b60e2eb5e7a01e888df66bc29d1641582de4e0592e3602"
+    },
+    "originals/ase/repo0/doc/ase/io/trajectory.rst": {
+      "bytes": 4613,
+      "sha256": "0f2f1da32291b8c412fa52dfdbd1395e9a7008ef103a3729c10c68c14a4406ff"
+    },
+    "originals/ase/repo0/doc/ase/neb.rst": {
+      "bytes": 9188,
+      "sha256": "bebdf921d4e91a0d876f57bdbad33a78315e9525fbce4b13d61e6ef2639c510c"
+    },
+    "originals/ase/repo0/doc/ase/optimize.rst": {
+      "bytes": 24910,
+      "sha256": "57cb0c347f4d51b80ac66a8383acd45801828ae624c04d79cd72026368c2dd89"
+    },
+    "originals/ase/repo0/doc/ase/units.rst": {
+      "bytes": 2599,
+      "sha256": "77ab6423dd2582f511a066f5bb2a530150dcba2ed2fd04d47bb015626ed48f3f"
+    },
+    "originals/ase/repo0/pyproject.toml": {
+      "bytes": 7609,
+      "sha256": "fe4acb58e9c5564f672a23f9bcd8ddb1a5a14fd26e6775354a9c763fba92c374"
+    },
+    "originals/basis_set_exchange/repo0/LICENSE": {
+      "bytes": 1505,
+      "sha256": "14b5a1c21a9e0966e295b9e3d66c0cee9475ffe5931e74d063c3713e2ae9a496"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/api.py": {
+      "bytes": 27390,
+      "sha256": "9ff010414dccdc5466564f0d6a9f152025d61cad85b4e0cbc6e335238ba31476"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/auxgen/contract.py": {
+      "bytes": 11789,
+      "sha256": "f822acf71f66ae6779507eaef3f104ed84c0b25e957c911d44010de6eec15e1c"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/convert.py": {
+      "bytes": 3719,
+      "sha256": "9b22637827f620ee680e5387abd12d29102f61988e8032446ed4002ef65dea10"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/data/ahlrichs_dhf/bse_v0/dhf-ECP.0.element.json": {
+      "bytes": 3449,
+      "sha256": "e9157342f26339921c5af04bc80b76b36cb40113144899279141fb45d7957ab3"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/data/dhf-ECP.0.table.json": {
+      "bytes": 2172,
+      "sha256": "27c17bcee8c4862711740e84c34c1046c3fcfe3913f85d5e769d39f94c9493ea"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/references.py": {
+      "bytes": 6288,
+      "sha256": "8968a218bf16cfce52b322c0971aed6ad278d534eebc7f47fdffd4fb078551e1"
+    },
+    "originals/basis_set_exchange/repo0/basis_set_exchange/schema/element-schema.json": {
+      "bytes": 2471,
+      "sha256": "df3d99413744f7a8c266711863c6582ed4398d035a34389adc0d2d2f54f31c1e"
+    },
+    "originals/basis_set_exchange/repo0/docs/source/_static/web_api_examples/python/elements.py": {
+      "bytes": 2851,
+      "sha256": "7841682e90d3def47d37a31e44581e65fbe5093b2bcf222ee8de0f6c714fb9ea"
+    },
+    "originals/basis_set_exchange/repo0/docs/source/conversion.rst": {
+      "bytes": 1736,
+      "sha256": "29123f13b47b3230e32bbc244fd613f985d44e38d66ef61c7891a038e6132588"
+    },
+    "originals/basis_set_exchange/repo0/docs/source/developer_refconverters.rst": {
+      "bytes": 232,
+      "sha256": "28a8d17334b1129036818d5024b3cabb80b9468f231491ed86a13c63b8932460"
+    },
+    "originals/basis_set_exchange/repo0/docs/source/web_api.rst": {
+      "bytes": 14087,
+      "sha256": "caec91b32698c687e61a19fe85431ce4175c411dde089f860b9d221df089ac1d"
+    },
+    "originals/basis_set_exchange/repo0/pyproject.toml": {
+      "bytes": 1342,
+      "sha256": "520434b2f6d31ab2db957367c72d61dc19c9186f39da6400ee42444d73208078"
+    },
+    "originals/botorch/repo0/LICENSE": {
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    "originals/botorch/repo0/botorch/acquisition/logei.py": {
+      "bytes": 31155,
+      "sha256": "a26beb19e38a5122b6967f90c71aa7e927842f48ec64a26f95ad30612998b5cb"
+    },
+    "originals/botorch/repo0/botorch/models/cost.py": {
+      "bytes": 4290,
+      "sha256": "5556ca19463cd7c5d0c70b74866faa92ed1df003cadb45484f2d9067002b71c0"
+    },
+    "originals/botorch/repo0/botorch/optim/batched_lbfgs_b.py": {
+      "bytes": 25346,
+      "sha256": "3a4811148c64529f7adaf70c23265e20770ae4e86b13bd62b7ce8411d39dc7db"
+    },
+    "originals/botorch/repo0/botorch/optim/stopping.py": {
+      "bytes": 4792,
+      "sha256": "7f339a30537dd87780f3c67d55d281b00e6170e5aeddfe512069dd0b2fcdbc2f"
+    },
+    "originals/botorch/repo0/botorch/utils/constraints.py": {
+      "bytes": 8040,
+      "sha256": "fd3456329779fa69eabe5bceddf36c58bfa4803d28caf89972e2bc7459502d2d"
+    },
+    "originals/botorch/repo0/botorch/utils/multi_objective/pareto.py": {
+      "bytes": 4845,
+      "sha256": "289f7e5693c7a20ca79801b90de23288eff5d01875f23529c58839e051ee7310"
+    },
+    "originals/botorch/repo0/docs/acquisition.md": {
+      "bytes": 8427,
+      "sha256": "503d2cfb77cad0eb634d4c81d51c49086bdca94ee45be75732164e05fc963718"
+    },
+    "originals/botorch/repo0/docs/assets/mc_acq_illustration.svg": {
+      "bytes": 39486,
+      "sha256": "e20b52d40f6264b98397b10bd4bcca89ba31c2b6a94bb2dc954253e14c0fa130"
+    },
+    "originals/botorch/repo0/docs/assets/overview_bayesopt.svg": {
+      "bytes": 18103,
+      "sha256": "32c68d4cd5b32785167708418bfb4b9f9bb42365624f9ca4837183d545aff604"
+    },
+    "originals/botorch/repo0/docs/assets/overview_blackbox.svg": {
+      "bytes": 15042,
+      "sha256": "404e90ebc385eae5dcb726f350d6c72974653a1aed742bea5a961926f658564f"
+    },
+    "originals/botorch/repo0/docs/assets/overview_mcacquisition.svg": {
+      "bytes": 28303,
+      "sha256": "71cfde7f8bbab1e8bb3cf03f8a9fb217aa401944887290771a0179b964902747"
+    },
+    "originals/botorch/repo0/docs/batching.md": {
+      "bytes": 9121,
+      "sha256": "6f40359c6cc8db0d493abf8a3dbb859e889badc5475cd3c6db86cd01817e4565"
+    },
+    "originals/botorch/repo0/docs/constraints.md": {
+      "bytes": 2543,
+      "sha256": "f2c76ae6b3fb5c76f9d048a1466754dd2047fc0545f5946a15721900dd152ed9"
+    },
+    "originals/botorch/repo0/docs/introduction.md": {
+      "bytes": 5614,
+      "sha256": "101ffdda27a3cc13814c2c2eddbf81c49fa113720b5bb1aee9de2c97a422582e"
+    },
+    "originals/botorch/repo0/docs/models.md": {
+      "bytes": 10955,
+      "sha256": "641f191c08a786a4a3153bd10d6b0e9118c6862b0aaa3ffcb33d671ae2baca85"
+    },
+    "originals/botorch/repo0/docs/multi_objective.md": {
+      "bytes": 7935,
+      "sha256": "f07209da2008059554821c43f241b633ad2295d9b046d978e4e3f1ad10beb702"
+    },
+    "originals/botorch/repo0/docs/objectives.md": {
+      "bytes": 3653,
+      "sha256": "f9571bc81d22c47a0af0838c33d73d414b607df2437830db15de56beda1b2bfb"
+    },
+    "originals/botorch/repo0/docs/overview.md": {
+      "bytes": 7422,
+      "sha256": "90d713d00f86115d2f6762ac79e8da8a0469abdcca731e85db1ef75acf9dc9a3"
+    },
+    "originals/botorch/repo0/docs/posteriors.md": {
+      "bytes": 1547,
+      "sha256": "bff64e008ebd33224cf7b93c3836a57bf204b188b37756ba6e63d575a8128a44"
+    },
+    "originals/botorch/repo0/docs/samplers.md": {
+      "bytes": 1508,
+      "sha256": "0d3196f3bb9e438c6bf69648eec5c4787ca92241779cf5235fcd6d6ab0d69f27"
+    },
+    "originals/botorch/repo0/pyproject.toml": {
+      "bytes": 2365,
+      "sha256": "ae3cdbce35f52b4a3c097cb23030be4ab133dcb79a7900caa4b8f90185a59ec7"
+    },
+    "originals/cantera/repo0/CITATION.cff": {
+      "bytes": 702,
+      "sha256": "62da3f8194430bf0eec4e3edae2dfc10e4dee6dd8e64d55f094804c816766568"
+    },
+    "originals/cantera/repo0/License.txt": {
+      "bytes": 1796,
+      "sha256": "dfd8ec7a9a5cad52ec86377a3bac92f4a2473795335caa74a268bbe2805f4738"
+    },
+    "originals/cantera/repo0/doc/sphinx/matlab/thermo.rst": {
+      "bytes": 634,
+      "sha256": "c46dab85c351eaf8a782dbf4abdb1f7d5d0e38afdb3956b8ec0e5df5b3816f6a"
+    },
+    "originals/cantera/repo0/doc/sphinx/matlab/transport.rst": {
+      "bytes": 465,
+      "sha256": "a0e62db5e4d100fcf70a8b32f2882055c5366672c4ef2e47218aa695580b944d"
+    },
+    "originals/cantera/repo0/doc/sphinx/reference/onedim/nonlinear-solver.md": {
+      "bytes": 15886,
+      "sha256": "26e9fc180e453e238d37728744ae5fce4148b1fe6e1821c08f74a1fa047d5e79"
+    },
+    "originals/cantera/repo0/doc/sphinx/yaml/reactions.md": {
+      "bytes": 30514,
+      "sha256": "efd6962e0d2d9479db1cf491b2351f37c7dbfea724fdad0be09f51b320ec5347"
+    },
+    "originals/cantera/repo0/interfaces/cython/cantera/transport.py": {
+      "bytes": 28261,
+      "sha256": "d334ba0525f37fec45d826ea5738381502c0a48291f3cd31827c2b01b07b9a6d"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/README.rst": {
+      "bytes": 18,
+      "sha256": "957b61ad890a07140f686bd351cfb8107315bcf0246168c256c1f7ce0350450e"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/blowers_masel.py": {
+      "bytes": 4968,
+      "sha256": "b79f3f8f7c5c0e59454ab2fc8139cc468c5b97b144e55b28e3c0c0b14b6f5714"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/custom_reactions.py": {
+      "bytes": 5210,
+      "sha256": "847120783e076431dfe732795eccfde0d68eb8f5f96f81f7003aad58d8daf078"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/diamond_cvd.py": {
+      "bytes": 2348,
+      "sha256": "23571871971cb5b9aa228a5d3bded5f2974b6a24de4c5dff828bd93ca7f0c054"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/extract_submechanism.py": {
+      "bytes": 3297,
+      "sha256": "e53f993ba3f54a8814c5527a1bafbc55b471b8703c59db7d98460686fc99be29"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/interactive_path_diagram.py": {
+      "bytes": 9207,
+      "sha256": "79dcba861f86370e134147fc306d8533779de5568dc577425244ebcdd6eee19f"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/jet_stirred_reactor.py": {
+      "bytes": 5297,
+      "sha256": "82d0cb029fa2624a30b76d2d72d428c3567254f4deb810576fad8b62b319e528"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/lithium_ion_battery.py": {
+      "bytes": 13939,
+      "sha256": "39b29a96fea7307c3caf04c9f8d22702ed1596b9a49c9a695121b56b164f4e02"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/mechanism_reduction.py": {
+      "bytes": 4012,
+      "sha256": "4f970d610c5165472c6a3f5255dae66da35ba388f4e5b62c902fb72e34086591"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/reaction_path.py": {
+      "bytes": 1808,
+      "sha256": "7ee718e2284e861f4f1110b604328d6608edac5d4d8930e2ce8395a53ea41719"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/shock_tube.py": {
+      "bytes": 3365,
+      "sha256": "29bcc3f41377a5f0c80d3a67432446487431b4c028d8418a1a511b66aea423b5"
+    },
+    "originals/cantera/repo0/samples/python/kinetics/sofc.py": {
+      "bytes": 8903,
+      "sha256": "efe58ff2aeddeebf2315a7958f96a2f49361ab3d9b2179dccce27303bb9bdf29"
+    },
+    "originals/cantera/repo0/samples/python/onedim/flame_solver_timestep_controls.py": {
+      "bytes": 15888,
+      "sha256": "bcd43cae677243ac646a865d195b3e127e212fb85eb74a24088949cdc897cef6"
+    },
+    "originals/cantera/repo0/samples/python/reactors/README.rst": {
+      "bytes": 34,
+      "sha256": "43a67a69ae8e8544c88f5bd7d80cfd9fed8f62114c2c918c7a7201c499be640a"
+    },
+    "originals/cantera/repo0/samples/python/reactors/pfr.py": {
+      "bytes": 6052,
+      "sha256": "aa9593e781c97a0e8a7e5203b6ee95b324147404d2ae655d8490678b63058003"
+    },
+    "originals/cantera/repo0/samples/python/reactors/sensitivity1.py": {
+      "bytes": 2377,
+      "sha256": "baafc644f335aae6049e8abb482db35fb125292c1a32102607e6338a13f72488"
+    },
+    "originals/cantera/repo0/samples/python/thermo/mixing.py": {
+      "bytes": 1141,
+      "sha256": "cfbdefb42f135d7d17915bf5bd5aa0ef870588dc8c2f8f678d0c6145a854c362"
+    },
+    "originals/cantera/repo0/samples/python/thermo/plasma_equilibrium.py": {
+      "bytes": 1801,
+      "sha256": "bc13378a1d934bc4fcd2b3b4e8edd83dd839525cc4002db0ff3df4a93e724535"
+    },
+    "originals/cantera/repo0/samples/python/transport/README.rst": {
+      "bytes": 20,
+      "sha256": "896b9ee7f618f76a33045845de8ea745c56b5061cfe250eae80e85f8768c344a"
+    },
+    "originals/cantera/repo0/samples/python/transport/dusty_gas.py": {
+      "bytes": 1369,
+      "sha256": "0d3c75ba6debd34eafcb2609dac7da1224a97c13694ebeb6bd6ae84589bd487f"
+    },
+    "originals/cantera/repo0/samples/python/transport/high_pressure_transport.py": {
+      "bytes": 5065,
+      "sha256": "a1e083f70874611c3c9e6362012f65f54bf0a0997c47d79b21ceb261c02522ef"
+    },
+    "originals/cantera/repo0/samples/python/transport/multiprocessing_viscosity.py": {
+      "bytes": 3453,
+      "sha256": "6dd426c24a6af5a5b9d2e87d2d9b33e78de83645952b946e81d34e727debc1de"
+    },
+    "originals/cclib/repo0/LICENSE": {
+      "bytes": 1526,
+      "sha256": "a9ed52f8c54cfefc4c9a02681e074eb7082fb29137db0b7977f40ca6ebf667a4"
+    },
+    "originals/cclib/repo0/cclib/method/orbitals.py": {
+      "bytes": 1653,
+      "sha256": "7e9c90f41165537797245c322706b5487c2dca3f13451f4aefb224f26c5a3b77"
+    },
+    "originals/cclib/repo0/cclib/parser/data.py": {
+      "bytes": 23200,
+      "sha256": "eadafe30b1581acad2683d69f8976e6156c9b469a44f883c2b002e89bb97513e"
+    },
+    "originals/cclib/repo0/doc/sphinx/attributes.py": {
+      "bytes": 3255,
+      "sha256": "d022f257857e96997e508a6ae2750f972f78f3423769479d1481624666a0bc31"
+    },
+    "originals/cclib/repo0/pyproject.toml": {
+      "bytes": 6129,
+      "sha256": "b8d8e14bb7b2d640928005395600564dae55298222d2b2da508cc61d1ec1ebab"
+    },
+    "originals/chemicals/repo0/LICENSE.txt": {
+      "bytes": 1127,
+      "sha256": "dc8d90b7aed69e19ad9ca2528ee00c02be22e1d063b2b00db7c35e0b99854edb"
+    },
+    "originals/chemicals/repo0/docs/chemicals.heat_capacity.rst": {
+      "bytes": 121,
+      "sha256": "021ca0c3bfb9b3ed42dee4bf93dfe5c4fbb228ea8979a0bf449f4fea63d16236"
+    },
+    "originals/chemicals/repo0/docs/chemicals.identifiers.rst": {
+      "bytes": 123,
+      "sha256": "7dba0fa36c96b1f242579c1a38d9f51eef64d43ce1ac9d651475158182544d62"
+    },
+    "originals/chemicals/repo0/docs/chemicals.thermal_conductivity.rst": {
+      "bytes": 156,
+      "sha256": "bf4e86298534f6717e45733e5e3ed7ac19704650114337f3581943ac5e29dd37"
+    },
+    "originals/chemicals/repo0/docs/chemicals.vapor_pressure.rst": {
+      "bytes": 126,
+      "sha256": "16ae0d5169f0007e42be93918101bc8c23d6871e04969038522d65f3d840ea7a"
+    },
+    "originals/chemicals/repo0/docs/chemicals.viscosity.rst": {
+      "bytes": 101,
+      "sha256": "73c7d87ac00dd956317f4617f3723d87db6c945df5edaa26f06959a05c7d444e"
+    },
+    "originals/chemicals/repo0/pyproject.toml": {
+      "bytes": 9312,
+      "sha256": "1344051b26d0900ba59c84d9ada0b3ac7daeda32f47f253587d9251477067d7e"
+    },
+    "originals/chemprop/repo0/CITATIONS.bib": {
+      "bytes": 2475,
+      "sha256": "8eff17e23e11395d057e94198f635184c5fc80505506886325743663845627ae"
+    },
+    "originals/chemprop/repo0/LICENSE.txt": {
+      "bytes": 1549,
+      "sha256": "7c3c3fde4b691ca2ab80c2baffbe30986a5dac355415b6776e67f0f7cd4b960c"
+    },
+    "originals/chemprop/repo0/docs/source/tutorial/cli/fingerprint.rst": {
+      "bytes": 1861,
+      "sha256": "e84c2dc3e6b14000335c60b388e285013316055940fe7cfaa50d5ced1f4477fa"
+    },
+    "originals/chemprop/repo0/docs/source/tutorial/cli/train.rst": {
+      "bytes": 24699,
+      "sha256": "57d05d37a0c177648d4d6bfc2a73c2a7931b0f4e932d9fed2d8f4d78fc8d0708"
+    },
+    "originals/chemprop/repo0/docs/source/tutorial/python/index.rst": {
+      "bytes": 1678,
+      "sha256": "685447df684bdc71e95bc9b9e3c03a80b4f4222d29a036501850989ed7788fe5"
+    },
+    "originals/coolprop/repo0/CITATION.bib": {
+      "bytes": 574,
+      "sha256": "a7ad93f97021046157476dcc144835d1162b08e5de86bc415aa1708902b0ea88"
+    },
+    "originals/coolprop/repo0/Web/fluid_properties/PredefinedMixturesCount.rst": {
+      "bytes": 44,
+      "sha256": "eb47464769cc44dba3468ef5e11ad7194851e31946c1890e76f00212959425e9"
+    },
+    "originals/mdanalysis/repo0/package/doc/sphinx/source/documentation_pages/units.rst": {
+      "bytes": 34,
+      "sha256": "be6ba2889417b99586898e2dd13867383eefeded9a8fe32d98e9cbcc8c8e1548"
+    }
+  }
+}

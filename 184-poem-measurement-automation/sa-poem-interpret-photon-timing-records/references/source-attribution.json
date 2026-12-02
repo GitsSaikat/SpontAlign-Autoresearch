@@ -1,0 +1,70 @@
+{
+  "source_pins": {
+    "picoquant_snapi": {
+      "requested_url": "https://picoquant.github.io/snAPI/",
+      "resolved_url": "https://picoquant.github.io/snAPI/",
+      "scope": "https://picoquant.github.io/snAPI/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:28.717660+00:00",
+      "reported_versions": []
+    },
+    "swabian_time_tagger_api": {
+      "requested_url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/",
+      "resolved_url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/",
+      "scope": "https://www.swabianinstruments.com/static/documentation/TimeTagger/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:28.704092+00:00",
+      "reported_versions": [
+        "2.22.6.0"
+      ]
+    },
+    "tttrlib": {
+      "requested_url": "https://tttrlib.readthedocs.io/en/latest/",
+      "resolved_url": "https://tttrlib.readthedocs.io/en/latest/",
+      "scope": "https://tttrlib.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:31.862277+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "picoquant_snapi": [],
+    "swabian_time_tagger_api": [
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/InDepthGuides/ConditionalFilter.html",
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/api/TimeTaggerLibrary.html",
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/gettingStarted/HardwareLicenseUpgrade.html",
+      "https://www.swabianinstruments.com/static/documentation/TimeTagger/gettingStarted/installation.html"
+    ],
+    "tttrlib": [
+      "https://tttrlib.readthedocs.io/en/latest/faq.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "picoquant_snapi:4",
+      "url": "https://picoquant.github.io/snAPI/tttr%20data%20format.html",
+      "original_sha256": "9132b715f487e23c5228f89eb360a032a899d7931b002a74025cec627c43ef47"
+    },
+    {
+      "id": "picoquant_snapi:2",
+      "url": "https://picoquant.github.io/snAPI/config.html",
+      "original_sha256": "3f49f9f51312ec8fcd59a39707b6aaada56b600ba50e5e71d6081422cbe99e8f"
+    },
+    {
+      "id": "swabian_time_tagger_api:7",
+      "url": "https://www.swabianinstruments.com/static/documentation/TimeTagger/api/VirtualChannels.html",
+      "original_sha256": "8f0a00d82301558cd06d7311efe941662ac16a2290a3e5fad36236be145883e6"
+    },
+    {
+      "id": "tttrlib:7",
+      "url": "https://tttrlib.readthedocs.io/en/latest/auto_examples/tttr/plot_tttr_file_conversion.html",
+      "original_sha256": "211782fc7d0a1f5bce6fa1e03da57a0c5eee5aa8bf7a14409f0bde1db44a4bce"
+    }
+  ]
+}

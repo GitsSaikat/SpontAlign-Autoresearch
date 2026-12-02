@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-molecular-transport",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mdanalysis:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mdanalysis.txt",
+      "source_sha256": "2a8f46d6948cdfaf7f9b241732951dfa7b837e9fa25de20e5ff1785f94aaa904",
+      "start_line": 2209,
+      "end_line": 2219,
+      "source_label": "package/doc/sphinx/source/documentation_pages/analysis/diffusionmap.rst",
+      "excerpt_sha256": "b2d30180410776fe5954508c87c66a06ec0aba82805158eeff2e3f7ab7b2204b"
+    },
+    {
+      "source_id": "mdanalysis:12",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/mdanalysis.txt",
+      "source_sha256": "2a8f46d6948cdfaf7f9b241732951dfa7b837e9fa25de20e5ff1785f94aaa904",
+      "start_line": 2220,
+      "end_line": 2238,
+      "source_label": "package/doc/sphinx/source/documentation_pages/lib/correlations.rst",
+      "excerpt_sha256": "06cebc0fdd1ce764354675edcc5163bcb601083e8cab685c82ab54cde96c9cc8"
+    },
+    {
+      "source_id": "lammps:22",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/lammps.txt",
+      "source_sha256": "9b4e50fd2a4bd86cf63fac769aa30e3fffdd849fb0ccc5bd086a01a807deb4c1",
+      "start_line": 4290,
+      "end_line": 4494,
+      "source_label": "doc/src/restart.rst",
+      "excerpt_sha256": "b045fe28b9dccdf155b581acb6e799bbe81143b83fd272d06c51e43ebf08f7e0"
+    },
+    {
+      "source_id": "lammps:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lammps.txt",
+      "source_sha256": "9b4e50fd2a4bd86cf63fac769aa30e3fffdd849fb0ccc5bd086a01a807deb4c1",
+      "start_line": 5534,
+      "end_line": 5928,
+      "source_label": "doc/src/compute.rst",
+      "excerpt_sha256": "4b734f0ba799b48f21ee3eb486aca8107b335fab4575159212b1effc2228f535",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "176e59dd2eae610d972f960f8738045add651f2acbb649e836d2ac66dbf174c7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:54",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 2866,
+      "end_line": 2905,
+      "source_label": "doc/source/tutorial/examples/signal_SpectralAnalysis_SpectralLeakageWindows.py",
+      "excerpt_sha256": "6eb6c540df3651e93d47afa7f51401ab70e26762ff0a76c00f7699041b9f52ee"
+    }
+  ]
+}

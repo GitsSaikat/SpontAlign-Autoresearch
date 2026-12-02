@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-estimate-thresholds",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "stim-0201",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 7639,
+      "end_line": 7860,
+      "source_label": "9. Estimate the threshold and footprint of a surface code",
+      "excerpt_sha256": "af13725468ad84dacd96c8f15b59fcae24d4a70d40c5444c6f7605e01b7b1a8a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0031",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 1104,
+      "end_line": 1147,
+      "source_label": "sinter.fit_binomial",
+      "excerpt_sha256": "89f4eed8716fa7682b309ab10c200551c97b6fb32a4eeea988232ce050cb3d32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0040",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 1602,
+      "end_line": 1673,
+      "source_label": "sinter.plot_error_rate",
+      "excerpt_sha256": "b1786c5f0a1041ae3245e7f8d0ea98182867837525fbd20b292c1785cb5ce94e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0199",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 7533,
+      "end_line": 7570,
+      "source_label": "7. Estimate the threshold of a repetition code using Monte Carlo sampling",
+      "excerpt_sha256": "ad0797d024e61f71a2ff59488931951ac51b571305b7a5e54df87c6f6019f858",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0143",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 11835,
+      "end_line": 11864,
+      "source_label": "stim.CircuitErrorLocation",
+      "excerpt_sha256": "e7a5c5d3db0ca992daff610a3bdbd2486da066254065179f1a53dbafa26cf6db",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0028",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 898,
+      "end_line": 939,
+      "source_label": "sinter.better_sorted_str_terms",
+      "excerpt_sha256": "2390fd1c396e1f7dbc5f4828509aeeaff15a7930af9230ad0264079b86caefb5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0014",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 684,
+      "end_line": 760,
+      "source_label": "Simulating circuit-level noise",
+      "excerpt_sha256": "166369583b12f6ff2dbe9e7252e0d516329e7dc7620d74c0e14ee89e9a0372b7"
+    }
+  ]
+}

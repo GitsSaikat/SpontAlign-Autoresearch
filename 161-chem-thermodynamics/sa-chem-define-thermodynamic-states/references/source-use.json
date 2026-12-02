@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-define-thermodynamic-states",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "thermo:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 1110,
+      "end_line": 2503,
+      "source_label": "thermo/activity.py",
+      "excerpt_sha256": "287ce375797761cdb24d3e87169d66fe7ee8882301fc5802221412d77307a347",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 2504,
+      "end_line": 5921,
+      "source_label": "thermo/mixture.py",
+      "excerpt_sha256": "ad2fef1c6ec571f232a62acd8eecbe59d84fc70ae24bfa479cec9881232615f1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemicals:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemicals.txt",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 3007,
+      "end_line": 6231,
+      "source_label": "chemicals/viscosity.py",
+      "excerpt_sha256": "da5bf8f8d961ccc7f3ab6eb9e9d9253e2650b75ac6964f6085c1d0aa9731f800",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemicals:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemicals.txt",
+      "source_sha256": "a835da7e48355332954d910ad3a1f9156c90ee4ec366203e86f464729ec3c576",
+      "start_line": 6232,
+      "end_line": 9418,
+      "source_label": "chemicals/heat_capacity.py",
+      "excerpt_sha256": "6f24e2a358525bbc29dfb6349468cc0994cf1cf7801905e088fe5ddcbf18b85f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "coolprop:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/coolprop.txt",
+      "source_sha256": "ef618c58a82af56fa62706bc570905abc9048f39d3467e0a970cee673b6cae2e",
+      "start_line": 2376,
+      "end_line": 2391,
+      "source_label": "include/PhaseEnvelope.h",
+      "excerpt_sha256": "6e27da7318ca47475827cc3b25f76b93d47ecf324ec53098fa5226f461a39ae2"
+    },
+    {
+      "source_id": "coolprop:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/coolprop.txt",
+      "source_sha256": "ef618c58a82af56fa62706bc570905abc9048f39d3467e0a970cee673b6cae2e",
+      "start_line": 2647,
+      "end_line": 2661,
+      "source_label": "include/AbstractState.h",
+      "excerpt_sha256": "426a139c738c8dcd34e2bfb77be57fc2f1d76ecd9862064779e141a800926d0d"
+    }
+  ]
+}

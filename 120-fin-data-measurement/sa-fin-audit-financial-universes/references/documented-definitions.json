@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-financial-universes",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "wrds:4",
+      "source_sha256": "aff4a09ccf0455331962153e0122a74b5cb108501441f69f5e6d4ff843785c40",
+      "start_line": 242,
+      "end_line": 926,
+      "url": "https://github.com/wharton/wrds/blob/5d7bf38de5bd367852b7ccdd05079c1a1820f888/wrds/sql.py",
+      "file": "wrds.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "french_data_library:4",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 84,
+      "end_line": 91,
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_archive.html",
+      "file": "french_data_library.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "french_data_library:5",
+      "source_sha256": "b47e3553dbcce19ff4db0a68e4043817c07980a0167db8cf35563ae399def23b",
+      "start_line": 104,
+      "end_line": 111,
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_inv_archive.html",
+      "file": "french_data_library.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgartools:15",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 7563,
+      "end_line": 7760,
+      "url": "https://github.com/dgunning/edgartools/blob/d1fe07091f05f1c9fc094f99b82b251f0359fc5d/edgar/dates.py",
+      "file": "edgartools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "edgartools:10",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 3100,
+      "end_line": 3336,
+      "url": "https://github.com/dgunning/edgartools/blob/d1fe07091f05f1c9fc094f99b82b251f0359fc5d/docs/13f-filings.md",
+      "file": "edgartools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

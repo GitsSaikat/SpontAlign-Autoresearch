@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-form-social-mechanisms",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 375,
+      "end_line": 476,
+      "source_label": "man/declare_inquiry.Rd",
+      "excerpt_sha256": "e0eb07e7eedf5111113927cc39220600fa55345fe6096b35ed3e212c8358d7e5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 296,
+      "end_line": 378,
+      "source_label": "man/fabricate.Rd",
+      "excerpt_sha256": "eae1893b89c46084bb9e39ae900c4043efbcb0cacb252ee2357e04003933c61d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fabricatr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fabricatr.txt",
+      "source_sha256": "4b0294dc514d44c29e59d72dc8e73a93fd16358ff38a1cd9df2f220f9ebfc7a9",
+      "start_line": 388,
+      "end_line": 567,
+      "source_label": "man/potential_outcomes.Rd",
+      "excerpt_sha256": "7009ea4d634e9147dd11a7fbd1c973036ce3eb098b468c7edb994c767c2eb8aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/dowhy.txt",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 1979,
+      "end_line": 2008,
+      "source_label": "docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/backdoor.rst",
+      "excerpt_sha256": "e750d551f67ed715562e0608aabd74877f2e1e10e8951448eb1b59a30555eddc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/dowhy.txt",
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "start_line": 1124,
+      "end_line": 1245,
+      "source_label": "docs/source/example_notebooks/gcm_icc.ipynb",
+      "excerpt_sha256": "4ad435a6980c1676f9f3b10cae4157402c35b58611c1247a9342ae6d3c6286f8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

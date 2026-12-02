@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "execution_status": "collected_not_executed_here",
+  "excerpts": [
+    {
+      "id": "pybamm:7",
+      "file": "pybamm.txt",
+      "source_path": "docs/source/api/parameters/thermal_parameters.rst",
+      "url": "https://github.com/pybamm-team/PyBaMM/blob/b8bcb443489674baf6a8a3267125b92b2becd40c/docs/source/api/parameters/thermal_parameters.rst",
+      "start_line": 594,
+      "end_line": 606,
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "original_file": null,
+      "original_locator": "originals/pybamm/repo0/docs/source/api/parameters/thermal_parameters.rst",
+      "original_sha256": "f1983bc5e8b7fee6cc5a1bdfc79eebe0bc4b83acc97a7a6f9e2c946309b6fa0e",
+      "native_original_in_zip": false,
+      "source_component": "repo0",
+      "unit_kind": "source_file",
+      "methodological_coverage": "NOT VERIFIED",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": false,
+        "api_executed": false,
+        "numerically_verified": false,
+        "experimentally_validated": false
+      },
+      "http": {},
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 594,
+      "excerpt_end_line": 606,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pybamm:16",
+      "file": "pybamm.txt",
+      "source_path": "docs/source/model_zoo/models/multilayer_3d_thermal.md",
+      "url": "https://github.com/pybamm-team/PyBaMM/blob/b8bcb443489674baf6a8a3267125b92b2becd40c/docs/source/model_zoo/models/multilayer_3d_thermal.md",
+      "start_line": 607,
+      "end_line": 621,
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "original_file": null,
+      "original_locator": "originals/pybamm/repo0/docs/source/model_zoo/models/multilayer_3d_thermal.md",
+      "original_sha256": "9e560e8be96b67b034e7bdb58b6a981f8a6373c290a1845a2adc042331b2fd16",
+      "native_original_in_zip": false,
+      "source_component": "repo0",
+      "unit_kind": "source_file",
+      "methodological_coverage": "NOT VERIFIED",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": false,
+        "api_executed": false,
+        "numerically_verified": false,
+        "experimentally_validated": false
+      },
+      "http": {},
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 607,
+      "excerpt_end_line": 621,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

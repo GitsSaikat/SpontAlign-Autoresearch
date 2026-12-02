@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-lead-discovery",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0033",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 800,
+      "end_line": 831,
+      "source_label": "CODE EXAMPLE: Quantum kernel circuit and kernel matrices using qml.kernels",
+      "excerpt_sha256": "aecab0ab513c7a060d8377589445c072cca50dc877a4e16c45ed0a35e59fbfbe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0018",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 9801,
+      "end_line": 9815,
+      "source_label": "Core Concepts — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "a230ba6dc8a6b3652ea58772b5d976ab3a3f1725bc50a8a9ea987ad9a461d657"
+    },
+    {
+      "source_id": "pennylane-0082",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2166,
+      "end_line": 2177,
+      "source_label": "DOCUMENTATION: qp.kernels > Overview",
+      "excerpt_sha256": "c599484a2f4aa1be71cb74f8c2460168db62517646c56db947f2d5d5080c3dd8"
+    },
+    {
+      "source_id": "pennylane-0017",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 378,
+      "end_line": 391,
+      "source_label": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "excerpt_sha256": "d4cc06c52d3e96e8255b4ff7c657ffa266708753c38cc9a4f5cbe5bc87e247ee",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0129",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3319,
+      "end_line": 3333,
+      "source_label": "CODE EXAMPLE: Parameter Broadcasting: Run QNode on Array of Parameters (Python REPL)",
+      "excerpt_sha256": "4b37ab4c62a716be057180072c8dac53c5b2be8e1532c571e3516ae874e8045d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

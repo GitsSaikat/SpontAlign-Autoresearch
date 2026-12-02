@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-analyze-network-approximation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "isabelle_afp-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/isabelle_afp.txt",
+      "source_sha256": "2c46a1e7c1493ed59ec9b8c99f1e00022f14e1f01d250589db331608d38325fd",
+      "start_line": 53,
+      "end_line": 100,
+      "source_label": "https://isa-afp.org/entries/Sigmoid_Universal_Approximation.html",
+      "excerpt_sha256": "fc277bb5b6b45272ee94391592ce46e1e8a4c4b8ec910a336ae717e65cc441ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 2411,
+      "end_line": 2814,
+      "source_label": "Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "excerpt_sha256": "449e9a0e7997086be53ba6a9bfd69f5ee2f28a8b49e2da1a11211cfbdd1b4cd5",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

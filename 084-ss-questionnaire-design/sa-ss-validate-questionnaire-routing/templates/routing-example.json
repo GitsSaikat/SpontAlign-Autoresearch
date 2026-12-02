@@ -1,0 +1,58 @@
+{
+  "instrument_id": "example-only",
+  "start": "eligibility",
+  "items": [
+    {
+      "id": "eligibility",
+      "text": "Are you aged 18 years or older?",
+      "responses": [
+        "yes",
+        "no",
+        "refusal"
+      ],
+      "routes": {
+        "yes": "service_use",
+        "no": null,
+        "refusal": null
+      }
+    },
+    {
+      "id": "service_use",
+      "text": "In the past 12 months, have you used the service specified in the study introduction?",
+      "responses": [
+        "yes",
+        "no",
+        "unknown",
+        "refusal"
+      ],
+      "routes": {
+        "yes": "experience",
+        "no": null,
+        "unknown": null,
+        "refusal": null
+      }
+    },
+    {
+      "id": "experience",
+      "text": "How easy or difficult was it to use that service on the most recent occasion?",
+      "responses": [
+        "very_easy",
+        "somewhat_easy",
+        "neither",
+        "somewhat_difficult",
+        "very_difficult",
+        "unknown",
+        "refusal"
+      ],
+      "routes": {
+        "very_easy": null,
+        "somewhat_easy": null,
+        "neither": null,
+        "somewhat_difficult": null,
+        "very_difficult": null,
+        "unknown": null,
+        "refusal": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-generate-constrained-tables",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sdv-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 2396,
+      "end_line": 2821,
+      "source_label": "sdv/sequential/par.py",
+      "excerpt_sha256": "76e757b2254043e43ed2f50a1d99fe91be3fe02b80c089bb2bcf832cfc331c8c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sdv-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/sdv.txt",
+      "source_sha256": "68ebae90c084e09e25711fb7d97f0f1b2c23ca20b8f916d153999de945be84de",
+      "start_line": 625,
+      "end_line": 781,
+      "source_label": "sdv/cag/programmable_constraint.py",
+      "excerpt_sha256": "5e51231665453002b0f8adec9db4c93b79a3ea9f9f06a5ab755bb900157a25f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdt-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/rdt.txt",
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "start_line": 609,
+      "end_line": 901,
+      "source_label": "rdt/hyper_transformer.py",
+      "excerpt_sha256": "b332993e44392d046ee8665185e87ec98c3517b8e0e907eff7925301d49f014f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdt-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/rdt.txt",
+      "source_sha256": "aa463117a8819be7bb167631b58fa1fc0d422c91671525217254ce0aafe67cb0",
+      "start_line": 911,
+      "end_line": 1142,
+      "source_label": "rdt/transformers/categorical.py",
+      "excerpt_sha256": "211d3b3765dff9ff4ab892c08b91767093f38f46b70800ac54fea3ff256a804e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 3184,
+      "end_line": 4145,
+      "source_label": "docs/source/polars.md",
+      "excerpt_sha256": "bea9b491c29ccf4d33638ac7b27a0e7a79639efed6e12a57f9439c6c75ec8493",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 213,
+      "end_line": 524,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "35374b457e7154805a67d5a12a0936f0081451c5713332c848790da910963651",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

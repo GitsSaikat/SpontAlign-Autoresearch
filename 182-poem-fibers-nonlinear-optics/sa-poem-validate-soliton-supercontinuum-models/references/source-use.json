@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-validate-soliton-supercontinuum-models",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "gnlse_python:2",
+      "role": "definition",
+      "use_for": "validate soliton and supercontinuum models",
+      "source_file": "sources/photonics/gnlse_python.txt",
+      "source_sha256": "3a7fcc2e2bd058922fd8dee90e4fba1cb7cf20bce2703a4a71dfa521dcf939d4",
+      "start_line": 1,
+      "end_line": 77,
+      "source_label": "Supercontinuum generation in anomalous dispersion regime — gnlse-python  documentation",
+      "excerpt_sha256": "47f9841686ca227b289e5f21fcf85cef93a183ec57d31b9916dc9108e45c7b9a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gnlse_python:3",
+      "role": "definition",
+      "use_for": "validate soliton and supercontinuum models",
+      "source_file": "sources/photonics/gnlse_python.txt",
+      "source_sha256": "3a7fcc2e2bd058922fd8dee90e4fba1cb7cf20bce2703a4a71dfa521dcf939d4",
+      "start_line": 266,
+      "end_line": 364,
+      "source_label": "Propagation of higher-order soliton — gnlse-python  documentation",
+      "excerpt_sha256": "965b6bd3d7a2ad72d750fa241d87cfd744e7367431a92746a50b9b09c625ea79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gnlse_python:4",
+      "role": "definition",
+      "use_for": "validate soliton and supercontinuum models",
+      "source_file": "sources/photonics/gnlse_python.txt",
+      "source_sha256": "3a7fcc2e2bd058922fd8dee90e4fba1cb7cf20bce2703a4a71dfa521dcf939d4",
+      "start_line": 78,
+      "end_line": 167,
+      "source_label": "Dispersive wave generation in anomalous dispersion regime — gnlse-python  documentation",
+      "excerpt_sha256": "8b1493d5b36e456eda003991c0f7d886691560090dfd6eb28ea1af2e6aa3d998",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pynlo:6",
+      "role": "definition",
+      "use_for": "validate soliton and supercontinuum models",
+      "source_file": "sources/photonics/pynlo.txt",
+      "source_sha256": "4952cddfbf5b4540bd04e5e27f2af4414f68f0aae557798c295c212bb91eb381",
+      "start_line": 12,
+      "end_line": 128,
+      "source_label": "Supercontinuum generation example — PyNLO 0.1 documentation",
+      "excerpt_sha256": "f239cf2ffeefbf6380c3ed7bab1d3c801457782c5f9ba3cf9ac1d01efc465965",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

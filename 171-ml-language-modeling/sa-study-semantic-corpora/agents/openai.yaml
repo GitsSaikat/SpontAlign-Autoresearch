@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study semantic corpora"
+  short_description: "Compare topic or semantic-representation hypotheses with Gens"
+  default_prompt: "Use $sa-study-semantic-corpora to compare topic or semantic-representation hypotheses with Gensim; select retained definitions, test a tiny case and record the scientific evidence."

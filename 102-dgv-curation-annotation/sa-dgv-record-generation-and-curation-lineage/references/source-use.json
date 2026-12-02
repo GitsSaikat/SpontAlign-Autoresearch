@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-record-generation-and-curation-lineage",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "datasets-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 2097,
+      "end_line": 2360,
+      "source_label": "src/datasets/utils/sharding.py",
+      "excerpt_sha256": "8fcf3c3c6586b6e79fcc1f765d392a96027ae9b868e855407282234ad542c129",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_label": "src/datasets/features/features.py",
+      "excerpt_sha256": "55fe9526c37356cca867c7f1fdcc4213c3625dfdf80c9bbb6aa39127be6a2997",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 4078,
+      "end_line": 4944,
+      "source_label": "docs/source/python/dataset.rst",
+      "excerpt_sha256": "199717bc766636cc8e984fccc56239360936828cff2c794e794b7b5b5f302d32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 2509,
+      "end_line": 3065,
+      "source_label": "docs/source/python/compute.rst",
+      "excerpt_sha256": "ab1fea70966068e25d7b6406738bb51821b67325c52220e9694926cfde9ca1b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "distilabel-0011",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 891,
+      "end_line": 932,
+      "source_label": "examples/image_generation.py",
+      "excerpt_sha256": "d3d7ce5de16eaa56ef250ca81b473180b7c340be7e67fe404513a5c5b862b6f8"
+    },
+    {
+      "source_id": "distilabel-0017",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/distilabel.txt",
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "start_line": 1631,
+      "end_line": 1994,
+      "source_label": "src/distilabel/utils/template.py",
+      "excerpt_sha256": "2639b7cb0914d70fc792bf3345dfba80c054feb0e4d7229d2744a5a99331009a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

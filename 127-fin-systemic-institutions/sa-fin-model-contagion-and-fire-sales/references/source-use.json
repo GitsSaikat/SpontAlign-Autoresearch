@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-model-contagion-and-fire-sales",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "networkx:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/networkx.txt",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 781,
+      "end_line": 3323,
+      "source_label": "networkx/algorithms/shortest_paths/weighted.py",
+      "excerpt_sha256": "fc44e9276ebe13ce96debb95419bdcff85073ea8d8efe50da230aa339cb12e31",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "networkx:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/networkx.txt",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 4318,
+      "end_line": 4649,
+      "source_label": "networkx/algorithms/centrality/katz.py",
+      "excerpt_sha256": "f2d1a060d3cb738fca959f987d849ed7c333aad965fad080c7d224cd64527748",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "igraph:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/igraph.txt",
+      "source_sha256": "47d206d49de3e1ec15d8d2c498f11c2140a2e29d34aed94db66d87a9f6417b31",
+      "start_line": 810,
+      "end_line": 1447,
+      "source_label": "src/igraph/community.py",
+      "excerpt_sha256": "f8faf367649bc21e0fee89d0ae91f362ae61d6e5899786cb67070b96fdc8e69f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "igraph:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/igraph.txt",
+      "source_sha256": "47d206d49de3e1ec15d8d2c498f11c2140a2e29d34aed94db66d87a9f6417b31",
+      "start_line": 439,
+      "end_line": 767,
+      "source_label": "README.md",
+      "excerpt_sha256": "1341e6a33f5c13b8c2eda2ca52fd493056e9d3c91266b9d75d4c02471e2e237c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 38887,
+      "end_line": 42688,
+      "source_label": "Examples/Exposure/Input/scenario.csv",
+      "excerpt_sha256": "eed1cac9440b5043c02bd141b3f976f540dc2892296c542bcd44d8d402a8b50f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "source_label": "Docs/userguide.pdf",
+      "excerpt_sha256": "17420fbff44650105446cb356499eb56cadc3f385f315c399d3b8ff98baf47a7",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

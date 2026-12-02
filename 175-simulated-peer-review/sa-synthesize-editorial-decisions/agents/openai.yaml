@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synthesize editorial decisions"
+  short_description: "Simulate review with independent evidence checks"
+  default_prompt: "Use $sa-synthesize-editorial-decisions for an evidence-grounded, clearly labeled peer-review rehearsal that preserves the research record."

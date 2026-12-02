@@ -1,0 +1,49 @@
+[
+  {
+    "backend": "pennylane",
+    "status": "passed",
+    "version": "0.45.1",
+    "result": {
+      "expectation": 0.9323273456060345,
+      "gradient": -0.3616154319649621,
+      "checks": [
+        "RY expectation",
+        "parameter-shift gradient"
+      ]
+    }
+  },
+  {
+    "backend": "aer",
+    "status": "passed",
+    "version": "0.18.2",
+    "result": {
+      "ideal_counts": {
+        "01": 128
+      },
+      "deterministic_readout_flip_counts": {
+        "00": 128
+      },
+      "checks": [
+        "asymmetric bit ordering",
+        "readout noise attached"
+      ]
+    }
+  },
+  {
+    "backend": "mitiq",
+    "status": "passed",
+    "version": "1.1.0",
+    "result": {
+      "raw": 0.9323273456060345,
+      "folded": 0.9323273456060345,
+      "zne_ideal": 0.9323273456060341,
+      "backend_calls": 4,
+      "checks": [
+        "typed float executor",
+        "ideal folding invariance",
+        "ideal ZNE consistency"
+      ],
+      "limit": "Checks API wiring on an ideal circuit, not mitigation effectiveness under noise."
+    }
+  }
+]

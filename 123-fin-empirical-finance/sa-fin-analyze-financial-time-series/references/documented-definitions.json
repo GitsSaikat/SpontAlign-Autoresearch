@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-analyze-financial-time-series",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "statsmodels:22",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 4991,
+      "end_line": 5597,
+      "url": "https://github.com/statsmodels/statsmodels/blob/17510eac7b1f38e4cd3216047fb7413c40aa27cd/examples/python/statespace_sarimax_faq.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "statsmodels:23",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 5610,
+      "end_line": 6056,
+      "url": "https://github.com/statsmodels/statsmodels/blob/17510eac7b1f38e4cd3216047fb7413c40aa27cd/examples/python/statespace_sarimax_pymc.py",
+      "file": "statsmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "arch:29",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 14707,
+      "end_line": 14901,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/examples/unitroot_cointegration_examples.ipynb",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "arch:30",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 14914,
+      "end_line": 16378,
+      "url": "https://github.com/bashtage/arch/blob/88d011adcb18966355345dd32557bb0c4879cede/arch/unitroot/cointegration.py",
+      "file": "arch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

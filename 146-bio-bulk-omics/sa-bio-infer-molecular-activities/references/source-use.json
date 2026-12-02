@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-infer-molecular-activities",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "decoupler:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/decoupler.txt",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 46,
+      "end_line": 137,
+      "source_label": "src/decoupler/_skills/data/references/resources.md",
+      "excerpt_sha256": "7977931a09bc48bac958f118b01c3818fa66dad559353ea7d471078f7d115b22",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "decoupler:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/decoupler.txt",
+      "source_sha256": "96daadb5bc9366039f403e3a874e529fbe72bc81f2f543574a32b91520fd0473",
+      "start_line": 471,
+      "end_line": 586,
+      "source_label": "src/decoupler/op/_resource.py",
+      "excerpt_sha256": "0a9c04cda42d6cbb777cfad5fdafb0aa6c540ff7a1b67d2ca367d5d2dabce75a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "clusterProfiler:4",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/clusterProfiler.txt",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 535,
+      "end_line": 635,
+      "source_label": "vignettes/clusterProfiler.qmd",
+      "excerpt_sha256": "66356ebd6c76e8f1ea62f951b0de22bf7157d1ef59a10056128a363899adf9b1"
+    },
+    {
+      "source_id": "clusterProfiler:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/clusterProfiler.txt",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 121,
+      "end_line": 205,
+      "source_label": "man/GSEA.Rd",
+      "excerpt_sha256": "eba34c70134af01270982d79f36c9ec651457ed318e65b9659cf01ab85c2e125",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gseapy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/gseapy.txt",
+      "source_sha256": "9b93ae88de9123c8647c36a84ff11d54e7ae87f1ca65d7935c62096d7c7b4aab",
+      "start_line": 364,
+      "end_line": 2059,
+      "source_label": "docs/gseapy_example.ipynb",
+      "excerpt_sha256": "07de5a7ad06bc12600ede4ecfefcf1287e8412987e906b85f43508c3bdf2dc91",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gseapy:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/gseapy.txt",
+      "source_sha256": "9b93ae88de9123c8647c36a84ff11d54e7ae87f1ca65d7935c62096d7c7b4aab",
+      "start_line": 2060,
+      "end_line": 2463,
+      "source_label": "docs/gseapy_tutorial.rst",
+      "excerpt_sha256": "494bd9fa217df05fd3045f458726328afa8228fdbc9913bfd93fa07c49aa0933",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

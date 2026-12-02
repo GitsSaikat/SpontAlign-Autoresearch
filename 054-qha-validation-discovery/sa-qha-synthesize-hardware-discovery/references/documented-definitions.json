@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-synthesize-hardware-discovery",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "meep-0243",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 3773,
+      "end_line": 3780,
+      "url": "https://meep.readthedocs.io/en/master/Parallel_Meep/",
+      "title": "Optimization Studies of Parallel Simulations",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0537",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 32087,
+      "end_line": 32137,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/device/quantum_metal_cap_pocket0/",
+      "title": "1.5.1. Preamble, file paths, and base simulation parameters",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0541",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 32361,
+      "end_line": 32411,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/device/quantum_metal_cap_pocket0/",
+      "title": "1.5.5. Running the simulation",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0455",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28196,
+      "end_line": 28206,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/guide-family.html",
+      "title": "qutip-qip: Quantum Information Processing",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0278",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 5481,
+      "end_line": 5925,
+      "url": "https://meep.readthedocs.io/en/master/Python_Tutorials/Adjoint_Solver/",
+      "title": "Shape Optimization of a Multilayer Stack",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

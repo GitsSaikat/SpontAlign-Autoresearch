@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "airflow-0002",
+      "file": "airflow.txt",
+      "title": "airflow-core/docs/core-concepts/dags.rst",
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/core-concepts/dags.rst",
+      "reported_payload_sha256": "918f8ca6aa6f4de9698d5116296df03177831f239300500cd07d8e9a471a70a7",
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "exported": "2026-11-04T18:11:31.123174+00:00",
+      "start_line": 150,
+      "end_line": 1166,
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "excerpt_start_line": 170,
+      "excerpt_end_line": 205,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sqlalchemy-0001",
+      "file": "sqlalchemy.txt",
+      "title": "doc/build/core/connections.rst",
+      "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/connections.rst",
+      "reported_payload_sha256": "639fb9ecdd81450b49984efc6963708b14212f1c47f90bc96fffb281e6533a89",
+      "commit": "9a77da02712315f27baa6952be289631e60c65d5",
+      "exported": "2026-11-04T18:11:22.069865+00:00",
+      "start_line": 21,
+      "end_line": 2845,
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "excerpt_start_line": 452,
+      "excerpt_end_line": 487,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dlt-0002",
+      "file": "dlt.txt",
+      "title": "docs/website/docs/general-usage/merge-loading.md",
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/merge-loading.md",
+      "reported_payload_sha256": "57ddea73d8abff3a7733d631cc926c3aaee05515616453959d496867c6ee3204",
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "exported": "2026-11-04T18:11:21.016102+00:00",
+      "start_line": 199,
+      "end_line": 1421,
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "excerpt_start_line": 215,
+      "excerpt_end_line": 250,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

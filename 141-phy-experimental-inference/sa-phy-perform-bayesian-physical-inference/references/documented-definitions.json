@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-perform-bayesian-physical-inference",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pymc:54",
+      "source_sha256": "f582d9d449e800acaff0a3ce90b543489d52f14a3948b01691bee644bf85b246",
+      "start_line": 1936,
+      "end_line": 2177,
+      "url": "https://github.com/pymc-devs/pymc-examples/blob/8168835b7ce2187fec3fb8cab6c51b0f137c9be3/examples/samplers/SMC-ABC_Lotka-Volterra_example.myst.md",
+      "file": "pymc.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "emcee:4",
+      "source_sha256": "330dbc0fb359d20a91734fd40571de7955e901294b2ceb81984b31d2dd5a7126",
+      "start_line": 170,
+      "end_line": 892,
+      "url": "https://github.com/dfm/emcee/blob/bf4dbcfbfc4d5bee8047673369cb7f55309dad57/src/emcee/ensemble.py",
+      "file": "emcee.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

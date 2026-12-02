@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-input-output-footprints",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pymrio-0009",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 466,
+      "end_line": 815,
+      "url": "https://github.com/IndEcol/pymrio/blob/ed4084d4de78ac741aca38179375fe4d1033ae94/doc/source/math.rst",
+      "file": "pymrio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymrio-0010",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 821,
+      "end_line": 1149,
+      "url": "https://github.com/IndEcol/pymrio/blob/ed4084d4de78ac741aca38179375fe4d1033ae94/doc/source/notebooks/aggregation_examples.py",
+      "file": "pymrio.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

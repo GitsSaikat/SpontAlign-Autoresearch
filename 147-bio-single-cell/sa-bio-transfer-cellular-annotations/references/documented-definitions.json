@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-transfer-cellular-annotations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "seurat:14",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/vignettes/integration_rpca.Rmd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:20",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/vignettes/multimodal_vignette.Rmd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scvi_tools:10",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 318,
+      "end_line": 549,
+      "url": "https://github.com/scverse/scvi-tools/blob/a83b4d09c20c6e1ab32633138014e9b9755cc488/docs/user_guide/background/differential_expression.md",
+      "file": "scvi_tools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scvi_tools:12",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 46,
+      "end_line": 90,
+      "url": "https://github.com/scverse/scvi-tools/blob/a83b4d09c20c6e1ab32633138014e9b9755cc488/docs/user_guide/use_case/scvi_criticism.md",
+      "file": "scvi_tools.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anndata:12",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 8590,
+      "end_line": 9267,
+      "url": "https://github.com/scverse/anndata/blob/63e1117c58cd8bb428b1568878393c899f46c2b5/src/anndata/_core/aligned_mapping.py",
+      "file": "anndata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "anndata:9",
+      "source_sha256": "ff756b7c105f449c4e7aa991358fc2e648e5a2b0fcac161c0f82f242d3f25014",
+      "start_line": 2177,
+      "end_line": 2481,
+      "url": "https://github.com/scverse/anndata/blob/63e1117c58cd8bb428b1568878393c899f46c2b5/docs/tutorials/concatenation.rst",
+      "file": "anndata.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

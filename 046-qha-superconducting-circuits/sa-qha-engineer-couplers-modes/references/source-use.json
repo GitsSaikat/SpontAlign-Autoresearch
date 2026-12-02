@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-engineer-couplers-modes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scqubits-0252",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 20848,
+      "end_line": 20859,
+      "source_label": "Computation and visualization of matrix elements",
+      "excerpt_sha256": "d733b68dd91d01bacffa830ce7bd2993b7bdcc4bf9255340c8f3289a56d42294",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0339",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 31405,
+      "end_line": 31415,
+      "source_label": "scqubits.ui.hspace\\_widget.create\\_hilbertspace\\_widget",
+      "excerpt_sha256": "34bb437973ae0d6b6bc961182ca1972ff6d43e4449aa7202d68ee2ce4eff191b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0250",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 19781,
+      "end_line": 19929,
+      "source_label": "Kerr and cross-Kerr parameters",
+      "excerpt_sha256": "902278f24032c10049933450a606add32ae3a2aa959da1c3d0b269cb7be08697",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqcircuit-0036",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 1753,
+      "end_line": 1802,
+      "source_label": "Matrix Elements",
+      "excerpt_sha256": "3aff8ca410a432341bf9f62c23d9b31868d20ccb1efbe04bae21f6bf44bc2aa1"
+    },
+    {
+      "source_id": "qtcad-0645",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 37075,
+      "end_line": 37149,
+      "source_label": "2.6.2. Calculation of matrix elements",
+      "excerpt_sha256": "04a5d623f23102a8d9a96779dc64cf2c3d3b9b36a75e97a178b1ad19f86c6056",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0030",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 1295,
+      "end_line": 1332,
+      "source_label": "kqcircuits.chips.xmons\\_direct\\_coupling",
+      "excerpt_sha256": "2e93ea1eb4d018c58570b3eb4e09845e9e03c0a21a3c485527f111a905570439",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0153",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 9012,
+      "end_line": 9075,
+      "source_label": "kqcircuits.simulations.xmons\\_direct\\_coupling\\_sim",
+      "excerpt_sha256": "aa6b5f8658162ce919ccaf51c227ce0e70f2c1cce9930773daf0dcdd265dc4f2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

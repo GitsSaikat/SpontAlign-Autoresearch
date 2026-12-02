@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-identification",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dowhy-0013",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 2038,
+      "end_line": 2053,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/user_guide/causal_tasks/estimating_causal_effects/identifying_causal_effect/instrumental_variable.rst",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dowhy-0007",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 779,
+      "end_line": 961,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/dowhy_estimation_methods.ipynb",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ivreg-0003",
+      "source_sha256": "4df9def549dba146d1b44029a0668dced29d27b8dac0c59560032079c79177e8",
+      "start_line": 109,
+      "end_line": 310,
+      "url": "https://cran.r-project.org/src/contrib/ivreg_0.6-8.tar.gz#man/ivreg.Rd",
+      "file": "ivreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ivreg-0005",
+      "source_sha256": "4df9def549dba146d1b44029a0668dced29d27b8dac0c59560032079c79177e8",
+      "start_line": 468,
+      "end_line": 750,
+      "url": "https://cran.r-project.org/src/contrib/ivreg_0.6-8.tar.gz#vignettes/ivreg.Rmd",
+      "file": "ivreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "did-0004",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 418,
+      "end_line": 638,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/aggte.Rd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "did-0005",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 644,
+      "end_line": 1060,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/att_gt.Rd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdrobust-0002",
+      "source_sha256": "1f4eb567aac02018e7e1f4175941a1c65e8039ef0edcd860be1886e17491357c",
+      "start_line": 76,
+      "end_line": 240,
+      "url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz#man/rdbwselect.Rd",
+      "file": "rdrobust.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdrobust-0004",
+      "source_sha256": "1f4eb567aac02018e7e1f4175941a1c65e8039ef0edcd860be1886e17491357c",
+      "start_line": 396,
+      "end_line": 703,
+      "url": "https://cran.r-project.org/src/contrib/rdrobust_4.1.1.tar.gz#man/rdrobust.Rd",
+      "file": "rdrobust.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-and-challenge-photonic-structures",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "meep:78",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 3246,
+      "end_line": 3604,
+      "url": "https://github.com/NanoComp/meep/blob/93edc0fb9234952b0e224221cd58f007d362a9c3/python/examples/adjoint_optimization/binary_grating_levelset.py",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep:80",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 4175,
+      "end_line": 4593,
+      "url": "https://github.com/NanoComp/meep/blob/93edc0fb9234952b0e224221cd58f007d362a9c3/python/examples/adjoint_optimization/multilayer_opt.py",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "jax:6",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 2521,
+      "end_line": 3073,
+      "url": "https://github.com/jax-ml/jax/blob/e636cd68fb26242c9d7a8dafa2b2c5584d93fec5/docs/notebooks/autodiff_remat.md",
+      "file": "jax.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "jax:12",
+      "source_sha256": "fd2d408086b5dfeb06eeee4dd62772a8f923276d441633b12c6714bb283a8c7f",
+      "start_line": 1578,
+      "end_line": 1769,
+      "url": "https://github.com/jax-ml/jax/blob/e636cd68fb26242c9d7a8dafa2b2c5584d93fec5/docs/201/precision.md",
+      "file": "jax.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:12",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/scipy/integrate/_ivp/tests/test_rk.py",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:21",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/sparse.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

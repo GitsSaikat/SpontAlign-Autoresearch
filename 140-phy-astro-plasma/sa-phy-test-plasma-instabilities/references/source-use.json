@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-test-plasma-instabilities",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "plasmapy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/plasmapy.txt",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 2388,
+      "end_line": 2988,
+      "source_label": "docs/notebooks/dispersion/stix_dispersion.ipynb",
+      "excerpt_sha256": "08e9fe86e1f2ddd1f745e0a2cf8bafccff59da7fcfa3b113b28e67606c3d4b62",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "plasmapy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/plasmapy.txt",
+      "source_sha256": "8aca65d907a5652ec711a682653b57aacf64fbf4801afbc12387ac64a2f400ef",
+      "start_line": 3294,
+      "end_line": 3585,
+      "source_label": "src/plasmapy/dispersion/analytical/stix_.py",
+      "excerpt_sha256": "1a0d924ad03753720102fc1a173d31e036b122287b4e369664b3a41f80ae4b21",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "warpx:10",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/warpx.txt",
+      "source_sha256": "88bc91b579d13e4ac8001d5deea679f70b5683c62d80fc9be392152a5c281c3a",
+      "start_line": 4831,
+      "end_line": 4906,
+      "source_label": "Docs/source/theory/amr.rst",
+      "excerpt_sha256": "fd6660cca744d37f65f087e9d143c20b8d06c3326e0ca895f61cd329c31737d3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "warpx:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/warpx.txt",
+      "source_sha256": "88bc91b579d13e4ac8001d5deea679f70b5683c62d80fc9be392152a5c281c3a",
+      "start_line": 4212,
+      "end_line": 4356,
+      "source_label": "Docs/source/theory/models_algorithms/darwin_solver.rst",
+      "excerpt_sha256": "6143b8c50cf2a2aa4a76d9bfa33a0900c2a22ca61a17b30545c8c7ac6238bed1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:21",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 5072,
+      "end_line": 5303,
+      "source_label": "doc/source/tutorial/sparse.rst",
+      "excerpt_sha256": "8897a9278540f9d1c5bc8dee5da31e9894d662a15a80e004a9a949f0c7018f3f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

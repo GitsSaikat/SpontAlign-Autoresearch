@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-model-linear-operators",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0016",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 10798,
+      "end_line": 12236,
+      "source_label": "Mathlib/LinearAlgebra/QuadraticForm/Basic.lean",
+      "excerpt_sha256": "d45258b420306ed42577180b9778ab87b12bf1f2408a256816e38f7e4ec5eea3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/sympy.txt",
+      "source_sha256": "6cca0735a4de1cb8203aa02dd8e9b1343a132fbea69416c18051f75e9e25cf37",
+      "start_line": 27,
+      "end_line": 1409,
+      "source_label": "https://docs.sympy.org/latest/guides/assumptions.html",
+      "excerpt_sha256": "735a317cd37825ae4be520adab3ee7961693fcfae42fd260df4988c0131ec05f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

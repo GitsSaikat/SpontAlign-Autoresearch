@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagnose training and tune recipes"
+  short_description: "Diagnose training and tune recipes"
+  default_prompt: "Use $sa-diagnose-training to Diagnose convergence or efficiency problems in an ML training loop."

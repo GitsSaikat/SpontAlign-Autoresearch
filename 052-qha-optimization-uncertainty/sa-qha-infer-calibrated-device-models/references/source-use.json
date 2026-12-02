@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-infer-calibrated-device-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qutip-0418",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 26337,
+      "end_line": 26402,
+      "source_label": "[`\"aaa\"` Fit Power Spectrum using AAA Algorithm](#id7)",
+      "excerpt_sha256": "98c7d09f05de42833dd395babfc2e63c489d6ae229d45b64fc8ab6260f233ef2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0416",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 26151,
+      "end_line": 26236,
+      "source_label": "[`\"ps\"` Fit Power Spectrum with Lorentzians](#id5)",
+      "excerpt_sha256": "f6bd6ffa556db3081029d090ef17ea235c9f7a36d1867e3147cedc8457854106",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1307",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 73103,
+      "end_line": 73148,
+      "source_label": "4.3.3. Simulation parameters",
+      "excerpt_sha256": "636d9ac1b22f858292d21fc641f45008c77b25820881574341e36e70f571fafd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0549",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 26010,
+      "end_line": 26151,
+      "source_label": "Transmission Spectrum",
+      "excerpt_sha256": "09be699a8ebf7431cd8f75b1bd36d93100c2734005a1723f8607b28dc70bfb05",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0364",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 14636,
+      "end_line": 14805,
+      "source_label": "Transmission Spectrum",
+      "excerpt_sha256": "c12fff32ad568ef005f39169b6cd0a7b1ca9f6028ece01db68729929fe61e9f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0720",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 44805,
+      "end_line": 44814,
+      "source_label": "scqubits.utils.spectrum\\_utils.has\\_degeneracy",
+      "excerpt_sha256": "a1d99720a6197d397589be0426abb52dfc12a2980b919956f9ee62bb0d19cad7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0713",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 44650,
+      "end_line": 44661,
+      "source_label": "scqubits.utils.spectrum\\_utils.convert\\_opstring\\_to\\_qobj",
+      "excerpt_sha256": "523a4f3d725c8bb4927d59f2c688b865f7cc09b5a49ec50d0f60788b59b1dcb4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

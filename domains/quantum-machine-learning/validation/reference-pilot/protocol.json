@@ -1,0 +1,27 @@
+{
+  "study": "reference-pilot",
+  "stage": "implementation-and-lifecycle-check",
+  "created_utc": "2026-11-03T14:52:38.980820+00:00",
+  "question": "Can the pilot distinguish a one-qubit regression model from its exactly equivalent classical feature representation?",
+  "competing_predictions": {
+    "quantum_specific_gain": "Not supported if the matched classical representation reproduces predictions.",
+    "classical_equivalence": "a*cos(x+theta)+b equals a linear model on [1,cos(x),sin(x)]."
+  },
+  "circuit": "|0> -> RY(x) -> RY(theta) -> expectation Z; linear scale and bias",
+  "data": "64 independent x draws per seed; y=0.7*cos(x)-0.2*sin(x)+0.1+N(0,0.05^2)",
+  "splits": {
+    "train": 40,
+    "development": 12,
+    "test": 12
+  },
+  "seeds": [
+    0,
+    1
+  ],
+  "updates": 30,
+  "evaluation_shots": 1024,
+  "readout_bitflip_probability": 0.03,
+  "learning_rate": 0.1,
+  "selection": "Choose minimum-development-loss parameter checkpoint; test used after selection only.",
+  "limits": "No hardware, paid services, novel discovery, or quantum-advantage claim."
+}

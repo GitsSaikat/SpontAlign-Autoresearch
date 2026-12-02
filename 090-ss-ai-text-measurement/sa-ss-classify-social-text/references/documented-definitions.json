@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-classify-social-text",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "quanteda.textmodels-0005",
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "start_line": 357,
+      "end_line": 599,
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz#man/textmodel_wordfish.Rd",
+      "file": "quanteda.textmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda.textmodels-0004",
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "start_line": 212,
+      "end_line": 347,
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textmodels_0.9.10.tar.gz#man/textmodel_nb.Rd",
+      "file": "quanteda.textmodels.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda-0008",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 862,
+      "end_line": 1278,
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/tokens.Rd",
+      "file": "quanteda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda-0004",
+      "source_sha256": "023a3eab1febb111d6da80777c62417169bfaa4ef61d0d9b2e5712b5977d4633",
+      "start_line": 401,
+      "end_line": 569,
+      "url": "https://cran.r-project.org/src/contrib/quanteda_4.5.1.tar.gz#man/corpus.Rd",
+      "file": "quanteda.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda.textstats-0005",
+      "source_sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "start_line": 323,
+      "end_line": 433,
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz#man/textstat_frequency.Rd",
+      "file": "quanteda.textstats.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "quanteda.textstats-0004",
+      "source_sha256": "c79c100313e0998a1edc6e9c8753e4d64ccc4b04f060894d583e33c447a2b479",
+      "start_line": 177,
+      "end_line": 313,
+      "url": "https://cran.r-project.org/src/contrib/quanteda.textstats_0.97.2.tar.gz#man/textstat_collocations.Rd",
+      "file": "quanteda.textstats.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

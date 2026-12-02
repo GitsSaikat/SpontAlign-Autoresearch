@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-confirm-social-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "DeclareDesign-0012",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 770,
+      "end_line": 1391,
+      "source_label": "vignettes/declaredesign2.0.Rmd",
+      "excerpt_sha256": "9131f660ce8af8d8818567dc02367f7774c9b8bfb03dc9edb3aba7c1f74abc8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DeclareDesign-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/DeclareDesign.txt",
+      "source_sha256": "533dd1ac5511285d421d14979ea658f5f21e4fac874e8ebbae3b3f2e4135baad",
+      "start_line": 486,
+      "end_line": 546,
+      "source_label": "man/declare_model.Rd",
+      "excerpt_sha256": "a9308c918a8b3cd0ac2b6395607d18c1434f1926f61dd1b3599e7000a81e838e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "estimatr-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/estimatr.txt",
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "start_line": 1007,
+      "end_line": 1863,
+      "source_label": "vignettes/mathematical-notes.Rmd",
+      "excerpt_sha256": "ffd3051630bd9c5ef62266452afa7e12b61d2dd93829261a0493c3a60c69144f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "estimatr-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/estimatr.txt",
+      "source_sha256": "f74a1d5bd6a8f9caaa7930ec80f1ebe8ce889492d79347cb87c8fa8e9dbaf8e8",
+      "start_line": 248,
+      "end_line": 391,
+      "source_label": "man/difference_in_means.Rd",
+      "excerpt_sha256": "38972d21499fac81559a5603ad4cba31901b9a61025a8daf5473c3a68906ee07",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_label": "man/tar_option_set.Rd",
+      "excerpt_sha256": "e8667a24f28720a7559a8fa8d3d967bb52cb6a15d90a348cca14bb5749b32b5b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 1318,
+      "end_line": 1837,
+      "source_label": "man/tar_target.Rd",
+      "excerpt_sha256": "464d04270b6597afe8e5c191aeb4373068e400bb68139e02a2524bfdb0dbb715",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

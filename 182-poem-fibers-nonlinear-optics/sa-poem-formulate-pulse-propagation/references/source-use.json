@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-formulate-pulse-propagation",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "luna_jl:3",
+      "role": "definition",
+      "use_for": "formulate nonlinear pulse propagation studies",
+      "source_file": "sources/photonics/luna_jl.txt",
+      "source_sha256": "573de3d9e72d5f505a21e76ba54cb5dc0a33cb5ef43056570d8725b2e5a39935",
+      "start_line": 258,
+      "end_line": 314,
+      "source_label": "General description · Luna Documentation",
+      "excerpt_sha256": "75fb6581d3efe9118c0a9e1c420a66ba10aed7afe6e51b1e1e759cc191879c9f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "luna_jl:2",
+      "role": "definition",
+      "use_for": "formulate nonlinear pulse propagation studies",
+      "source_file": "sources/photonics/luna_jl.txt",
+      "source_sha256": "573de3d9e72d5f505a21e76ba54cb5dc0a33cb5ef43056570d8725b2e5a39935",
+      "start_line": 1,
+      "end_line": 15,
+      "source_label": "Nonlinear responses · Luna Documentation",
+      "excerpt_sha256": "cfed37fea6ca0aa4063ea16b4c0d3a3e67c05fba6c782ced4f49e1f18c6b0ae0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pynlo:7",
+      "role": "definition",
+      "use_for": "formulate nonlinear pulse propagation studies",
+      "source_file": "sources/photonics/pynlo.txt",
+      "source_sha256": "4952cddfbf5b4540bd04e5e27f2af4414f68f0aae557798c295c212bb91eb381",
+      "start_line": 615,
+      "end_line": 1688,
+      "source_label": "pynlo.light.PulseBase — PyNLO 0.1 documentation",
+      "excerpt_sha256": "e4bcbceaf40aa63f141e7e21d0fe2db2d0aeb3cc3cb03fa26a2bf0f879b498ec",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pynlo:8",
+      "role": "definition",
+      "use_for": "formulate nonlinear pulse propagation studies",
+      "source_file": "sources/photonics/pynlo.txt",
+      "source_sha256": "4952cddfbf5b4540bd04e5e27f2af4414f68f0aae557798c295c212bb91eb381",
+      "start_line": 317,
+      "end_line": 614,
+      "source_label": "pynlo.light.DerivedPulses — PyNLO 0.1 documentation",
+      "excerpt_sha256": "d8320b960a116fc01b3223e8676f2a1b547e441e859bdef40f7fa9be5ecfdd45",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gnlse_python:3",
+      "role": "definition",
+      "use_for": "formulate nonlinear pulse propagation studies",
+      "source_file": "sources/photonics/gnlse_python.txt",
+      "source_sha256": "3a7fcc2e2bd058922fd8dee90e4fba1cb7cf20bce2703a4a71dfa521dcf939d4",
+      "start_line": 266,
+      "end_line": 364,
+      "source_label": "Propagation of higher-order soliton — gnlse-python  documentation",
+      "excerpt_sha256": "965b6bd3d7a2ad72d750fa241d87cfd744e7367431a92746a50b9b09c625ea79",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-and-challenge-photonic-structures",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "tidy3d:4",
+      "role": "definition",
+      "use_for": "test physical design hypotheses with verified sensitivities and independent conditions",
+      "source_file": "sources/photonics/tidy3d.txt",
+      "source_sha256": "16656cc2dd713f66dcfcac5c9b98040d8c08dd5803c57dc3a4e53725d878e710",
+      "start_line": 1198,
+      "end_line": 2032,
+      "source_label": "Inverse design optimization of a waveguide taper — Tidy3D Electromagnetic Solver",
+      "excerpt_sha256": "6c66ce47ab51e1abe2bef442b2ecddd215778bad028a6abe3de0aebd850b6ae1",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "gplugins:2",
+      "role": "definition",
+      "use_for": "test physical design hypotheses with verified sensitivities and independent conditions",
+      "source_file": "sources/photonics/gplugins.txt",
+      "source_sha256": "19c076ea490b299f05490fc53e35e93ef166d825ac4f35e0ddd74b29fcd1d68f",
+      "start_line": 108,
+      "end_line": 231,
+      "source_label": "Particle Swarm optimization - GDSFactory Plugins",
+      "excerpt_sha256": "cced12b6fdc7f65ae2b29731a38a9ee2ee7f81dfc1bf3bf47e83650dc0ddd201",
+      "bundled_definition": "photonics-documented-definitions.json"
+    },
+    {
+      "source_id": "pyelli:5",
+      "role": "definition",
+      "use_for": "test physical design hypotheses with verified sensitivities and independent conditions",
+      "source_file": "sources/photonics/pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "start_line": 82,
+      "end_line": 280,
+      "source_label": "Custom fitting example — pyElli latest documentation",
+      "excerpt_sha256": "bf3f92e1aa7f244966929bd39425274efa7a7705a1af8e23e3b3d37bc47c9667",
+      "bundled_definition": "photonics-documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-evaluate-finite-posterior-risk",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0020",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 15333,
+      "end_line": 15800,
+      "source_label": "Mathlib/Probability/Kernel/Basic.lean",
+      "excerpt_sha256": "901e976e5a4733ad816b2a577264473fa3aae363ee1da02abe582c58f43a39a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/sympy.txt",
+      "source_sha256": "6cca0735a4de1cb8203aa02dd8e9b1343a132fbea69416c18051f75e9e25cf37",
+      "start_line": 7768,
+      "end_line": 7804,
+      "source_label": "sympy.stats.P",
+      "excerpt_sha256": "c10bce04fa2e3815a6453301dfad8d7380f149342a87ab805edc4c948f9faf88",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

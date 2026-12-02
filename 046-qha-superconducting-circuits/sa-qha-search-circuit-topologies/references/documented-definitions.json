@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-search-circuit-topologies",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sqcircuit-0006",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 95,
+      "end_line": 497,
+      "url": "https://docs.sqcircuit.org/apidoc/circuit.html",
+      "title": "Circuit",
+      "file": "sqcircuit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0158",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17754,
+      "end_line": 17811,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/circuit/ipynb/custom_circuit_coherence_estimates.html",
+      "title": "Calculating and plotting the \u201ceffective\u201d noise effects",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0243",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 3773,
+      "end_line": 3780,
+      "url": "https://meep.readthedocs.io/en/master/Parallel_Meep/",
+      "title": "Optimization Studies of Parallel Simulations",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0066",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 2908,
+      "end_line": 2975,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.elements.smooth_capacitor.html",
+      "title": "kqcircuits.elements.smooth\\_capacitor",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "palace-0192",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5511,
+      "end_line": 5630,
+      "url": "https://awslabs.github.io/palace/stable/features/circuit_extraction/",
+      "title": "[Running the Transmon Model with Circuit Synthesis](#Running-the-Transmon-Model-with-Circuit-Synthesis)",
+      "file": "palace.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0382",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16449,
+      "end_line": 16720,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.simulations.export.elmer.elmer_solution.html",
+      "title": "kqcircuits.simulations.export.elmer.elmer\\_solution",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

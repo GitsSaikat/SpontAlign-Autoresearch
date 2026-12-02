@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-constrain-outlines",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "backends.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "41ffb007773f38053d528f2483f8a27e0ead52a31eb28ac2710c3a6ee061b856"
+    },
+    {
+      "resource": "examples.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "a265376f6564cb2cacdf8b31b97e07c760d574e1eb57bd1c34b0b832a1250d50"
+    },
+    {
+      "resource": "json_generation.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "01d3a4f5097be63a15425a2b8afdf73fe49fcf8ded021d37aee491a8e7fab0cb"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "7a80dba230598c1c58ea4416cc6f21b06c16e2227119f0215381ef31a67a3652"
+    }
+  ]
+}

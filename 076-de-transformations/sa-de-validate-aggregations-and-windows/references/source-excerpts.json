@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "polars-0005",
+      "file": "polars.txt",
+      "title": "docs/source/user-guide/expressions/aggregation.md",
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/expressions/aggregation.md",
+      "reported_payload_sha256": "6cfd40c04c07fd565febba55dd7f173626b9c124f8d7d755d0ee651a81e763ef",
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "exported": "2026-11-04T18:11:14.274030+00:00",
+      "start_line": 621,
+      "end_line": 772,
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "excerpt_start_line": 621,
+      "excerpt_end_line": 656,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandas-0002",
+      "file": "pandas.txt",
+      "title": "doc/source/user_guide/groupby.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/groupby.rst",
+      "reported_payload_sha256": "b801e4b742287c11dd48815b88a55a18f2de32d3e13e5c3fa817dd65a48c420c",
+      "commit": "129921e3220ed0ed0b598ffaae14d2f5a0459e8c",
+      "exported": "2026-11-04T18:11:16.015551+00:00",
+      "start_line": 140,
+      "end_line": 1889,
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "excerpt_start_line": 166,
+      "excerpt_end_line": 201,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

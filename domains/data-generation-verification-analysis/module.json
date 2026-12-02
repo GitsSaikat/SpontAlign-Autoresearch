@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "name": "data-generation-verification-analysis",
+  "version": "1.0.0",
+  "entry_skill": "sa-dgv-lead-discovery",
+  "skills": 76,
+  "categories": [
+    {
+      "path": "095-dgv-research-design",
+      "title": "Research questions, data mechanisms, and study design",
+      "skills": [
+        "sa-dgv-lead-discovery",
+        "sa-dgv-form-data-hypotheses",
+        "sa-dgv-specify-data-use-contracts",
+        "sa-dgv-design-generation-benchmarks",
+        "sa-dgv-audit-documented-data-operations",
+        "sa-dgv-freeze-data-study"
+      ]
+    },
+    {
+      "path": "096-dgv-data-formatting",
+      "title": "Text and tabular formatting, schemas, and interchange",
+      "skills": [
+        "sa-dgv-format-tabular-research-data",
+        "sa-dgv-format-text-research-data",
+        "sa-dgv-design-tabular-schemas",
+        "sa-dgv-format-structured-text-records",
+        "sa-dgv-format-sequences-and-panels",
+        "sa-dgv-format-relational-data",
+        "sa-dgv-verify-data-interchange",
+        "sa-dgv-format-training-and-evaluation-data"
+      ]
+    },
+    {
+      "path": "097-dgv-feature-engineering",
+      "title": "Feature engineering, representations, and leakage control",
+      "skills": [
+        "sa-dgv-design-scientific-features",
+        "sa-dgv-engineer-tabular-features",
+        "sa-dgv-engineer-text-features",
+        "sa-dgv-engineer-semantic-representations",
+        "sa-dgv-engineer-temporal-and-relational-features",
+        "sa-dgv-fit-features-without-leakage",
+        "sa-dgv-select-and-ablate-features",
+        "sa-dgv-validate-feature-stability"
+      ]
+    },
+    {
+      "path": "098-dgv-controlled-simulation",
+      "title": "Controlled simulation and scientific test data",
+      "skills": [
+        "sa-dgv-design-data-generating-processes",
+        "sa-dgv-simulate-dependence-and-clusters",
+        "sa-dgv-simulate-missingness-and-label-noise",
+        "sa-dgv-generate-scientific-test-fixtures",
+        "sa-dgv-study-simulation-error",
+        "sa-dgv-construct-adversarial-data-cases"
+      ]
+    },
+    {
+      "path": "099-dgv-tabular-generation",
+      "title": "Tabular, relational, and sequential generation",
+      "skills": [
+        "sa-dgv-fit-tabular-generators",
+        "sa-dgv-generate-constrained-tables",
+        "sa-dgv-generate-relational-datasets",
+        "sa-dgv-generate-sequential-datasets",
+        "sa-dgv-synthesize-statistical-microdata",
+        "sa-dgv-study-synthetic-augmentation"
+      ]
+    },
+    {
+      "path": "100-dgv-text-generation",
+      "title": "Text and mixed structured-data generation",
+      "skills": [
+        "sa-dgv-design-text-generation-studies",
+        "sa-dgv-generate-source-grounded-text",
+        "sa-dgv-generate-dialogues-and-preferences",
+        "sa-dgv-generate-mixed-structured-records",
+        "sa-dgv-generate-multilingual-text",
+        "sa-dgv-control-generation-diversity"
+      ]
+    },
+    {
+      "path": "101-dgv-structural-verification",
+      "title": "Structural verification and executable data contracts",
+      "skills": [
+        "sa-dgv-verify-data-contracts",
+        "sa-dgv-verify-cross-field-consistency",
+        "sa-dgv-test-data-transformation-properties",
+        "sa-dgv-verify-data-repairs",
+        "sa-dgv-verify-generated-factual-support",
+        "sa-dgv-verify-record-and-split-identities"
+      ]
+    },
+    {
+      "path": "102-dgv-curation-annotation",
+      "title": "Curation, deduplication, and annotation quality",
+      "skills": [
+        "sa-dgv-deduplicate-research-corpora",
+        "sa-dgv-curate-text-quality",
+        "sa-dgv-audit-label-quality",
+        "sa-dgv-design-human-data-review",
+        "sa-dgv-audit-data-selection-effects",
+        "sa-dgv-record-generation-and-curation-lineage"
+      ]
+    },
+    {
+      "path": "103-dgv-quality-utility",
+      "title": "Fidelity, diversity, and downstream utility",
+      "skills": [
+        "sa-dgv-measure-tabular-fidelity",
+        "sa-dgv-evaluate-real-data-utility",
+        "sa-dgv-measure-text-diversity-and-coverage",
+        "sa-dgv-evaluate-subgroup-data-quality",
+        "sa-dgv-study-data-drift",
+        "sa-dgv-study-quality-tradeoffs"
+      ]
+    },
+    {
+      "path": "104-dgv-privacy",
+      "title": "Disclosure risk and privacy-preserving methods",
+      "skills": [
+        "sa-dgv-define-disclosure-threat-models",
+        "sa-dgv-audit-synthetic-disclosure",
+        "sa-dgv-detect-and-transform-personal-data",
+        "sa-dgv-design-private-generation-training",
+        "sa-dgv-analyze-private-statistics",
+        "sa-dgv-verify-privacy-accounting-scope"
+      ]
+    },
+    {
+      "path": "105-dgv-analysis",
+      "title": "Statistical, predictive, and semantic analysis",
+      "skills": [
+        "sa-dgv-analyze-tabular-relationships",
+        "sa-dgv-analyze-text-patterns",
+        "sa-dgv-analyze-semantic-structure",
+        "sa-dgv-build-data-task-baselines",
+        "sa-dgv-calibrate-analysis-metrics",
+        "sa-dgv-interpret-data-analysis-findings"
+      ]
+    },
+    {
+      "path": "106-dgv-validation-discovery",
+      "title": "Independent checks and discovery confirmation",
+      "skills": [
+        "sa-dgv-verify-independent-data-references",
+        "sa-dgv-run-metamorphic-data-studies",
+        "sa-dgv-challenge-data-findings",
+        "sa-dgv-confirm-data-discoveries",
+        "sa-dgv-reproduce-data-studies",
+        "sa-dgv-prioritize-next-data-experiments"
+      ]
+    }
+  ],
+  "source_manifest": "sources/data-generation-verification-analysis/manifest.json",
+  "supported_operation_policy": "Select documented task-local operations and verify a small compatible case; keep all scientific contracts and independent evidence obligations."
+}

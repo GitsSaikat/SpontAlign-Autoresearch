@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-interpret-nmr-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "nmrglue:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/nmrglue.txt",
+      "source_sha256": "05979da7aa745746bd8f2732d58a1a532d5dc4ab4832d114a401dab9fb8e7e50",
+      "start_line": 1546,
+      "end_line": 1914,
+      "source_label": "nmrglue/process/proc_autophase.py",
+      "excerpt_sha256": "a6df830ee9ed24bab9a9090aa138f7d37b7266829ecb92ca63f18af11a3a23f0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nmrglue:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/nmrglue.txt",
+      "source_sha256": "05979da7aa745746bd8f2732d58a1a532d5dc4ab4832d114a401dab9fb8e7e50",
+      "start_line": 976,
+      "end_line": 1545,
+      "source_label": "nmrglue/analysis/peakpick.py",
+      "excerpt_sha256": "031fc1615afcf9c7db70176a53f9e75f6bd110947eea1ea97d9c7c6810d9fc46",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdkit:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 42,
+      "end_line": 58,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+      "excerpt_sha256": "5eaf2f92bcf53ac8e2d20ce50914ec3aae45c0ed167ed0e9e4bbfe540adef709"
+    },
+    {
+      "source_id": "rdkit:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 59,
+      "end_line": 75,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdChemReactions.rst",
+      "excerpt_sha256": "0ce919425e1b6b859ab6c57fe2c563ba78853b0d4fd15e07cb3493cea5aee6eb"
+    },
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 130,
+      "end_line": 1547,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "1a63bd0764f2845bd0db387590ff9ff9eb9a4451c482f4b0fdce0e286f7f2314",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lmfit.txt",
+      "source_sha256": "8e2140a43ee182f5bc6972008d659e29d321c13fd790241d47d75f7b24c293d7",
+      "start_line": 2117,
+      "end_line": 2341,
+      "source_label": "doc/constraints.rst",
+      "excerpt_sha256": "4900116d4835ef2767f26ca91b82c43156a5906ff068a417a6b5f2ebddd14a39",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

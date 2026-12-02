@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-validate-cv-dsp",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1122",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19389,
+      "end_line": 19423,
+      "source_label": "dsp_bob_params(data: np.ndarray, symbol_rate: float, dac_rate: float, adc_rate: float, num_symbols: int, roll_off: float, frequency_shift: float, num_pilots: int, pilots_frequencies: np.ndarray, zc_length: int, zc_root: int, zc_rate: float, shared_clock: bool=False, shared_lo: bool=False, process_subframes: bool=False, subframe_length: int=0, fir_size: int=500, tone_filtering_cutoff: float=10000000.0, abort_clock_recovery: float=0, excl: Optional[List[Tuple[float, float]]]=None, pilot_phase_filtering_size: int=0, num_samples_fbeat_estimation: int=100000, schema: DetectionSchema=SINGLE_POLARISATION_RF_HETERODYNE, debug: bool=False) -> Tuple[Optional[List[np.ndarray]], Optional[SpecialDSPParams], Optional[DSPDebug]]",
+      "excerpt_sha256": "70a6e6065d9e42b9a98501ed5af08be18c503e634efa5108bd0290fcae070d38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1125",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19512,
+      "end_line": 19552,
+      "source_label": "_dsp_bob_unshared_clock_shared_lo(data: np.ndarray, symbol_rate: float, dac_rate: float, adc_rate: float, num_symbols: int, roll_off: float, frequency_shift: float, num_pilots: int, pilots_frequencies: np.ndarray, zc_length: int, zc_root: int, zc_rate: float, process_subframes: bool=False, subframe_length: int=0, fir_size: int=500, tone_filtering_cutoff: float=10000000.0, pilot_phase_filtering_size: int=0, schema: DetectionSchema=SINGLE_POLARISATION_RF_HETERODYNE, debug: bool=False) -> Tuple[Optional[List[np.ndarray]], Optional[SpecialDSPParams], Optional[DSPDebug]]",
+      "excerpt_sha256": "655fa5589f3e616017b461c20082d9906e9bef992270d92e7eef4881b7a6bd06",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1123",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19424,
+      "end_line": 19466,
+      "source_label": "_dsp_bob_shared_clock_shared_lo(data: np.ndarray, symbol_rate: float, dac_rate: float, adc_rate: float, num_symbols: int, roll_off: float, frequency_shift: float, num_pilots: int, pilots_frequencies: np.ndarray, zc_length: int, zc_root: int, zc_rate: float, process_subframes: bool=False, subframe_length: int=0, fir_size: int=500, tone_filtering_cutoff: float=10000000.0, pilot_phase_filtering_size: int=0, schema: DetectionSchema=SINGLE_POLARISATION_RF_HETERODYNE, debug: bool=False) -> Tuple[Optional[List[np.ndarray]], Optional[SpecialDSPParams], Optional[DSPDebug]]",
+      "excerpt_sha256": "7168cb6632d0732c4b1ae00792dcfb4573ed7c608eead7ec1a70b7d502aa2b8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0505",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 9240,
+      "end_line": 9250,
+      "source_label": "phase_gate(theta: float) -> GateMatrix",
+      "excerpt_sha256": "a1a3772bac5f3a6feed87946e213db8bc8f0765995fef95a56690ab3986539a1"
+    },
+    {
+      "source_id": "qkdnetsim-0042",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 1042,
+      "end_line": 1104,
+      "source_label": "doc/figures/pdfs/sim-functional.pdf",
+      "excerpt_sha256": "4c00c2088b1e21198ecc82f14d9cd2b4a60fe9d82778f02061b669262bead953",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0139",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 1560,
+      "end_line": 1563,
+      "source_label": "Background",
+      "excerpt_sha256": "359187497fe1c882a79d684efa5a6dbfd0859b00081691202b4c98c7a89f4bca"
+    },
+    {
+      "source_id": "sequence-0311",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 6346,
+      "end_line": 6354,
+      "source_label": "sequence/components/fiber_stretcher.py",
+      "excerpt_sha256": "39520f01c07d62249299c11e999309f6528ff7e15597fd1155a05fff604581b0"
+    }
+  ]
+}

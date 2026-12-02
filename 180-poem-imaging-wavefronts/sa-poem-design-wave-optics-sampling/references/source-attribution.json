@@ -1,0 +1,63 @@
+{
+  "source_pins": {
+    "aotools": {
+      "requested_url": "https://aotools.readthedocs.io/en/latest/",
+      "resolved_url": "https://aotools.readthedocs.io/en/latest/",
+      "scope": "https://aotools.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:30.127224+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "poppy": {
+      "requested_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "resolved_url": "https://poppy-optics.readthedocs.io/en/latest/",
+      "scope": "https://poppy-optics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:17.189453+00:00",
+      "reported_versions": []
+    },
+    "waveprop": {
+      "repository": "ebezzam/waveprop",
+      "commit": "84c3e7dd50c7193e4c069a7581740ecbf33a3167",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:27.234710+00:00"
+    }
+  },
+  "rights_references": {
+    "aotools": [],
+    "poppy": [],
+    "waveprop": [
+      "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "waveprop:2",
+      "url": "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/examples/bandlimiting_angular_spectrum.py",
+      "original_sha256": "93856dd5e80f37940a7045d37fc51c2958e1c6480e9559b651ecf0a11f3b688a"
+    },
+    {
+      "id": "waveprop:3",
+      "url": "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/examples/off_axis.py",
+      "original_sha256": "7a315f1ae88269fc7a517354fb7cb75f4bc4fa6178c1484a4888f4cac1c1a141"
+    },
+    {
+      "id": "poppy:2",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/fresnel.html",
+      "original_sha256": "386938ecc7e882586e1b545532036fc0e62f3ef561078c3a11852a84dbb6a97a"
+    },
+    {
+      "id": "aotools:4",
+      "url": "https://aotools.readthedocs.io/en/latest/fft.html",
+      "original_sha256": "337bb128b80c72df967deec8c00095fa63ffc507cc8a427bb8fe02a74d0b6a98"
+    }
+  ]
+}

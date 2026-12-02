@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "unassessed",
+  "chemical_states": [],
+  "physical_conditions": {},
+  "mechanism": null,
+  "rival_mechanisms": [],
+  "equations": [],
+  "assumptions": [],
+  "units_and_references": [],
+  "parameters": [],
+  "observation_process": null,
+  "independent_units": [],
+  "identifiable_combinations": [],
+  "discriminating_predictions": [],
+  "refuting_result": null,
+  "uncertainty_components": [],
+  "required_uncertainty_fields": [
+    "component",
+    "units",
+    "estimation_method",
+    "covariance_or_shared_error",
+    "observed_size",
+    "effect_on_claim"
+  ],
+  "validation_evidence": []
+}

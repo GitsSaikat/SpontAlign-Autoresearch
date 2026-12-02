@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "sf-0011",
+      "file": "sf.txt",
+      "source_path": "man/st_transform.Rd",
+      "url": "https://cran.r-project.org/src/contrib/sf_1.1-3.tar.gz#man/st_transform.Rd",
+      "reported_payload_sha256": "6650e2b08a93abb2eb44bb5a5b033badee53f91803e9951324e719ef181b2235",
+      "start_line": 1039,
+      "end_line": 1186,
+      "source_sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "excerpt_start_line": 1039,
+      "excerpt_end_line": 1088,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sf-0005",
+      "file": "sf.txt",
+      "source_path": "man/geos_binary_ops.Rd",
+      "url": "https://cran.r-project.org/src/contrib/sf_1.1-3.tar.gz#man/geos_binary_ops.Rd",
+      "reported_payload_sha256": "eb6c98934b54a45f4c81ba6012ad16e0e756ec75344e94b4d26f777e8e389315",
+      "start_line": 273,
+      "end_line": 382,
+      "source_sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "excerpt_start_line": 273,
+      "excerpt_end_line": 322,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "geopandas-0004",
+      "file": "geopandas.txt",
+      "source_path": "doc/source/docs/user_guide/data_structures.rst",
+      "url": "https://github.com/geopandas/geopandas/blob/199fc53c8a1b87fe4f11d7a8f69f0d1408d9ef71/doc/source/docs/user_guide/data_structures.rst",
+      "reported_payload_sha256": "f22ea4402a2bb9e34d0805223b29cf00f7fe076b4d2f350a75805ed53ab04321",
+      "start_line": 169,
+      "end_line": 354,
+      "source_sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "excerpt_start_line": 169,
+      "excerpt_end_line": 218,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "geopandas-0008",
+      "file": "geopandas.txt",
+      "source_path": "doc/source/docs/user_guide/projections.rst",
+      "url": "https://github.com/geopandas/geopandas/blob/199fc53c8a1b87fe4f11d7a8f69f0d1408d9ef71/doc/source/docs/user_guide/projections.rst",
+      "reported_payload_sha256": "32f622fb83ee5f200f3b13aafeff6a5d8ac385c07432762b090e047b46789df6",
+      "start_line": 1183,
+      "end_line": 1648,
+      "source_sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "excerpt_start_line": 1183,
+      "excerpt_end_line": 1232,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

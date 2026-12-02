@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-adapt-openvla-oft",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "aloha-workflow.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0430e92aee0b16338a85bddf4deede1ce7a767ece4e2753de219b7cb3680b055"
+    },
+    {
+      "resource": "config-troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "783907cd23878e4af7a9d3ab238680e61d16e7578889fee7edcf6c5465f257df"
+    },
+    {
+      "resource": "libero-workflow.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3a757350ae87c66c004ce3b37f4da2eab5af822d123f4a56aba43395f6e80d8f"
+    },
+    {
+      "resource": "paper-and-checkpoints.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ac508b1bf51f7cda6d6a6b4bef04adb2a043218d508e102547b836b855fd6fa9"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "a84fcecf45b94f5d3fb6dad4c7555bb5f629478a5b3e99c1e49c5d38dc67ab51"
+    }
+  ]
+}

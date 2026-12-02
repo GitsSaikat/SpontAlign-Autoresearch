@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-verify-distributed-equivalence",
+  "definitions": [
+    {
+      "source_id": "rllib:3",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 2087,
+      "end_line": 2479,
+      "url": "https://github.com/ray-project/ray/blob/ab7deff3ea40c1a57e586ad613f61019f3af2e12/doc/source/rllib/learner.md",
+      "file": "rllib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rllib:6",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 2906,
+      "end_line": 3057,
+      "url": "https://github.com/ray-project/ray/blob/ab7deff3ea40c1a57e586ad613f61019f3af2e12/doc/source/rllib/scaling-guide.md",
+      "file": "rllib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:45",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 6278,
+      "end_line": 6444,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/examples/collectors/weight_sync_collectors.py",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

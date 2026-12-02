@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "airflow-0006",
+      "file": "airflow.txt",
+      "title": "airflow-core/docs/tutorial/taskflow.rst",
+      "url": "https://github.com/apache/airflow/blob/6920d2c25f47d4e813710e2882c2d0941eb465fc/airflow-core/docs/tutorial/taskflow.rst",
+      "reported_payload_sha256": "8dfdc5caab6c28d9a2ff1b6c68f890ffd046257f4f057b1c6c34b52a278bb0c1",
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "exported": "2026-11-04T18:11:31.123174+00:00",
+      "start_line": 2750,
+      "end_line": 3186,
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "excerpt_start_line": 2951,
+      "excerpt_end_line": 2986,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dagster-0003",
+      "file": "dagster.txt",
+      "title": "docs/docs/deployment/execution/run-retries.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/deployment/execution/run-retries.md",
+      "reported_payload_sha256": "30812d7552139063bb441f9b457df4a3400dee89d21ef5fa006ca806585aca79",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 135,
+      "end_line": 233,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 169,
+      "excerpt_end_line": 204,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dlt-0005",
+      "file": "dlt.txt",
+      "title": "docs/website/docs/general-usage/state.md",
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/general-usage/state.md",
+      "reported_payload_sha256": "a8c3afe25fc2746bce503b1c00d209f43493e67984bface27497d954d6c79585",
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "exported": "2026-11-04T18:11:21.016102+00:00",
+      "start_line": 2755,
+      "end_line": 2921,
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "excerpt_start_line": 2755,
+      "excerpt_end_line": 2790,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

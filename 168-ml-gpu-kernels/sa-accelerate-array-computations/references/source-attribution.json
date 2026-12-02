@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "cupy": [
+      {
+        "component": "main",
+        "repository": "https://github.com/cupy/cupy.git",
+        "commit": "6efc0a44886930ac21ebf1ee78019fe812557307",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:16:36.862217+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "cupy": [
+      {
+        "path": "CITATION.bib",
+        "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/CITATION.bib",
+        "component": "main",
+        "sha256": "4c97a184781a2775e99086006f6dab8550a6cbdd6cf0e9ee1ed6a8986c0b8c1f",
+        "git_object_id": "2b4ee94651be138bd324c3ad9dc2cc8cadcbec57",
+        "retrieved_at": "2026-11-06T02:16:37.719766+00:00",
+        "original": "originals/cupy/main/CITATION.bib"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/LICENSE",
+        "component": "main",
+        "sha256": "231c4efc36295f733f4d278eb254f592cf9d1955a7503971fc47af4136c7442b",
+        "git_object_id": "de1113bdd7f241be771cbbbad8ec53b96694baa4",
+        "retrieved_at": "2026-11-06T02:16:37.729463+00:00",
+        "original": "originals/cupy/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

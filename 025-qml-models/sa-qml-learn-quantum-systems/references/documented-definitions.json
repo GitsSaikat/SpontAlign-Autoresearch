@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-learn-quantum-systems",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mitiq-0108",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 25296,
+      "end_line": 25502,
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/hamiltonians.html",
+      "title": "Defining Hamiltonians as Linear Combinations of Pauli Strings \u2014 Mitiq 1.1.0 documentation",
+      "file": "mitiq.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0143",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3720,
+      "end_line": 3737,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.24.0.md",
+      "title": "CODE EXAMPLE: Compute von Neumann entropy with qml.math.vn_entropy",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0142",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3681,
+      "end_line": 3719,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.25.0.md",
+      "title": "DOCUMENTATION: Release 0.25.0 > Relative entropy is now available in qml.qinfo \ud83d\udca5",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0099",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2481,
+      "end_line": 2498,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/chemistry.rst",
+      "title": "CODE EXAMPLE: Build molecular Hamiltonian with qp.qchem.molecular_hamiltonian",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qiskit_aer-0009",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 172,
+      "end_line": 190,
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/1_aersimulator.ipynb",
+      "title": "Density Matrix and Matrix Product State Simulation",
+      "file": "qiskit_aer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-sample-linear-optical-circuits",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "perceval:5",
+      "role": "definition",
+      "use_for": "sample linear-optical quantum circuits",
+      "source_file": "sources/photonics/perceval.txt",
+      "source_sha256": "c062d157d3a397fcb35bb686c2591efd231c1a2737bf20fb26d223dbd1833499",
+      "start_line": 288,
+      "end_line": 307,
+      "source_label": "Boson Sampling — perceval v1.3 documentation",
+      "excerpt_sha256": "f666d8bf0d3c2cee297d3e7042b44974fb9b598b1ceb027a1fdbc53926074fef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "perceval:3",
+      "role": "definition",
+      "use_for": "sample linear-optical quantum circuits",
+      "source_file": "sources/photonics/perceval.txt",
+      "source_sha256": "c062d157d3a397fcb35bb686c2591efd231c1a2737bf20fb26d223dbd1833499",
+      "start_line": 308,
+      "end_line": 391,
+      "source_label": "SimulatorFactory — perceval v1.3 documentation",
+      "excerpt_sha256": "14235b2d48172ccb04b1bfb2c2fe413a553067b0205aa812e3105c4581fef1dc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "piquasso:2",
+      "role": "definition",
+      "use_for": "sample linear-optical quantum circuits",
+      "source_file": "sources/photonics/piquasso.txt",
+      "source_sha256": "af491ea35f5d267788675d59e5ffd0c7356cdd6bd06c3e8384ed17c7f193e915",
+      "start_line": 353,
+      "end_line": 595,
+      "source_label": "Gaussian Boson Sampling - Piquasso documentation",
+      "excerpt_sha256": "5be76d29d7a421ecf0fb0798fb9b45cec258f9c688b1ac2503de77fee83ccb53",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "piquasso:4",
+      "role": "definition",
+      "use_for": "sample linear-optical quantum circuits",
+      "source_file": "sources/photonics/piquasso.txt",
+      "source_sha256": "af491ea35f5d267788675d59e5ffd0c7356cdd6bd06c3e8384ed17c7f193e915",
+      "start_line": 596,
+      "end_line": 830,
+      "source_label": "gaussian-boson-sampling.ipynb",
+      "excerpt_sha256": "dba67372d7cbf6da9e7313575824e286612c70b2274a903711986cf1ec337ee5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "the_walrus:3",
+      "role": "definition",
+      "use_for": "sample linear-optical quantum circuits",
+      "source_file": "sources/photonics/the_walrus.txt",
+      "source_sha256": "c8d85b332bf755e6f52b636d8b983983cc917fcc62282018d2420506ba036318",
+      "start_line": 1,
+      "end_line": 81,
+      "source_label": "Gaussian Boson Sampling — The Walrus 0.23.0-dev documentation",
+      "excerpt_sha256": "dcf5c0f0e2335eec7f5657fc8d7a58240cdc96540798c008e4e5162229ed9044",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

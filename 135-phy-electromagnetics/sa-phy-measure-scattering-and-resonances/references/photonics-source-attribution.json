@@ -1,0 +1,68 @@
+{
+  "source_pins": {
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "miepython": {
+      "requested_url": "https://miepython.readthedocs.io/en/latest/",
+      "resolved_url": "https://miepython.readthedocs.io/en/latest/",
+      "scope": "https://miepython.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.823192+00:00",
+      "reported_versions": [
+        "3.3.1"
+      ]
+    },
+    "smuthi": {
+      "requested_url": "https://smuthi.readthedocs.io/en/latest/_source/01%20about/about_smuthi.html",
+      "resolved_url": "https://smuthi.readthedocs.io/en/latest/_source/01%20about/about_smuthi.html",
+      "scope": "https://smuthi.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:32.341900+00:00",
+      "reported_versions": [
+        "2.2.4"
+      ]
+    }
+  },
+  "rights_references": {
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "miepython": [
+      "https://github.com/scottprahl/miepython/blob/main/LICENSE.txt",
+      "https://img.shields.io/github/license/scottprahl/miepython"
+    ],
+    "smuthi": [
+      "https://en.wikipedia.org/wiki/MIT_License"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "miepython:2",
+      "url": "https://miepython.readthedocs.io/en/latest/02_efficiencies.html",
+      "original_sha256": "5e8ee52d84de51c0d9dcde333a4f702b9d0d4fb54252b78f39a8f5914a2de06e"
+    },
+    {
+      "id": "smuthi:5",
+      "url": "https://smuthi.readthedocs.io/en/latest/_source/04%20examples/03_plotting_the_far_field/discussion.html",
+      "original_sha256": "6fb00d54e97cf056269aca0cb877c2fac4619e6532115038a9e308bd1786d890"
+    },
+    {
+      "id": "meep:5",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Resonant_Modes_and_Transmission_in_a_Waveguide_Cavity/",
+      "original_sha256": "09f317079b8c720b45aca0ecd7b3afe18cc4192bd1b04c3d54b07e82a5538b80"
+    }
+  ]
+}

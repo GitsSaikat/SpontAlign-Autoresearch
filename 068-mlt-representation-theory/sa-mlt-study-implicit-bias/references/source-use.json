@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-study-implicit-bias",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 2411,
+      "end_line": 2814,
+      "source_label": "Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "excerpt_sha256": "4a3227368a66a76b4954c3de3da734b18755ab8ae76805701e503e45041ba56a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scilean-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/scilean.txt",
+      "source_sha256": "03574728e5ad80d7135cc9d2379a21c0c736b980d232ccf2808d6feb9bd3fa45",
+      "start_line": 612,
+      "end_line": 1296,
+      "source_label": "doc/literate/differentiation_in_scilean.lean",
+      "excerpt_sha256": "5050a4d644be19e14bbc60b3e608994aa5ab0cf891454f90458f8c46a51cf910",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sympy-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/sympy.txt",
+      "source_sha256": "6cca0735a4de1cb8203aa02dd8e9b1343a132fbea69416c18051f75e9e25cf37",
+      "start_line": 27,
+      "end_line": 1409,
+      "source_label": "https://docs.sympy.org/latest/guides/assumptions.html",
+      "excerpt_sha256": "138949895e6b7b2a33ce2da51f805b09e02e6237378b7b984de2c587e51e03f2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

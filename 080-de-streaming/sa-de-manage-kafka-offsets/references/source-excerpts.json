@@ -1,0 +1,22 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "confluent_kafka-0002",
+      "file": "confluent_kafka.txt",
+      "title": "docs/kip-932-share-consumer.md",
+      "url": "https://github.com/confluentinc/confluent-kafka-python/blob/4d306865a29fdec0162136265ed02ef2a745b146/docs/kip-932-share-consumer.md",
+      "reported_payload_sha256": "2605a1961741262721060bee7d083b27b50af2d96f86994ecadb573a880e66c9",
+      "commit": "4d306865a29fdec0162136265ed02ef2a745b146",
+      "exported": "2026-11-04T18:11:45.251535+00:00",
+      "start_line": 1330,
+      "end_line": 1557,
+      "source_sha256": "37071d0665c018fc9ef3fadc1f12bcc9ed1e163c2645133b06f9ffcccceed99b",
+      "excerpt_start_line": 1342,
+      "excerpt_end_line": 1377,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

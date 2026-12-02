@@ -1,0 +1,68 @@
+{
+  "release": "SpontAlign-Autoresearch 2.4.0",
+  "date": "2026-11-04",
+  "skills": 297,
+  "categories": 55,
+  "original_active_skill_documents_unchanged": 251,
+  "qml_skills": 35,
+  "qml_categories": 7,
+  "installer_tests": {
+    "passed": 13,
+    "failed": 0
+  },
+  "qml_reference_regression_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "quantum_framework_smoke_tests": {
+    "pennylane": "0.45.1 passed",
+    "qiskit_aer": "0.18.2 passed",
+    "mitiq": "1.1.0 passed"
+  },
+  "source_originals": "21 unchanged tool TXT originals: QML 3, QEC 4, QKD 5, QHA 9. QHA 6194 indexed sections/319 exact excerpts; earlier domain indexes retained.",
+  "empirical_limits": "Small numerical/API/pilot and task-level checks. No hardware fabrication, full EM/FEM/FDTD or commercial device-solver execution, calibrated process yield, complete QKD security certification, full-workflow validation, quantum advantage or discovery guarantee. Remote CI unexecuted.",
+  "qec_skills": 34,
+  "qec_categories": 7,
+  "qec_reference_regression_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "qec_framework_smoke_tests": {
+    "stim": "1.16.0 passed",
+    "sinter": "1.16.0 passed",
+    "pymatching": "2.4.0 passed",
+    "ldpc": "2.4.1 BP+OSD and BP+LSD passed"
+  },
+  "qkd_skills": 38,
+  "qkd_categories": 8,
+  "qkd_reference_regression_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "qkd_framework_smoke_tests": {
+    "tno": "2.0.4 passed",
+    "sequence": "1.3.1 passed",
+    "qosst": "unexecuted: combined dependency build failed",
+    "openqkdsecurity": "unexecuted: MATLAB/solver stack absent",
+    "qkdnetsim": "unexecuted: ns-3 build absent"
+  },
+  "qha_skills": 46,
+  "qha_categories": 10,
+  "qha_reference_regression_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "qha_framework_smoke_tests": {
+    "scqubits": "4.3.1 passed",
+    "qutip": "5.3.1 passed",
+    "gdsfactory": "9.51.0 with KLayout 0.30.12 passed",
+    "unexecuted": [
+      "KQCircuits",
+      "SQcircuit",
+      "pyEPR",
+      "Palace",
+      "Meep",
+      "QTCAD"
+    ]
+  }
+}

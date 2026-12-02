@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-specify-security-model",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openqkdsecurity-0021",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1131,
+      "end_line": 1175,
+      "source_label": "3.2.5 Description Modules",
+      "excerpt_sha256": "d509352631a2de62877a5134e8bb422930fd6205c0689581afacdb5ecdd62902",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openqkdsecurity-0022",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1176,
+      "end_line": 1205,
+      "source_label": "3.2.6 Channel Modules",
+      "excerpt_sha256": "5df19ada56d4607c8e757879279ebcc36ae147f11aad87e5e1ed2955d699632b"
+    },
+    {
+      "source_id": "openqkdsecurity-0030",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 3252,
+      "end_line": 3284,
+      "source_label": "OpenQKDSecurity Version 2.2",
+      "excerpt_sha256": "beca24bb9e45a66d6a3aadae18bea9e195754a982963433d4631185499b353e4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0468",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 8116,
+      "end_line": 8122,
+      "source_label": "class ChannelVOAConfiguration",
+      "excerpt_sha256": "b3587b6577bd22f3261e81ada25f65ecddd443ce2c5c3e89a54b1fdbcb5e794e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0684",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 11933,
+      "end_line": 11940,
+      "source_label": "FakeADC.__init__(self, _dev_id: Any, channels: List[Any], *_args, **_kwargs) -> None",
+      "excerpt_sha256": "54b28e0e451699b9e0378bcd07f3503f3c91f25953d84fdcecbab4356ac8abd4"
+    },
+    {
+      "source_id": "qosst-0695",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 12027,
+      "end_line": 12034,
+      "source_label": "LoadingADC.__init__(self, _dev_id: Any, channels: List[Any], *_args, **_kwargs) -> None",
+      "excerpt_sha256": "537a189bb1cb2b457d4446618d825dfcd296352e9014b0f957353ddc18ec9478"
+    },
+    {
+      "source_id": "sequence-0698",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12312,
+      "end_line": 12320,
+      "source_label": "Function Descriptions",
+      "excerpt_sha256": "7849958e7f0d8f63764cab8fe15b09d70e065ea651753bf86e133589af78c441"
+    }
+  ]
+}

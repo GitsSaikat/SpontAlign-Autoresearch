@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-calibrate-financial-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantlib:50",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 21939,
+      "end_line": 22012,
+      "source_label": "ql/models/calibrationhelper.cpp",
+      "excerpt_sha256": "12acfb5e031394075f6859b09b1bc5a3f6d2e1343370ed5c7bc48571af00da95"
+    },
+    {
+      "source_id": "quantlib:51",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/quantlib.txt",
+      "source_sha256": "5660ea69ff2817c1fa5d08ea1de00388998cdba80c642be907ee88f53e962512",
+      "start_line": 22025,
+      "end_line": 22136,
+      "source_label": "ql/models/calibrationhelper.hpp",
+      "excerpt_sha256": "7d6202bbc17786ca46513b4dd44816888b160bcf63673968820e6a8392bd00aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "financepy:82",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 31859,
+      "end_line": 32496,
+      "source_label": "examples/scripts/credit/example_cds_index_option.py",
+      "excerpt_sha256": "b361bd1f98eb04c96bcc3d2bf393738d3ad3fe1f94603e33e228a8bd95138ee6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "financepy:34",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/financepy.txt",
+      "source_sha256": "95f2a52ca56869823f2bc2b23b49057bf40725c3b71fb47b0d4eaa63bb48b421",
+      "start_line": 8985,
+      "end_line": 10577,
+      "source_label": "examples/scripts/credit/example_cds.py",
+      "excerpt_sha256": "74e2c59f05fbb5d233a784e8eeb84388439168e41df59b68612af589a90f7052",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 4775,
+      "end_line": 7331,
+      "source_label": "python/rateslib/solver.py",
+      "excerpt_sha256": "813e5e624f1c241b7faf0c92f2ced909dc9b0781e39cdaa515e2c5ff1adf2033",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rateslib:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/rateslib.txt",
+      "source_sha256": "fb6e3772d9f3a2e9b27815964af2060efe869cdc5928d3611e9b1ce252032c0b",
+      "start_line": 1518,
+      "end_line": 4762,
+      "source_label": "python/rateslib/curves/curves.py",
+      "excerpt_sha256": "2eeb7b46ecb756c6ac92907c9ca9e00281990411b59fa8edb5759f1b1a51dc58",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

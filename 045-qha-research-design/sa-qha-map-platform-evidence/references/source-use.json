@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-map-platform-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyepr-0159",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10495,
+      "end_line": 10498,
+      "source_label": "Introduction: The Key Players in Superconducting Qubit Design",
+      "excerpt_sha256": "285785f4cdaf4f8feb018f5dca617245cb9e747f1ff7cdde2378a16a5341aa44"
+    },
+    {
+      "source_id": "meep-0169",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2363,
+      "end_line": 2367,
+      "source_label": "Does Meep support photonics inverse design?",
+      "excerpt_sha256": "0e92c6c355aa04f38d81a6d5bfd4c97c8d1202501f90c9968fca7474768805b6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scqubits-0693",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 44193,
+      "end_line": 44202,
+      "source_label": "scqubits.utils.plot\\_utils.despine\\_axes",
+      "excerpt_sha256": "06408cda20cc154f99544bfca1b170f0d6f1007788fd43f61af9369901fe9fd2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqcircuit-0002",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 27,
+      "end_line": 30,
+      "source_label": "Superconducting Quantum Circuits in Python",
+      "excerpt_sha256": "b1b71ac9693c028115f7b98a90de4754c01c94ee2b3b77c740c90dc3ac30a14f"
+    },
+    {
+      "source_id": "gdsfactory-1770",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/gdsfactory.txt",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 38146,
+      "end_line": 38213,
+      "source_label": "Optimal superconducting curves",
+      "excerpt_sha256": "29945ebe0cf44852e186ff811354e4069161c83fafb34ca13bb10f453a9931df",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqcircuit-0023",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 1183,
+      "end_line": 1186,
+      "source_label": "Inductively Shunted Superconducting Circuits",
+      "excerpt_sha256": "58d793703f2eaf7f62dca9f1e9f3909ee49d7f9a51a919619605a9032398750d"
+    },
+    {
+      "source_id": "pyepr-0145",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/pyepr.txt",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10278,
+      "end_line": 10281,
+      "source_label": "Introduction: Dielectric Loss in Superconducting Qubits",
+      "excerpt_sha256": "69ab77d428fabf1d3593bfe310cf555f0bafa6ee556f70b16eb7485147f20d92"
+    }
+  ]
+}

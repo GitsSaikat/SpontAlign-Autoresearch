@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract linguistic evidence"
+  short_description: "Build and validate a spaCy extraction or linguistic annotatio"
+  default_prompt: "Use $sa-extract-linguistic-evidence to build and validate a spaCy extraction or linguistic annotation pipeline; select retained definitions, test a tiny case and record the scientific evidence."

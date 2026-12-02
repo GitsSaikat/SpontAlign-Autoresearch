@@ -1,0 +1,2521 @@
+{
+  "review_type": "task-aware method/path selection and explicit support scope; not methodological certification",
+  "routes": [
+    {
+      "skill": "sa-bio-lead-discovery",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-lead-discovery",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-lead-discovery",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-generate-research-ideas",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-generate-research-ideas",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:15",
+        "pysb:16"
+      ],
+      "paths": [
+        "doc/examples/mymodel4.py",
+        "doc/examples/mymodel5.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-generate-research-ideas",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-build-biological-mechanisms",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:4",
+        "pysb:16"
+      ],
+      "paths": [
+        "pysb/examples/expression_observables.py",
+        "doc/examples/mymodel5.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-build-biological-mechanisms",
+      "collection": "tellurium",
+      "source_ids": [
+        "tellurium:16",
+        "tellurium:61"
+      ],
+      "paths": [
+        "docs/_notebooks/core/parameter_scan.rst",
+        "docs/_notebooks/core/plot2DParameterScan.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-build-biological-mechanisms",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-map-biological-evidence",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-map-biological-evidence",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-select-discriminating-readouts",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:4",
+        "pysb:15"
+      ],
+      "paths": [
+        "pysb/examples/expression_observables.py",
+        "doc/examples/mymodel4.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-select-discriminating-readouts",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-select-discriminating-readouts",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-biological-source-support",
+      "collection": "mudata",
+      "source_ids": [
+        "mudata:3"
+      ],
+      "paths": [
+        "README.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-biological-source-support",
+      "collection": "tskit",
+      "source_ids": [
+        "tskit:4",
+        "tskit:6"
+      ],
+      "paths": [
+        "docs/metadata.md",
+        "python/tskit/metadata_schema.schema.json"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-biological-source-support",
+      "collection": "cyvcf2",
+      "source_ids": [
+        "cyvcf2:2",
+        "cyvcf2:5"
+      ],
+      "paths": [
+        "README.md",
+        "cyvcf2/tests/test_writer.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-biological-studies",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-biological-studies",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-biological-studies",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-resolve-biological-replication",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-resolve-biological-replication",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-resolve-biological-replication",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-batch-and-confounding",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-batch-and-confounding",
+      "collection": "limma",
+      "source_ids": [
+        "limma:6",
+        "limma:11"
+      ],
+      "paths": [
+        "vignettes/pdf/usersguide.pdf",
+        "man/makeContrasts.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-batch-and-confounding",
+      "collection": "scvi_tools",
+      "source_ids": [
+        "scvi_tools:9",
+        "scvi_tools:6"
+      ],
+      "paths": [
+        "docs/user_guide/background/differential_abundance.md",
+        "docs/user_guide/use_case/multi_gpu_training.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-model-biological-measurements",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-model-biological-measurements",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-model-biological-measurements",
+      "collection": "numpy",
+      "source_ids": [
+        "numpy:8",
+        "numpy:13"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "doc/source/reference/random/legacy.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-perform-biological-inference",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-perform-biological-inference",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-next-biological-experiments",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:5",
+        "pysb:10"
+      ],
+      "paths": [
+        "doc/modules/simulator.rst",
+        "doc/modules/modeltests.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-next-biological-experiments",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-next-biological-experiments",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-validate-biological-sequences",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-validate-biological-sequences",
+      "collection": "Biostrings",
+      "source_ids": [
+        "Biostrings:17",
+        "Biostrings:18"
+      ],
+      "paths": [
+        "man/reverseComplement.Rd",
+        "R/reverseComplement.R"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-genomic-coordinates",
+      "collection": "pysam",
+      "source_ids": [
+        "pysam:7",
+        "pysam:5"
+      ],
+      "paths": [
+        "pysam/Pileup.py",
+        "pysam/libcalignmentfile.pyi"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-genomic-coordinates",
+      "collection": "Biostrings",
+      "source_ids": [
+        "Biostrings:26",
+        "Biostrings:19"
+      ],
+      "paths": [
+        "man/XStringSet-class.Rd",
+        "man/matchPWM.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-genomic-coordinates",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-sequencing-evidence",
+      "collection": "pysam",
+      "source_ids": [
+        "pysam:7",
+        "pysam:5"
+      ],
+      "paths": [
+        "pysam/Pileup.py",
+        "pysam/libcalignmentfile.pyi"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-sequencing-evidence",
+      "collection": "cyvcf2",
+      "source_ids": [
+        "cyvcf2:5",
+        "cyvcf2:2"
+      ],
+      "paths": [
+        "cyvcf2/tests/test_writer.py",
+        "README.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-interpret-genotype-data",
+      "collection": "cyvcf2",
+      "source_ids": [
+        "cyvcf2:5",
+        "cyvcf2:2"
+      ],
+      "paths": [
+        "cyvcf2/tests/test_writer.py",
+        "README.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-interpret-genotype-data",
+      "collection": "pysam",
+      "source_ids": [
+        "pysam:7",
+        "pysam:5"
+      ],
+      "paths": [
+        "pysam/Pileup.py",
+        "pysam/libcalignmentfile.pyi"
+      ]
+    },
+    {
+      "skill": "sa-bio-interpret-genotype-data",
+      "collection": "numpy",
+      "source_ids": [
+        "numpy:8",
+        "numpy:13"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "doc/source/reference/random/legacy.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-sequences-and-annotations",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-sequences-and-annotations",
+      "collection": "Biostrings",
+      "source_ids": [
+        "Biostrings:7",
+        "Biostrings:6"
+      ],
+      "paths": [
+        "vignettes/PairwiseAlignments.Rnw",
+        "vignettes/MultipleAlignments.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-sequences-and-annotations",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:5",
+        "scikit_bio:25"
+      ],
+      "paths": [
+        "doc/source/sequence.rst",
+        "skbio/sequence/_grammared_sequence.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-omics-study-objects",
+      "collection": "SummarizedExperiment",
+      "source_ids": [
+        "SummarizedExperiment:6",
+        "SummarizedExperiment:7"
+      ],
+      "paths": [
+        "man/Assays-class.Rd",
+        "R/Assays-class.R"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-omics-study-objects",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-omics-study-objects",
+      "collection": "anndata",
+      "source_ids": [
+        "anndata:24",
+        "anndata:9"
+      ],
+      "paths": [
+        "docs/tutorials/zarr-v3.md",
+        "docs/tutorials/concatenation.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-differential-expression",
+      "collection": "DESeq2",
+      "source_ids": [
+        "DESeq2:4",
+        "DESeq2:8"
+      ],
+      "paths": [
+        "vignettes/DESeq2.Rmd",
+        "man/design.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-differential-expression",
+      "collection": "edgeR",
+      "source_ids": [
+        "edgeR:6",
+        "edgeR:13"
+      ],
+      "paths": [
+        "vignettes/pdf/edgeRUsersGuide.pdf",
+        "man/glmQLFit.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-differential-expression",
+      "collection": "limma",
+      "source_ids": [
+        "limma:6",
+        "limma:11"
+      ],
+      "paths": [
+        "vignettes/pdf/usersguide.pdf",
+        "man/makeContrasts.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-omics-contrasts",
+      "collection": "DESeq2",
+      "source_ids": [
+        "DESeq2:4",
+        "DESeq2:8"
+      ],
+      "paths": [
+        "vignettes/DESeq2.Rmd",
+        "man/design.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-omics-contrasts",
+      "collection": "edgeR",
+      "source_ids": [
+        "edgeR:6",
+        "edgeR:13"
+      ],
+      "paths": [
+        "vignettes/pdf/edgeRUsersGuide.pdf",
+        "man/glmQLFit.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-omics-contrasts",
+      "collection": "limma",
+      "source_ids": [
+        "limma:6",
+        "limma:11"
+      ],
+      "paths": [
+        "vignettes/pdf/usersguide.pdf",
+        "man/makeContrasts.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-omics-normalization",
+      "collection": "DESeq2",
+      "source_ids": [
+        "DESeq2:4",
+        "DESeq2:8"
+      ],
+      "paths": [
+        "vignettes/DESeq2.Rmd",
+        "man/design.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-omics-normalization",
+      "collection": "edgeR",
+      "source_ids": [
+        "edgeR:6",
+        "edgeR:13"
+      ],
+      "paths": [
+        "vignettes/pdf/edgeRUsersGuide.pdf",
+        "man/glmQLFit.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-omics-normalization",
+      "collection": "limma",
+      "source_ids": [
+        "limma:6",
+        "limma:11"
+      ],
+      "paths": [
+        "vignettes/pdf/usersguide.pdf",
+        "man/makeContrasts.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-functional-enrichment",
+      "collection": "clusterProfiler",
+      "source_ids": [
+        "clusterProfiler:8",
+        "clusterProfiler:11"
+      ],
+      "paths": [
+        "man/enrichGO.Rd",
+        "man/GSEA.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-functional-enrichment",
+      "collection": "gseapy",
+      "source_ids": [
+        "gseapy:8",
+        "gseapy:7"
+      ],
+      "paths": [
+        "docs/gseapy_example.ipynb",
+        "docs/gseapy_tutorial.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-molecular-activities",
+      "collection": "decoupler",
+      "source_ids": [
+        "decoupler:6",
+        "decoupler:5"
+      ],
+      "paths": [
+        "src/decoupler/_skills/data/references/resources.md",
+        "src/decoupler/op/_resource.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-molecular-activities",
+      "collection": "clusterProfiler",
+      "source_ids": [
+        "clusterProfiler:4",
+        "clusterProfiler:11"
+      ],
+      "paths": [
+        "vignettes/clusterProfiler.qmd",
+        "man/GSEA.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-molecular-activities",
+      "collection": "gseapy",
+      "source_ids": [
+        "gseapy:8",
+        "gseapy:7"
+      ],
+      "paths": [
+        "docs/gseapy_example.ipynb",
+        "docs/gseapy_tutorial.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-single-cell-quality",
+      "collection": "scanpy",
+      "source_ids": [
+        "scanpy:15",
+        "scanpy:7"
+      ],
+      "paths": [
+        "src/scanpy/preprocessing/_simple.py",
+        "src/scanpy/experimental/pp/_highly_variable_genes.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-single-cell-quality",
+      "collection": "scater",
+      "source_ids": [
+        "scater:4",
+        "scater:5"
+      ],
+      "paths": [
+        "vignettes/overview.Rmd",
+        "man/plotXY.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-single-cell-quality",
+      "collection": "anndata",
+      "source_ids": [
+        "anndata:16",
+        "anndata:24"
+      ],
+      "paths": [
+        "docs/tutorials/index.md",
+        "docs/tutorials/zarr-v3.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-model-single-cell-variation",
+      "collection": "scanpy",
+      "source_ids": [
+        "scanpy:5",
+        "scanpy:4"
+      ],
+      "paths": [
+        "src/scanpy/experimental/pp/_normalization.py",
+        "src/scanpy/preprocessing/_normalization.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-model-single-cell-variation",
+      "collection": "scran",
+      "source_ids": [
+        "scran:5",
+        "scran:7"
+      ],
+      "paths": [
+        "R/utils_variance.R",
+        "man/scoreMarkers.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-model-single-cell-variation",
+      "collection": "scvi_tools",
+      "source_ids": [
+        "scvi_tools:5",
+        "scvi_tools:4"
+      ],
+      "paths": [
+        "src/scvi/external/scviva/_log_likelihood.py",
+        "src/scvi/model/base/_log_likelihood.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-identify-cell-states",
+      "collection": "scanpy",
+      "source_ids": [
+        "scanpy:14",
+        "scanpy:11"
+      ],
+      "paths": [
+        "src/scanpy/tools/_marker_gene_overlap.py",
+        "src/scanpy/neighbors/_bbknn.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-identify-cell-states",
+      "collection": "seurat",
+      "source_ids": [
+        "seurat:19",
+        "seurat:20"
+      ],
+      "paths": [
+        "man/FindMultiModalNeighbors.Rd",
+        "vignettes/multimodal_vignette.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-identify-cell-states",
+      "collection": "scran",
+      "source_ids": [
+        "scran:6",
+        "scran:7"
+      ],
+      "paths": [
+        "man/findMarkers.Rd",
+        "man/scoreMarkers.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-cellular-datasets",
+      "collection": "seurat",
+      "source_ids": [
+        "seurat:14",
+        "seurat:20"
+      ],
+      "paths": [
+        "vignettes/integration_rpca.Rmd",
+        "vignettes/multimodal_vignette.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-cellular-datasets",
+      "collection": "scvi_tools",
+      "source_ids": [
+        "scvi_tools:9",
+        "scvi_tools:6"
+      ],
+      "paths": [
+        "docs/user_guide/background/differential_abundance.md",
+        "docs/user_guide/use_case/multi_gpu_training.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-cellular-datasets",
+      "collection": "scanpy",
+      "source_ids": [
+        "scanpy:13",
+        "scanpy:11"
+      ],
+      "paths": [
+        "src/scanpy/tools/_embedding_density.py",
+        "src/scanpy/neighbors/_bbknn.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-cell-population-effects",
+      "collection": "scvi_tools",
+      "source_ids": [
+        "scvi_tools:9",
+        "scvi_tools:10"
+      ],
+      "paths": [
+        "docs/user_guide/background/differential_abundance.md",
+        "docs/user_guide/background/differential_expression.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-cell-population-effects",
+      "collection": "edgeR",
+      "source_ids": [
+        "edgeR:6",
+        "edgeR:13"
+      ],
+      "paths": [
+        "vignettes/pdf/edgeRUsersGuide.pdf",
+        "man/glmQLFit.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-cell-population-effects",
+      "collection": "DESeq2",
+      "source_ids": [
+        "DESeq2:4",
+        "DESeq2:8"
+      ],
+      "paths": [
+        "vignettes/DESeq2.Rmd",
+        "man/design.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-cellular-trajectories",
+      "collection": "scanpy",
+      "source_ids": [
+        "scanpy:11",
+        "scanpy:19"
+      ],
+      "paths": [
+        "src/scanpy/neighbors/_bbknn.py",
+        "src/scanpy/neighbors/_types.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-cellular-trajectories",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-cellular-trajectories",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-transfer-cellular-annotations",
+      "collection": "seurat",
+      "source_ids": [
+        "seurat:14",
+        "seurat:20"
+      ],
+      "paths": [
+        "vignettes/integration_rpca.Rmd",
+        "vignettes/multimodal_vignette.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-transfer-cellular-annotations",
+      "collection": "scvi_tools",
+      "source_ids": [
+        "scvi_tools:10",
+        "scvi_tools:12"
+      ],
+      "paths": [
+        "docs/user_guide/background/differential_expression.md",
+        "docs/user_guide/use_case/scvi_criticism.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-transfer-cellular-annotations",
+      "collection": "anndata",
+      "source_ids": [
+        "anndata:12",
+        "anndata:9"
+      ],
+      "paths": [
+        "src/anndata/_core/aligned_mapping.py",
+        "docs/tutorials/concatenation.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-align-spatial-biological-data",
+      "collection": "spatialdata",
+      "source_ids": [
+        "spatialdata:8",
+        "spatialdata:9"
+      ],
+      "paths": [
+        "src/spatialdata/transformations/ngff/ngff_coordinate_system.py",
+        "docs/api/transformations.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-align-spatial-biological-data",
+      "collection": "squidpy",
+      "source_ids": [
+        "squidpy:8",
+        "squidpy:7"
+      ],
+      "paths": [
+        "src/squidpy/experimental/pl/_qc_image.py",
+        "src/squidpy/experimental/im/_qc_image.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-align-spatial-biological-data",
+      "collection": "napari",
+      "source_ids": [
+        "napari:7",
+        "napari:11"
+      ],
+      "paths": [
+        "docs/howtos/layers/image.md",
+        "docs/howtos/layers/tracks.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-spatial-organization",
+      "collection": "squidpy",
+      "source_ids": [
+        "squidpy:4",
+        "squidpy:5"
+      ],
+      "paths": [
+        "docs/modules/gr/spatial_neighbors.md",
+        "src/squidpy/pl/_spatial.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-spatial-organization",
+      "collection": "spatialdata",
+      "source_ids": [
+        "spatialdata:13",
+        "spatialdata:5"
+      ],
+      "paths": [
+        "src/spatialdata/_core/query/spatial_query.py",
+        "src/spatialdata/_io/io_points.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-spatial-organization",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-biological-modalities",
+      "collection": "muon",
+      "source_ids": [
+        "muon:5",
+        "muon:6"
+      ],
+      "paths": [
+        "docs/omics/atac.md",
+        "src/muon/atac/io.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-biological-modalities",
+      "collection": "mudata",
+      "source_ids": [
+        "mudata:3"
+      ],
+      "paths": [
+        "README.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-biological-modalities",
+      "collection": "seurat",
+      "source_ids": [
+        "seurat:14",
+        "seurat:20"
+      ],
+      "paths": [
+        "vignettes/integration_rpca.Rmd",
+        "vignettes/multimodal_vignette.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-perturbation-responses",
+      "collection": "pertpy",
+      "source_ids": [
+        "pertpy:8",
+        "pertpy:7"
+      ],
+      "paths": [
+        "src/pertpy/tools/_distances/_distance_tests.py",
+        "src/pertpy/tools/_distances/_distances.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-perturbation-responses",
+      "collection": "scvi_tools",
+      "source_ids": [
+        "scvi_tools:10",
+        "scvi_tools:12"
+      ],
+      "paths": [
+        "docs/user_guide/background/differential_expression.md",
+        "docs/user_guide/use_case/scvi_criticism.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-perturbation-responses",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-chromatin-accessibility",
+      "collection": "snapatac2",
+      "source_ids": [
+        "snapatac2:5",
+        "snapatac2:6"
+      ],
+      "paths": [
+        "docs/tutorials/integration.ipynb",
+        "snapatac2/tools/_integration.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-chromatin-accessibility",
+      "collection": "pysam",
+      "source_ids": [
+        "pysam:5",
+        "pysam:10"
+      ],
+      "paths": [
+        "pysam/libcalignmentfile.pyi",
+        "pysam/libcvcf.pyi"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-chromatin-accessibility",
+      "collection": "seurat",
+      "source_ids": [
+        "seurat:13",
+        "seurat:14"
+      ],
+      "paths": [
+        "man/CCAIntegration.Rd",
+        "vignettes/integration_rpca.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-immune-repertoires",
+      "collection": "scirpy",
+      "source_ids": [
+        "scirpy:11",
+        "scirpy:8"
+      ],
+      "paths": [
+        "src/scirpy/tl/_diversity.py",
+        "src/scirpy/tl/_clonotypes.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-immune-repertoires",
+      "collection": "anndata",
+      "source_ids": [
+        "anndata:16",
+        "anndata:24"
+      ],
+      "paths": [
+        "docs/tutorials/index.md",
+        "docs/tutorials/zarr-v3.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-immune-repertoires",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-amplicon-features",
+      "collection": "dada2",
+      "source_ids": [
+        "dada2:9",
+        "dada2:8"
+      ],
+      "paths": [
+        "man/filterAndTrim.Rd",
+        "man/fastqFilter.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-amplicon-features",
+      "collection": "Biostrings",
+      "source_ids": [
+        "Biostrings:5",
+        "Biostrings:26"
+      ],
+      "paths": [
+        "vignettes/Biostrings2Classes.Rnw",
+        "man/XStringSet-class.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-microbial-contamination",
+      "collection": "phyloseq",
+      "source_ids": [
+        "phyloseq:17",
+        "phyloseq:16"
+      ],
+      "paths": [
+        "man/filterfun_sample.Rd",
+        "man/sample_sums.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-microbial-contamination",
+      "collection": "dada2",
+      "source_ids": [
+        "dada2:16",
+        "dada2:12"
+      ],
+      "paths": [
+        "man/mergeSequenceTables.Rd",
+        "man/dada.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-microbial-contamination",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-microbial-composition",
+      "collection": "phyloseq",
+      "source_ids": [
+        "phyloseq:8",
+        "phyloseq:6"
+      ],
+      "paths": [
+        "vignettes/phyloseq-analysis.Rmd",
+        "vignettes/phyloseq-FAQ.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-microbial-composition",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:19",
+        "scikit_bio:18"
+      ],
+      "paths": [
+        "skbio/stats/composition/_base.py",
+        "skbio/stats/composition/_lme.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-microbial-composition",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-community-diversity",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:8",
+        "scikit_bio:17"
+      ],
+      "paths": [
+        "doc/source/diversity.rst",
+        "skbio/diversity/_phylogenetic.pyx"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-community-diversity",
+      "collection": "phyloseq",
+      "source_ids": [
+        "phyloseq:6",
+        "phyloseq:8"
+      ],
+      "paths": [
+        "vignettes/phyloseq-FAQ.Rmd",
+        "vignettes/phyloseq-analysis.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-microbial-interactions",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:18",
+        "scikit_bio:19"
+      ],
+      "paths": [
+        "skbio/stats/composition/_lme.py",
+        "skbio/stats/composition/_base.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-microbial-interactions",
+      "collection": "phyloseq",
+      "source_ids": [
+        "phyloseq:9",
+        "phyloseq:6"
+      ],
+      "paths": [
+        "vignettes/phyloseq-mixture-models.Rmd",
+        "vignettes/phyloseq-FAQ.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-microbial-interactions",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:10",
+        "pysb:8"
+      ],
+      "paths": [
+        "doc/modules/modeltests.rst",
+        "doc/examples/mymodel0.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-calibrate-biological-images",
+      "collection": "scikit_image",
+      "source_ids": [
+        "scikit_image:80",
+        "scikit_image:50"
+      ],
+      "paths": [
+        "doc/examples/color_exposure/plot_tinting_grayscale_images.py",
+        "doc/examples/applications/plot_3d_image_processing.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-calibrate-biological-images",
+      "collection": "napari",
+      "source_ids": [
+        "napari:7",
+        "napari:12"
+      ],
+      "paths": [
+        "docs/howtos/layers/image.md",
+        "docs/tutorials/cell_tracking.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-calibrate-biological-images",
+      "collection": "numpy",
+      "source_ids": [
+        "numpy:8",
+        "numpy:12"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "doc/source/reference/random/c-api.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-segment-biological-objects",
+      "collection": "cellpose",
+      "source_ids": [
+        "cellpose:3",
+        "cellpose:4"
+      ],
+      "paths": [
+        "docs/models.rst",
+        "cellpose/models.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-segment-biological-objects",
+      "collection": "scikit_image",
+      "source_ids": [
+        "scikit_image:17",
+        "scikit_image:22"
+      ],
+      "paths": [
+        "doc/examples/segmentation/plot_rag.py",
+        "doc/examples/segmentation/plot_regionprops.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-segment-biological-objects",
+      "collection": "napari",
+      "source_ids": [
+        "napari:8",
+        "napari:10"
+      ],
+      "paths": [
+        "docs/howtos/layers/labels.md",
+        "docs/tutorials/annotate_segmentation.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-measure-cellular-phenotypes",
+      "collection": "scikit_image",
+      "source_ids": [
+        "scikit_image:23",
+        "scikit_image:22"
+      ],
+      "paths": [
+        "doc/examples/color_exposure/plot_regional_maxima.py",
+        "doc/examples/segmentation/plot_regionprops.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-measure-cellular-phenotypes",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-measure-cellular-phenotypes",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biological-image-dynamics",
+      "collection": "napari",
+      "source_ids": [
+        "napari:11",
+        "napari:12"
+      ],
+      "paths": [
+        "docs/howtos/layers/tracks.md",
+        "docs/tutorials/cell_tracking.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biological-image-dynamics",
+      "collection": "scikit_image",
+      "source_ids": [
+        "scikit_image:68",
+        "scikit_image:69"
+      ],
+      "paths": [
+        "doc/examples/registration/plot_register_rotation.py",
+        "doc/examples/registration/plot_register_translation.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biological-image-dynamics",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-image-based-discoveries",
+      "collection": "cellpose",
+      "source_ids": [
+        "cellpose:3",
+        "cellpose:5"
+      ],
+      "paths": [
+        "docs/models.rst",
+        "docs/train.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-image-based-discoveries",
+      "collection": "scikit_image",
+      "source_ids": [
+        "scikit_image:18",
+        "scikit_image:12"
+      ],
+      "paths": [
+        "src/skimage/segmentation/_join.py",
+        "doc/examples/segmentation/plot_thresholding.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-image-based-discoveries",
+      "collection": "napari",
+      "source_ids": [
+        "napari:10",
+        "napari:7"
+      ],
+      "paths": [
+        "docs/tutorials/annotate_segmentation.md",
+        "docs/howtos/layers/image.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-standardize-molecular-representations",
+      "collection": "rdkit",
+      "source_ids": [
+        "rdkit:4",
+        "rdkit:3"
+      ],
+      "paths": [
+        "Docs/Book/GettingStartedInPython.rst",
+        "Docs/Book/RDKit_Book.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-standardize-molecular-representations",
+      "collection": "deepchem",
+      "source_ids": [
+        "deepchem:37",
+        "deepchem:7"
+      ],
+      "paths": [
+        "docs/source/api_reference/model_cheatsheet.rst",
+        "docs/source/api_reference/featurizers.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-biomolecular-simulations",
+      "collection": "openmm",
+      "source_ids": [
+        "openmm:23",
+        "openmm:27"
+      ],
+      "paths": [
+        "docs-source/usersguide/application/02_running_sims.rst",
+        "docs-source/usersguide/library/07_testing_validation.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-biomolecular-simulations",
+      "collection": "mdtraj",
+      "source_ids": [
+        "mdtraj:4",
+        "mdtraj:7"
+      ],
+      "paths": [
+        "docs/load_functions.rst",
+        "docs/atom_selection.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biomolecular-dynamics",
+      "collection": "mdanalysis",
+      "source_ids": [
+        "mdanalysis:8",
+        "mdanalysis:48"
+      ],
+      "paths": [
+        "package/doc/sphinx/source/documentation_pages/trajectory_transformations.rst",
+        "doc/source/examples/analysis/alignment_and_rms/pairwise_rmsd.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biomolecular-dynamics",
+      "collection": "mdtraj",
+      "source_ids": [
+        "mdtraj:16",
+        "mdtraj:4"
+      ],
+      "paths": [
+        "mdtraj/geometry/alignment.py",
+        "docs/load_functions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biomolecular-dynamics",
+      "collection": "numpy",
+      "source_ids": [
+        "numpy:8",
+        "numpy:13"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "doc/source/reference/random/legacy.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-molecular-interactions",
+      "collection": "rdkit",
+      "source_ids": [
+        "rdkit:4",
+        "rdkit:3"
+      ],
+      "paths": [
+        "Docs/Book/GettingStartedInPython.rst",
+        "Docs/Book/RDKit_Book.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-molecular-interactions",
+      "collection": "mdanalysis",
+      "source_ids": [
+        "mdanalysis:51",
+        "mdanalysis:50"
+      ],
+      "paths": [
+        "doc/source/examples/analysis/distances_and_contacts/contacts_q1q2.ipynb",
+        "doc/source/examples/analysis/distances_and_contacts/README.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-molecular-interactions",
+      "collection": "mdtraj",
+      "source_ids": [
+        "mdtraj:21",
+        "mdtraj:10"
+      ],
+      "paths": [
+        "docs/examples/native-contact.rst",
+        "mdtraj/geometry/distance.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-evaluate-molecular-predictors",
+      "collection": "deepchem",
+      "source_ids": [
+        "deepchem:16",
+        "deepchem:17"
+      ],
+      "paths": [
+        "examples/splitters/scaffold_split.py",
+        "examples/datasets/scaffold_split_print.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-evaluate-molecular-predictors",
+      "collection": "rdkit",
+      "source_ids": [
+        "rdkit:4",
+        "rdkit:3"
+      ],
+      "paths": [
+        "Docs/Book/GettingStartedInPython.rst",
+        "Docs/Book/RDKit_Book.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-evaluate-molecular-predictors",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-molecular-simulation-claims",
+      "collection": "openmm",
+      "source_ids": [
+        "openmm:23",
+        "openmm:27"
+      ],
+      "paths": [
+        "docs-source/usersguide/application/02_running_sims.rst",
+        "docs-source/usersguide/library/07_testing_validation.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-molecular-simulation-claims",
+      "collection": "mdanalysis",
+      "source_ids": [
+        "mdanalysis:44",
+        "mdanalysis:34"
+      ],
+      "paths": [
+        "doc/source/trajectories/transformations.rst",
+        "doc/source/formats/topology.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-molecular-simulation-claims",
+      "collection": "deepchem",
+      "source_ids": [
+        "deepchem:11",
+        "deepchem:37"
+      ],
+      "paths": [
+        "docs/source/api_reference/models.rst",
+        "docs/source/api_reference/model_cheatsheet.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-mass-spectrometry-data",
+      "collection": "pyopenms",
+      "source_ids": [
+        "pyopenms:20",
+        "pyopenms:21"
+      ],
+      "paths": [
+        "src/openms/include/OpenMS/KERNEL/MSChromatogram.h",
+        "src/openms/include/OpenMS/KERNEL/ChromatogramPeak.h"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-mass-spectrometry-data",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-process-molecular-features",
+      "collection": "pyopenms",
+      "source_ids": [
+        "pyopenms:6",
+        "pyopenms:5"
+      ],
+      "paths": [
+        "docs/source/user_guide/feature_linking.rst",
+        "docs/source/user_guide/PSM_to_features.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-process-molecular-features",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-protein-identification",
+      "collection": "pyopenms",
+      "source_ids": [
+        "pyopenms:7",
+        "pyopenms:8"
+      ],
+      "paths": [
+        "docs/source/user_guide/identification_data.rst",
+        "docs/source/user_guide/identification_accurate_mass.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-protein-identification",
+      "collection": "MSstats",
+      "source_ids": [
+        "MSstats:8",
+        "MSstats:6"
+      ],
+      "paths": [
+        "vignettes/MSstatsWorkflow.Rmd",
+        "vignettes/MSstats.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-protein-abundance-effects",
+      "collection": "MSstats",
+      "source_ids": [
+        "MSstats:8",
+        "MSstats:6"
+      ],
+      "paths": [
+        "vignettes/MSstatsWorkflow.Rmd",
+        "vignettes/MSstats.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-protein-abundance-effects",
+      "collection": "limma",
+      "source_ids": [
+        "limma:6",
+        "limma:11"
+      ],
+      "paths": [
+        "vignettes/pdf/usersguide.pdf",
+        "man/makeContrasts.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-estimate-protein-abundance-effects",
+      "collection": "pyopenms",
+      "source_ids": [
+        "pyopenms:5",
+        "pyopenms:7"
+      ],
+      "paths": [
+        "docs/source/user_guide/PSM_to_features.rst",
+        "docs/source/user_guide/identification_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-proteomic-evidence",
+      "collection": "pyopenms",
+      "source_ids": [
+        "pyopenms:7",
+        "pyopenms:5"
+      ],
+      "paths": [
+        "docs/source/user_guide/identification_data.rst",
+        "docs/source/user_guide/PSM_to_features.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-proteomic-evidence",
+      "collection": "MSstats",
+      "source_ids": [
+        "MSstats:8",
+        "MSstats:6"
+      ],
+      "paths": [
+        "vignettes/MSstatsWorkflow.Rmd",
+        "vignettes/MSstats.Rmd"
+      ]
+    },
+    {
+      "skill": "sa-bio-integrate-proteomic-evidence",
+      "collection": "clusterProfiler",
+      "source_ids": [
+        "clusterProfiler:11",
+        "clusterProfiler:9"
+      ],
+      "paths": [
+        "man/GSEA.Rd",
+        "man/enrichPC.Rd"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-biochemical-models",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:4",
+        "pysb:16"
+      ],
+      "paths": [
+        "pysb/examples/expression_observables.py",
+        "doc/examples/mymodel5.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-biochemical-models",
+      "collection": "tellurium",
+      "source_ids": [
+        "tellurium:16",
+        "tellurium:61"
+      ],
+      "paths": [
+        "docs/_notebooks/core/parameter_scan.rst",
+        "docs/_notebooks/core/plot2DParameterScan.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-biochemical-parameters",
+      "collection": "tellurium",
+      "source_ids": [
+        "tellurium:16",
+        "tellurium:61"
+      ],
+      "paths": [
+        "docs/_notebooks/core/parameter_scan.rst",
+        "docs/_notebooks/core/plot2DParameterScan.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-biochemical-parameters",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:13",
+        "pysb:14"
+      ],
+      "paths": [
+        "doc/examples/mymodel2.py",
+        "doc/examples/mymodel3.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-infer-biochemical-parameters",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biochemical-dynamics",
+      "collection": "tellurium",
+      "source_ids": [
+        "tellurium:18",
+        "tellurium:19"
+      ],
+      "paths": [
+        "docs/_notebooks/core/steadystate_scan.rst",
+        "docs/_notebooks/core/computeSteadyState.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biochemical-dynamics",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:16",
+        "pysb:5"
+      ],
+      "paths": [
+        "doc/examples/mymodel5.py",
+        "doc/modules/simulator.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-biochemical-dynamics",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-metabolic-models",
+      "collection": "cobrapy",
+      "source_ids": [
+        "cobrapy:6",
+        "cobrapy:14"
+      ],
+      "paths": [
+        "documentation_builder/constraints_objectives.ipynb",
+        "src/cobra/sampling/hr_sampler.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-construct-metabolic-models",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-metabolic-fluxes",
+      "collection": "cobrapy",
+      "source_ids": [
+        "cobrapy:13",
+        "cobrapy:5"
+      ],
+      "paths": [
+        "src/cobra/flux_analysis/parsimonious.py",
+        "src/cobra/flux_analysis/room.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-analyze-metabolic-fluxes",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-biological-network-explanations",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:5",
+        "pysb:10"
+      ],
+      "paths": [
+        "doc/modules/simulator.rst",
+        "doc/modules/modeltests.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-biological-network-explanations",
+      "collection": "cobrapy",
+      "source_ids": [
+        "cobrapy:4",
+        "cobrapy:5"
+      ],
+      "paths": [
+        "src/cobra/flux_analysis/moma.py",
+        "src/cobra/flux_analysis/room.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-biological-network-explanations",
+      "collection": "decoupler",
+      "source_ids": [
+        "decoupler:4",
+        "decoupler:6"
+      ],
+      "paths": [
+        "src/decoupler/pl/_network.py",
+        "src/decoupler/_skills/data/references/resources.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-define-evolutionary-sampling",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:6",
+        "biopython:15"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_phylo.rst",
+        "Doc/Tutorial/chapter_popgen.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-define-evolutionary-sampling",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:5",
+        "scikit_bio:8"
+      ],
+      "paths": [
+        "doc/source/sequence.rst",
+        "doc/source/diversity.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-define-evolutionary-sampling",
+      "collection": "tskit",
+      "source_ids": [
+        "tskit:4",
+        "tskit:6"
+      ],
+      "paths": [
+        "docs/metadata.md",
+        "python/tskit/metadata_schema.schema.json"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-phylogenetic-hypotheses",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:6",
+        "biopython:15"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_phylo.rst",
+        "Doc/Tutorial/chapter_popgen.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-compare-phylogenetic-hypotheses",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:5",
+        "scikit_bio:8"
+      ],
+      "paths": [
+        "doc/source/sequence.rst",
+        "doc/source/diversity.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-population-genetic-simulations",
+      "collection": "msprime",
+      "source_ids": [
+        "msprime:7",
+        "msprime:5"
+      ],
+      "paths": [
+        "docs/ancestry.md",
+        "docs/demography.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-population-genetic-simulations",
+      "collection": "tskit",
+      "source_ids": [
+        "tskit:4",
+        "tskit:5"
+      ],
+      "paths": [
+        "docs/metadata.md",
+        "python/tskit/metadata.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-tree-sequence-records",
+      "collection": "tskit",
+      "source_ids": [
+        "tskit:6",
+        "tskit:4"
+      ],
+      "paths": [
+        "python/tskit/metadata_schema.schema.json",
+        "docs/metadata.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-tree-sequence-records",
+      "collection": "msprime",
+      "source_ids": [
+        "msprime:5",
+        "msprime:7"
+      ],
+      "paths": [
+        "docs/demography.md",
+        "docs/ancestry.md"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-evolutionary-explanations",
+      "collection": "msprime",
+      "source_ids": [
+        "msprime:5",
+        "msprime:6"
+      ],
+      "paths": [
+        "docs/demography.md",
+        "msprime/demography.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-evolutionary-explanations",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:5",
+        "scikit_bio:8"
+      ],
+      "paths": [
+        "doc/source/sequence.rst",
+        "doc/source/diversity.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-test-evolutionary-explanations",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-evaluate-evolutionary-transfer",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:6",
+        "biopython:15"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_phylo.rst",
+        "Doc/Tutorial/chapter_popgen.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-evaluate-evolutionary-transfer",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-evaluate-evolutionary-transfer",
+      "collection": "scikit_bio",
+      "source_ids": [
+        "scikit_bio:5",
+        "scikit_bio:24"
+      ],
+      "paths": [
+        "doc/source/sequence.rst",
+        "skbio/sequence/_nucleotide_mixin.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-verify-biological-reference-cases",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-verify-biological-reference-cases",
+      "collection": "numpy",
+      "source_ids": [
+        "numpy:8",
+        "numpy:30"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "doc/source/reference/random/examples/cython/extending.pyx"
+      ]
+    },
+    {
+      "skill": "sa-bio-verify-biological-reference-cases",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-biological-findings",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-biological-findings",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-challenge-biological-findings",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-orthogonal-validation",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:4",
+        "pysb:15"
+      ],
+      "paths": [
+        "pysb/examples/expression_observables.py",
+        "doc/examples/mymodel4.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-orthogonal-validation",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:11",
+        "scipy:24"
+      ],
+      "paths": [
+        "doc/source/tutorial/optimize.rst",
+        "scipy/integrate/_ivp/tests/test_rk.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-design-orthogonal-validation",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-replicate-biological-studies",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-replicate-biological-studies",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-replicate-biological-studies",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-confirm-biological-discoveries",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-confirm-biological-discoveries",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-confirm-biological-discoveries",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-biological-discovery-evidence",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-biological-discovery-evidence",
+      "collection": "pandas",
+      "source_ids": [
+        "pandas:21",
+        "pandas:17"
+      ],
+      "paths": [
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-audit-biological-discovery-evidence",
+      "collection": "biopython",
+      "source_ids": [
+        "biopython:28",
+        "biopython:26"
+      ],
+      "paths": [
+        "Doc/Tutorial/chapter_seq_objects.rst",
+        "Doc/Tutorial/chapter_seq_annot.rst"
+      ]
+    },
+    {
+      "skill": "sa-bio-prioritize-biological-learning",
+      "collection": "pysb",
+      "source_ids": [
+        "pysb:10",
+        "pysb:8"
+      ],
+      "paths": [
+        "doc/modules/modeltests.rst",
+        "doc/examples/mymodel0.py"
+      ]
+    },
+    {
+      "skill": "sa-bio-prioritize-biological-learning",
+      "collection": "pymc",
+      "source_ids": [
+        "pymc:15",
+        "pymc:6"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-bio-prioritize-biological-learning",
+      "collection": "scipy",
+      "source_ids": [
+        "scipy:10",
+        "scipy:6"
+      ],
+      "paths": [
+        "doc/source/tutorial/stats/hypothesis_tests.rst",
+        "doc/source/tutorial/stats/probability_distributions.rst"
+      ]
+    }
+  ]
+}

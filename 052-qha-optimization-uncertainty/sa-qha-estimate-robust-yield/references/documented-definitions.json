@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-estimate-robust-yield",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scqubits-0165",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 17946,
+      "end_line": 17956,
+      "url": "https://scqubits.readthedocs.io/en/latest/guide/circuit/ipynb/custom_circuit_define_more.html",
+      "title": "Symbolic vs. numerical branch parameters:",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scqubits-0591",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 41968,
+      "end_line": 41982,
+      "url": "https://scqubits.readthedocs.io/en/latest/api-doc/_autosummary/scqubits.core.noise.convert_eV_to_Hz.html",
+      "title": "scqubits.core.noise.convert\\_eV\\_to\\_Hz",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyepr-0176",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10764,
+      "end_line": 10793,
+      "url": "https://pyepr-docs.readthedocs.io/en/latest/_tutorial_notebooks/Tutorial%203.%20%20toolbox_circuits.html",
+      "title": "Summary: Connecting Circuit Parameters to the EPR Workflow",
+      "file": "pyepr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0124",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 13819,
+      "end_line": 13877,
+      "url": "https://docs.nanoacademic.com/qtcad/API_reference/qtcad.qubit.noise/",
+      "title": "qtcad.qubit.noise module",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qtcad-0956",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 52343,
+      "end_line": 52420,
+      "url": "https://docs.nanoacademic.com/qtcad/tutorials/qubit/EDSR_noise/",
+      "title": "2.7. Simulation including noise",
+      "file": "qtcad.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0122",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2079,
+      "end_line": 2082,
+      "url": "https://meep.readthedocs.io/en/master/FAQ/",
+      "title": "How do I compute S-parameters?",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "palace-0178",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5208,
+      "end_line": 5218,
+      "url": "https://awslabs.github.io/palace/stable/features/adaptive_driven_solver/",
+      "title": "[Tuning parameters](#Tuning-parameters)",
+      "file": "palace.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

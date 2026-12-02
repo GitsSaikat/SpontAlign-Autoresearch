@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-model-single-cell-variation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scanpy:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 1920,
+      "end_line": 2269,
+      "source_label": "src/scanpy/experimental/pp/_normalization.py",
+      "excerpt_sha256": "0b14a65dc6dcc606e427b1cda73b228b7a2da494fb56b5a4093c3002b3f3dbfc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scanpy:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 3453,
+      "end_line": 3970,
+      "source_label": "src/scanpy/preprocessing/_normalization.py",
+      "excerpt_sha256": "6aae8a2a3f04cf579778c1da5d958232c0bce1732387bea14f642b986fb3e9a3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scran:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scran.txt",
+      "source_sha256": "ae9905a7d160a698260f749f5065d909fc5d7761f5b8e19ce21e816460e67025",
+      "start_line": 634,
+      "end_line": 853,
+      "source_label": "R/utils_variance.R",
+      "excerpt_sha256": "43ac5cee3ebbd33006db584938d6ef2d4c7fd72c8237da989d05efacba270a9c"
+    },
+    {
+      "source_id": "scran:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scran.txt",
+      "source_sha256": "ae9905a7d160a698260f749f5065d909fc5d7761f5b8e19ce21e816460e67025",
+      "start_line": 410,
+      "end_line": 633,
+      "source_label": "man/scoreMarkers.Rd",
+      "excerpt_sha256": "a497173001b7b348065435aaf7a4e0c8102a0cbe024735209d04f3a092bd8308",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 847,
+      "end_line": 965,
+      "source_label": "src/scvi/external/scviva/_log_likelihood.py",
+      "excerpt_sha256": "6fd565e30ff7d16a19fb20e28eb26ae86bbc08361bd2a4e1c1a7ad965ceba8f8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 990,
+      "end_line": 1135,
+      "source_label": "src/scvi/model/base/_log_likelihood.py",
+      "excerpt_sha256": "5469c0fe77bd689a475ca9e9d16a9649b2a34e78d7d51dd2d5adad6f664f4720",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

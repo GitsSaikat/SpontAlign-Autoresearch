@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-construct-response-scales",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "psych-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/psych.txt",
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "start_line": 420,
+      "end_line": 831,
+      "source_label": "man/fa.Rd",
+      "excerpt_sha256": "5b2bf4e6f9c67c9bed4c308fe97a5970cfe5a4ef36ad03fa074b83dfedccfa5d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psych-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/psych.txt",
+      "source_sha256": "081c4985aaf59ab10b3a3c78e71244eefcc0c47c9ae39dc494d369431d049e9a",
+      "start_line": 226,
+      "end_line": 410,
+      "source_label": "man/alpha.Rd",
+      "excerpt_sha256": "2d44261178c3eff84f5be02335c97b3f2a962b1d4a05bbc554184b51812a7f8b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lavaan-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/lavaan.txt",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 645,
+      "end_line": 1750,
+      "source_label": "man/lavOptions.Rd",
+      "excerpt_sha256": "05c54b6f64839489d41b5eafceb30fba9f45288b03878497e473705da8beda27",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lavaan-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/lavaan.txt",
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "start_line": 1760,
+      "end_line": 2464,
+      "source_label": "man/model.syntax.Rd",
+      "excerpt_sha256": "bea794e17e38983dba3a4b1b483cec2a06c280067031832194b1662574bbf7ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mirt-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mirt.txt",
+      "source_sha256": "d0b4d7adf61c6e0dccb3007b99aff7f91f1e809a120ebf2408b2d39672f3a7dc",
+      "start_line": 812,
+      "end_line": 1085,
+      "source_label": "man/mirt.model.Rd",
+      "excerpt_sha256": "333574190308c5d4ae7d8757802e4be2abb5182496677a3f2830940273e2d744",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mirt-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/mirt.txt",
+      "source_sha256": "d0b4d7adf61c6e0dccb3007b99aff7f91f1e809a120ebf2408b2d39672f3a7dc",
+      "start_line": 1095,
+      "end_line": 1716,
+      "source_label": "man/multipleGroup.Rd",
+      "excerpt_sha256": "3eea6d8c54f1a1b68adf6510ec98147d69310902abe4cf15473719082de7e217",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

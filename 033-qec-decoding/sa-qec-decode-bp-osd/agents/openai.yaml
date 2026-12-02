@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decode with belief propagation and OSD"
+  short_description: "Decode with belief propagation and OSD"
+  default_prompt: "Use $sa-qec-decode-bp-osd to Evaluate BP plus ordered-statistics decoding for a quantum code or compatible detector model."

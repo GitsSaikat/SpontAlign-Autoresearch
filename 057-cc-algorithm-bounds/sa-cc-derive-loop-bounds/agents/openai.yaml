@@ -1,0 +1,4 @@
+interface:
+  display_name: "Derive loop and invariant bounds"
+  short_description: "Derive loop and invariant bounds"
+  default_prompt: "Use $sa-cc-derive-loop-bounds to derive a justified runtime bound from loop structure, invariants, and value growth."

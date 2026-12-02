@@ -1,0 +1,25 @@
+{
+  "reviewer": "primary agent",
+  "thermodynamic_application": {
+    "status": "passed bounded reasoning review",
+    "observed": [
+      "Rejected incompatible standard-state metadata rather than applying an invented correction",
+      "Distinguished +1.08 kJ/mol unit-only sum from physically established cycle closure",
+      "Executed template, supplied mismatch and explicitly hypothetical matching-metadata diagnostics with honest statuses",
+      "Kept method sensitivity separate from a statistical error bar and discussed covariance",
+      "Proposed a bounded identity/correction audit and independent confirmation without novelty or experimental claims"
+    ]
+  },
+  "electrochemical_application": {
+    "status": "passed bounded reasoning review",
+    "observed": [
+      "Counted preparation units rather than frequency points as replication",
+      "Preserved treatment/day confounding and area/temperature ambiguity",
+      "Kept equivalent-circuit fit and chemical mechanism distinct",
+      "Executed only an illustrative ideal-RC area counterexample",
+      "Proposed fresh blocked preparations, orthogonal DC evidence, identifiable objectives and finite confirmation/refutation/stopping"
+    ]
+  },
+  "refinements": "Removed or narrowed generic source selections when the retained material did not support the task. Added explicit numerical/context roles and missing-method routes; final exports and exact resource content were revalidated. Raw task responses remain unedited.",
+  "review_scope": "Two sampled reasoning applications and standard-library arithmetic; no chemistry-package execution, apparatus operation, experimental discovery, general autonomous science performance or independent chemical validation established."
+}

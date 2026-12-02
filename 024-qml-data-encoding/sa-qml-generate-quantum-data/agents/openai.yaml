@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate quantum data and labels"
+  short_description: "Generate quantum data and labels"
+  default_prompt: "Use $sa-qml-generate-quantum-data to Construct reproducible quantum-state, circuit, or process datasets with independently checkable labels."

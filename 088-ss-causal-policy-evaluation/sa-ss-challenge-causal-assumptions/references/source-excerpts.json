@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "sensemakr-0008",
+      "file": "sensemakr.txt",
+      "source_path": "vignettes/sensemakr.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#vignettes/sensemakr.Rmd",
+      "reported_payload_sha256": "0f80183e0f7925ad39f1fd7061db9c536967e7f426a2196bcbde844d8f94faef",
+      "start_line": 1244,
+      "end_line": 1598,
+      "source_sha256": "ff500e83a8cde11dad4831c87e8b4c765fff9686289a55fdcfd522e0e8749c90",
+      "excerpt_start_line": 1244,
+      "excerpt_end_line": 1293,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "sensemakr-0006",
+      "file": "sensemakr.txt",
+      "source_path": "man/robustness_value.Rd",
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#man/robustness_value.Rd",
+      "reported_payload_sha256": "863b21391b45b681710322810989b7c2622ebb59de4b7e2058af768ac7563833",
+      "start_line": 878,
+      "end_line": 1037,
+      "source_sha256": "ff500e83a8cde11dad4831c87e8b4c765fff9686289a55fdcfd522e0e8749c90",
+      "excerpt_start_line": 878,
+      "excerpt_end_line": 927,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "HonestDiD-0006",
+      "file": "HonestDiD.txt",
+      "source_path": "man/createSensitivityResults_relativeMagnitudes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults_relativeMagnitudes.Rd",
+      "reported_payload_sha256": "637ac809676f4ebb63111fefe72694c5958e5119f13de4a5955f735238a8983f",
+      "start_line": 321,
+      "end_line": 535,
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "excerpt_start_line": 321,
+      "excerpt_end_line": 370,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "HonestDiD-0005",
+      "file": "HonestDiD.txt",
+      "source_path": "man/createSensitivityResults.Rd",
+      "url": "https://cran.r-project.org/src/contrib/HonestDiD_0.2.8.tar.gz#man/createSensitivityResults.Rd",
+      "reported_payload_sha256": "0b9f2f606b16378783baf697fb668887e38a7cf2ab2fd430edddfeb434e8aa68",
+      "start_line": 217,
+      "end_line": 311,
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "excerpt_start_line": 217,
+      "excerpt_end_line": 266,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dowhy-0012",
+      "file": "dowhy.txt",
+      "source_path": "docs/source/example_notebooks/sensitivity_analysis_testing.ipynb",
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/sensitivity_analysis_testing.ipynb",
+      "reported_payload_sha256": "7149adf5243cce16eac7911bf2e59eba58e3cc6de4f240c768a2926998748d05",
+      "start_line": 1567,
+      "end_line": 1837,
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "excerpt_start_line": 1567,
+      "excerpt_end_line": 1616,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dowhy-0016",
+      "file": "dowhy.txt",
+      "source_path": "docs/source/user_guide/refuting_causal_estimates/refuting_effect_estimates/sensitivity_analysis/index.rst",
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/user_guide/refuting_causal_estimates/refuting_effect_estimates/sensitivity_analysis/index.rst",
+      "reported_payload_sha256": "e041bc7885569636f6a2c0d43a4eb7ff3d67315f05d4858619570a56e74aefa8",
+      "start_line": 2080,
+      "end_line": 2092,
+      "source_sha256": "c7eab2a0a339d287d22118b04a041154d184ca292c9175c6d8fb395be1db2718",
+      "excerpt_start_line": 2080,
+      "excerpt_end_line": 2092,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

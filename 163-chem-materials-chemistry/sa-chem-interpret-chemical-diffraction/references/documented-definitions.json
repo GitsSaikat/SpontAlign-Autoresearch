@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-interpret-chemical-diffraction",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyfai:8",
+      "source_sha256": "eadd52adec437057ee4e983562f56f2f6c5e98dfa7423d61885a7178c8d114e4",
+      "start_line": 296,
+      "end_line": 414,
+      "url": "https://github.com/silx-kit/pyFAI/blob/89a4dbef0c546d18d98186f9629729d64cd7001c/doc/source/calibration.rst",
+      "file": "pyfai.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyfai:6",
+      "source_sha256": "eadd52adec437057ee4e983562f56f2f6c5e98dfa7423d61885a7178c8d114e4",
+      "start_line": 415,
+      "end_line": 544,
+      "url": "https://github.com/silx-kit/pyFAI/blob/89a4dbef0c546d18d98186f9629729d64cd7001c/doc/source/geometry.rst",
+      "file": "pyfai.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gsas_ii:5",
+      "source_sha256": "44b426b2205ba133a0b6c77191c50a0c212f196e3227f223f059997237f254ae",
+      "start_line": 9295,
+      "end_line": 10753,
+      "url": "https://github.com/AdvancedPhotonSource/GSAS-II/blob/daefd20d564e6709e508c409caada2ac82ec305d/GSASII/NIST_profile/profile_functions_class.py",
+      "file": "gsas_ii.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-validate-hardware-gradients",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "meep-0277",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 5096,
+      "end_line": 5480,
+      "source_label": "Derivatives with Respect to Shape Parameters",
+      "excerpt_sha256": "866ab828ef36adf1f519e328089768740dc8a7ad15dd25bc3ddd8fbf75876d31",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0278",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 5481,
+      "end_line": 5925,
+      "source_label": "Shape Optimization of a Multilayer Stack",
+      "excerpt_sha256": "c23283ebc03762fbc6c7cab7ffc099b15c3fead27a3fe967a88149f1defaa002",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0634",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 36251,
+      "end_line": 36296,
+      "source_label": "1.5. Computing the derivative of the confinement potential with respect to the barrier gate voltage",
+      "excerpt_sha256": "61b74c76da3fd8b723dafd79c91ce0f0c226db7ac28f1260f42aac4be459beda",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sqcircuit-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/sqcircuit.txt",
+      "source_sha256": "39cb44b1520ea78642f2adbe4abbff0bd819fc23c7438c93c9c2502ea7915861",
+      "start_line": 95,
+      "end_line": 497,
+      "source_label": "Circuit",
+      "excerpt_sha256": "681a6ee7d96e5b0d4086bf2f86422968218f9b5284ab930e56227efc84de0b1d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qutip-0456",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 28207,
+      "end_line": 28224,
+      "source_label": "qutip-qoc: Quantum Optimal Control",
+      "excerpt_sha256": "92b9ba32bf958f66a4394e422dda59d68fdccacb248abe2a00571c7d55aa3b7f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0688",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 38891,
+      "end_line": 39001,
+      "source_label": "3.5. Solving Poisson’s equation and analyzing the results",
+      "excerpt_sha256": "e6da1348f013e2986c75e3cc9c3d2a67d84698b4a1729a9391483d7a43768ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0198",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5732,
+      "end_line": 5737,
+      "source_label": "[Perfect magnetic conductor (PMC) boundary](#Perfect-magnetic-conductor-(PMC)-boundary)",
+      "excerpt_sha256": "ef34b264a8c807c9b5efcb9c1568549c977b6ce138a74c45559c1484ba061732"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-reproduce-social-research",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "targets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_label": "man/tar_option_set.Rd",
+      "excerpt_sha256": "e8667a24f28720a7559a8fa8d3d967bb52cb6a15d90a348cca14bb5749b32b5b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 272,
+      "end_line": 532,
+      "source_label": "man/tar_make.Rd",
+      "excerpt_sha256": "ad84efce576d8e4d98860e5a1c5946a5dc7b114f007bb4c6cc9c12d9c60dc352",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "renv-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/renv.txt",
+      "source_sha256": "664d85d1100e3138c028842f8ba0ad6e5d20d26af6311ff5b936345e9c76f8ee",
+      "start_line": 1160,
+      "end_line": 1671,
+      "source_label": "vignettes/package-sources.Rmd",
+      "excerpt_sha256": "866db35664486a72c1fb560d6175630cad7e6537843aad0879b00c8828a93b38",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "renv-0007",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/renv.txt",
+      "source_sha256": "664d85d1100e3138c028842f8ba0ad6e5d20d26af6311ff5b936345e9c76f8ee",
+      "start_line": 595,
+      "end_line": 750,
+      "source_label": "man/restore.Rd",
+      "excerpt_sha256": "92478627f6b6d61a7c4d3bcedb25387efd1a352ab5bfa5904e8b1adecc91a8e2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

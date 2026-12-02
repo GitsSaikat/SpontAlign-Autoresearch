@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "ctgan-0003",
+      "file": "ctgan.txt",
+      "source_path": "ctgan/data_sampler.py",
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/data_sampler.py",
+      "reported_payload_sha256": "162b6a1b8419c8ef82f5026ff6d42d43357298cb89dc43c61f5e99013cc70c8f",
+      "start_line": 316,
+      "end_line": 360,
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/CTGAN",
+        "ref": "v0.13.0",
+        "commit": "d912585040251b715f4c22e285ca51dc500269d0",
+        "version_identity": "v0.13.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 316,
+      "excerpt_end_line": 360,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ctgan-0006",
+      "file": "ctgan.txt",
+      "source_path": "ctgan/synthesizers/ctgan.py",
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/synthesizers/ctgan.py",
+      "reported_payload_sha256": "d105cfdff8cffb955e813ecbfd8303dfc00ffdf9f738f7e8f4aa7e6b680f9e1d",
+      "start_line": 482,
+      "end_line": 657,
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/CTGAN",
+        "ref": "v0.13.0",
+        "commit": "d912585040251b715f4c22e285ca51dc500269d0",
+        "version_identity": "v0.13.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 482,
+      "excerpt_end_line": 531,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "copulas-0005",
+      "file": "copulas.txt",
+      "source_path": "copulas/univariate/base.py",
+      "url": "https://github.com/sdv-dev/Copulas/blob/3b155bfcecf61d0d42b07f533746d3395b59327f/copulas/univariate/base.py",
+      "reported_payload_sha256": "b41c735f022554e48691fa3f620d5c42ba8efa97d952e31e5d41b4b59c9d7426",
+      "start_line": 642,
+      "end_line": 1173,
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/Copulas",
+        "ref": "v0.15.0",
+        "commit": "3b155bfcecf61d0d42b07f533746d3395b59327f",
+        "version_identity": "v0.15.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 642,
+      "excerpt_end_line": 691,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "copulas-0004",
+      "file": "copulas.txt",
+      "source_path": "copulas/multivariate/vine.py",
+      "url": "https://github.com/sdv-dev/Copulas/blob/3b155bfcecf61d0d42b07f533746d3395b59327f/copulas/multivariate/vine.py",
+      "reported_payload_sha256": "707a067eba8070e12c8b109fd722c6fd9023f1d5e19ebd44500b451a03d8ebc8",
+      "start_line": 474,
+      "end_line": 632,
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "source_pin": {
+        "kind": "git",
+        "repository": "sdv-dev/Copulas",
+        "ref": "v0.15.0",
+        "commit": "3b155bfcecf61d0d42b07f533746d3395b59327f",
+        "version_identity": "v0.15.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 474,
+      "excerpt_end_line": 523,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthcity-0006",
+      "file": "synthcity.txt",
+      "source_path": "src/synthcity/metrics/eval_privacy.py",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/src/synthcity/metrics/eval_privacy.py",
+      "reported_payload_sha256": "dfcf74fdf3cf0ed6dab2bc32f3efc7fa6ed535bf52a8495478d990f2331be2b4",
+      "start_line": 874,
+      "end_line": 1001,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 874,
+      "excerpt_end_line": 923,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "synthcity-0015",
+      "file": "synthcity.txt",
+      "source_path": "tutorials/tutorial5_differential_privacy.ipynb",
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "reported_payload_sha256": "c5d8de69ba9808799454095f29ad7791942ad8476a1f2b9670d62dc51efc721c",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "source_pin": {
+        "kind": "git",
+        "repository": "vanderschaarlab/synthcity",
+        "ref": "v0.2.12",
+        "commit": "b72a837357893a6938b698fed16b37616b8575d6",
+        "version_identity": "v0.2.12",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2117,
+      "excerpt_end_line": 2166,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

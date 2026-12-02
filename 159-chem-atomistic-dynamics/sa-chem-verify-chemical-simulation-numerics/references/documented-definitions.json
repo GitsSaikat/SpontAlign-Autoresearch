@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-verify-chemical-simulation-numerics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "openmm:5",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 2968,
+      "end_line": 3094,
+      "url": "https://github.com/openmm/openmm/blob/ba0aa236ac4d07241382869604c4d2ea58c4f3f5/wrappers/python/tests/validateConstraints.py",
+      "file": "openmm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "openmm:3",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 4,
+      "end_line": 108,
+      "url": "https://github.com/openmm/openmm/blob/ba0aa236ac4d07241382869604c4d2ea58c4f3f5/docs-source/api-c%2B%2B/integrators.rst",
+      "file": "openmm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lammps:3",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 1584,
+      "end_line": 1840,
+      "url": "https://github.com/lammps/lammps/blob/80e27a711793e5999b2afbec058656acb822099a/doc/src/units.rst",
+      "file": "lammps.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lammps:4",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 455,
+      "end_line": 983,
+      "url": "https://github.com/lammps/lammps/blob/80e27a711793e5999b2afbec058656acb822099a/doc/src/atom_style.rst",
+      "file": "lammps.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:13",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 2038,
+      "end_line": 2463,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/constraints.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:14",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 7647,
+      "end_line": 7688,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/ase/gui/constraints.py",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

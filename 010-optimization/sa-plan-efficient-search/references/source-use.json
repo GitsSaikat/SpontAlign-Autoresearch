@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-plan-efficient-search",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "botorch:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/botorch.txt",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 893,
+      "end_line": 1079,
+      "source_label": "docs/acquisition.md",
+      "excerpt_sha256": "f14485568d30570ecd25dd11bd430386c43a0a33121742d7d20310514ef8712e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "botorch:19",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/botorch.txt",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 575,
+      "end_line": 635,
+      "source_label": "docs/constraints.md",
+      "excerpt_sha256": "6e806752602f84b7f4456a595b329136102cc134e3065f77976952b1a09c48ab",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "botorch:15",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/botorch.txt",
+      "source_sha256": "c4d0aee95f799d8a74cd6d308f4c7497f1847a5f5ee84d57798853868e6cfe77",
+      "start_line": 6707,
+      "end_line": 8504,
+      "source_label": "botorch/optim/optimize.py",
+      "excerpt_sha256": "fdffdc4749824cf57ebe78796423527929b6c726bbab1015c1932b5462dc1ece",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

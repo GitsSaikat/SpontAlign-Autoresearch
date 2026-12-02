@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "ragas-0007",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/faithfulness.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/faithfulness.md",
+      "reported_payload_sha256": "f764e088128237bec5c117a11e0cc76f68f787831d3efaf640495bd1a62ba196",
+      "start_line": 1120,
+      "end_line": 1268,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1120,
+      "excerpt_end_line": 1169,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "ragas-0004",
+      "file": "ragas.txt",
+      "source_path": "docs/concepts/metrics/available_metrics/answer_correctness.md",
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/answer_correctness.md",
+      "reported_payload_sha256": "16b01ff6a0a73258acea66caa930d20e40843c4a56481675a0bc3ec5d4df48f3",
+      "start_line": 587,
+      "end_line": 695,
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "source_pin": {
+        "kind": "git",
+        "repository": "explodinggradients/ragas",
+        "ref": "v0.4.3",
+        "commit": "4ecab384fda829ca50bec3f07cc49589d756e172",
+        "version_identity": "v0.4.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 587,
+      "excerpt_end_line": 636,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0012",
+      "file": "pydantic.txt",
+      "source_path": "docs/errors/validation_errors.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/errors/validation_errors.md",
+      "reported_payload_sha256": "32fc3e46bf2ce7d2d455aa9966af6a51162b728278428a872718209a4f5357fb",
+      "start_line": 5061,
+      "end_line": 7518,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 5061,
+      "excerpt_end_line": 5110,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0007",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/models.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "reported_payload_sha256": "3d8210fe984cec759df225703ef9159c744bcc3063b15e7c8fd5ca74afb1f502",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 472,
+      "excerpt_end_line": 521,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "argilla-0015",
+      "file": "argilla.txt",
+      "source_path": "docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb",
+      "url": "https://github.com/argilla-io/argilla/blob/78cb5183f72e59857cf4da3015c42a91c3b46205/docs/_source/tutorials_and_integrations/tutorials/feedback/curating-feedback-instructiondataset.ipynb",
+      "reported_payload_sha256": "3bdc7a66889166bcea72f3baccfbaeb784c23b025cccb3bf5b6990d24f250a0d",
+      "start_line": 2936,
+      "end_line": 3637,
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/argilla",
+        "ref": "v2.8.0",
+        "commit": "78cb5183f72e59857cf4da3015c42a91c3b46205",
+        "version_identity": "v2.8.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 2936,
+      "excerpt_end_line": 2985,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "argilla-0011",
+      "file": "argilla.txt",
+      "source_path": "docs/_source/practical_guides/collect_responses.md",
+      "url": "https://github.com/argilla-io/argilla/blob/78cb5183f72e59857cf4da3015c42a91c3b46205/docs/_source/practical_guides/collect_responses.md",
+      "reported_payload_sha256": "2834d1888aba870e00165efaee6d211cc6dd90c04e178899e99d95a1191db9a0",
+      "start_line": 1510,
+      "end_line": 2007,
+      "source_sha256": "6a9dbe792d02f660214b29571c8e5efd10f30fa7f9a4d4019cfd27cae7aa25b3",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/argilla",
+        "ref": "v2.8.0",
+        "commit": "78cb5183f72e59857cf4da3015c42a91c3b46205",
+        "version_identity": "v2.8.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1510,
+      "excerpt_end_line": 1559,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,41 @@
+{
+  "run_id": "dgv-feature-tiny-20261105-01",
+  "positive": {
+    "passed": true,
+    "errors": [],
+    "features": 3,
+    "effective_availability": {
+      "category_target_mean": "2025-12-31T00:00:00+00:00",
+      "history_count": "2026-01-09T20:00:00+00:00",
+      "text_raw_length": "2026-01-09T21:00:00+00:00"
+    },
+    "scope": "Declared lineage only; verify out-of-fold construction, partition identities and timestamps against code and logs."
+  },
+  "negative_protected_fit": {
+    "passed": false,
+    "errors": [
+      "Fit uses protected split: history_count"
+    ]
+  },
+  "negative_late_source": {
+    "passed": false,
+    "errors": [
+      "Feature unavailable at prediction time: history_count"
+    ],
+    "features": 3,
+    "effective_availability": {
+      "category_target_mean": "2025-12-31T00:00:00+00:00",
+      "history_count": "2026-01-11T00:00:00+00:00",
+      "text_raw_length": "2026-01-09T21:00:00+00:00"
+    },
+    "scope": "Declared lineage only; verify out-of-fold construction, partition identities and timestamps against code and logs."
+  },
+  "synthetic_checks": {
+    "utf8_json_roundtrip": true,
+    "raw_and_nfc_spans": true,
+    "strict_asof_history_count": 1
+  },
+  "amendment": "Initial combined negative fixture triggered early return on protected fit; split negatives into separate cases to test availability independently. Initial assertion failed; no dataset or model result implicated.",
+  "python": "3.12.14",
+  "checker_sha256": "ee311a2832cc88a609aada7138e0708282003aa23433a189055b8dd08386a8b9"
+}

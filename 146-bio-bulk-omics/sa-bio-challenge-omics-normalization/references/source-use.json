@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-challenge-omics-normalization",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "DESeq2:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/DESeq2.txt",
+      "source_sha256": "2da2a22ed475dc4bcce2bb531f4a02d8a071b6c604e2919273594898e1d810f2",
+      "start_line": 31,
+      "end_line": 3013,
+      "source_label": "vignettes/DESeq2.Rmd",
+      "excerpt_sha256": "dbc4e5a5e68f2194ed8897f38b605b289585171f29dc4b887c1b6a1e9e25de82",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "DESeq2:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/DESeq2.txt",
+      "source_sha256": "2da2a22ed475dc4bcce2bb531f4a02d8a071b6c604e2919273594898e1d810f2",
+      "start_line": 3042,
+      "end_line": 3082,
+      "source_label": "man/design.Rd",
+      "excerpt_sha256": "13c6136e2fefe0cd718a06f7d6849a080141b22a99169e44344a66d38dacdc43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgeR:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/edgeR.txt",
+      "source_sha256": "319cd40eb8d049bd7372272f54e0cc1614897b82dc04ed0ba05b6f77dd22f296",
+      "start_line": 32,
+      "end_line": 5738,
+      "source_label": "vignettes/pdf/edgeRUsersGuide.pdf",
+      "excerpt_sha256": "6568b15a5d327f3b5d207db5368a7ab7d404edff7b354010a31c60d2fc033dc0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgeR:13",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/edgeR.txt",
+      "source_sha256": "319cd40eb8d049bd7372272f54e0cc1614897b82dc04ed0ba05b6f77dd22f296",
+      "start_line": 6375,
+      "end_line": 6572,
+      "source_label": "man/glmQLFit.Rd",
+      "excerpt_sha256": "507d2406af47a5ece85d158c0f05cd56696f47855c609e8b1cf72afa87c36aa6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "limma:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/limma.txt",
+      "source_sha256": "b8f2de6417966d9fcec0ad2c6433e27b8d245cd9cd245e5a0fbd03ec98ab2354",
+      "start_line": 36,
+      "end_line": 8470,
+      "source_label": "vignettes/pdf/usersguide.pdf",
+      "excerpt_sha256": "5c359e59c6aaa8747403542a2d4bf5481977b39e43f68b1e478860a4414b7fd7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "limma:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/limma.txt",
+      "source_sha256": "b8f2de6417966d9fcec0ad2c6433e27b8d245cd9cd245e5a0fbd03ec98ab2354",
+      "start_line": 8574,
+      "end_line": 8639,
+      "source_label": "man/makeContrasts.Rd",
+      "excerpt_sha256": "321007e5d85e0202817c847b9ab42e56eaa5bf129a103b7869f1f6579d4282fb",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

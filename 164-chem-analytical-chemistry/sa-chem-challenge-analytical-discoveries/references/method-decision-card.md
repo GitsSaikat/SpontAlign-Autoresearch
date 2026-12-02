@@ -1,0 +1,3 @@
+# Scientific decision card: Analytical evidence
+
+Map acquisition through processing to the chemical measurand. Preserve raw spectra, calibration, blanks, independent preparations, axes/units and detection limits. Baseline, smoothing, phase and normalization can alter quantitative conclusions. A matching NMR band or MS/MS score does not uniquely identify a structure; retain isomers, exchange, impurities and library uncertainty. Separate feature detection, identification and quantification error. Compare orthogonal measurements by shared failure modes rather than counting correlated predictions. Repeated injections and spectral points do not replace preparation replication.

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-insurance-institutions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "actuar:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/actuar.txt",
+      "source_sha256": "ac4a5aa20279a52f0aca164f8eba8da74c669c01dc77d59fa76897fb6a06d6bf",
+      "start_line": 9258,
+      "end_line": 9516,
+      "source_label": "inst/doc/risk.R",
+      "excerpt_sha256": "b71e3e606bb80905d8f9a78807f5e49a1c6d37ce443c527f10796d517c10b305"
+    },
+    {
+      "source_id": "actuar:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/actuar.txt",
+      "source_sha256": "ac4a5aa20279a52f0aca164f8eba8da74c669c01dc77d59fa76897fb6a06d6bf",
+      "start_line": 9529,
+      "end_line": 10364,
+      "source_label": "inst/doc/risk.Rnw",
+      "excerpt_sha256": "1552694cc5ce5f7e728f1beefcfa8c510fc9852732ae8a5879823dd6174e4528",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chainladder_python:17",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/chainladder_python.txt",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 7968,
+      "end_line": 8485,
+      "source_label": "chainladder/methods/mack.py",
+      "excerpt_sha256": "13c68c2c47dce0ee14d18d9bd8d5dc9d3ef137833afe4ca2ddc131aa02637aae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chainladder_python:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/chainladder_python.txt",
+      "source_sha256": "73da13c085eefe7bc4883800cb4495edb9757a79b1fa7314fe5d71b0db2570cb",
+      "start_line": 4747,
+      "end_line": 6228,
+      "source_label": "docs/user_guide/development.ipynb",
+      "excerpt_sha256": "1b0fbdb1dba7307cd90a3bf3a9e7e146f7831abf8f274d3ad857f871765f7672",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:42",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 18953,
+      "end_line": 19376,
+      "source_label": "examples/ConsPortfolioModel/RiskyAssetConsumerType.ipynb",
+      "excerpt_sha256": "d5fc9ce8825a2bb88ae2ec3f45563d96a5bfca656924a05fb6c54766be98a251",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hark.txt",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "source_label": "examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "excerpt_sha256": "deabe487ba264c92a5b37a8681f6538d6c88d0bd92298f012c7ba4e71b10cae6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

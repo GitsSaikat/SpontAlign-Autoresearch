@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test checkpoint recovery"
+  short_description: "Test checkpoint recovery research workflow"
+  default_prompt: "Use $sa-test-checkpoint-recovery to Verify research jobs can restart without silently changing the experiment."

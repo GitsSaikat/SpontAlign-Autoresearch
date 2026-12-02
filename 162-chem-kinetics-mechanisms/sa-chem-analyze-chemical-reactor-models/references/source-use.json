@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-analyze-chemical-reactor-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cantera:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2468,
+      "end_line": 2552,
+      "source_label": "samples/python/reactors/sensitivity1.py",
+      "excerpt_sha256": "ddaf9cfebdfc00f9517744e925469be18220a788beafd13c5d94a56750419ab5"
+    },
+    {
+      "source_id": "cantera:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/cantera.txt",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 7334,
+      "end_line": 9866,
+      "source_label": "interfaces/cython/cantera/reactor.py",
+      "excerpt_sha256": "92bb5617fdc5849bc6b6e616d880b52b7a7e000366d23bc560dc28533eba68db",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rmg_py:18",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rmg_py.txt",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 913,
+      "end_line": 2272,
+      "source_label": "examples/arkane/species/H/H_cbsqb3.log",
+      "excerpt_sha256": "b6490304c552133cb6ae48630577be540013e39f6689450cb0e667b9b20dde79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rmg_py:22",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/rmg_py.txt",
+      "source_sha256": "cdd4dde10cc2d576781f9fa2ebe529f36a8f553b19187d7c346959f13bc6305c",
+      "start_line": 2273,
+      "end_line": 6667,
+      "source_label": "examples/arkane/reactions/CH3OH+HCO/hco.out",
+      "excerpt_sha256": "27f2fc0f5b5a2919106ecb2a7cb3fa14325056453af30a438b20b9d1f7d646b1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 4312,
+      "end_line": 5099,
+      "source_label": "doc/source/tutorial/integrate.rst",
+      "excerpt_sha256": "d1147a6ba1cf0a2331dea8559df05746bcb6fd2bfb475059dca788e988000994",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scipy.txt",
+      "source_sha256": "dbaa1db3abfa5a871c0ae3bfe98d8ce94ab9c1831ac69bc9a0126e6df9609332",
+      "start_line": 5158,
+      "end_line": 6330,
+      "source_label": "scipy/integrate/_bvp.py",
+      "excerpt_sha256": "4c738b5d4a85a4e7bb52c821b99d49704b7fbc0dc86ff391d5200952776cf36f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

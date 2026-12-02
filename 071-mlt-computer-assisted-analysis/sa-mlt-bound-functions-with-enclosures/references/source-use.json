@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-bound-functions-with-enclosures",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "autobound-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/autobound.txt",
+      "source_sha256": "cff4f3f81e723ed0b1a0f0fd987f630a9aa72d63ad09495b49724f5c212eb7d6",
+      "start_line": 1494,
+      "end_line": 1981,
+      "source_label": "autobound/enclosure_arithmetic.py",
+      "excerpt_sha256": "12d711b44a09138df38e67092b8e83830c74f70cec544b22595774732a518664",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

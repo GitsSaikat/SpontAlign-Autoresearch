@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "energy_kind": "gibbs_free_energy",
+  "conditions": {
+    "temperature_K": 298.15,
+    "phase": "solution",
+    "solvent": "explicit_example_solvent",
+    "standard_state": "1 mol/L"
+  },
+  "state_definitions": {
+    "A": "Illustrative state A; chemical identity must be supplied for actual use",
+    "B": "Illustrative state B",
+    "C": "Illustrative state C"
+  },
+  "tolerance_kJ_per_mol": 0.01,
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "value": -5,
+      "unit": "kcal/mol",
+      "conditions": {
+        "temperature_K": 298.15,
+        "phase": "solution",
+        "solvent": "explicit_example_solvent",
+        "standard_state": "1 mol/L"
+      },
+      "energy_kind": "gibbs_free_energy"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "value": 10,
+      "unit": "kJ/mol",
+      "conditions": {
+        "temperature_K": 298.15,
+        "phase": "solution",
+        "solvent": "explicit_example_solvent",
+        "standard_state": "1 mol/L"
+      },
+      "energy_kind": "gibbs_free_energy"
+    },
+    {
+      "from": "C",
+      "to": "A",
+      "value": 10.92,
+      "unit": "kJ/mol",
+      "conditions": {
+        "temperature_K": 298.15,
+        "phase": "solution",
+        "solvent": "explicit_example_solvent",
+        "standard_state": "1 mol/L"
+      },
+      "energy_kind": "gibbs_free_energy"
+    }
+  ]
+}

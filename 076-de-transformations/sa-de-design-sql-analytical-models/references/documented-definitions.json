@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-sql-analytical-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dbt-0001",
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "start_line": 21,
+      "end_line": 439,
+      "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/data-tests.md",
+      "title": "website/docs/docs/build/data-tests.md",
+      "file": "dbt.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sqlalchemy-0001",
+      "source_sha256": "15ad7583dd4873020c54fd981046c37077e85ebcaef9a7b1bff888dcdfb84388",
+      "start_line": 21,
+      "end_line": 2845,
+      "url": "https://github.com/sqlalchemy/sqlalchemy/blob/9a77da02712315f27baa6952be289631e60c65d5/doc/build/core/connections.rst",
+      "title": "doc/build/core/connections.rst",
+      "file": "sqlalchemy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

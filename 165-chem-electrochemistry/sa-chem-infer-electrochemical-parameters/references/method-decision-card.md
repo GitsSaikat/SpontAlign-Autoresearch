@@ -1,0 +1,3 @@
+# Scientific decision card: Electrochemical evidence
+
+Record cell/electrode geometry, area, temperature, state/history, current signs and reference potentials. Distinguish ohms, area-normalized resistance and intrinsic conductivity. EIS needs linear/stationary measurement assumptions and calibration; a Kramers-Kronig-type consistency check does not identify a unique equivalent circuit or mechanism. Similar fits can leave parameters nonidentified. Compare circuit/battery predictions on an untargeted observable or condition with area/thermal/contact uncertainty included. A voltage fit does not validate internal states or degradation pathways. Choose independently replicated, orthogonal evidence rather than more frequency points alone.

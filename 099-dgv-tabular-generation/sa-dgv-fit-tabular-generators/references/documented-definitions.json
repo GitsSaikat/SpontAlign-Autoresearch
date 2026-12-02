@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-fit-tabular-generators",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "ctgan-0003",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 316,
+      "end_line": 360,
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/data_sampler.py",
+      "file": "ctgan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ctgan-0006",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 482,
+      "end_line": 657,
+      "url": "https://github.com/sdv-dev/CTGAN/blob/d912585040251b715f4c22e285ca51dc500269d0/ctgan/synthesizers/ctgan.py",
+      "file": "ctgan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "copulas-0005",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 642,
+      "end_line": 1173,
+      "url": "https://github.com/sdv-dev/Copulas/blob/3b155bfcecf61d0d42b07f533746d3395b59327f/copulas/univariate/base.py",
+      "file": "copulas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "copulas-0004",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 474,
+      "end_line": 632,
+      "url": "https://github.com/sdv-dev/Copulas/blob/3b155bfcecf61d0d42b07f533746d3395b59327f/copulas/multivariate/vine.py",
+      "file": "copulas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthcity-0006",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 874,
+      "end_line": 1001,
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/src/synthcity/metrics/eval_privacy.py",
+      "file": "synthcity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "synthcity-0015",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "url": "https://github.com/vanderschaarlab/synthcity/blob/b72a837357893a6938b698fed16b37616b8575d6/tutorials/tutorial5_differential_privacy.ipynb",
+      "file": "synthcity.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

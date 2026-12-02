@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "waveprop:2",
+      "url": "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/examples/bandlimiting_angular_spectrum.py",
+      "file": "waveprop.txt",
+      "source_sha256": "e000b8ff997b93925ae65d0a72e2bdc3e192e64c5720355a2b228af835638548",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "waveprop:3",
+      "url": "https://github.com/ebezzam/waveprop/blob/84c3e7dd50c7193e4c069a7581740ecbf33a3167/examples/off_axis.py",
+      "file": "waveprop.txt",
+      "source_sha256": "e000b8ff997b93925ae65d0a72e2bdc3e192e64c5720355a2b228af835638548",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "poppy:2",
+      "url": "https://poppy-optics.readthedocs.io/en/latest/fresnel.html",
+      "file": "poppy.txt",
+      "source_sha256": "941febfca2c27e76a83bbd9da71f16cac487761f7e0bd499888f7047ff8ae7ce",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "aotools:4",
+      "url": "https://aotools.readthedocs.io/en/latest/fft.html",
+      "file": "aotools.txt",
+      "source_sha256": "23933a13ecb361989c65e840360a318166ae8e5cb751d6cdb4740ea9abd18ec9",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

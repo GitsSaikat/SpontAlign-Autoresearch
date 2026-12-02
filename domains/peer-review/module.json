@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "name": "peer-review",
+  "version": "1.0.0",
+  "skills": 14,
+  "categories": [
+    {
+      "name": "175-simulated-peer-review",
+      "skills": [
+        "sa-simulate-peer-review",
+        "sa-calibrate-peer-review-criteria",
+        "sa-simulate-editorial-desk-check",
+        "sa-design-independent-review-panels",
+        "sa-review-manuscript-claims",
+        "sa-review-theory-and-proofs",
+        "sa-review-methods-and-statistics",
+        "sa-review-computational-reproducibility",
+        "sa-review-literature-syntheses",
+        "sa-write-evidence-based-referee-reports",
+        "sa-synthesize-editorial-decisions",
+        "sa-prepare-peer-review-responses",
+        "sa-audit-peer-review-revisions",
+        "sa-adjudicate-review-disagreements"
+      ]
+    }
+  ],
+  "updated_skills": [
+    "sa-lead-research",
+    "sa-review-research-rigor",
+    "sa-plan-journal-manuscripts",
+    "sa-revise-journal-manuscripts"
+  ],
+  "source_manifest": "sources/peer-review/module-manifest.json",
+  "purpose": "Evidence-grounded, clearly labeled peer-review rehearsal with isolated perspectives, proportionate issues and verified revision closure."
+}

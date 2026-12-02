@@ -1,0 +1,77 @@
+{
+  "source_pins": {
+    "femwell": {
+      "requested_url": "https://helgegehring.github.io/femwell/",
+      "resolved_url": "https://helgegehring.github.io/femwell/",
+      "scope": "https://helgegehring.github.io/femwell/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.300492+00:00",
+      "reported_versions": []
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "refractiveindex_info_dataset": {
+      "repository": "polyanskiy/refractiveindex.info-database",
+      "commit": "e6d15e364f70de1cad8a96a20f75689f2fba8b21",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:09:43.949950+00:00"
+    },
+    "torchoptics": {
+      "requested_url": "https://torchoptics.readthedocs.io/en/latest/",
+      "resolved_url": "https://torchoptics.readthedocs.io/en/latest/",
+      "scope": "https://torchoptics.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:24.334125+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "femwell": [],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "refractiveindex_info_dataset": [
+      "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/LICENSE"
+    ],
+    "torchoptics": [
+      "https://github.com/MatthewFilipovich/torchoptics/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "femwell:4",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/vary_wavelength.html",
+      "original_sha256": "f5b6f23326303bffa5b1dc34e0e4799e1e47b479bd42e8861ad2c3279cee7308"
+    },
+    {
+      "id": "meep:5",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Resonant_Modes_and_Transmission_in_a_Waveguide_Cavity/",
+      "original_sha256": "09f317079b8c720b45aca0ecd7b3afe18cc4192bd1b04c3d54b07e82a5538b80"
+    },
+    {
+      "id": "torchoptics:7",
+      "url": "https://torchoptics.readthedocs.io/en/latest/examples/optical_systems/phase_only_modulators.html",
+      "original_sha256": "92069815358e7bd3cdee4433d1602dd7fbc20454d6eda7b1184a064b1485c156"
+    },
+    {
+      "id": "refractiveindex_info_dataset:1",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Si/nk/Aspnes.yml",
+      "original_sha256": "766489862d0d4dc6011e9f078e556a4a24fe79622bec0b1f1a80b297c84ce00d"
+    }
+  ]
+}

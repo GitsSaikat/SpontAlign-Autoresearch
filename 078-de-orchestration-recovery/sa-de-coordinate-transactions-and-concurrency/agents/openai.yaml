@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coordinate transactions and concurrent writers"
+  short_description: "Coordinate transactions and concurrent writers"
+  default_prompt: "Use $sa-de-coordinate-transactions-and-concurrency to prevent races lost updates and inconsistent publication across pipeline workers."

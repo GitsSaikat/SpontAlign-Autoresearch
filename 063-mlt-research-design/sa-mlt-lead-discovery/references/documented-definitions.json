@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-lead-discovery",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mathlib-0006",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 2411,
+      "end_line": 2814,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "title": "Mathlib/Analysis/Calculus/Gradient/Basic.lean",
+      "file": "mathlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lean-0002",
+      "source_sha256": "e1c0f79f188dfcb891c2795fed82008e29661da3d63b53a015cc81197c94a5b4",
+      "start_line": 1698,
+      "end_line": 2585,
+      "url": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "title": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+      "file": "lean.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pepit-0010",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 3414,
+      "end_line": 3551,
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/5a061a1b2dbe450b6bac42e2442942748f3b1f32/PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "title": "PEPit/examples/unconstrained_convex_minimization/gradient_descent.py",
+      "file": "pepit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

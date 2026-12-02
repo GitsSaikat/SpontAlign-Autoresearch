@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate source-grounded text and question-answer pairs"
+  short_description: "Generate source-grounded text and question-answer pairs"
+  default_prompt: "Use $sa-dgv-generate-source-grounded-text to derive text examples whose claims can be traced to source material."

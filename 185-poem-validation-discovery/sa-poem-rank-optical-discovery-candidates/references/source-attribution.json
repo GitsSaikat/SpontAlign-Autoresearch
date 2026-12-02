@@ -1,0 +1,83 @@
+{
+  "source_pins": {
+    "gnlse_python": {
+      "requested_url": "https://gnlse.readthedocs.io/en/latest/",
+      "resolved_url": "https://gnlse.readthedocs.io/en/latest/",
+      "scope": "https://gnlse.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:52.295020+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "py_pol": {
+      "requested_url": "https://py-pol.readthedocs.io/en/master/",
+      "resolved_url": "https://py-pol.readthedocs.io/en/master/",
+      "scope": "https://py-pol.readthedocs.io/en/master/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:42.231514+00:00",
+      "reported_versions": [
+        "1.3.0"
+      ]
+    },
+    "pymiesim": {
+      "requested_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "resolved_url": "https://martinpdes.github.io/PyMieSim/docs/latest/index.html",
+      "scope": "https://martinpdes.github.io/PyMieSim/docs/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:31.949891+00:00",
+      "reported_versions": [
+        "6.1.6"
+      ]
+    }
+  },
+  "rights_references": {
+    "gnlse_python": [
+      "https://choosealicense.com/licenses/mit/"
+    ],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "py_pol": [],
+    "pymiesim": []
+  },
+  "selected_sources": [
+    {
+      "id": "meep:5",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Resonant_Modes_and_Transmission_in_a_Waveguide_Cavity/",
+      "original_sha256": "09f317079b8c720b45aca0ecd7b3afe18cc4192bd1b04c3d54b07e82a5538b80"
+    },
+    {
+      "id": "gnlse_python:4",
+      "url": "https://gnlse.readthedocs.io/en/latest/examples/example_dispersive_wave.html",
+      "original_sha256": "fd534b80673978227c52c248587fe8b66faf966148f72cb27b347a4dc85e8ff6"
+    },
+    {
+      "id": "pymiesim:4",
+      "url": "https://martinpdes.github.io/PyMieSim/docs/latest/workflows/parameter_sweeps.html",
+      "original_sha256": "e94bfde24b5f7c13ffaff5ed8a777ec73e3c89cae37d8a3be69cd1839477997f"
+    },
+    {
+      "id": "py_pol:5",
+      "url": "https://py-pol.readthedocs.io/en/master/source/examples/advanced/Example_4_Light_polarimetry.html",
+      "original_sha256": "2f4bddd3cffbf596d7517d43a812ff66dac4aaead2f2a10568ac3b16c158008f"
+    }
+  ]
+}

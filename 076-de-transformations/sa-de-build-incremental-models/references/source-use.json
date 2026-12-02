@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-build-incremental-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dbt-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dbt.txt",
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "start_line": 446,
+      "end_line": 506,
+      "source_label": "website/docs/docs/build/incremental-models-overview.md",
+      "excerpt_sha256": "aa18b6a69212336d30e27d3aac5fd19738e75abdbf99838637e3808cdcdeb670",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dlt-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dlt.txt",
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "start_line": 21,
+      "end_line": 192,
+      "source_label": "docs/website/docs/examples/incremental_loading.md",
+      "excerpt_sha256": "b0e786b1e620a0c805b186e6863f8a699042bb6c6e89b4db3b3292e189ef9a27",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

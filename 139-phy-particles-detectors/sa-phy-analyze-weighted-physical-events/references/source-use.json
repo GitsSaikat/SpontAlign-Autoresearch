@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-weighted-physical-events",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "root:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 314,
+      "end_line": 489,
+      "source_label": "tutorials/roofit/roofit/rf403_weightedevts.C",
+      "excerpt_sha256": "af587a8b4b0c454b12c3e681718542fef1f1f4948ea795f708744e9888383d60"
+    },
+    {
+      "source_id": "root:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/root.txt",
+      "source_sha256": "49a5f680b3deadb4a4fd4d4a869a785d9a4feb182ebc8fd6e47786be24e933ea",
+      "start_line": 257,
+      "end_line": 313,
+      "source_label": "tutorials/hist/histv7/hist101_RDataFrame_Hist.C",
+      "excerpt_sha256": "c815f1ab6358748fe78d910691490414f009f96e3cfae29c72b290731b64ce47"
+    },
+    {
+      "source_id": "awkward:19",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/awkward.txt",
+      "source_sha256": "dfa06f5898402d4ae76573d363fb986d49c5b47a22ac0c9b54d799737c349b4c",
+      "start_line": 988,
+      "end_line": 1256,
+      "source_label": "docs/user-guide/how-to-math-reducing.md",
+      "excerpt_sha256": "59d06667d3d7286148d9d75f9ba8baa3181e9ff80a25997e7cff70697be00da7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "awkward:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/awkward.txt",
+      "source_sha256": "dfa06f5898402d4ae76573d363fb986d49c5b47a22ac0c9b54d799737c349b4c",
+      "start_line": 131,
+      "end_line": 410,
+      "source_label": "docs/user-guide/how-to-create-missing.md",
+      "excerpt_sha256": "a1a28a559f314c9cec5785aeba7ef49cc826509fe243505a3cc2d4050f0b4abb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "uproot:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/uproot.txt",
+      "source_sha256": "43890af2e98277fd61e35aba6fdd4edcb78737fbb1ba42f3e9923067e362fc88",
+      "start_line": 341,
+      "end_line": 1317,
+      "source_label": "src/uproot/models/TTree.py",
+      "excerpt_sha256": "800e13788e8d17178e11e1746342b1b47cd9666f765d2ebcf028f50140df23d5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "uproot:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/uproot.txt",
+      "source_sha256": "43890af2e98277fd61e35aba6fdd4edcb78737fbb1ba42f3e9923067e362fc88",
+      "start_line": 4071,
+      "end_line": 4392,
+      "source_label": "src/uproot/writing/interpret.py",
+      "excerpt_sha256": "555283c165e53e04141932e2db23fa4b0496e6c08f1a5ba2e87c63a9e292400f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

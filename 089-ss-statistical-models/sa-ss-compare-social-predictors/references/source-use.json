@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-compare-social-predictors",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "statsmodels-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/statsmodels.txt",
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "start_line": 1319,
+      "end_line": 1843,
+      "source_label": "docs/source/tsa.rst",
+      "excerpt_sha256": "4db30ebbdfc155d4a91c7a674afa205b54ce274127eb7d1822eaaa20b23027df",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/statsmodels.txt",
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "start_line": 363,
+      "end_line": 582,
+      "source_label": "docs/source/diagnostic.rst",
+      "excerpt_sha256": "b99e5714ef4c552744b3bed26c392a5afdca206cf1e9258a582e03f7539485da",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textmodels-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.textmodels.txt",
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "start_line": 212,
+      "end_line": 347,
+      "source_label": "man/textmodel_nb.Rd",
+      "excerpt_sha256": "7523b77ccd43844c7d4a84cb9a10df3995998ca9ea4420fe59e0aaf19a2500ef",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "quanteda.textmodels-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/quanteda.textmodels.txt",
+      "source_sha256": "b3cc61f2014142a51f64ab0dcdced1b50323de70c4f538598a85042a36736e67",
+      "start_line": 357,
+      "end_line": 599,
+      "source_label": "man/textmodel_wordfish.Rd",
+      "excerpt_sha256": "34607c807cd21c865c55426f6168c57e66edca5faa9e3c9c69b745acfea54696",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 1318,
+      "end_line": 1837,
+      "source_label": "man/tar_target.Rd",
+      "excerpt_sha256": "464d04270b6597afe8e5c191aeb4373068e400bb68139e02a2524bfdb0dbb715",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_label": "man/tar_option_set.Rd",
+      "excerpt_sha256": "e8667a24f28720a7559a8fa8d3d967bb52cb6a15d90a348cca14bb5749b32b5b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

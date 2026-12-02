@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-fit-bayesian-social-models",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "brms-0010",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 2135,
+      "end_line": 2562,
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/set_prior.Rd",
+      "file": "brms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "brms-0008",
+      "source_sha256": "f4b3fdab596854525beab7f69b3b00e09b750909f16d1c039e9116e5810c8e2d",
+      "start_line": 1872,
+      "end_line": 2011,
+      "url": "https://cran.r-project.org/src/contrib/brms_2.23.0.tar.gz#man/posterior_predict.brmsfit.Rd",
+      "file": "brms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "stan-0003",
+      "source_sha256": "581e9677fd7c2cb9db8a3dd4ab81a3a8267de1440b1cd6354acdbe6e46a1081e",
+      "start_line": 467,
+      "end_line": 1049,
+      "url": "https://github.com/stan-dev/docs/blob/ea4aec9eac0dcd66d211fab9269c35f7b4ded053/src/stan-users-guide/posterior-predictive-checks.Rmd",
+      "file": "stan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "stan-0004",
+      "source_sha256": "581e9677fd7c2cb9db8a3dd4ab81a3a8267de1440b1cd6354acdbe6e46a1081e",
+      "start_line": 1059,
+      "end_line": 3049,
+      "url": "https://github.com/stan-dev/docs/blob/ea4aec9eac0dcd66d211fab9269c35f7b4ded053/src/stan-users-guide/regression.Rmd",
+      "file": "stan.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

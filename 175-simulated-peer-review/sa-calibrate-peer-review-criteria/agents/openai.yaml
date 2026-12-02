@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calibrate peer-review criteria"
+  short_description: "Simulate review with independent evidence checks"
+  default_prompt: "Use $sa-calibrate-peer-review-criteria for an evidence-grounded, clearly labeled peer-review rehearsal that preserves the research record."

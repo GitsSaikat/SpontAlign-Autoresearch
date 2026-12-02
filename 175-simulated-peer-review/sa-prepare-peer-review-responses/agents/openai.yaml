@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare peer-review responses"
+  short_description: "Simulate review with independent evidence checks"
+  default_prompt: "Use $sa-prepare-peer-review-responses for an evidence-grounded, clearly labeled peer-review rehearsal that preserves the research record."

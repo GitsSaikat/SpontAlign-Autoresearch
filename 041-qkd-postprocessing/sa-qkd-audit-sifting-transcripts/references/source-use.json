@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-audit-sifting-transcripts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sequence-0679",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12050,
+      "end_line": 12066,
+      "source_label": "BB84.received_message(self, src: str, msg: 'Message') -> None",
+      "excerpt_sha256": "0346d5aa7d01711a24a3d1d3b668002a0121930ebf854355a8cc17bf6f25c3de"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0172",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2264,
+      "end_line": 2295,
+      "source_label": "BB84FiniteKeyRateEstimate.optimize_rate(self, *, attenuation: float, x0: ArrayLike | None=None, bounds: list[tuple[float, float]] | None=None) -> tuple[dict[str, NDArray[np.float64]], float]",
+      "excerpt_sha256": "758d04a1db0892c29b323d8c11322d8121bfe0281bf3cb0e4b4884626a283761",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0151",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1899,
+      "end_line": 2001,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/quantum/bb84.py",
+      "excerpt_sha256": "b462929b7076fcbce906c4a849bf66dcf21cf77a84035057afbfedbaa2e33a63",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0171",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2260,
+      "end_line": 2263,
+      "source_label": "BB84FiniteKeyRateEstimate._extract_parameters(self, x: NDArray[np.float64]) -> dict[str, NDArray[np.float64]]",
+      "excerpt_sha256": "0b15894bd04286588f1e955480ba09cfb44831a90637512d3b2051796d8de7e0"
+    },
+    {
+      "source_id": "sequence-0674",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12004,
+      "end_line": 12016,
+      "source_label": "BB84.push(self, length: int, key_num: int, run_time=math.inf) -> None",
+      "excerpt_sha256": "a85a64d3eb01a9d9bed1c76efcba3f6cd2a11b1f066ab1b510596baa6776527a"
+    },
+    {
+      "source_id": "sequence-0671",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 11943,
+      "end_line": 11960,
+      "source_label": "class BB84Message",
+      "excerpt_sha256": "6fe6c646b3f638a92f88a39a54ab6acc5dd13b4b7f3939f547cce60772324372",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0895",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 15305,
+      "end_line": 15333,
+      "source_label": "Reception of a message",
+      "excerpt_sha256": "f4b6e07ea1b2357d5adf8e8a7c3df89665a250b9fb740a1cd2d3af824545c8b1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

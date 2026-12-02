@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-design-just-transition-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymrio-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 329,
+      "end_line": 367,
+      "source_label": "pymrio.ClassificationData.rst",
+      "excerpt_sha256": "8ccdddf2dca9ce8196b13946389761eebdce3fede7ade71abbe7f8c660c7bdd7"
+    },
+    {
+      "source_id": "pymrio-0009",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/pymrio.txt",
+      "source_sha256": "3e94158e646e00065b89f504c2adb2f3ee4ebe1959dc59f9fd8af376c1452466",
+      "start_line": 466,
+      "end_line": 815,
+      "source_label": "math.rst",
+      "excerpt_sha256": "107686f311bb12d2370883bded5f6809987998dc6d24b3f4685676cb1ffefe54",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 421,
+      "end_line": 654,
+      "source_label": "calibration.md",
+      "excerpt_sha256": "e3f533d60da8ebf36df7bb932cc88675d448df8cff7dd9eef1e8f56bca9f68ff",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "og_core-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/og_core.txt",
+      "source_sha256": "7bc8411345fbce4d70164e9702815fc205aa879583f31bd5adf7ac1eb60ac59e",
+      "start_line": 1500,
+      "end_line": 3514,
+      "source_label": "demographics.py",
+      "excerpt_sha256": "9728c4e9fc98a7f44db29751b796f21cd678b4a0cf44fa8d5e8f32504291a255",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 266,
+      "end_line": 384,
+      "source_label": "man/rake.Rd",
+      "excerpt_sha256": "791c3030751050194ab02a43060fe3bef794bf1c7e8ef419ae1c9ae1bc7f72c8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "survey-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/survey.txt",
+      "source_sha256": "0efdc733a7e3f0c32abbd02b79e1fab22501ac7c87a461ea4bfc05bae71d021b",
+      "start_line": 610,
+      "end_line": 830,
+      "source_label": "man/svyby.Rd",
+      "excerpt_sha256": "0b8d4a289fcb82b6e55428fe8573d52511534f0488dc915095f467c7596fe1cf",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

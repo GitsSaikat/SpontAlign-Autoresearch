@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify economic solver results"
+  short_description: "Verify economic solver results"
+  default_prompt: "Use $sa-econ-verify-economic-solvers to investigate this economics question. Recover existing state, select a bounded informative study, challenge alternatives and preserve all evidence."

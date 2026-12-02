@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-build-quantum-kernels",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0033",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 800,
+      "end_line": 831,
+      "source_label": "CODE EXAMPLE: Quantum kernel circuit and kernel matrices using qml.kernels",
+      "excerpt_sha256": "5fcabbd252aef507f5f4ec5ff485ac098375657f48bb346a1e1b9738ec97c49e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0082",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2166,
+      "end_line": 2177,
+      "source_label": "DOCUMENTATION: qp.kernels > Overview",
+      "excerpt_sha256": "c599484a2f4aa1be71cb74f8c2460168db62517646c56db947f2d5d5080c3dd8"
+    },
+    {
+      "source_id": "pennylane-0030",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 770,
+      "end_line": 777,
+      "source_label": "DOCUMENTATION: Release 0.9.0 > New templates",
+      "excerpt_sha256": "5cf7a031366a0f08f4323572726fe0ae591119156bb14f7bd120a9041c7acc3e"
+    },
+    {
+      "source_id": "pennylane-0084",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2190,
+      "end_line": 2200,
+      "source_label": "DOCUMENTATION: Release 0.16.0 > First class support for quantum kernels",
+      "excerpt_sha256": "8b4aae559f124766d7e0ff5b625067b54b1b58803516a19756a85b82087776bb"
+    }
+  ]
+}

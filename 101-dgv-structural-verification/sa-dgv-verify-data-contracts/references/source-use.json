@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-verify-data-contracts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 213,
+      "end_line": 524,
+      "source_label": "docs/source/checks.md",
+      "excerpt_sha256": "35374b457e7154805a67d5a12a0936f0081451c5713332c848790da910963651",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pandera.txt",
+      "source_sha256": "078a16ef7f31421724836986da329b18e8f1387a614fd5c2f176374681255953",
+      "start_line": 1486,
+      "end_line": 2356,
+      "source_label": "docs/source/dataframe_schemas.md",
+      "excerpt_sha256": "983ec1b18cefcbd53baa3b20848db4d12bad3ce250e1f6695628fb32cb408e2b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "great_expectations-0014",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/great_expectations.txt",
+      "source_sha256": "2c6a475219569041d4169e44790437564158389852c49839e6eb11d74d32d7bd",
+      "start_line": 962,
+      "end_line": 1037,
+      "source_label": "docs/docusaurus/docs/core/run_validations/run_a_validation_definition.md",
+      "excerpt_sha256": "9d4eeced92e2e765f0a22fe1f46c5ccec3b1f42f37a82d7b8dd71ec3b31464bd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "great_expectations-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/great_expectations.txt",
+      "source_sha256": "2c6a475219569041d4169e44790437564158389852c49839e6eb11d74d32d7bd",
+      "start_line": 1047,
+      "end_line": 1137,
+      "source_label": "docs/docusaurus/docs/core/trigger_actions_based_on_results/run_a_checkpoint.md",
+      "excerpt_sha256": "4ab3e697719d34298c54bae706cf95cb2db47c240b02bec1ebc019f5aa401f79",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jsonschema-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "source_sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "start_line": 664,
+      "end_line": 1053,
+      "source_label": "docs/referencing.rst",
+      "excerpt_sha256": "547e6e4d46eeaf0a717b847c94f0f7d0166b624bf5841d1224eef6c57f5bd4a6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jsonschema-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "source_sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "start_line": 1063,
+      "end_line": 1368,
+      "source_label": "docs/validate.rst",
+      "excerpt_sha256": "b0b8bab6b6cc07a629f0ce6c3a352d3ff47c640bf7d3a668c71dc8353facdb8c"
+    }
+  ]
+}

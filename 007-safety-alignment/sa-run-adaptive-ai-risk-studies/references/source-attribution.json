@@ -1,0 +1,83 @@
+{
+  "source_pins": {
+    "pyrit": [
+      {
+        "component": "main",
+        "repository": "https://github.com/microsoft/PyRIT.git",
+        "commit": "0f5f6589e92824268b5151409ad19c8593e1dc5a",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "1.2.0.dev0",
+        "declared_versions": {
+          "pyproject.toml": "1.2.0.dev0"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:24.194306+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/microsoft/PyRIT/blob/0f5f6589e92824268b5151409ad19c8593e1dc5a/pyproject.toml",
+            "component": "main",
+            "sha256": "2370d4d244222abded819e68a565ff3129231e51345c0297266c0a616fc4cb3c",
+            "git_object_id": "b566f257100b001249dbf7d90bbec4bc5f75124d",
+            "retrieved_at": "2026-11-06T20:26:25.685041+00:00",
+            "original": "originals/pyrit/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "pyrit": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/microsoft/PyRIT/blob/0f5f6589e92824268b5151409ad19c8593e1dc5a/CITATION.cff",
+        "component": "main",
+        "sha256": "766aaf0124c798635ffbc6c20811db89ff577fb7f227b292ae23ecb9752a8597",
+        "git_object_id": "411d6dace370a3534a3596091d1dbe35e5a04c1f",
+        "retrieved_at": "2026-11-06T20:26:25.581420+00:00",
+        "original": "originals/pyrit/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/microsoft/PyRIT/blob/0f5f6589e92824268b5151409ad19c8593e1dc5a/LICENSE",
+        "component": "main",
+        "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744",
+        "git_object_id": "b2f52a2bad4e27e2d9c68a755abb74cb8943f2fa",
+        "retrieved_at": "2026-11-06T20:26:25.600679+00:00",
+        "original": "originals/pyrit/main/LICENSE"
+      },
+      {
+        "path": "NOTICE.txt",
+        "url": "https://github.com/microsoft/PyRIT/blob/0f5f6589e92824268b5151409ad19c8593e1dc5a/NOTICE.txt",
+        "component": "main",
+        "sha256": "2b58b5b7d2c1b64ce2631c721ec0957ddf119dbed64313ca53d044b519ff24c3",
+        "git_object_id": "7a3056e9fb9ea40932641da111caf9b3d9c0d109",
+        "retrieved_at": "2026-11-06T20:26:25.647391+00:00",
+        "original": "originals/pyrit/main/NOTICE.txt"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.txt",
+        "url": "https://github.com/microsoft/PyRIT/blob/0f5f6589e92824268b5151409ad19c8593e1dc5a/THIRD_PARTY_NOTICES.txt",
+        "component": "main",
+        "sha256": "9e2224cecde32d2a075e29e7209d14fa688ce91df0be2ba8a76867a94abc868b",
+        "git_object_id": "2e59e97001b046fc4ef6b94190280f9ae7ef5a9c",
+        "retrieved_at": "2026-11-06T20:26:25.669231+00:00",
+        "original": "originals/pyrit/main/THIRD_PARTY_NOTICES.txt"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "pyrit:10",
+    "pyrit:14",
+    "pyrit:18",
+    "pyrit:24",
+    "pyrit:25",
+    "pyrit:41",
+    "pyrit:48",
+    "pyrit:50"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,22 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "delta_rs-0002",
+      "file": "delta_rs.txt",
+      "title": "docs/api/schema.md",
+      "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/api/schema.md",
+      "reported_payload_sha256": "3e16028a1ea306f05cdb39149f5a4ea5ab407d85eb4f7c613bfa08b1e4852595",
+      "commit": "dc415dc0a0d2467334c6438c6e098b76d54b7b20",
+      "exported": "2026-11-04T18:11:52.128200+00:00",
+      "start_line": 40,
+      "end_line": 81,
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "excerpt_start_line": 40,
+      "excerpt_end_line": 75,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-record-research-provenance",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "event-taxonomy.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "9093e4d279f4f6bf38b956ad45036c9597000f93478bb34b033c3306f1bc2145"
+    },
+    {
+      "resource": "provenance-tags.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "100f6cf33b0a90ca1546f49fad5c31c1799f00dff93ad0636a7ac3327ff45a7b"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "cbc9bd8dab8613cefe102e3815696fe3b9be25190a8aab22a6f4be827ccd290c"
+    },
+    {
+      "resource": "session-protocol.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "cae4e946c19e5f4e3ff87dcaf7c285cfcf7b38cdd4628685c6a67777483ec227"
+    }
+  ]
+}

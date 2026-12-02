@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "version": "1.0.0",
+  "base_release": "2.20.0",
+  "base_archive_sha256": "452c295daa3181d02cb4648915879e0e442a4e1b6748d5e6b4ba6ff004a84692",
+  "regenerated_exports": [
+    "sources/SpontAlign-Agent-Security-ML-Skills.txt",
+    "sources/SpontAlign-Autoresearch-Skills.txt",
+    "sources/SpontAlign-Journal-Manuscript-Writing-Skills.txt",
+    "sources/SpontAlign-Peer-Review-Simulation-Skills.txt",
+    "sources/ml-gpu/SpontAlign-Autoresearch-ML-GPU-Skills.txt",
+    "sources/physics/SpontAlign-Autoresearch-Physics-Skills.txt",
+    "sources/quantum-hardware-architectures/SpontAlign-Autoresearch-QHA-Skills.txt"
+  ],
+  "snapshot": "sources/photonics/guidance-before-v2.21.0.zip",
+  "snapshot_sha256": "e1839a8f2db3665ffc64bdc771eab853d1bb00280bf4bbe4737f1f811df33653",
+  "files": {
+    ".claude-plugin/marketplace.json": {
+      "before_sha256": "5ed027b74b21953f9c54073b2ddf492f6b1e2488e383a73b0e2a74fb1fe00bf4",
+      "after_sha256": "ee0c36587c57e0677e6b87594fa6702db591d54c5cdfdd839301a93fb3615388"
+    },
+    ".gitattributes": {
+      "before_sha256": "075a85ab9e03ca4559de3a1b6a4fd5dc624dff2c6f52e997b12aa7ddce8711f9",
+      "after_sha256": "df3f18e0e6b76ec633f9948aee3d883efe1a3c219e362c78e50714875aa6fd04"
+    },
+    ".github/workflows/validate.yml": {
+      "before_sha256": "a7226b26a2d467f4b7c04ecf9ddc88d47a91a640b9a346a6af9f07c0095d457a",
+      "after_sha256": "36604675f7d36d38a826f44167a5aba12f88d8d7f71d6aa128254d91e5ee7bff"
+    },
+    "0-autoresearch-skill/sa-lead-research/SKILL.md": {
+      "before_sha256": "7f50fa2463b4ed51526b5be56753bc5b27ff5ca1ac5d35b355e28ab512a28bce",
+      "after_sha256": "302ae0fb76a126bb1e25fa2ab3b5103762638da6b9ee8aa18e21a1a4d159b300"
+    },
+    "135-phy-electromagnetics/sa-phy-design-and-challenge-photonic-structures/SKILL.md": {
+      "before_sha256": "8bc39b1359a42596ea21cec7ee8ee655709d81163e315c21a974be284d6b4a50",
+      "after_sha256": "26048b7f57fdcc472b00b76e63e8bf5b22143f6423c234b7897fa8dd5cdd5d85"
+    },
+    "135-phy-electromagnetics/sa-phy-measure-scattering-and-resonances/SKILL.md": {
+      "before_sha256": "d4c7d6c28ec3c5e3879d2e24b26d903fbb56f3647d3a473d005dcd24d4123773",
+      "after_sha256": "36814643e9d46f3905439771252a35b23f0d1d622f7af48e61c3173e34f5416e"
+    },
+    "135-phy-electromagnetics/sa-phy-simulate-electromagnetic-fields/SKILL.md": {
+      "before_sha256": "987a75c475552b9ba1e80820741412025845568a4d7bb00d4c2a24fd82eb460c",
+      "after_sha256": "138c7e50b803da4a72e114b6c33595ea3ce9a98652026c16bf181048754f7bfa"
+    },
+    "135-phy-electromagnetics/sa-phy-solve-boundary-electromagnetics/SKILL.md": {
+      "before_sha256": "f1e97663640f4f85531c2b483fd163ed20b3b2c6d703196dabc7d67a67864443",
+      "after_sha256": "f189fe0885a18b2ff909052ae1c07176a16986cf09bff4f71848d47ef8fa9d46"
+    },
+    "135-phy-electromagnetics/sa-phy-study-photonic-bands/SKILL.md": {
+      "before_sha256": "f35c2a22827b82645de758c066dec6fa579199971b776dbe415e688c6b7929f6",
+      "after_sha256": "d8afca6542a5ac58f52fe5ad7fad84183893d8a56a8b284ceb80d56d5e6b50e1"
+    },
+    "22-agent-native-research-artifact/sa-review-research-rigor/SKILL.md": {
+      "before_sha256": "5acf6352cc29b9ccd14a1114ba8395f6b11e5aa3d91e7a863417f2461be851c6",
+      "after_sha256": "a9ad233401dcae4632f357bf56dcc8c332f82ba88bbe3de124eba4dc28729296"
+    },
+    "47-qha-electromagnetic-analysis/sa-qha-audit-boundaries-materials/SKILL.md": {
+      "before_sha256": "0e2f1de68a349246207ae8c64709450346131a2d2f08e822cf17dbfe6c14fa93",
+      "after_sha256": "634f04fd7228c97653df258c10838acbaf1ac7c80d8996ef3c3edf7332001fe1"
+    },
+    "47-qha-electromagnetic-analysis/sa-qha-extract-quantum-hamiltonians/SKILL.md": {
+      "before_sha256": "d39b2a6701a1cf495522c11c2e1aa8290fb10648d168bd479d4d267f0ed0eca1",
+      "after_sha256": "82f777c29c7fddc5e844e824d999078a3b74fb296fc602c93651585fc1c989ca"
+    },
+    "47-qha-electromagnetic-analysis/sa-qha-simulate-electromagnetic-devices/SKILL.md": {
+      "before_sha256": "0da0294d77e55ceb7b50d485594371c838b188a11084d329296bb45a9e8e2c97",
+      "after_sha256": "1522d2c683e03bbbcd3be3f312eac7a50870a204c769a84ab4d3b93a161243fe"
+    },
+    "49-qha-photonic-devices/sa-qha-audit-photonic-metrics/SKILL.md": {
+      "before_sha256": "e44ee48c18ab52d1b5f18ad8e2af1f3076eaff6f1a4e3ed398916c7992256aba",
+      "after_sha256": "fbc362192540ef9a2ddf8e0fe2809670ef2f51289030f639117d68d1a4814f19"
+    },
+    "49-qha-photonic-devices/sa-qha-design-photonic-circuits/SKILL.md": {
+      "before_sha256": "43531eed508d3b1cb6d3c8ddf2ee4431ec27d955b6c6f5b8651edf100113944f",
+      "after_sha256": "e5df3059e9e2e48c9977e403fbb1a614d9669e42e2cafd883ea221b8c82e241e"
+    },
+    "49-qha-photonic-devices/sa-qha-model-quantum-optical-interfaces/SKILL.md": {
+      "before_sha256": "636b5ddd3f2a14aaf609ac6c1fe69cb72fd78512f70af21abc72fbe13b56e45c",
+      "after_sha256": "0cbd3c89594f9d05c5bfb19447433d59867dd9cc023c69ed3013df2049f8eda2"
+    },
+    "49-qha-photonic-devices/sa-qha-optimize-photonic-structures/SKILL.md": {
+      "before_sha256": "27ab420c73adc8a6d99594b07ada627610ebc5f514c9b424b165ba53758a407b",
+      "after_sha256": "0406eb7fdb3a43a980ff43ff51c8370e89bd09274b1d1fbbd559d29daa1ba1bd"
+    },
+    "49-qha-photonic-devices/sa-qha-simulate-passive-photonics/SKILL.md": {
+      "before_sha256": "662e3778e9feb9561809e6ae3e5d1dc2792159bbad090f89f947b149a34717dd",
+      "after_sha256": "aa68ceb970d3eb15c36f63080587b1c0bcb5aeec2296fb33806952d405fac642"
+    },
+    "CITATION.cff": {
+      "before_sha256": "d8386fbc8a639ed73e5ad7a052e8dc155a5a485ebf67ef7cff109b18d494b5c8",
+      "after_sha256": "f01c50d20759992b28a18257b00132cc117182292fa6457bc5b17bf9dec96b18"
+    },
+    "CLAUDE.md": {
+      "before_sha256": "22329bdd4777b464a0a702a41576ec0c2b47706eb1aa13b94ac13a08078ba7aa",
+      "after_sha256": "2ab45616edc2c8fede4638d4b19f4965d7a16a555ddbcdd3b3cef7495a738aff"
+    },
+    "NOTICE": {
+      "before_sha256": "32c443ba440e5c14a65e912070d7ecebd623ab9375549ab8938e937e5f23dc1a",
+      "after_sha256": "858d04818cf68bed74103e2a596dd27df9f86d746d784bb3b8e385bf7b0d1168"
+    },
+    "README.md": {
+      "before_sha256": "890b51cb67bb0a1d20d36d1e72252c018aacf040a8ce21f560ba5f483453b5bc",
+      "after_sha256": "af0558d562bb471c57a2a4d4f62eb7cea9f34fc9ddde25c525c6fb5cadd81d9a"
+    },
+    "catalog.json": {
+      "before_sha256": "3c7477b72f8c3f7c2a805815957ce48c9ee7447eb4acb47035c953e962152875",
+      "after_sha256": "642719454eaa9f3ed65fe34f24c3912a72c8b5ca8bc34c4f64eb6d5af1c757bc"
+    },
+    "docs/SKILL_INDEX.md": {
+      "before_sha256": "08b61e52aa77038f26b4f00d45ee274dd1907f3fb1463d9785e602ca33138265",
+      "after_sha256": "167bf2ceb539f03346aeca3cb1b51045d454854717a77866838c661c8892308d"
+    },
+    "docs/VALIDATION.md": {
+      "before_sha256": "2842231663567592b1401888d3a04e505d30e5e3ab87d17171cc208463a6fee5",
+      "after_sha256": "27ba06292a7b84a099000b61d167925927a4c310c314e8da12222652a88125a0"
+    },
+    "docs/build-summary.json": {
+      "before_sha256": "9636d13338112472a27fbf0c0fab8ee3a365dab33d2c271023a45804018d2082",
+      "after_sha256": "4c220ee39276ec6cd9bc282d9900f28af74f837bf88a24f328f34a6cbd9c89b9"
+    },
+    "docs/installer-test-results.txt": {
+      "before_sha256": "207e7ae541ca3202a0b6a9ff756b5ad553338b672bf447c5661f84640806890c",
+      "after_sha256": "0f0483920aa2ca2026dbc14bd1d042d64dc8236d20739a6fcc1a68bb76af0ea9"
+    },
+    "docs/release-validation.json": {
+      "before_sha256": "3457ad327e1964f1656019731e72b48a1bdbbeeeb8c5f0a698a48e2b57c3718e",
+      "after_sha256": "b2238f8125dac22908eeba52e446e35ce543f3bd8b36b6aa7d203c07cf4aaa1e"
+    },
+    "domains/release-counts.json": {
+      "before_sha256": "58b0eefd9452adda4bb55717510a279a141b2d8344bf9006344490deb6c19e69",
+      "after_sha256": "3b7aad176379dbe83958342c7cead435285a679083fd61aa0de8ed7f56b46eeb"
+    },
+    "domains/release-review.json": {
+      "before_sha256": "3457ad327e1964f1656019731e72b48a1bdbbeeeb8c5f0a698a48e2b57c3718e",
+      "after_sha256": "b2238f8125dac22908eeba52e446e35ce543f3bd8b36b6aa7d203c07cf4aaa1e"
+    },
+    "migration.json": {
+      "before_sha256": "9496e3b76ed0046132c43ec1699dd05775398598735d99aa901c718c652518c1",
+      "after_sha256": "abe5868adc366e0c614778527c60b2fd699a2bb9a720ccd1e33580b3dce001ce"
+    },
+    "package.json": {
+      "before_sha256": "4ad7ba45fe0c97ce9a9a7bbbc7d4491aaab43f06699caf6d697dcfa48bd985dd",
+      "after_sha256": "9cde526ac085ac82bea430a67b1184cd946b5c640998e9e82acfb4b367cccd10"
+    },
+    "packages/spontalign-autoresearch/package.json": {
+      "before_sha256": "60e4f7620fbff38b666e994e668edaf18b4d0db123ec9b67bdbdba0c775a4f9a",
+      "after_sha256": "b024d2396035015008991c9f1539ca9468ce5676a32ce5f12407ab5cb6fa52ff"
+    },
+    "scripts/revision_records.py": {
+      "before_sha256": "511e84d8241640a5686df429fa14f30f81f1cae54650275d039917cce68f99d0",
+      "after_sha256": "412a74e6aaf32f3d90f3f5c542066b4d5f9aa615ad739063e9dc585fbbc0b495"
+    },
+    "scripts/validate_library.py": {
+      "before_sha256": "7b6c610644b2bae43ac109100ec2b440390acf3b3d4e4d33da81c7865031c020",
+      "after_sha256": "4cdda2ea758e33bf99694ef8e2f915f3e5e7a1b34bb71e44b7f8c1cc09cbf9a1"
+    },
+    "sources/SpontAlign-Agent-Security-ML-Skills.txt": {
+      "before_sha256": "0e65be6dfe979d4d98f18b6497d9f2cd3169aae0007f50fff7d4e0bb791fc07e",
+      "after_sha256": "1473f69d70eb48f0ca099ed5455ca2d37761d018310ada4a606b2f5ece8bd4ab"
+    },
+    "sources/SpontAlign-Autoresearch-Skills.txt": {
+      "before_sha256": "65f0845e75f4b8ab83e666862f421ccea4408498122a4b62b98bd621423e661b",
+      "after_sha256": "c81ee2cc96764a39c3a221e7db99a948e8beb8be8b8edd7ea7c6589d1216ea5d"
+    },
+    "sources/SpontAlign-Journal-Manuscript-Writing-Skills.txt": {
+      "before_sha256": "3eed8ece0b2e5bb93de4dbd905064847ea8dbc3d237e45859bed9d355302940b",
+      "after_sha256": "a7222adfe3f0dd55aeb4a367283a7fafc65669a941e1e62dc0c8ac9fd20d3d2e"
+    },
+    "sources/SpontAlign-Peer-Review-Simulation-Skills.txt": {
+      "before_sha256": "dd45cb8ae1b843954927316c0de46b44937257b3dddb444903cabc78d27ca3c4",
+      "after_sha256": "12ec3f317c736123353989e00f489da47b2a66330a64f485f77e3e4257799226"
+    },
+    "sources/ml-gpu/SpontAlign-Autoresearch-ML-GPU-Skills.txt": {
+      "before_sha256": "b579d8f4009c008e684f3f322be6beb15f393eada765642b6ecf21b63847684d",
+      "after_sha256": "c918e15c7e9bee265e9db3715895d5d1d69d052810e0bab1685f47dd985f52c0"
+    },
+    "sources/physics/SpontAlign-Autoresearch-Physics-Skills.txt": {
+      "before_sha256": "85cb6da689c34916eb84c4f2565d065b124f4b4ed3e6fb353c9660b82e5bd643",
+      "after_sha256": "e99030d1b007a642d1bf32d3d55d61fd27e74c7edb453a4619f4d3e1d613581a"
+    },
+    "sources/quantum-hardware-architectures/SpontAlign-Autoresearch-QHA-Skills.txt": {
+      "before_sha256": "a9867f24248f52a5cd388f87a4f78f433fe638ced94db656a34def7d38a0201a",
+      "after_sha256": "d08f2f9f42abafae024599cabc66161659fea5e9f19e5b594035c22f61916cef"
+    },
+    "tests/installer.test.js": {
+      "before_sha256": "5ee90130ae4b42d949de1656078c822aa744b52c5b7b1e26fe90c949055c98a6",
+      "after_sha256": "8d32c64406bbffd9eb726bec4413b715dba5bec2baabf008a353e9251052fa11"
+    },
+    "LICENSE": {
+      "before_sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+      "after_sha256": "8379412cb0afeee1e9a9d844ce1cb14cdeb3b5801acd10fb27b796aa9036aa45"
+    },
+    "175-simulated-peer-review/sa-adjudicate-review-disagreements/SKILL.md": {
+      "before_sha256": "c3233be81b4e14c1ccb71a53f2f193a078379e0a916ce4b376e32f4ff8b66bae",
+      "after_sha256": "b1407b8cd5605240103a03cb4961dca0fba3fe311204c41b163d906b8210be49"
+    },
+    "175-simulated-peer-review/sa-audit-peer-review-revisions/SKILL.md": {
+      "before_sha256": "fb35934624da9c975085a7829cb93da3b97702d84d042f8cd5ba2f660391e517",
+      "after_sha256": "fcfa9224b1917f6e64d3ee034228474fda8830b686bfd8cdd2158e32002a7ad7"
+    },
+    "175-simulated-peer-review/sa-calibrate-peer-review-criteria/SKILL.md": {
+      "before_sha256": "c36699be7431706eeb0f4f14ba4f953bb36ed36b5cbd4a9622fcd8b69e7e0df7",
+      "after_sha256": "67e6f109c659fb4df8c1f76a91d86640c22b1e2f22f4cf7c0b27a58f3e8be4c8"
+    },
+    "175-simulated-peer-review/sa-design-independent-review-panels/SKILL.md": {
+      "before_sha256": "2037105414110b2dd6389bc37d344ba805bdf14aff1ce37c1c9ec3b0feb37021",
+      "after_sha256": "92db1e64f7df00b6f4b464c6f55f1f2cbcc3d35763089e964b8eb6eb660721e7"
+    },
+    "175-simulated-peer-review/sa-prepare-peer-review-responses/SKILL.md": {
+      "before_sha256": "3744b034d8fb5e06f09afc0c16c5c4c1054411f19c149f8a24b7237167df29f1",
+      "after_sha256": "7ddc2bd03f91a0dcf7bbf372353eb0e33ac80fe35b1368651a7a7bc70705c540"
+    },
+    "175-simulated-peer-review/sa-review-computational-reproducibility/SKILL.md": {
+      "before_sha256": "08ac20663b2eae36159ad8b42a04866128beefe364018d10db8daae388953777",
+      "after_sha256": "9ce194a1c4ef00a7a639ffce187a620850fea4a55938a96ca22a1fc74f7510fc"
+    },
+    "175-simulated-peer-review/sa-review-literature-syntheses/SKILL.md": {
+      "before_sha256": "c3c68a201ad1d9362787d947051b661b21fc3cb6e58f3ca3c6ca22eb7f8d7441",
+      "after_sha256": "4ab28b875368d052d38e3f48d25baacc7b3208181b98fdd62cdd3c78a55c2699"
+    },
+    "175-simulated-peer-review/sa-review-manuscript-claims/SKILL.md": {
+      "before_sha256": "1cac2ee3e251bbb41fadab76272dd810d348c943e03a5a1bc23c6d0193d9c1b5",
+      "after_sha256": "93778607863152fa18c92b43ad75bb550268fdc139b360cb2f245fb47e744fe4"
+    },
+    "175-simulated-peer-review/sa-review-methods-and-statistics/SKILL.md": {
+      "before_sha256": "743b897af653a3c72b2943a0d9df491a6ff40a094e4f2e3d1d03fa529d921e35",
+      "after_sha256": "2000d05ac76c757ed96a9e3fa6ed597fe383b35c9b82e074361cee23451e2e8e"
+    },
+    "175-simulated-peer-review/sa-review-theory-and-proofs/SKILL.md": {
+      "before_sha256": "d2966a9d13f44e3b71bf6d2af19fcf46b825e35ea198ccd135c646e229c94839",
+      "after_sha256": "d2c1e9a472548b9696c40a9015c77d6c41d5216f0d7944b578599e2ee356b802"
+    },
+    "175-simulated-peer-review/sa-simulate-editorial-desk-check/SKILL.md": {
+      "before_sha256": "0c8c392cb75c91d89b21ce9784a33e2d623b4a722c7e4278cb5154c872a9084c",
+      "after_sha256": "cea321b0ea39a0a968429379567fa9d183504bf826385e1b1df198ccaca14b9e"
+    },
+    "175-simulated-peer-review/sa-simulate-peer-review/SKILL.md": {
+      "before_sha256": "85ccb057c4b61db34140307bf35d139f0ae7442da15d70b756402e587f722d40",
+      "after_sha256": "4fafac994751318e2a9ebf957372bf74b0e6e775cf7173e9f3872f2690a879b0"
+    },
+    "175-simulated-peer-review/sa-synthesize-editorial-decisions/SKILL.md": {
+      "before_sha256": "1763ee41498dfde2cec14acef45e413d5e5c4d1580093c2fb2fe6cf653bc940d",
+      "after_sha256": "0aefb417e48e14200fa60ce874e98519904f3ec12fac84ef71d489fe4f35f560"
+    },
+    "175-simulated-peer-review/sa-write-evidence-based-referee-reports/SKILL.md": {
+      "before_sha256": "0f89848be34897bfe3d7e739d2b1e720cc2dfa3d1f6b461dd1fbfabc9981c9f9",
+      "after_sha256": "c1521d8a135d4ae5217e387d713d8aeeca547bd7a0fb54f82b0e48c42077910d"
+    },
+    "000-autoresearch-skill/sa-resume-bounded-research/SKILL.md": {
+      "before_sha256": "f61476934a805c24ebafcebf92a52f020ef42a9024413fc88273e0649542e5b0",
+      "after_sha256": "0e106682411f7f6a83372c0584bb736c8507d2b8ebb10a0e0af63a8b279408f1"
+    },
+    "003-fine-tuning/sa-evaluate-tuning-regressions/SKILL.md": {
+      "before_sha256": "14a0c934d13187f1e1d0c2536d44ba8513a5b71539947850b651cbaa5df8953d",
+      "after_sha256": "8ce0e3cb8610f2f394f3cce07def757572e483a9a1517ed543ab7701d3533e59"
+    },
+    "005-data-processing/sa-audit-splits-leakage/SKILL.md": {
+      "before_sha256": "fd76664745a8f75cb17751f0a20a4dc5adcb813531feef3c1b5964f121b130b3",
+      "after_sha256": "a513c7aafceee071ea0ddb5b7d9a05cb705ebffe6c55d3ca02d2ee9f4f4f8ac2"
+    },
+    "007-safety-alignment/sa-detect-prompt-injection/SKILL.md": {
+      "before_sha256": "c65c11ee5c26aa1071b82bd5f9ac371deecb8b5df5a45839882167b266d7ebca",
+      "after_sha256": "f9992a46183b97f6132bac1dad30c44f29f7f462436b36947f07de4c38ce508f"
+    },
+    "007-safety-alignment/sa-red-team-research-tools/SKILL.md": {
+      "before_sha256": "f8736a0bbad6b0b45caabc942bdb8cfcb3bf1dc5d2072ae67242b88b8ee67df9",
+      "after_sha256": "56be05473e063572e03409b4fd0401361ddbd093e7b91d2f30ee4bfe4f7249a9"
+    },
+    "009-infrastructure/sa-plan-compute-budgets/SKILL.md": {
+      "before_sha256": "06389a2c556f8ec57bcc2ff02c615babcb81d53ab124f997649f3e7c8b90bb14",
+      "after_sha256": "edb09e3bee4457575809426f5917c3ff32f058f986faca5799bc679a8553623c"
+    },
+    "010-optimization/sa-profile-research-workloads/SKILL.md": {
+      "before_sha256": "33fd52c6a2e087a06873f94458f2fd6f1ef4d158c7ee859be69395d6611ae86e",
+      "after_sha256": "78aaebfb3920e870712dbc8e2d068eb6474f2076277c3c84eaf9ace673b6195a"
+    },
+    "011-evaluation/sa-assess-uncertainty-robustness/SKILL.md": {
+      "before_sha256": "c3fb92fc4d2e7b7952f8bf0a776e76b445c89af46577c50a2fade83911310246",
+      "after_sha256": "31eb1e7027d778a7ad4e1767cd573d0851800efb4c52dc0c1b6b9b752ec840af"
+    },
+    "011-evaluation/sa-design-evaluation-protocols/SKILL.md": {
+      "before_sha256": "67fb954388290693ff9aed5f50b9d64dc2e4b17775ae3f9e226c20b1b5ea9533",
+      "after_sha256": "bb198ca93ab5782f85de26ca7ce823553a9c44a24eea806ecc4be7e34b48bb37"
+    },
+    "013-mlops/sa-export-portable-results/SKILL.md": {
+      "before_sha256": "e72e6ffd6691510f6513473d8c825012ce9ebd81257be8170c8cace084bc90a5",
+      "after_sha256": "cfb7bbcdaac36023f8f456e35234baa485e4658895e5df2e93baeb83bb5f277b"
+    },
+    "014-agents/sa-build-langchain-agents/SKILL.md": {
+      "before_sha256": "08fd2d4dfc57d44f910a14e9a341dc39fc94c9eb0e638a76234097e153d5d600",
+      "after_sha256": "d54f26bea1052254f4aa01edade0a115c1794d871a0ef8d7df9cd89d941a8574"
+    },
+    "014-agents/sa-evaluate-research-agents/SKILL.md": {
+      "before_sha256": "abcba24131a890452f31b258db0187a552bb032019a93dd126cf2514179f3974",
+      "after_sha256": "c6cccf1ef351bc74afd733895b2640b9d98002379b6e8814ff0346c95ec9e7e6"
+    },
+    "014-agents/sa-specify-tool-contracts/SKILL.md": {
+      "before_sha256": "c02af2398375d4e9637e97f602c3cb4e75dda33efb41e0aabbf7579a1dbc5115",
+      "after_sha256": "dc4a551f0af5f8f4be0ea1112cd548d1340cd2b3cd0bc081676370a8ef81f8f9"
+    },
+    "016-prompt-engineering/sa-version-research-prompts/SKILL.md": {
+      "before_sha256": "874f1a265d046fccb95753197657c9da14f30a1a8e30ef1d4925d531566291e7",
+      "after_sha256": "828a354907cd72b980089482c8bd9ec82db732feb98173063d1db465debb8f47"
+    },
+    "104-dgv-privacy/sa-dgv-detect-and-transform-personal-data/SKILL.md": {
+      "before_sha256": "0aeec0c0131258cc01e873b8523ce9345a54054b07905a4af7b8c95ec67baef3",
+      "after_sha256": "2707f3f4a580fe3a09cef56e1470c46ffb83760c6ab405a3e4f31c341e8f14d1"
+    },
+    "169-ml-tabular-time-series/sa-model-tabular-data-catboost/SKILL.md": {
+      "before_sha256": "456484dceda769f95a50ad03a50a1aae74c443a3e27479de6640c6e9bff98e44",
+      "after_sha256": "13d5ed6cc04bd07d7091bf0a77a6f45196edbe8591c873b6486fe8e263c97a22"
+    }
+  }
+}

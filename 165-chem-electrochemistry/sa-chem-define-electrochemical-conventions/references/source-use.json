@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-define-electrochemical-conventions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pybamm:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pybamm.txt",
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "start_line": 247,
+      "end_line": 593,
+      "source_label": "docs/source/examples/notebooks/models/Validating_mechanical_models_Enertech_DFN.ipynb",
+      "excerpt_sha256": "fb129f76c77cd0a7b35de95f8cf8fce70b6f872743748d81c74b109b8f297fea",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pybamm:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pybamm.txt",
+      "source_sha256": "09cde071ea5961480e23e255744afd437b6a607eac0e17d546a4911af1999696",
+      "start_line": 40,
+      "end_line": 246,
+      "source_label": "docs/source/examples/notebooks/models/coupled-degradation.ipynb",
+      "excerpt_sha256": "3921e57945e3cce7849b6542dcfa4a44efe0a70561ad75e06a9e6636d3f34e15",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "impedance:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/impedance.txt",
+      "source_sha256": "b5cda624420e23af0dfc33045c5e395d2487ed95a5e75d957c89d003351c29e8",
+      "start_line": 69,
+      "end_line": 93,
+      "source_label": "docs/source/validation.rst",
+      "excerpt_sha256": "72d0d4502b87d5080bab7b7c5b2a030b330d2945237b7a76f38d0dca8df7947b"
+    },
+    {
+      "source_id": "impedance:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/impedance.txt",
+      "source_sha256": "b5cda624420e23af0dfc33045c5e395d2487ed95a5e75d957c89d003351c29e8",
+      "start_line": 94,
+      "end_line": 107,
+      "source_label": "docs/source/fitting.rst",
+      "excerpt_sha256": "48f67faf7c568be1bccabe5b4313fd70c10439489db710bd7dedc2af955c46f9"
+    },
+    {
+      "source_id": "thermo:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 2504,
+      "end_line": 5921,
+      "source_label": "thermo/mixture.py",
+      "excerpt_sha256": "18e1d4b7dcf1b8696fdcba5f14c7d3d308ae8ad1e41ed932da2ec433d7848f72",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "thermo:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/thermo.txt",
+      "source_sha256": "e62354a8ede7b973bd4d87bcf65791a2ca55ae6d82d6386539e24abcb60a5cf0",
+      "start_line": 34,
+      "end_line": 46,
+      "source_label": "docs/thermo.flash.rst",
+      "excerpt_sha256": "b886704d61676aecb51a58768cc0f1f6b4d4b68ee74e9835882c0444abaab483"
+    }
+  ]
+}

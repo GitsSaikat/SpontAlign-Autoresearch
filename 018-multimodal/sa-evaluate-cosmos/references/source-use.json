@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evaluate-cosmos",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "libero-commands.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "7af9564f1097f1ce5fc50e07096a3ac34ad4f45da6542df7b4925b944b48c169"
+    },
+    {
+      "resource": "robocasa-commands.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "5913a610f306a304e318d5d30ca50a38535af31a4105ee2a0be439d8030d88f8"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "756b2208c3883b1c7702bbecdffe64dd9589183ebefd0bdb00bacb75be5b767c"
+    }
+  ]
+}

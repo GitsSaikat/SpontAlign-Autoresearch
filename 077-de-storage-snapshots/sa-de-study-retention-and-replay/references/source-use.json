@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-study-retention-and-replay",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyiceberg-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyiceberg.txt",
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "start_line": 21,
+      "end_line": 2400,
+      "source_label": "mkdocs/docs/api.md",
+      "excerpt_sha256": "754a3429d13bd1431fa5a4a5931b41faeca15e149598dba1cdfac2bfe78f260f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "delta_rs-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/delta_rs.txt",
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "start_line": 317,
+      "end_line": 627,
+      "source_label": "docs/usage/loading-table.md",
+      "excerpt_sha256": "bd7ecf7519233982d3d8caa2c05ec64681a5aead8fe26a727559aaf769de0095",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fsspec-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/fsspec.txt",
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "start_line": 21,
+      "end_line": 493,
+      "source_label": "docs/source/features.rst",
+      "excerpt_sha256": "6915eb82defdf01596e8ea161d87eae5b6661f794547b98bc2d742e3d57dd4b3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-decode-matching",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pymatching-0017",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 766,
+      "end_line": 2017,
+      "source_label": "Matching",
+      "excerpt_sha256": "0814f5c394ec5ee3d888c386d767889c00a7c7657584268542559f533b4af30a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0198",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 7433,
+      "end_line": 7532,
+      "source_label": "6. Use `pymatching` to correct errors in a circuit",
+      "excerpt_sha256": "fcdd92c33403ee7166a8d8f5146d08c29c3575524516385ee43a8d38764ab33f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0040",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 2207,
+      "end_line": 2223,
+      "source_label": "Search — PyMatching 2.1.0 documentation",
+      "excerpt_sha256": "00a6d95562d4e118c825c3986ac46661cb41c9450e229481c4989df4e4fe19dc"
+    },
+    {
+      "source_id": "pymatching-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 19,
+      "end_line": 49,
+      "source_label": "PyMatching 2",
+      "excerpt_sha256": "5083bf2382a27f07d0a622b965a15104075fe026672bc9b8d09f0ec3191bae36",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0405",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 20769,
+      "end_line": 20793,
+      "source_label": "stim.PauliStringIterator",
+      "excerpt_sha256": "b4da293f79b46d34bdd6639f9df4b830fd802ba9c3f8b23d0ffc35113b16d857",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0021",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 697,
+      "end_line": 722,
+      "source_label": "sinter.Task.strong_id_bytes",
+      "excerpt_sha256": "55d92a214d94031c09cd691acea31f26150df3a1dd695863ac84ff3f0c0f5e40",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0025",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 826,
+      "end_line": 851,
+      "source_label": "sinter.TaskStats.to_anon_stats",
+      "excerpt_sha256": "a304a1cdc6a2565db7ba61625c1fadddc4eea4efd0f08f4bd2e4d0d90ad0230e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

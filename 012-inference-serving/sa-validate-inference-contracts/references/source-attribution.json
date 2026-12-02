@@ -1,0 +1,57 @@
+{
+  "source_pins": {
+    "openvino": [
+      {
+        "component": "main",
+        "repository": "https://github.com/openvinotoolkit/openvino.git",
+        "commit": "0dbc82e49d77a50e4b19ef3e07f5f58f78878526",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:16:42.452083+00:00"
+      },
+      {
+        "component": "quantization",
+        "repository": "https://github.com/openvinotoolkit/nncf.git",
+        "commit": "aba9efd4a5978967e8385b3fb9bb8ffb75c48e78",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:01.255309+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "openvino": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/openvinotoolkit/openvino/blob/0dbc82e49d77a50e4b19ef3e07f5f58f78878526/LICENSE",
+        "component": "main",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "git_object_id": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "retrieved_at": "2026-11-06T02:16:44.407748+00:00",
+        "original": "originals/openvino/main/LICENSE"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/openvinotoolkit/nncf/blob/aba9efd4a5978967e8385b3fb9bb8ffb75c48e78/LICENSE",
+        "component": "quantization",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "git_object_id": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "retrieved_at": "2026-11-06T02:17:02.426376+00:00",
+        "original": "originals/openvino/quantization/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evaluate-llava",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "dd9c6dfe16a75260a9b0554ed7d0e9a2b986337bda01a2222aa35ece94417ba8"
+    },
+    {
+      "resource": "training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ab8df4c14f49c19fd3afeec8d9a271652b254ac953608cf5bc881fcab72fbde5"
+    }
+  ]
+}

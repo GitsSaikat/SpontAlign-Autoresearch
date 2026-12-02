@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-verify-independent-data-references",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pandera-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 1294,
+      "end_line": 2167,
+      "source_label": "docs/source/dataframe_schemas.md",
+      "excerpt_sha256": "d201e341f3d858747cc574325e362166c565387bae5d8a1bebf2dde003d21686",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "polars-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/polars.txt",
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "start_line": 21,
+      "end_line": 237,
+      "source_label": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "excerpt_sha256": "630d9f602ed0e8c4b480d7ed50d7531b47dc9375c16f0387785557f3985e5746",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandas-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandas.txt",
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "start_line": 10631,
+      "end_line": 11742,
+      "source_label": "doc/source/user_guide/merging.rst",
+      "excerpt_sha256": "cb42e64212316dcbf534ab49db651e59d9b5b2403567e11d1eecc2c8f6d9d37b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

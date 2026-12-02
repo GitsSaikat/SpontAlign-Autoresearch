@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-analyze-fault-propagation",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "stim-api-0402",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 20662,
+      "end_line": 20711,
+      "source_label": "stim.PauliString.to_tableau",
+      "excerpt_sha256": "a94c75236d285f55b335cac0fc1d8f524a72e20dca6fc61d85333f47ee479a32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0132",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 11076,
+      "end_line": 11152,
+      "source_label": "stim.Circuit.shortest_graphlike_error",
+      "excerpt_sha256": "26742ac1faaf613ffe34e18b0d0b0edd1685523c1b92d28f2ee7d67d0a4cd786",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0492",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 24187,
+      "end_line": 24226,
+      "source_label": "stim.TableauSimulator.postselect_observable",
+      "excerpt_sha256": "0fa395c22bb2bde568fa4bd63f6abfeec73c0cc7d8d7c3ea60f069e6eac8bdc7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 296,
+      "end_line": 312,
+      "source_label": "sinter.CompiledSampler.handles_throttling",
+      "excerpt_sha256": "9f416aab33e1d4350611ff29821eae7afbcaca5a419096005f943956711e6f6f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0012",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 373,
+      "end_line": 407,
+      "source_label": "sinter.Decoder.compile_decoder_for_dem",
+      "excerpt_sha256": "67e1adae2b396fc6532785872d2867d1539b6a1f25065879b4357f5c7434164b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 154,
+      "end_line": 190,
+      "source_label": "sinter.CollectionOptions",
+      "excerpt_sha256": "b8bc4015d381d8f693125979f845b1bff65810cabeb47909be6774c8b55ad066",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymatching-0027",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/pymatching.txt",
+      "source_sha256": "cbedca93639af5f01b94f722ffe5a4abf2a338a3f1308eb25ea8734a595c7fb9",
+      "start_line": 2121,
+      "end_line": 2126,
+      "source_label": "E",
+      "excerpt_sha256": "9070763b2e28192f3231498067820ec1c1c595f2a8ccd4e43b29e82ba32e407a"
+    }
+  ]
+}

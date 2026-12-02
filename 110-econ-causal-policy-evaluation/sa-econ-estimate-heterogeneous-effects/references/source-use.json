@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-estimate-heterogeneous-effects",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "econml-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/econml.txt",
+      "source_sha256": "e120d888dfd5f5115bb5cb91339138ab288df5d3cfd44715aa9fbb01797e77a0",
+      "start_line": 1155,
+      "end_line": 1916,
+      "source_label": "dml.rst",
+      "excerpt_sha256": "d026cb77bd221f272ebaa51855bb89f55864a03bba163f4c52a3dd12ba123dfe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "econml-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/econml.txt",
+      "source_sha256": "e120d888dfd5f5115bb5cb91339138ab288df5d3cfd44715aa9fbb01797e77a0",
+      "start_line": 1922,
+      "end_line": 2537,
+      "source_label": "causal_forest.py",
+      "excerpt_sha256": "4e888141ed5ae0abed25fcb773a61b1d286e0117eb9b24c9a045b87b712f1218",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0005",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 581,
+      "end_line": 726,
+      "source_label": "dowhy.causal_refuters.rst",
+      "excerpt_sha256": "24e78591f0aec7bdd0ae8c91417360d873e0c8491c9bd6719335b14bdeccdff9"
+    },
+    {
+      "source_id": "dowhy-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 58,
+      "end_line": 361,
+      "source_label": "README.rst",
+      "excerpt_sha256": "75106a82a0e4eb316b3b21b09c92938b2cc4c0f1d2d21a364ee0cde3e1bd85bc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

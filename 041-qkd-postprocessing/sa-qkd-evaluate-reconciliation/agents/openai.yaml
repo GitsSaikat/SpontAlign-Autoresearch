@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluate QKD reconciliation"
+  short_description: "Evaluate QKD reconciliation"
+  default_prompt: "Use $sa-qkd-evaluate-reconciliation to compare Cascade, Winnow, or suitable LDPC reconciliation with leakage and failure accounting."

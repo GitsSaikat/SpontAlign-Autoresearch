@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write journal related work"
+  short_description: "Write for a named journal with verified evidence"
+  default_prompt: "Use $sa-write-journal-related-work; ask for the target journal if absent, verify its rules and preserve the existing science."

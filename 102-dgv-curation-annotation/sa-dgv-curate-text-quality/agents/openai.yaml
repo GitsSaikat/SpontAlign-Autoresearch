@@ -1,0 +1,4 @@
+interface:
+  display_name: "Curate text quality and coverage"
+  short_description: "Curate text quality and coverage"
+  default_prompt: "Use $sa-dgv-curate-text-quality to filter text corpora while preserving task-relevant diversity."

@@ -1,0 +1,68 @@
+{
+  "source_pins": {
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "s4": {
+      "requested_url": "https://web.stanford.edu/group/fan/S4/",
+      "resolved_url": "https://web.stanford.edu/group/fan/S4/",
+      "scope": "https://web.stanford.edu/group/fan/S4/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:08.322505+00:00",
+      "reported_versions": [
+        "1.1"
+      ]
+    },
+    "tmm": {
+      "repository": "sbyrnes321/tmm",
+      "commit": "9c265c20e2c5f75b5ac46d63ab466665948eb821",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:08:36.174098+00:00"
+    }
+  },
+  "rights_references": {
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "s4": [
+      "https://web.stanford.edu/group/fan/S4/license.html"
+    ],
+    "tmm": [
+      "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/LICENSE.txt"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6"
+    },
+    {
+      "id": "s4:4",
+      "url": "https://web.stanford.edu/group/fan/S4/python_api.html",
+      "original_sha256": "4fd5ca1d20da8d9aad327a562522d7581bfa5005802285c092c1d33f17245090"
+    },
+    {
+      "id": "s4:6",
+      "url": "https://web.stanford.edu/group/fan/S4/units.html",
+      "original_sha256": "2cc425e7aa480e8bde7995a6b65ee73dbb010565361c0fd37e5af7789ee259ad"
+    },
+    {
+      "id": "tmm:3",
+      "url": "https://github.com/sbyrnes321/tmm/blob/9c265c20e2c5f75b5ac46d63ab466665948eb821/examples.py",
+      "original_sha256": "a8bdd61e913c826e1ca39b4714c5d828c5a7e6ae7120e686ecff37ad7292598f"
+    }
+  ]
+}

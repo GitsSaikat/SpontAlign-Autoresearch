@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "tno_qkd_key_rate.txt",
+      "path": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "library_file_id": "libfile_a21ecdb64564819193403428047dcf6c",
+      "bytes": 101708,
+      "lines": 2733,
+      "sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "repositories": [
+        {
+          "url": "https://github.com/TNO-Quantum/communication.qkd_key_rate",
+          "commit": "494ad4ca978147734759aece32e82a494028fd5d"
+        }
+      ]
+    },
+    {
+      "file": "openqkdsecurity.txt",
+      "path": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "library_file_id": "libfile_76bfc5598c988191b83f4d95d9ec87ba",
+      "bytes": 177295,
+      "lines": 3405,
+      "sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "repositories": [
+        {
+          "url": "https://github.com/Optical-Quantum-Communication-Theory/openQKDsecurity",
+          "commit": "f952c355b49bbfcfcdd9571e2e6ca396ffe87b4d"
+        }
+      ]
+    },
+    {
+      "file": "sequence.txt",
+      "path": "sources/quantum-key-distribution/sequence.txt",
+      "library_file_id": "libfile_3cb710c1f61c8191aa49e4533cf445bd",
+      "bytes": 602665,
+      "lines": 15107,
+      "sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "repositories": [
+        {
+          "url": "https://github.com/sequence-toolbox/SeQUeNCe",
+          "commit": "2cae345e227511ec73faa934486a63afed3ee1f9"
+        }
+      ]
+    },
+    {
+      "file": "qkdnetsim.txt",
+      "path": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "library_file_id": "libfile_5458b4ce1f288191bc9cfa18e1394db5",
+      "bytes": 88956,
+      "lines": 2214,
+      "sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "repositories": [
+        {
+          "url": "https://github.com/QKDNetSim/qkdnetsim",
+          "commit": "54d9978d90bc44b6e2e5f2b80932729de311ed09"
+        }
+      ]
+    },
+    {
+      "file": "qosst.txt",
+      "path": "sources/quantum-key-distribution/qosst.txt",
+      "library_file_id": "libfile_28e33f5480688191b5ac6bc9a386f0cb",
+      "bytes": 1012723,
+      "lines": 25791,
+      "sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "repositories": [
+        {
+          "url": "https://github.com/qosst/qosst",
+          "commit": "b3dd6b6ce680bb2d846911c5e5eb00d641e84b27"
+        },
+        {
+          "url": "https://github.com/qosst/qosst-core",
+          "commit": "f89dc1526ba0b7953daac1f81a9a8b36bfc97ad0"
+        },
+        {
+          "url": "https://github.com/qosst/qosst-hal",
+          "commit": "730108d4120704e07b3de3cd712a4d4f4d0c354e"
+        },
+        {
+          "url": "https://github.com/qosst/qosst-alice",
+          "commit": "9dba36d1633cde94ab9f21d46317097389d84eee"
+        },
+        {
+          "url": "https://github.com/qosst/qosst-bob",
+          "commit": "ffa3061efcd0d8698c79ac263f2bcf845527fb0c"
+        },
+        {
+          "url": "https://github.com/qosst/qosst-skr",
+          "commit": "bb6833eaa4967519d2848596060d38b5a3f477a6"
+        },
+        {
+          "url": "https://github.com/qosst/qosst-sim",
+          "commit": "5e4d3f39c3095070aaa7e88edbe718dee4823803"
+        }
+      ]
+    }
+  ],
+  "scope": "Unchanged user-provided commit-pinned collections; documentation/docstrings/PDF extraction may be incomplete or newer than stable packages.",
+  "authored_skill_compendium": "sources/quantum-key-distribution/SpontAlign-Autoresearch-QKD-Skills.txt"
+}

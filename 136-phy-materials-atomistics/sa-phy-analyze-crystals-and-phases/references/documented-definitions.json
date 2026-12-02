@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-analyze-crystals-and-phases",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pymatgen:5",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 5406,
+      "end_line": 5539,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/src/pymatgen/cli/pmg_structure.py",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pymatgen:6",
+      "source_sha256": "025d0316f390191ce5283ccdfcef9beb3df80b77dfa3b38ee8580b12a66f5d28",
+      "start_line": 424,
+      "end_line": 5078,
+      "url": "https://github.com/materialsproject/pymatgen/blob/aa6fda20ee6e81b631f07febf4ffbb662e337572/docs/CHANGES.md",
+      "file": "pymatgen.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ase:12",
+      "source_sha256": "a58624e4a8c65316fe1a8fbc9f118261b4831d7ba7006cf75d93758f3d12c7f2",
+      "start_line": 1078,
+      "end_line": 1714,
+      "url": "https://gitlab.com/ase/ase/-/blob/53b9d9944d11d307fbe78fd353a04d5859c05b78/doc/ase/optimize.rst",
+      "file": "ase.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "phonopy:6",
+      "source_sha256": "f5a621dc1b9d66afc967c96d361ae2de49d4d77d1fc93c65edcc971497ce9668",
+      "start_line": 4676,
+      "end_line": 4932,
+      "url": "https://github.com/phonopy/phonopy/blob/5159dfff299eba79a14b76896393bef3c33404e7/doc/random-displacements.md",
+      "file": "phonopy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-integrate-cellular-datasets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "seurat:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "source_label": "vignettes/integration_rpca.Rmd",
+      "excerpt_sha256": "bbf0643d8ba9b81aad35bb4f1f6f3168cb054191c390c48c601f69bc8242e7b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "seurat:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "source_label": "vignettes/multimodal_vignette.Rmd",
+      "excerpt_sha256": "2bcab258dc3a63632180d580c3fbb8c17f2fa413ac216197e183d5bd095229c1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 158,
+      "end_line": 228,
+      "source_label": "docs/user_guide/background/differential_abundance.md",
+      "excerpt_sha256": "081ea564778c3c4da173916b9fb7c63573bbb284fff9db3c50948dfa9ad12e36",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scvi_tools:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scvi_tools.txt",
+      "source_sha256": "b86ae0166e48a8eacb4caa20b17fd57803b794cbdc6db3f5a77e4644a562a01c",
+      "start_line": 229,
+      "end_line": 317,
+      "source_label": "docs/user_guide/use_case/multi_gpu_training.md",
+      "excerpt_sha256": "dfecb06b0d5551406cd099b58dfdd2394a30bac60b28e5939b48d88634f077a8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scanpy:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 821,
+      "end_line": 1086,
+      "source_label": "src/scanpy/tools/_embedding_density.py",
+      "excerpt_sha256": "96edc637b3b859d76e792c7c96f2b81063fa63f39fc8345594a9fc828d36034c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scanpy:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scanpy.txt",
+      "source_sha256": "cf34233098fed62ec9df4d510df924fa8187f6deb9b8f62420b9bf8f622e6266",
+      "start_line": 2625,
+      "end_line": 3023,
+      "source_label": "src/scanpy/neighbors/_bbknn.py",
+      "excerpt_sha256": "34a6d17b7f81951c51ea284c0352c1ba64fef39df87fff5c7305075bb0f59fcc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

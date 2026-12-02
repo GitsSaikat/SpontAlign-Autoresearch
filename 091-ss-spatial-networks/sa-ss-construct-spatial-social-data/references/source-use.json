@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-construct-spatial-social-data",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sf-0011",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/sf.txt",
+      "source_sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "start_line": 1039,
+      "end_line": 1186,
+      "source_label": "man/st_transform.Rd",
+      "excerpt_sha256": "46b5a71d7adabb138865f332140a8e6f29610defc52d0ba1c13a4ec00c97e8aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sf-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/sf.txt",
+      "source_sha256": "0aaf04e56e5d28215c050a75000d9801b505c6908eec79e4c17cabe7beec525f",
+      "start_line": 273,
+      "end_line": 382,
+      "source_label": "man/geos_binary_ops.Rd",
+      "excerpt_sha256": "0a4a80b07eb92de918f45cf9767d8e96ee4ced9c97e74140b8b3c0da7f9d5f03",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "geopandas-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/geopandas.txt",
+      "source_sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "start_line": 169,
+      "end_line": 354,
+      "source_label": "doc/source/docs/user_guide/data_structures.rst",
+      "excerpt_sha256": "2453ca0a22bb1c29d73d1fae905c33a8a292895c27f7ef7363cbfccdaa7ad0cb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "geopandas-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/geopandas.txt",
+      "source_sha256": "9b21258b0c86ad1603792e0e6857f9c5fcbfe232c2de05c1b454bb696b04ba93",
+      "start_line": 1183,
+      "end_line": 1648,
+      "source_label": "doc/source/docs/user_guide/projections.rst",
+      "excerpt_sha256": "01f4d954c81209a1a65be06a98ee19a457a05e9fd84b35fae7f7c77ed34c9780",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

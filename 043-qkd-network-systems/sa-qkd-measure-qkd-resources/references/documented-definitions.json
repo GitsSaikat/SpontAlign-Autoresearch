@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-measure-qkd-resources",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "tno_qkd_key_rate-0030",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 580,
+      "end_line": 592,
+      "url": "https://github.com/TNO-Quantum/communication.qkd_key_rate/blob/494ad4ca978147734759aece32e82a494028fd5d/src/tno/quantum/communication/qkd_key_rate/classical/_corrector.py",
+      "title": "Corrector.calculate_key_reconciliation_rate(self, *, exposed_bits: bool=False) -> float",
+      "file": "tno_qkd_key_rate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence-0873",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 14556,
+      "end_line": 14567,
+      "url": "https://github.com/sequence-toolbox/SeQUeNCe/blob/2cae345e227511ec73faa934486a63afed3ee1f9/sequence/utils/metrics/metric_types.py",
+      "title": "ThroughputMetric.collect(self, owner_name: str, storage: InMemoryStorage) -> dict[str, Any]",
+      "file": "sequence.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qosst-1302",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 22886,
+      "end_line": 22889,
+      "url": "https://github.com/qosst/qosst-skr/blob/bb6833eaa4967519d2848596060d38b5a3f477a6/docs/source/introduction/skr.md",
+      "title": "Link between parameters estimation and secret key rate calculations",
+      "file": "qosst.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0107",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1359,
+      "end_line": 1416,
+      "url": "https://github.com/TNO-Quantum/communication.qkd_key_rate/blob/494ad4ca978147734759aece32e82a494028fd5d/src/tno/quantum/communication/qkd_key_rate/classical/winnow.py",
+      "title": "src/tno/quantum/communication/qkd_key_rate/classical/winnow.py",
+      "file": "tno_qkd_key_rate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0084",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 1026,
+      "end_line": 1099,
+      "url": "https://github.com/TNO-Quantum/communication.qkd_key_rate/blob/494ad4ca978147734759aece32e82a494028fd5d/src/tno/quantum/communication/qkd_key_rate/classical/cascade.py",
+      "title": "src/tno/quantum/communication/qkd_key_rate/classical/cascade.py",
+      "file": "tno_qkd_key_rate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

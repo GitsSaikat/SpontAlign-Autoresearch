@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-model-cv-protocols",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qosst-1112",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19275,
+      "end_line": 19290,
+      "source_label": "ExcessNoiseResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str) -> None",
+      "excerpt_sha256": "afa81b90cb5c84043989bfaca565451e68196fa93be97d1def5d0c121c1c78cf"
+    },
+    {
+      "source_id": "qosst-1313",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 23129,
+      "end_line": 23147,
+      "source_label": "GaussianTrustedHeterodyneAsymptotic._skr(Va: float, T: float, xi: float, eta: float, Vel: float, beta: float) -> float",
+      "excerpt_sha256": "c2c7a557f5a1a7e2c7c690eb3358aa89d7a12fff04e9c8408386022f89184b91",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1114",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 19297,
+      "end_line": 19313,
+      "source_label": "TransmittanceResults.__init__(self, configuration: Configuration, num_rep: int, excess_noise_bob: np.ndarray, transmittance: np.ndarray, photon_number: np.ndarray, datetimes: np.ndarray, electronic_noise: np.ndarray, shot_noise: np.ndarray, source_script: str, command_line: str, attenuation_values: np.ndarray) -> None",
+      "excerpt_sha256": "06a9c828b438f7a209d6c3da43ceeb079b46ed081777de05af48657288484a9d"
+    },
+    {
+      "source_id": "openqkdsecurity-0028",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1794,
+      "end_line": 3244,
+      "source_label": "4.2 Diagnosing Common Problems",
+      "excerpt_sha256": "d513d957d082e88cfbc01733dc57f174e34a6b934f4af3737aaf3d3d55ea42d1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

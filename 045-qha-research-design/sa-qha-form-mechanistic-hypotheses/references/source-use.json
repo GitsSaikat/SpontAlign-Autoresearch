@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-form-mechanistic-hypotheses",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-0810",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 45045,
+      "end_line": 45109,
+      "source_label": "10.6.2. Effect of spin–orbit coupling on the spectrum",
+      "excerpt_sha256": "05b53d4c4b406b31bb2f0ce399cbb7f772df3cf59a49c1ae72ddf7a4834aa8e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-0923",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 50946,
+      "end_line": 50988,
+      "source_label": "17.7. Mesh asymmetry and convergence",
+      "excerpt_sha256": "e717a188140c4e73197f9e6951aced7fedb95bd5b1b2abf49be49952d9bf6cbe"
+    },
+    {
+      "source_id": "scqubits-0206",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 19336,
+      "end_line": 19380,
+      "source_label": "Charge-coupled impedance noise",
+      "excerpt_sha256": "3fb08f4b1c690438c1aebfe3afa42a07db42981a7b098d532e0b13096ac0b152",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0108",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 1991,
+      "end_line": 1994,
+      "source_label": "Why are there strange peaks in my reflectance/transmittance spectrum when modeling planar or periodic structures?",
+      "excerpt_sha256": "d50918c4d9a5f45c93626a527179437e038744d79c766519cd5e6723a10a068c"
+    },
+    {
+      "source_id": "scqubits-0068",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/scqubits.txt",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 1761,
+      "end_line": 1767,
+      "source_label": "Spectrum lookup: converting between bare and dressed indices",
+      "excerpt_sha256": "ab6706cb44ba89d23dacd47bd8049102b4a6fa9d95fa45ccc6c37cdf8b580f1b"
+    },
+    {
+      "source_id": "qutip-0444",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/qutip.txt",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 27799,
+      "end_line": 27861,
+      "source_label": "Emission spectrum",
+      "excerpt_sha256": "de1454d631f55ea10531836110f2966fb2c686bfce37a469e08797e3305c51c8"
+    },
+    {
+      "source_id": "meep-0341",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 11232,
+      "end_line": 11235,
+      "source_label": "Diffraction Spectrum of a Binary Grating",
+      "excerpt_sha256": "0e4f05f98b9fe0de24023b720b0361013ce790bc898187ae25307372b782bf51",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

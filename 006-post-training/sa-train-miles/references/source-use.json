@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-miles",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "api-reference.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "821971770ab37256d82d292fdbb4b02b79cec93c2d82626764727230ec149812"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "810a050932844399188f1a2649ae7b1fbc64eda924a19383e66cc23177468638"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "025421d8b211657092730b8f3c00724cefa151f79a2ecce811949106a55f66d7"
+    }
+  ]
+}

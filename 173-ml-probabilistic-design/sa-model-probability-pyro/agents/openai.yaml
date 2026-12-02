@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model probability with Pyro"
+  short_description: "Compare probabilistic explanations using Pyro"
+  default_prompt: "Use $sa-model-probability-pyro to compare probabilistic explanations using Pyro; select retained definitions, test a tiny case and record the scientific evidence."

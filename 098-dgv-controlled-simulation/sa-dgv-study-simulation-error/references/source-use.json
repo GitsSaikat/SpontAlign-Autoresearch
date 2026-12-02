@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-study-simulation-error",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "simstudy-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 607,
+      "end_line": 1125,
+      "source_label": "vignettes/simstudy.Rmd",
+      "excerpt_sha256": "7f81f39cd96f36ebc15564662611656a8ec80122a8cdc9a97372ebe6ab3af2fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simstudy-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 315,
+      "end_line": 406,
+      "source_label": "man/genCorGen.Rd",
+      "excerpt_sha256": "a1f0d58ad149e0eb57ce8fa44ddf75148a66a04bab5eb4470cfdf6d5df0a57f7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "source_label": "doc/source/tutorial/stats/resampling.rst",
+      "excerpt_sha256": "aa87f5205a91ae96957f04d97de9f5fcc47c2f7c6608e20f1dbbfc474be4d3b3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/scipy.txt",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 168,
+      "end_line": 205,
+      "source_label": "doc/source/tutorial/stats.rst",
+      "excerpt_sha256": "740777246b57e36f6a395b238ab441cd0d6ccf9b9cbc3872dbbbb1a07ebe53d9"
+    },
+    {
+      "source_id": "statsmodels-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 3142,
+      "end_line": 3634,
+      "source_label": "statsmodels/stats/multitest.py",
+      "excerpt_sha256": "43c2b10409f20658d9fb45da7490650db627cc312b0da9f6dc6aec1398836cfb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels-0016",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/statsmodels.txt",
+      "source_sha256": "1dc22ea0d6ffee35c9246a2ed2b4c3b333fab003af5c63fc433226fdab273c79",
+      "start_line": 3644,
+      "end_line": 5182,
+      "source_label": "statsmodels/stats/power.py",
+      "excerpt_sha256": "85b025bb7c635815c91321e716c6c264179dce3698c5f3d825d65a911d1ee9f1",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

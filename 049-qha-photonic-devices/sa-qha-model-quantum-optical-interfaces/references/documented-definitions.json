@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-model-quantum-optical-interfaces",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "qutip-0367",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 23667,
+      "end_line": 23765,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-floquet.html",
+      "title": "The Floquet-Markov master equation in QuTiP",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qutip-0348",
+      "source_sha256": "26035d05c8c0f0ad6ae0832dc2cb24e9358c2baef51a0efe60b982d9e260aad9",
+      "start_line": 22714,
+      "end_line": 22843,
+      "url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-bloch-redfield.html",
+      "title": "Bloch-Redfield master equation in QuTiP",
+      "file": "qutip.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "gdsfactory-1289",
+      "source_sha256": "77623473ee563b5cda871989102819dfa8e7145ee35a88ec9edaddbe31dd4c2c",
+      "start_line": 17749,
+      "end_line": 17795,
+      "url": "https://gdsfactory.github.io/gdsfactory/components/",
+      "title": "ge\\_detector\\_straight\\_si\\_contacts",
+      "file": "gdsfactory.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "meep-0169",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 2363,
+      "end_line": 2367,
+      "url": "https://meep.readthedocs.io/en/master/FAQ/",
+      "title": "Does Meep support photonics inverse design?",
+      "file": "meep.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

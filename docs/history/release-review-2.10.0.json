@@ -1,0 +1,36 @@
+{
+  "release": "SpontAlign-Autoresearch 2.10.0",
+  "date": "2026-11-05",
+  "skills": 599,
+  "categories": 107,
+  "dgv_skills": 76,
+  "dgv_categories": 12,
+  "formatting_skills": 8,
+  "feature_engineering_skills": 8,
+  "previous_entry_documents_unchanged": 523,
+  "source_collections_preserved": 41,
+  "source_sections": 475,
+  "exact_excerpts": 418,
+  "structural_and_domain_validators": {
+    "passed": 10,
+    "failed": 0
+  },
+  "installer_tests": {
+    "passed": 18,
+    "failed": 0
+  },
+  "helper_tests": {
+    "feature_contract": 13,
+    "survey_routing": 12,
+    "data_replay": 8,
+    "theory_certificate": 8,
+    "complexity_reference": 6,
+    "total_passed": 47,
+    "failed": 0
+  },
+  "task_applications": {
+    "feature_format": "passed artifact review and tiny structural/synthetic checks",
+    "utility_privacy": "passed protocol/claim artifact review"
+  },
+  "execution_evidence": "Standard-library feature-contract checks, existing helper regressions, structural/source validators and isolated installer lifecycle checks."
+}

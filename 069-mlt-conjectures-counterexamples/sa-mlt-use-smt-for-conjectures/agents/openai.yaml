@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use SMT to challenge theory conjectures"
+  short_description: "Use SMT to challenge theory conjectures"
+  default_prompt: "Use $sa-mlt-use-smt-for-conjectures to encode supported finite or arithmetic obligations in Z3 and interpret the result correctly."

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-analyze-private-statistics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "diffprivlib-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/diffprivlib.txt",
+      "source_sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "start_line": 456,
+      "end_line": 661,
+      "source_label": "docs/modules/tools.rst",
+      "excerpt_sha256": "2e7a21281b14451ee54e01253d37daadd1fc4e7ca3af7b4df6b0c18af8e831e0"
+    },
+    {
+      "source_id": "diffprivlib-0003",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/diffprivlib.txt",
+      "source_sha256": "dcf28d00529c3efb9cb621987d19fc96f4a22b603ca186f51cdf4addcf19ccf5",
+      "start_line": 208,
+      "end_line": 217,
+      "source_label": "docs/modules/accountant.rst",
+      "excerpt_sha256": "09f8668d0d1832e3d37a98c681ef1c5405248815594f1e0766ba71c5eebba590"
+    }
+  ]
+}

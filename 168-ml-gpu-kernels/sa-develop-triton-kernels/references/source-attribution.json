@@ -1,0 +1,55 @@
+{
+  "source_pins": {
+    "triton": [
+      {
+        "component": "main",
+        "repository": "https://github.com/triton-lang/triton.git",
+        "commit": "c778adfa78b1f5cd17674eda81740b67ba74c32a",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:30.733975+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/triton-lang/triton/blob/c778adfa78b1f5cd17674eda81740b67ba74c32a/pyproject.toml",
+            "component": "main",
+            "sha256": "22afe6e2aa288e028cbacd72c340c404e4c990af55de7307a3d040f9c98d96e7",
+            "git_object_id": "85d1fc3830a0761bb6d75677ea1ed90c538fca70",
+            "retrieved_at": "2026-11-06T20:27:31.086666+00:00",
+            "original": "originals/triton/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "triton": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/triton-lang/triton/blob/c778adfa78b1f5cd17674eda81740b67ba74c32a/LICENSE",
+        "component": "main",
+        "sha256": "92640fb97222fd0a698ff28ce0c3782c172623f8d6c609b557636a80f28fb946",
+        "git_object_id": "1d0238e86b1b43e123c9eb136eb0b2c0e1658d63",
+        "retrieved_at": "2026-11-06T20:27:31.076299+00:00",
+        "original": "originals/triton/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "triton:1",
+    "triton:2",
+    "triton:3",
+    "triton:4",
+    "triton:5",
+    "triton:6",
+    "triton:7"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

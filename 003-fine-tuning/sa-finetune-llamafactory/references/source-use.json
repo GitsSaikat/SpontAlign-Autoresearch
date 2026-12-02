@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-finetune-llamafactory",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "_images.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "c1c469cac00c0823b9a6dba8119f12963441be1d703e4b27bd13cd7728577e39"
+    },
+    {
+      "resource": "advanced.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "75bd95c53d24ad0f340c8cd55640a2dccdf186fe4221b54342d39eab964f9945"
+    },
+    {
+      "resource": "getting_started.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "77ac02268cf6ed520feb5f1ad0702088018f1749ebd8ae18e0e69b664ff3567f"
+    },
+    {
+      "resource": "index.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "74832e0ba64b3ea97743dc9ff95fc2c9eeb9dce70134bb4aa7f3a8a22443a2e0"
+    },
+    {
+      "resource": "other.md",
+      "role": "context",
+      "use_for": "Consult the linked official upstream documentation and verify exact signatures against the installed package version.",
+      "sha256": "44ef2d8945f7dd022f113981eeca288b28082ef931396acac815b03d8b89e9c2"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d07cdfece0bae72a7baa7e1706de26b77536f2d55fddd5712bf0461cd3b74a67"
+    }
+  ]
+}

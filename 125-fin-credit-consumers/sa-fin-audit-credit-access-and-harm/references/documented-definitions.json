@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-audit-credit-access-and-harm",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scikit_learn:28",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 17845,
+      "end_line": 19722,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/3c5e5effc5e11309209234507cb768c5fb38971b/sklearn/calibration.py",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scikit_learn:25",
+      "source_sha256": "d1c6f3b3e919f1a5e0ec2a42acc38d160e2d0b3d3d9e9f7a7c2cc317e4e2fa26",
+      "start_line": 17277,
+      "end_line": 17660,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/3c5e5effc5e11309209234507cb768c5fb38971b/doc/modules/calibration.rst",
+      "file": "scikit_learn.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lightgbm:3",
+      "source_sha256": "e37883ea8c7ae98b9bd4c4a4c7f56c5bc62aace780dc57259b61634098b35176",
+      "start_line": 263,
+      "end_line": 1750,
+      "url": "https://github.com/microsoft/LightGBM/blob/3ee03c26ba8c9e8ddc05fa8687717cae8a7d61d9/docs/Parameters.rst",
+      "file": "lightgbm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "lightgbm:4",
+      "source_sha256": "e37883ea8c7ae98b9bd4c4a4c7f56c5bc62aace780dc57259b61634098b35176",
+      "start_line": 1763,
+      "end_line": 1984,
+      "url": "https://github.com/microsoft/LightGBM/blob/3ee03c26ba8c9e8ddc05fa8687717cae8a7d61d9/docs/Parameters-Tuning.rst",
+      "file": "lightgbm.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:32",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13414,
+      "end_line": 13555,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/Calibration/Life_Cycle_example.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark:35",
+      "source_sha256": "de42b05df9254af67ad89724948ae64ab03e2ee22218179512e182a866dbb254",
+      "start_line": 13781,
+      "end_line": 14502,
+      "url": "https://github.com/econ-ark/HARK/blob/4c285e863cd1a60eb2a9c4ab335c7f86ea5aa767/examples/SequenceSpaceJacobians/HANKFiscal_example.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

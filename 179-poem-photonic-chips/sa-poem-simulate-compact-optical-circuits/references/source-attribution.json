@@ -1,0 +1,67 @@
+{
+  "source_pins": {
+    "ipkiss": {
+      "requested_url": "https://academy.lucedaphotonics.com/ipkiss/reference/",
+      "resolved_url": "https://academy.lucedaphotonics.com/ipkiss/reference/",
+      "scope": "https://academy.lucedaphotonics.com/ipkiss/reference/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:49.561141+00:00",
+      "reported_versions": [
+        "2026.09"
+      ]
+    },
+    "sax": {
+      "requested_url": "https://gdsfactory.github.io/sax/",
+      "resolved_url": "https://gdsfactory.github.io/sax/",
+      "scope": "https://gdsfactory.github.io/sax/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:33.934968+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "ipkiss": [
+      "https://academy.lucedaphotonics.com/ipkiss/reference/circuitmodels/ref/ipkiss3.all.circuit_sim.map_terms.html",
+      "https://academy.lucedaphotonics.com/ipkiss/reference/netlist/index.html"
+    ],
+    "sax": [
+      "https://github.com/gdsfactory/sax/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "sax:6",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/03_circuit_from_yaml/",
+      "original_sha256": "926e96a9c623127d1a1bcb9bcfb8fd89c6c3311878934393d2ffba95e86c2588"
+    },
+    {
+      "id": "sax:5",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/02_all_pass_filter/",
+      "original_sha256": "d40e0cc9818af68fbca6be2094f962b01783ad786af8dc0864418baf0978bfbb"
+    },
+    {
+      "id": "sax:2",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/10_wavelength_dependent_neff/",
+      "original_sha256": "86b7d407a2c8846754830831ec7445eb101a57a35bac2e54d1fc271eb326fd75"
+    },
+    {
+      "id": "ipkiss:3",
+      "url": "https://academy.lucedaphotonics.com/ipkiss/reference/circuitmodels/ref/ipkiss3.all.CompactModel",
+      "original_sha256": "d10a97af50335d0c8ce04480ae2174e35be61fe327f1aa34e5720136b8944fc4"
+    },
+    {
+      "id": "ipkiss:7",
+      "url": "https://academy.lucedaphotonics.com/ipkiss/reference/circuitmodels/ref/ipkiss3.all.HierarchicalModel",
+      "original_sha256": "0a66c264d3366afd436cfeff764fb133bc6618d7f376d348badd7b97b792dd6b"
+    },
+    {
+      "id": "ipkiss:8",
+      "url": "https://academy.lucedaphotonics.com/ipkiss/reference/circuitmodels/ref/ipkiss3.all.Probe",
+      "original_sha256": "4759a91f08c57cd758a0b06a46cc61610a694aea87ce82bbb7dd08b0a759cdea"
+    }
+  ]
+}

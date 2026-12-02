@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-microbial-interactions",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "scikit_bio:18",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 2395,
+      "end_line": 2773,
+      "source_label": "skbio/stats/composition/_lme.py",
+      "excerpt_sha256": "7e0ae7eb1dfd3112fc682be21a5da31f902d8e3027c2ce412e908cde62be2b3a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_bio:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 6691,
+      "end_line": 8466,
+      "source_label": "skbio/stats/composition/_base.py",
+      "excerpt_sha256": "dbdc0c4f1bd2ef82d610372acd008436b0b0b53dde2bf65609f9501cc3551239",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phyloseq:9",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 1536,
+      "end_line": 1735,
+      "source_label": "vignettes/phyloseq-mixture-models.Rmd",
+      "excerpt_sha256": "954be636871c354dec847b40ef32ad980633e10501c9aeba6ed171c1c1176443"
+    },
+    {
+      "source_id": "phyloseq:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/phyloseq.txt",
+      "source_sha256": "cc8d853bd48d4f7c5b720702e83d8c9ce8f95a3006c522afd95588ec860ad0a3",
+      "start_line": 1736,
+      "end_line": 2336,
+      "source_label": "vignettes/phyloseq-FAQ.Rmd",
+      "excerpt_sha256": "1a8e72381cdc26180f550794a28512f935367d2edaed9d798c423a6b044be9f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysb:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 57,
+      "end_line": 71,
+      "source_label": "doc/modules/modeltests.rst",
+      "excerpt_sha256": "d03543af2437a22560cf9be6c4b45b4996bbb23eac4e056d09635a493719113d"
+    },
+    {
+      "source_id": "pysb:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 124,
+      "end_line": 138,
+      "source_label": "doc/examples/mymodel0.py",
+      "excerpt_sha256": "8b980203a3eedf02a6d63520ec70a5267bbc2adc1d2b50193843040a82e9e3f7"
+    }
+  ]
+}

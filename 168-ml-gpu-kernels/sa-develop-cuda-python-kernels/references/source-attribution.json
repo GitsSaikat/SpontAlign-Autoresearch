@@ -1,0 +1,59 @@
+{
+  "source_pins": {
+    "cuda_python": [
+      {
+        "component": "main",
+        "repository": "https://github.com/NVIDIA/cuda-python.git",
+        "commit": "ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {},
+        "pinned_at": "2026-11-06T02:16:36.821710+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "cuda_python": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/LICENSE",
+        "component": "main",
+        "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+        "git_object_id": "f3fe76ecadf88e6fa1f23005a590a7f0f3500cfe",
+        "retrieved_at": "2026-11-06T02:16:38.424835+00:00",
+        "original": "originals/cuda_python/main/LICENSE"
+      },
+      {
+        "path": "cuda_core/LICENSE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/LICENSE",
+        "component": "main",
+        "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+        "git_object_id": "f3fe76ecadf88e6fa1f23005a590a7f0f3500cfe",
+        "retrieved_at": "2026-11-06T02:16:38.435753+00:00",
+        "original": "originals/cuda_python/main/cuda_core/LICENSE"
+      },
+      {
+        "path": "cuda_core/NOTICE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_core/NOTICE",
+        "component": "main",
+        "sha256": "735412a5b7a4e33fdd511f346d275fc693cafc373a128dc0e3121aa11075f9c3",
+        "git_object_id": "a9c6a7e8090ba4fe61a5d122fd308164d243a759",
+        "retrieved_at": "2026-11-06T02:16:38.456458+00:00",
+        "original": "originals/cuda_python/main/cuda_core/NOTICE"
+      },
+      {
+        "path": "cuda_bindings_13/LICENSE",
+        "url": "https://github.com/NVIDIA/cuda-python/blob/ddc2a2ac66b0ebfd154c3fff90c9bb3e83483bbf/cuda_bindings_13/LICENSE",
+        "component": "main",
+        "sha256": "dc94465a4d540f776490e4b7a73d717d09fffbb1d5a7a6eaab47a0ca6f6624ab",
+        "git_object_id": "f3fe76ecadf88e6fa1f23005a590a7f0f3500cfe",
+        "retrieved_at": "2026-11-06T02:16:38.476313+00:00",
+        "original": "originals/cuda_python/main/cuda_bindings_13/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

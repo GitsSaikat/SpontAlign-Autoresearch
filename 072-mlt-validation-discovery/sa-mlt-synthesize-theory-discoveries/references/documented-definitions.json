@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-synthesize-theory-discoveries",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "mathlib-0010",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 4779,
+      "end_line": 5500,
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+      "title": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+      "file": "mathlib.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "formalml-0003",
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "start_line": 80,
+      "end_line": 94,
+      "url": "https://github.com/IBM/FormalML/blob/8ee433dc802fca35f6bceb6dacb69d3c1315e886/rocq/CertRL/refs.md",
+      "title": "rocq/CertRL/refs.md",
+      "file": "formalml.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pepit-0001",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 27,
+      "end_line": 734,
+      "url": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "title": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "file": "pepit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

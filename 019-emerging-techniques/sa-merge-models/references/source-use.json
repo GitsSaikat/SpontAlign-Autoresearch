@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-merge-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "coefficient-tuning.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "de185ffb925d513975d29f6b7fcf9aea649c196503b4e16ec9b8f79a94458cab"
+    },
+    {
+      "resource": "evaluation.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "1d0f38f852b023f0033a9d4d1833e421a61b1d8ab9843b027630d8ea4712d1e2"
+    },
+    {
+      "resource": "examples.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3997674b107988abff0f54fbc7fed5370138ccaedd30bcf1b28e460cd438293f"
+    },
+    {
+      "resource": "methods.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0a6f05de6a27a1fc8c073e073cf7dbb5575c55ed00abc9594447c4a887b5a88b"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "837f116836fc72a355d6f7289a562d1d0a249c8dbe058e5b9e68f44cee534b32"
+    }
+  ]
+}

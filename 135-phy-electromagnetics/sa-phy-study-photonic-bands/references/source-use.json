@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-photonic-bands",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mpb:2",
+      "role": "context",
+      "use_for": "Read for electromagnetic terminology and mode normalization context.",
+      "source_file": "sources/physics/mpb.txt",
+      "source_sha256": "be83d0d2861658c7b907e1f2fe4a45fda7670882e3aeadab435181e93975b2f8",
+      "start_line": 356,
+      "end_line": 391,
+      "source_label": "README.md",
+      "excerpt_sha256": "46aa5184a206b6171bd05e675719079b84058b28e2039cbd2c44a230ea5b1620"
+    },
+    {
+      "source_id": "meep:24",
+      "role": "context",
+      "use_for": "Read for electromagnetic terminology and mode normalization context.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 2591,
+      "end_line": 2849,
+      "source_label": "python/examples/mode_coeff_phase.py",
+      "excerpt_sha256": "450aa5a667cec3a120302a0ee5b52624580db54e2603135cbb97ed7208cabfa0"
+    },
+    {
+      "source_id": "meep:79",
+      "role": "context",
+      "use_for": "Read for electromagnetic terminology and mode normalization context.",
+      "source_file": "sources/physics/meep.txt",
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "start_line": 4594,
+      "end_line": 5252,
+      "source_label": "python/examples/adjoint_optimization/mode_converter.py",
+      "excerpt_sha256": "13c9679f854bdc4547c425a15f197173692736591c294e3844ac28011c448117"
+    }
+  ]
+}

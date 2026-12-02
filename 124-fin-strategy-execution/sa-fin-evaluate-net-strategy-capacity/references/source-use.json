@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-evaluate-net-strategy-capacity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "cvxportfolio:12",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/cvxportfolio.txt",
+      "source_sha256": "30e98d34811fab87f44c5a544a64dbca3f2af0bf17ede7be807bccb7cedb4e8b",
+      "start_line": 4146,
+      "end_line": 4203,
+      "source_label": "docs/costs.rst",
+      "excerpt_sha256": "fdb404995840a6612e1a8c979e58793112f266ce80f0187e5a6efac34e168770"
+    },
+    {
+      "source_id": "cvxportfolio:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/cvxportfolio.txt",
+      "source_sha256": "30e98d34811fab87f44c5a544a64dbca3f2af0bf17ede7be807bccb7cedb4e8b",
+      "start_line": 4216,
+      "end_line": 4256,
+      "source_label": "docs/examples/market_neutral_nocosts.rst",
+      "excerpt_sha256": "ee85130fc23e9070b3626a3eab8862c53c143dccb013546723b48aa182652c20"
+    },
+    {
+      "source_id": "hftbacktest:2",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/hftbacktest.txt",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 55,
+      "end_line": 326,
+      "source_label": "README.rst",
+      "excerpt_sha256": "694bd8df5af03c57647625bb3a9184f0b8af73fccddc5892a7ae019416b72a77",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hftbacktest:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/hftbacktest.txt",
+      "source_sha256": "1a4b61fb58e84e38cf050558f5c6799788cf3f089d1845dcb084f5b423656fcc",
+      "start_line": 339,
+      "end_line": 345,
+      "source_label": "docs/reference/hftbacktest.data.utils.difforderbooksnapshot.rst",
+      "excerpt_sha256": "7a3e043e33ec95d2811ca6141db0f9ef012c4ab0c1810a810fe50684b7f7efef"
+    },
+    {
+      "source_id": "performanceanalytics:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 383,
+      "end_line": 660,
+      "source_label": "vignettes/portfolio_returns.Rnw",
+      "excerpt_sha256": "a6292e7bb70ff2a2a63565a0f925602befda9c41d0be0e42c1dcb55816497c39",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "performanceanalytics:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/performanceanalytics.txt",
+      "source_sha256": "06c4d67a34ded2c164a3f581855c0d230c8479b49fe1cc27dd5a762bcfc10155",
+      "start_line": 161,
+      "end_line": 231,
+      "source_label": "man/Return.read.Rd",
+      "excerpt_sha256": "5e23776543146028f0d6737832f877834da83aa9fcfe6972eab8b44cac07fda4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-model-contagion-and-fire-sales",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "networkx:7",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 781,
+      "end_line": 3323,
+      "url": "https://github.com/networkx/networkx/blob/e59d71890e745effb3724dc4b5620b23f92e0ee3/networkx/algorithms/shortest_paths/weighted.py",
+      "file": "networkx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "networkx:12",
+      "source_sha256": "98d894bb37db7bb5b93c0e28c261aff541a3aa9786fee7bfe9bc254d52e38929",
+      "start_line": 4318,
+      "end_line": 4649,
+      "url": "https://github.com/networkx/networkx/blob/e59d71890e745effb3724dc4b5620b23f92e0ee3/networkx/algorithms/centrality/katz.py",
+      "file": "networkx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "igraph:5",
+      "source_sha256": "47d206d49de3e1ec15d8d2c498f11c2140a2e29d34aed94db66d87a9f6417b31",
+      "start_line": 810,
+      "end_line": 1447,
+      "url": "https://github.com/igraph/python-igraph/blob/1fff57221429057f8f253c5cd86b892c52e437db/src/igraph/community.py",
+      "file": "igraph.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "igraph:3",
+      "source_sha256": "47d206d49de3e1ec15d8d2c498f11c2140a2e29d34aed94db66d87a9f6417b31",
+      "start_line": 439,
+      "end_line": 767,
+      "url": "https://github.com/igraph/python-igraph/blob/1fff57221429057f8f253c5cd86b892c52e437db/README.md",
+      "file": "igraph.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ore:28",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 38887,
+      "end_line": 42688,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/Examples/Exposure/Input/scenario.csv",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ore:4",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 180,
+      "end_line": 17168,
+      "url": "https://github.com/OpenSourceRisk/Engine/blob/3d75a69087911a7e2cf1e6882da7bc27135c0762/Docs/userguide.pdf",
+      "file": "ore.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

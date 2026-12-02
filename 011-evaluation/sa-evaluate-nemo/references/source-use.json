@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-evaluate-nemo",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "adapter-system.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "92a9ffacf06dc74eb472ae902d6e9dc96871b8eb9a6f54917c94f084d5c331ee"
+    },
+    {
+      "resource": "configuration.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d0ca6aea7730089bfe48d42945ebf965086ea5d4836c0e5b9788181d721dbc96"
+    },
+    {
+      "resource": "custom-benchmarks.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "7824316cd58d675f282c2addcd202d1ad9cbdcf200a632deb3e67f061ab89996"
+    },
+    {
+      "resource": "execution-backends.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "bd263a692d4064f628cd582e02d3b9bb029ea33f701c9880c9300d7fe5c4f0ba"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0ef2648f39c4a169378bffc73d8599bb90d71674820590add0149c615dcf3302"
+    }
+  ]
+}

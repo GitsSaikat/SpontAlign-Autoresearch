@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pandera-0003",
+      "file": "pandera.txt",
+      "title": "docs/source/dataframe_schemas.md",
+      "url": "https://github.com/unionai-oss/pandera/blob/853ce6bbdbc6c623d6515cab2500624fe0939cde/docs/source/dataframe_schemas.md",
+      "reported_payload_sha256": "67b42fcbf1e66b94a42b15d0b9bfe56b84e5ae668486b992bdbbbe3901bd66d4",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported": "2026-11-04T18:11:24.906756+00:00",
+      "start_line": 1294,
+      "end_line": 2167,
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "excerpt_start_line": 1357,
+      "excerpt_end_line": 1392,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "polars-0001",
+      "file": "polars.txt",
+      "title": "docs/source/user-guide/concepts/data-types-and-structures.md",
+      "url": "https://github.com/pola-rs/polars/blob/35a2cb73fdf81d89b2117bec152c3530eb3e4146/docs/source/user-guide/concepts/data-types-and-structures.md",
+      "reported_payload_sha256": "0dda7c0cc3fce27898cda9fccbd935d6506bc0ea4d48a0d60108437dbaa6e778",
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "exported": "2026-11-04T18:11:14.274030+00:00",
+      "start_line": 21,
+      "end_line": 237,
+      "source_sha256": "6526f784bf5e4515ecf373ae10704d4d1da85131e96fd1c68688d17266d02ce6",
+      "excerpt_start_line": 49,
+      "excerpt_end_line": 84,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pandas-0005",
+      "file": "pandas.txt",
+      "title": "doc/source/user_guide/merging.rst",
+      "url": "https://github.com/pandas-dev/pandas/blob/129921e3220ed0ed0b598ffaae14d2f5a0459e8c/doc/source/user_guide/merging.rst",
+      "reported_payload_sha256": "7478049f34321552ad70468e97afc57d8ee14aa43fa2f2bbbcf06bfa1ab27dd7",
+      "commit": "129921e3220ed0ed0b598ffaae14d2f5a0459e8c",
+      "exported": "2026-11-04T18:11:16.015551+00:00",
+      "start_line": 10631,
+      "end_line": 11742,
+      "source_sha256": "7d79f2d3f6cb553f41162148861285ac38537297f2a8acd34ab0faa1ae4de763",
+      "excerpt_start_line": 11174,
+      "excerpt_end_line": 11209,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-test-molecular-interactions",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "rdkit:4",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 4301,
+      "end_line": 8508,
+      "url": "https://github.com/rdkit/rdkit/blob/4d1e2824988b95688de222fd96f71b75a3e7ac80/Docs/Book/GettingStartedInPython.rst",
+      "file": "rdkit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "rdkit:3",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 45,
+      "end_line": 3166,
+      "url": "https://github.com/rdkit/rdkit/blob/4d1e2824988b95688de222fd96f71b75a3e7ac80/Docs/Book/RDKit_Book.rst",
+      "file": "rdkit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdanalysis:51",
+      "source_sha256": "d3c05b2e3baced584d1331e2e29244269fc1ca8d629072a3e8a575139ca82b17",
+      "start_line": 4606,
+      "end_line": 4785,
+      "url": "https://github.com/MDAnalysis/UserGuide/blob/b20b22d2b050238436c76df0f984be7827854bce/doc/source/examples/analysis/distances_and_contacts/contacts_q1q2.ipynb",
+      "file": "mdanalysis.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mdtraj:10",
+      "source_sha256": "6b71dfe7e95f9ef1eafa3bd9205a3cd921ecb0006daa3bd893d140a23eae67df",
+      "start_line": 3188,
+      "end_line": 3800,
+      "url": "https://github.com/mdtraj/mdtraj/blob/432af8f5d89d6cfb4c98226e947f364f7e51ff42/mdtraj/geometry/distance.py",
+      "file": "mdtraj.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

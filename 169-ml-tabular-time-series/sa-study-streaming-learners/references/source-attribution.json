@@ -1,0 +1,63 @@
+{
+  "source_pins": {
+    "river": [
+      {
+        "component": "main",
+        "repository": "https://github.com/online-ml/river.git",
+        "commit": "4768de0579f977315e65cd23ee658534c1d62c26",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": "0.26.1",
+        "declared_versions": {
+          "pyproject.toml": "0.26.1"
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:27.351927+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/pyproject.toml",
+            "component": "main",
+            "sha256": "834115891407eb28c87fcb23870162c607809a060382d029e25328c48612d75a",
+            "git_object_id": "8ac05cfabca7e4ed23e35fd09601d546b018acc5",
+            "retrieved_at": "2026-11-06T20:27:27.943043+00:00",
+            "original": "originals/river/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "river": [
+      {
+        "path": "CITATION.bib",
+        "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/CITATION.bib",
+        "component": "main",
+        "sha256": "db4f3aed5f077a9018f7ad6924f49e95290d94d08502a0093255f704c134d011",
+        "git_object_id": "bb94fafcc2f78c734df228afde6c56f012e28c0d",
+        "retrieved_at": "2026-11-06T20:27:27.931452+00:00",
+        "original": "originals/river/main/CITATION.bib"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/online-ml/river/blob/4768de0579f977315e65cd23ee658534c1d62c26/LICENSE",
+        "component": "main",
+        "sha256": "e87f2c8f1ba611702af10cba745e6ceb773d32310135ed55aa2722c55dd0d077",
+        "git_object_id": "c3a351f973d0b1b38eadc6ae72917bfc5ce24f8e",
+        "retrieved_at": "2026-11-06T20:27:27.937145+00:00",
+        "original": "originals/river/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "river:2",
+    "river:3",
+    "river:4",
+    "river:7",
+    "river:8",
+    "river:9"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

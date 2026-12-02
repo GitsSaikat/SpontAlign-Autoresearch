@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model probability with NumPyro"
+  short_description: "Fit and challenge probabilistic models with NumPyro and JAX"
+  default_prompt: "Use $sa-model-probability-numpyro to fit and challenge probabilistic models with NumPyro and JAX; select retained definitions, test a tiny case and record the scientific evidence."

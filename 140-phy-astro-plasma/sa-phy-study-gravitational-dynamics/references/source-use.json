@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-study-gravitational-dynamics",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rebound:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/rebound.txt",
+      "source_sha256": "fe15232873b4c99d72e0b2d64ac02f6eb2b8f7daf0a6927405783856c5cdc061",
+      "start_line": 6088,
+      "end_line": 6194,
+      "source_label": "docs/make_integrators.py",
+      "excerpt_sha256": "fb9f5c4e3865774a12ecafc69e93ceb6f1fe8d028b80a686522b442ad8165d4c"
+    },
+    {
+      "source_id": "rebound:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/rebound.txt",
+      "source_sha256": "fe15232873b4c99d72e0b2d64ac02f6eb2b8f7daf0a6927405783856c5cdc061",
+      "start_line": 1466,
+      "end_line": 1551,
+      "source_label": "examples/custom_integrator/problem.c",
+      "excerpt_sha256": "961343f310e1929d4de82b030cc7b0e416af941d01e652cab20a2d2b90ff4fe4"
+    },
+    {
+      "source_id": "scipy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 7262,
+      "end_line": 7314,
+      "source_label": "scipy/integrate/_ivp/tests/test_rk.py",
+      "excerpt_sha256": "8811de55bf7f82f4977e26ed67e6313f9cd06391433a11a2b0ee727ac1f34e4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/scipy.txt",
+      "source_sha256": "169d5576ed863e9dd80b73a24e2f36a81f3dcf510d131d2b4871b639b6c1177b",
+      "start_line": 300,
+      "end_line": 2539,
+      "source_label": "doc/source/tutorial/signal.rst",
+      "excerpt_sha256": "7a19f8baecfcc3e328a8a6c3dbe76dc38bb53a644f5b6ab702050bd6e3781052",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

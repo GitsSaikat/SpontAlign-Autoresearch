@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate SQL dialect transfers"
+  short_description: "Validate SQL dialect transfers"
+  default_prompt: "Use $sa-de-validate-sql-dialect-transfers to translate SQL while preserving null time type and aggregation semantics."

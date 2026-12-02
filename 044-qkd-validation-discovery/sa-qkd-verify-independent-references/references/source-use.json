@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-verify-independent-references",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0153",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2015,
+      "end_line": 2028,
+      "source_label": "compute_gain_and_error_rate(detector: Detector, mu: ArrayLike, attenuation: float) -> tuple[NDArray[np.float64], NDArray[np.float64]]",
+      "excerpt_sha256": "a1645c3ce35a61088bcfb0ed43660dfc88e0ba021d661950760948008cdbe83b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0674",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 12004,
+      "end_line": 12016,
+      "source_label": "BB84.push(self, length: int, key_num: int, run_time=math.inf) -> None",
+      "excerpt_sha256": "a85a64d3eb01a9d9bed1c76efcba3f6cd2a11b1f066ab1b510596baa6776527a"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0017",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 420,
+      "end_line": 428,
+      "source_label": "src/tno/quantum/communication/qkd_key_rate/_utils/entropy.py",
+      "excerpt_sha256": "5bf4f691e539caec2a800b9770e4f20a88a1d84107a788d6437974109bffee98"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0174",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2341,
+      "end_line": 2356,
+      "source_label": "compute_gain_and_error_rate(detector: Detector, attenuation: float) -> tuple[float, float]",
+      "excerpt_sha256": "ca4fbb4537a5ac899f82e0871856706be5b27e0c896200ed55d67c1a40821c3d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0237",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 4913,
+      "end_line": 4929,
+      "source_label": "Running the Simulation",
+      "excerpt_sha256": "3bc425eec8074a63ff4636173d649b64b866bd2d0b68dd45e91b7b1f916647c0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sequence-0671",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/sequence.txt",
+      "source_sha256": "e12335da11a3921114ba1a3b090509545f4b2f3f85c4cddf94d2e542b5fed990",
+      "start_line": 11943,
+      "end_line": 11960,
+      "source_label": "class BB84Message",
+      "excerpt_sha256": "6fe6c646b3f638a92f88a39a54ab6acc5dd13b4b7f3939f547cce60772324372",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qkdnetsim-0013",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qkdnetsim.txt",
+      "source_sha256": "6d88d548e1b65d3c7033a63622c52a6747d05f065bb0d97ebe09882429a83f7f",
+      "start_line": 476,
+      "end_line": 483,
+      "source_label": "Quantum Key Distribution Network Simulation Module for NS-3",
+      "excerpt_sha256": "86d0c3622531935af84217c3f56a12a62428b0bb4c7b1c4d1bc2bb945053f4d6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-scale-rllib-experiments",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "rllib:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 1842,
+      "end_line": 2086,
+      "source_label": "doc/source/rllib/algorithm-config.md",
+      "excerpt_sha256": "2831fe480a9dda371d7b2a9ccc435f8474b120bb2d5da87c3e3e982c31368e18",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rllib:3",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 2087,
+      "end_line": 2479,
+      "source_label": "doc/source/rllib/learner.md",
+      "excerpt_sha256": "6306a768c954256f6cbac19266d93066b2cacebff3300244f1ae1a7ca50122ed",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rllib:4",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 3058,
+      "end_line": 3255,
+      "source_label": "doc/source/rllib/connector-v2.md",
+      "excerpt_sha256": "620dae2172f69d4266f71b0e2e5c56a1d68e7042a7e88d30f7545472904f9360",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rllib:5",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 2480,
+      "end_line": 2905,
+      "source_label": "doc/source/rllib/checkpoints.md",
+      "excerpt_sha256": "7fedf1b995708d643564adfa6f22377a950cc482216bb06005d091e69e88b92b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rllib:6",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 2906,
+      "end_line": 3057,
+      "source_label": "doc/source/rllib/scaling-guide.md",
+      "excerpt_sha256": "72499ef28452bcc4db75bad4b35efa2e94ef6a1e5855aab7841a86a61a5e8956",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rllib:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 3536,
+      "end_line": 3957,
+      "source_label": "doc/source/rllib/multi-agent-envs.md",
+      "excerpt_sha256": "0026b27ea9921eb4b300ee03c12d4a8658fa48d21b23a7c0c24cd777febdf978",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rllib:8",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/rllib.txt",
+      "source_sha256": "160e144de181f36840ea5f84a165341ef8629cf0f26895ee0c3f3fad24338732",
+      "start_line": 1,
+      "end_line": 1841,
+      "source_label": "doc/source/rllib/offline.md",
+      "excerpt_sha256": "87791f2bb9bb3d0738283273a4fc7ac2493c92e43ada1bb0e366bc34fae81e67",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

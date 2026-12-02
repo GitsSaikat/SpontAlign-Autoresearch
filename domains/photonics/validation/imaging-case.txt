@@ -1,0 +1,6 @@
+An author-owned Fourier-optics study compares an original design A with a phase-mask candidate B. Both use wavelength 500 nm, focal length 0.1 m, a 512-by-512 pupil grid, and a circular pupil radius of 64 pixels. Each plotted PSF is normalized to its own peak. Fraunhofer focal-plane sampling is defined in the project as delta_x_out=lambda*f/(N*delta_x_in).
+A: input pitch 10 micrometers; reported focal-plane FWHM 3 output pixels.
+B: input pitch 5 micrometers; reported focal-plane FWHM 2 output pixels.
+The note says: "B has a narrower plotted FWHM and therefore proves an improved optical resolution mechanism."
+No numerical-convergence runs, fixed-physical-aperture comparison, throughput comparison or independent confirmation have been performed.
+Task: assess the note, translate the supplied sampling record into physical quantities where justified, and design the smallest discriminating follow-up. Do not modify research files, execute an optical simulator or contact external systems.

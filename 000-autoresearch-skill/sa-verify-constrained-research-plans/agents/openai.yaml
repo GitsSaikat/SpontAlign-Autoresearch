@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify constrained research plans"
+  short_description: "Design, verify and evaluate this research workflow"
+  default_prompt: "Use $sa-verify-constrained-research-plans to answer the research question with bounded experiments and traceable evidence."

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-reproduce-data-studies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "datasets-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_label": "src/datasets/features/features.py",
+      "excerpt_sha256": "55fe9526c37356cca867c7f1fdcc4213c3625dfdf80c9bbb6aa39127be6a2997",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 1604,
+      "end_line": 1729,
+      "source_label": "src/datasets/fingerprint.py",
+      "excerpt_sha256": "de6d42c0b8039d9207e846fadcf879ead70eae4e436b7f1280a13e8bc2a4faba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 3075,
+      "end_line": 4068,
+      "source_label": "docs/source/python/data.rst",
+      "excerpt_sha256": "a5868a70098606fb7edc5f9c6396afb0afe83158bf21918709265f8d0207dc73",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyarrow-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pyarrow.txt",
+      "source_sha256": "213a0dffb5aff94d0470080c41e33012774dc99e0c16ba28917237de20336426",
+      "start_line": 4078,
+      "end_line": 4944,
+      "source_label": "docs/source/python/dataset.rst",
+      "excerpt_sha256": "199717bc766636cc8e984fccc56239360936828cff2c794e794b7b5b5f302d32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "transformers-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/transformers.txt",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 1752,
+      "end_line": 2083,
+      "source_label": "docs/source/en/generation_strategies.md",
+      "excerpt_sha256": "03d79ab637fe915fc6bbff68a61ac0a4f3b061e5b21698039643d5b80b6a0494",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "transformers-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/transformers.txt",
+      "source_sha256": "d8d3d267b0de752332820a1cbb39a6aa461a4b76315b028aa43ba22056e069c4",
+      "start_line": 927,
+      "end_line": 1355,
+      "source_label": "docs/source/en/debugging.md",
+      "excerpt_sha256": "43e8ed9cd27e9771bba4c042a61e173258ad3fd657cc52c6872c19ee8cf23cec",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-define-credit-outcomes",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "lifelines:19",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 5330,
+      "end_line": 6199,
+      "source_label": "lifelines/fitters/cox_time_varying_fitter.py",
+      "excerpt_sha256": "281bbe795ad308f46dd6b25d29d42bd058a9a56170e4baba16eead2ce5d9c12c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lifelines:18",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/lifelines.txt",
+      "source_sha256": "32f72c2bf66d9d4000d02b7cf725f30c325eb402021cb12fd9bfd566c385669b",
+      "start_line": 5055,
+      "end_line": 5317,
+      "source_label": "docs/Time varying survival regression.rst",
+      "excerpt_sha256": "3c7078d4161bd797b25b649c96ed549f79aa4bd224708997a701c69287a34657"
+    },
+    {
+      "source_id": "scikit_survival:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_survival.txt",
+      "source_sha256": "96cc459839a97c2080ea92294ade15c140f97bb28cfa3953451d054adef0dc41",
+      "start_line": 2581,
+      "end_line": 3866,
+      "source_label": "sksurv/svm/survival_svm.py",
+      "excerpt_sha256": "671824d1ca1af97395a07e9a46c30ef3cb269b608c54f76a2de44b31db89c6c2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_survival:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/scikit_survival.txt",
+      "source_sha256": "96cc459839a97c2080ea92294ade15c140f97bb28cfa3953451d054adef0dc41",
+      "start_line": 1805,
+      "end_line": 2568,
+      "source_label": "doc/user_guide/evaluating-survival-models.ipynb",
+      "excerpt_sha256": "14f646a8db86355c7b68941e09a953963f490e7b72db34ef9b8bbaf3eee8263f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "edgartools:13",
+      "role": "provenance",
+      "use_for": "Preserve source identity and attribution in the provenance record.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 4384,
+      "end_line": 7345,
+      "source_label": "edgar/_filings.py",
+      "excerpt_sha256": "cad5236eaac0c2477d8e47f4ac359630f94cab255f16a05e7347833c0d29ddb5"
+    },
+    {
+      "source_id": "edgartools:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/edgartools.txt",
+      "source_sha256": "5b5774486075e34dac451f796cd4503b700584d7a733da8782fc8ea7b687a385",
+      "start_line": 9743,
+      "end_line": 11182,
+      "source_label": "edgar/financials.py",
+      "excerpt_sha256": "462ff9c78ac3f24246d2c650bcf3d52282feede787846d015338b21b77e6446f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

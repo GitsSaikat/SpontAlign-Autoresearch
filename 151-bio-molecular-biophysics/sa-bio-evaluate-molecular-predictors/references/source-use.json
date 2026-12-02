@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-evaluate-molecular-predictors",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "deepchem:16",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/deepchem.txt",
+      "source_sha256": "d63b481c66ae5be458a79c26036ea28b21616388573fcc1926eeb4b290099839",
+      "start_line": 2340,
+      "end_line": 2371,
+      "source_label": "examples/splitters/scaffold_split.py",
+      "excerpt_sha256": "22ae54c9d8b4bd53c42b5db6a309b3c69886d53bdd3dc4aac49cd4d01647bd52"
+    },
+    {
+      "source_id": "deepchem:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/deepchem.txt",
+      "source_sha256": "d63b481c66ae5be458a79c26036ea28b21616388573fcc1926eeb4b290099839",
+      "start_line": 2405,
+      "end_line": 2437,
+      "source_label": "examples/datasets/scaffold_split_print.py",
+      "excerpt_sha256": "030f158209e9269f27cd9da6783554e460d701063a645300349e98e50bfc4473"
+    },
+    {
+      "source_id": "rdkit:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/rdkit.txt",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 4301,
+      "end_line": 8508,
+      "source_label": "Docs/Book/GettingStartedInPython.rst",
+      "excerpt_sha256": "8cd4bcefac7b0d4a0bfa5d1ca13d321297acedf4f29bb2c2de89c309c32faa4c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdkit:3",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/rdkit.txt",
+      "source_sha256": "627336774e8a13fff2edb35a14029dc9225651829e9160d0307116e0dd089d0e",
+      "start_line": 45,
+      "end_line": 3166,
+      "source_label": "Docs/Book/RDKit_Book.rst",
+      "excerpt_sha256": "1b46099eca9f5a48346bbffe0b37fa7278404ff248331cff781a1ac0f321a2c6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scipy:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 2769,
+      "end_line": 2808,
+      "source_label": "doc/source/tutorial/stats/hypothesis_tests.rst",
+      "excerpt_sha256": "c07fba80cfda3ccbd0205f243431613f2d1e3a1f538e9104fb313729304bec9d"
+    },
+    {
+      "source_id": "scipy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scipy.txt",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "source_label": "doc/source/tutorial/stats/probability_distributions.rst",
+      "excerpt_sha256": "e0ddce80965cb19ffcad9c86a9f0706f4910b0f2447be85df55a6064a448792f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

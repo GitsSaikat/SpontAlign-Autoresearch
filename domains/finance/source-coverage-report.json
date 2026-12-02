@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "collections": 46,
+  "collections_with_sources": 43,
+  "native_files": 1294,
+  "source_sections": 1304,
+  "coverage_notes": [
+    "SEC EDGAR, FRED/ALFRED and NGFS: no source successfully collected.",
+    "Basel and OFR: landing pages only, not complete detailed methods.",
+    "EBA: landing page plus credit-servicer-register and MiCA links; stress-test methodology coverage is not established.",
+    "ORE and other collections include reported missing includes/directives; inspect task-specific completeness.",
+    "PDF text extraction is unverified; inspect original pages when equations/tables matter.",
+    "Git pins identify immutable commits, not necessarily releases; verify installed APIs.",
+    "Original examples were collected, not executed.",
+    "Upstream licenses remain attached; authored MIT terms do not relicense sources."
+  ],
+  "source_statuses": [
+    {
+      "file": "actuar.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 23,
+      "requested_topics": [
+        "distribution",
+        "heavy",
+        "aggregate",
+        "compound",
+        "credibility",
+        "ruin",
+        "risk",
+        "simul"
+      ]
+    },
+    {
+      "file": "arch.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 39,
+      "requested_topics": [
+        "volatil",
+        "distribution",
+        "forecast",
+        "simulation",
+        "bootstrap",
+        "unitroot|unit.root",
+        "coint",
+        "covariance",
+        "multiple.comparison"
+      ]
+    },
+    {
+      "file": "backtesting_py.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 14,
+      "requested_topics": [
+        "strategy",
+        "signal",
+        "order",
+        "commission",
+        "spread",
+        "margin",
+        "optimiz",
+        "statistic",
+        "quick.start"
+      ]
+    },
+    {
+      "file": "backtrader.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 41,
+      "requested_topics": [
+        "quickstart",
+        "datafeed",
+        "strategy",
+        "order",
+        "broker",
+        "commission",
+        "slippage",
+        "resampl",
+        "replay",
+        "multi",
+        "analyz",
+        "optimiz"
+      ]
+    },
+    {
+      "file": "basel_framework.txt",
+      "coverage_status": "landing_page_only",
+      "source_count": 1,
+      "requested_topics": [
+        "capital|cap",
+        "credit|cre",
+        "market|mar",
+        "counterparty|ccr",
+        "cva",
+        "leverage|lev",
+        "liquidity|lcr|nsfr",
+        "interest.rate|irr",
+        "supervis|srp",
+        "effective"
+      ]
+    },
+    {
+      "file": "bis_statistics.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 22,
+      "requested_topics": [
+        "data",
+        "structure",
+        "bank",
+        "credit",
+        "debt",
+        "derivative",
+        "dimension",
+        "unit",
+        "break",
+        "confidential",
+        "release",
+        "revision"
+      ]
+    },
+    {
+      "file": "chainladder_python.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 22,
+      "requested_topics": [
+        "triangle",
+        "development",
+        "tail",
+        "mack",
+        "bornhuetter",
+        "bootstrap",
+        "diagnos",
+        "actual|expected"
+      ]
+    },
+    {
+      "file": "cvxportfolio.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 53,
+      "requested_topics": [
+        "account",
+        "forecast",
+        "policy|policies",
+        "cost",
+        "leverage",
+        "constraint",
+        "simulator",
+        "benchmark",
+        "backtest"
+      ]
+    },
+    {
+      "file": "cvxpy.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 13,
+      "requested_topics": [
+        "dcp",
+        "quadratic",
+        "conic|cone",
+        "param",
+        "dual",
+        "solver",
+        "infeasib",
+        "portfolio"
+      ]
+    },
+    {
+      "file": "dsge_jl.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 45,
+      "requested_topics": [
+        "model",
+        "observable",
+        "transform",
+        "solve",
+        "filter",
+        "likelihood",
+        "estimat",
+        "forecast",
+        "shock",
+        "policy"
+      ]
+    },
+    {
+      "file": "dynare.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 4,
+      "requested_topics": [
+        "model",
+        "timing",
+        "financial",
+        "steady",
+        "determinacy",
+        "estimation",
+        "shock",
+        "filter",
+        "forecast",
+        "policy",
+        "occasionally.binding"
+      ]
+    },
+    {
+      "file": "eba_stress.txt",
+      "coverage_status": "off_topic_link_selection",
+      "source_count": 3,
+      "requested_topics": [
+        "methodolog",
+        "scenario",
+        "static",
+        "dynamic",
+        "credit",
+        "market",
+        "income",
+        "capital",
+        "template",
+        "faq"
+      ]
+    },
+    {
+      "file": "ecb_stress.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 22,
+      "requested_topics": [
+        "methodolog",
+        "scenario",
+        "scope",
+        "climate",
+        "thematic",
+        "finding",
+        "annex"
+      ]
+    },
+    {
+      "file": "edgartools.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 50,
+      "requested_topics": [
+        "company",
+        "filing",
+        "accession",
+        "date",
+        "amend",
+        "financial",
+        "xbrl",
+        "ownership",
+        "insider",
+        "cache",
+        "error"
+      ]
+    },
+    {
+      "file": "exchange_calendars.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 13,
+      "requested_topics": [
+        "session",
+        "holiday",
+        "early",
+        "break",
+        "time.zone|timezone",
+        "dst",
+        "minute",
+        "boundar",
+        "calendar"
+      ]
+    },
+    {
+      "file": "financepy.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 90,
+      "requested_topics": [
+        "instrument|product",
+        "model",
+        "market",
+        "bond",
+        "equity",
+        "fx",
+        "credit",
+        "curve",
+        "calibrat",
+        "analytic",
+        "tree",
+        "monte.carlo",
+        "greek"
+      ]
+    },
+    {
+      "file": "fred_alfred.txt",
+      "coverage_status": "failed_collection",
+      "source_count": 0,
+      "requested_topics": [
+        "search",
+        "release",
+        "observation",
+        "vintage",
+        "real.time|realtime",
+        "transformation",
+        "aggregation",
+        "version"
+      ]
+    },
+    {
+      "file": "french_data_library.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 22,
+      "requested_topics": [
+        "factor",
+        "portfolio",
+        "breakpoint",
+        "weight",
+        "frequen",
+        "risk.free",
+        "archive",
+        "methodolog",
+        "change|crsp"
+      ]
+    },
+    {
+      "file": "hark.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 53,
+      "requested_topics": [
+        "consum",
+        "income",
+        "borrow",
+        "lifecycle",
+        "portfolio",
+        "distribution",
+        "simulat",
+        "aggregat",
+        "convergence"
+      ]
+    },
+    {
+      "file": "hftbacktest.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 20,
+      "requested_topics": [
+        "order.book",
+        "timestamp",
+        "latency",
+        "queue",
+        "partial",
+        "fee",
+        "replay",
+        "assumption"
+      ]
+    },
+    {
+      "file": "highfrequency.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 14,
+      "requested_topics": [
+        "clean",
+        "match",
+        "realized|rvar",
+        "noise",
+        "jump",
+        "liquidity",
+        "period",
+        "forecast"
+      ]
+    },
+    {
+      "file": "igraph.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 5,
+      "requested_topics": [
+        "construct",
+        "weight",
+        "direct",
+        "centrality",
+        "communit",
+        "component",
+        "convert",
+        "performance"
+      ]
+    },
+    {
+      "file": "lifelines.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 21,
+      "requested_topics": [
+        "censor",
+        "kaplan",
+        "cox",
+        "aft",
+        "time.vary",
+        "entry",
+        "assumption",
+        "diagnos",
+        "predict"
+      ]
+    },
+    {
+      "file": "lightgbm.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 4,
+      "requested_topics": [
+        "objective",
+        "categorical",
+        "missing",
+        "weight",
+        "regular",
+        "monotone",
+        "early.stop",
+        "param",
+        "tun",
+        "probab",
+        "save.model"
+      ]
+    },
+    {
+      "file": "linearmodels.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 36,
+      "requested_topics": [
+        "fama.macbeth",
+        "factor",
+        "gmm",
+        "asset.pricing",
+        "panel",
+        "instrument|iv",
+        "covariance",
+        "align"
+      ]
+    },
+    {
+      "file": "networkx.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 37,
+      "requested_topics": [
+        "directed",
+        "weight",
+        "centrality",
+        "connectivity",
+        "community",
+        "flow",
+        "generator",
+        "attribute",
+        "sparse",
+        "random"
+      ]
+    },
+    {
+      "file": "ngfs_scenarios.txt",
+      "coverage_status": "failed_collection",
+      "source_count": 0,
+      "requested_topics": [
+        "narrative",
+        "model",
+        "physical",
+        "transition",
+        "variable",
+        "unit",
+        "geograph",
+        "sector",
+        "horizon",
+        "uncertainty",
+        "revision|notice|retract",
+        "technical"
+      ]
+    },
+    {
+      "file": "ofr_stress.txt",
+      "coverage_status": "landing_page_only",
+      "source_count": 1,
+      "requested_topics": [
+        "construct",
+        "input",
+        "normaliz",
+        "weight",
+        "geograph",
+        "lag",
+        "histor",
+        "correct",
+        "interpret",
+        "methodolog"
+      ]
+    },
+    {
+      "file": "ore.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 90,
+      "requested_topics": [
+        "trade",
+        "marketdata|market.data",
+        "schema|xsd",
+        "configuration",
+        "curve",
+        "pricing",
+        "scenario",
+        "sensitivity",
+        "exposure",
+        "netting",
+        "collateral",
+        "xva",
+        "stress",
+        "methodology|userguide",
+        "expected|output"
+      ]
+    },
+    {
+      "file": "performanceanalytics.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 34,
+      "requested_topics": [
+        "return",
+        "annual",
+        "sharpe",
+        "sortino",
+        "drawdown",
+        "downside",
+        "var|cvar",
+        "attribution",
+        "rolling",
+        "benchmark",
+        "missing"
+      ]
+    },
+    {
+      "file": "portfolioanalytics.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 29,
+      "requested_topics": [
+        "portfolio",
+        "objective",
+        "constraint",
+        "risk.budget",
+        "optimiz",
+        "rebalanc",
+        "moment",
+        "parallel",
+        "diagnos"
+      ]
+    },
+    {
+      "file": "pyportfolioopt.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 21,
+      "requested_topics": [
+        "expected.return",
+        "risk.model|covariance",
+        "efficient.frontier",
+        "black.litterman",
+        "hierarchical|hrp",
+        "objective",
+        "constraint",
+        "transaction",
+        "discrete.allocation"
+      ]
+    },
+    {
+      "file": "quantlib.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 61,
+      "requested_topics": [
+        "date",
+        "calendar",
+        "daycounter|day.count",
+        "schedule",
+        "cashflow",
+        "discount",
+        "forward",
+        "bootstrap",
+        "bond",
+        "swap",
+        "option",
+        "volatility",
+        "credit",
+        "calibrat",
+        "pricingengine",
+        "greek",
+        "convergence"
+      ]
+    },
+    {
+      "file": "rateslib.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 29,
+      "requested_topics": [
+        "curve",
+        "solver",
+        "dual|automatic",
+        "bond",
+        "swap",
+        "fx",
+        "convention",
+        "cashflow",
+        "pricing",
+        "sensitiv",
+        "serializ",
+        "licen"
+      ]
+    },
+    {
+      "file": "riskfolio_lib.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 27,
+      "requested_topics": [
+        "risk",
+        "portfolio",
+        "budget",
+        "hierarch",
+        "factor",
+        "param",
+        "uncertainty",
+        "constraint",
+        "solver"
+      ]
+    },
+    {
+      "file": "rmgarch.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 22,
+      "requested_topics": [
+        "dcc",
+        "copula",
+        "gogarch",
+        "distribution",
+        "fit",
+        "forecast",
+        "sim",
+        "diagnos"
+      ]
+    },
+    {
+      "file": "rquantlib.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 26,
+      "requested_topics": [
+        "option",
+        "bond",
+        "discount",
+        "calendar",
+        "daycount|day.count",
+        "bermudan",
+        "swap",
+        "affine"
+      ]
+    },
+    {
+      "file": "rugarch.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 27,
+      "requested_topics": [
+        "spec",
+        "mean",
+        "distribution",
+        "fit",
+        "forecast",
+        "roll",
+        "sim",
+        "boot",
+        "diagnos"
+      ]
+    },
+    {
+      "file": "scikit_learn.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 90,
+      "requested_topics": [
+        "logistic",
+        "ensemble",
+        "preprocess",
+        "pipeline",
+        "imput",
+        "imbalance",
+        "calibration",
+        "time.series|timeseries",
+        "group",
+        "metric",
+        "threshold",
+        "inspection"
+      ]
+    },
+    {
+      "file": "scikit_survival.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 9,
+      "requested_topics": [
+        "survival",
+        "censor",
+        "preprocess",
+        "cross.validation",
+        "concordance",
+        "auc",
+        "brier",
+        "calibrat"
+      ]
+    },
+    {
+      "file": "sdmx1.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 11,
+      "requested_topics": [
+        "source|provider",
+        "dataflow",
+        "structure",
+        "dimension",
+        "codelist",
+        "attribute",
+        "flag",
+        "query",
+        "format",
+        "pandas"
+      ]
+    },
+    {
+      "file": "sec_edgar.txt",
+      "coverage_status": "failed_collection",
+      "source_count": 0,
+      "requested_topics": [
+        "submission",
+        "company.facts|companyfacts",
+        "company.concept|companyconcept",
+        "unit",
+        "period",
+        "form",
+        "amend",
+        "bulk",
+        "update",
+        "access|fair"
+      ]
+    },
+    {
+      "file": "skfolio.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 88,
+      "requested_topics": [
+        "expected.return|prior",
+        "covariance",
+        "factor",
+        "uncertainty",
+        "optimization",
+        "preprocessing",
+        "cluster",
+        "pipeline",
+        "cross.validation",
+        "model.selection",
+        "backtest",
+        "stress"
+      ]
+    },
+    {
+      "file": "statsmodels.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 42,
+      "requested_topics": [
+        "regression",
+        "robust|hac",
+        "hypothesis",
+        "state.space|statespace",
+        "arima",
+        "var|vecm",
+        "coint",
+        "diagnos",
+        "forecast"
+      ]
+    },
+    {
+      "file": "vectorbt.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 26,
+      "requested_topics": [
+        "align",
+        "indicator",
+        "signal",
+        "order",
+        "portfolio",
+        "cash",
+        "fee",
+        "slippage",
+        "param",
+        "record",
+        "metric",
+        "seed"
+      ]
+    },
+    {
+      "file": "wrds.txt",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_count": 4,
+      "requested_topics": [
+        "connect",
+        "library|schema",
+        "query|sql",
+        "chunk",
+        "date",
+        "identifier"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-decode-bp-osd",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ldpc-0026",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 643,
+      "end_line": 687,
+      "source_label": "Belief propagation + ordered statistics decoding (BP+OSD)",
+      "excerpt_sha256": "209faaa79c59c57cbf665c9a4a2f7530439387d5ae32c5f76b579214f8e7dd73",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ldpc-0022",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 540,
+      "end_line": 575,
+      "source_label": "Serial or Parallel Schedules",
+      "excerpt_sha256": "feed25585fd98a2ff1dd6b0ea9772d159c1d1b1ef9a815ab58e2a57737294b42"
+    },
+    {
+      "source_id": "ldpc-0048",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/ldpc.txt",
+      "source_sha256": "0a19d85b34ca1bea25abddffe0b4a2bee05417880849f019517e08f2eb3d1206",
+      "start_line": 2718,
+      "end_line": 2799,
+      "source_label": "Sinter Decoders",
+      "excerpt_sha256": "e6e56d9f8b937caa742ba131ab9acd0e39a8445f757442ca21bbf96a4862ff0e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0012",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 203,
+      "end_line": 216,
+      "source_label": "2023",
+      "excerpt_sha256": "9c30e0aa029a5a6f251879b0ab7e0a32d479e870df814501a66c78a783f89069"
+    },
+    {
+      "source_id": "stim-0013",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 217,
+      "end_line": 231,
+      "source_label": "2024",
+      "excerpt_sha256": "5843c573f2e613b455cc039c04fbbc824b9bc6cde9c1799fcdd1d530184d65a5"
+    }
+  ]
+}

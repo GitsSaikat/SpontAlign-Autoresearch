@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-intervene-pyvene",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "README.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "838af44f09000c46d95056f45b5ae7c8b106d4332194831f1cf8f098742eaebe"
+    },
+    {
+      "resource": "api.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e22b63564368c0b32f1fea1cbc7aad3c613f4dd4b119f51f8d94ec7909249acc"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "df505c9b5a64654ca5d29bf537eb2a2b35345209ea7f92be72215d7d4d86c0bf"
+    },
+    {
+      "resource": "tutorials.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "21198cfa1e11e39dce9816814f9cd3a5d8bd7bf344c0075346e01f908a2b82e9"
+    }
+  ]
+}

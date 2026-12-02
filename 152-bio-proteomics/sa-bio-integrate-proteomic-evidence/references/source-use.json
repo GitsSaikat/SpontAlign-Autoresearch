@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-integrate-proteomic-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyopenms:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pyopenms.txt",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1581,
+      "end_line": 1815,
+      "source_label": "docs/source/user_guide/identification_data.rst",
+      "excerpt_sha256": "ea4745f8d00eaf7c16991a5266debee2673498bc6d372d308512cf6bda798a8e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyopenms:5",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pyopenms.txt",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1198,
+      "end_line": 1297,
+      "source_label": "docs/source/user_guide/PSM_to_features.rst",
+      "excerpt_sha256": "36a80bbce8a1afb0fd337fe86ce753630a9d2ff0fa344ade4c1508249160ec7b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "MSstats:8",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/MSstats.txt",
+      "source_sha256": "2f6599c718da4b66244b5e27c42298d92eafc336357897fa228153130837a872",
+      "start_line": 1081,
+      "end_line": 1692,
+      "source_label": "vignettes/MSstatsWorkflow.Rmd",
+      "excerpt_sha256": "268f85e5fd8e28e93be0940552bd4d3c9e570b43aabadc5822019e96bd3251e2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "MSstats:6",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/MSstats.txt",
+      "source_sha256": "2f6599c718da4b66244b5e27c42298d92eafc336357897fa228153130837a872",
+      "start_line": 1693,
+      "end_line": 2123,
+      "source_label": "vignettes/MSstats.Rmd",
+      "excerpt_sha256": "ccab7e87e7a2da282a9cb4c580f91696683bf40585d757cfdf8706f21817d803",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "clusterProfiler:11",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/clusterProfiler.txt",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 121,
+      "end_line": 205,
+      "source_label": "man/GSEA.Rd",
+      "excerpt_sha256": "7f670868e8f374f7a576688584c2ba66188292792fbb4bedeaea0075f8806905",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "clusterProfiler:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/clusterProfiler.txt",
+      "source_sha256": "8213556bcd06cb4fb3572ee9364720b2767fb556d818c68a989152c92d0f49df",
+      "start_line": 325,
+      "end_line": 356,
+      "source_label": "man/enrichPC.Rd",
+      "excerpt_sha256": "f8f51d694cf7b41232f4f07a276edf9fb99e21ef2cb9f8ffed355b248d7ccc52",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

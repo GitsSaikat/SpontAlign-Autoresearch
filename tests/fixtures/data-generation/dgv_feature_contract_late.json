@@ -1,0 +1,57 @@
+{
+  "prediction_at": "2026-01-10T00:00:00Z",
+  "protected_fit_splits": [
+    "validation",
+    "test"
+  ],
+  "sources": [
+    {
+      "name": "past_transactions_asof",
+      "role": "input",
+      "available_at": "2026-01-11T00:00:00Z"
+    },
+    {
+      "name": "support_raw_asof",
+      "role": "input",
+      "available_at": "2026-01-09T21:00:00Z"
+    },
+    {
+      "name": "train_category",
+      "role": "input",
+      "available_at": "2025-12-01T00:00:00Z"
+    },
+    {
+      "name": "matured_train_labels_excluding_inner_fold",
+      "role": "target",
+      "available_at": "2025-12-31T00:00:00Z"
+    }
+  ],
+  "features": [
+    {
+      "name": "history_count",
+      "inputs": [
+        "past_transactions_asof"
+      ],
+      "fit_splits": []
+    },
+    {
+      "name": "text_raw_length",
+      "inputs": [
+        "support_raw_asof"
+      ],
+      "fit_splits": []
+    },
+    {
+      "name": "category_target_mean",
+      "inputs": [
+        "train_category",
+        "matured_train_labels_excluding_inner_fold"
+      ],
+      "fit_splits": [
+        "train_inner_complement"
+      ],
+      "target_encoded": true,
+      "out_of_fold": true
+    }
+  ]
+}

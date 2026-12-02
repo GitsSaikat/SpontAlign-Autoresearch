@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-process-molecular-features",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyopenms:6",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1410,
+      "end_line": 1580,
+      "url": "https://github.com/OpenMS/pyopenms-docs/blob/b04069b7b8e6715cf82365af70478f0e69445f7e/docs/source/user_guide/feature_linking.rst",
+      "file": "pyopenms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyopenms:5",
+      "source_sha256": "6b636d061d4f3f3c30c83cc63db8440b959e0c0252ba3be0ac1ce34c0314bf7e",
+      "start_line": 1198,
+      "end_line": 1297,
+      "url": "https://github.com/OpenMS/pyopenms-docs/blob/b04069b7b8e6715cf82365af70478f0e69445f7e/docs/source/user_guide/PSM_to_features.rst",
+      "file": "pyopenms.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy:6",
+      "source_sha256": "8cca1c24317946e4d2289e7816b93952c914528db8da82901405e6a0fbc559b8",
+      "start_line": 4242,
+      "end_line": 4884,
+      "url": "https://github.com/scipy/scipy/blob/bc998ef961100739e8a107b5ad2598ab9a463a2c/doc/source/tutorial/stats/probability_distributions.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

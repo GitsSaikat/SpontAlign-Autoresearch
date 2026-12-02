@@ -1,0 +1,60 @@
+{
+  "source_pins": {
+    "gnlse_python": {
+      "requested_url": "https://gnlse.readthedocs.io/en/latest/",
+      "resolved_url": "https://gnlse.readthedocs.io/en/latest/",
+      "scope": "https://gnlse.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:52.295020+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    },
+    "pynlo": {
+      "requested_url": "https://pynlo.readthedocs.io/en/latest/",
+      "resolved_url": "https://pynlo.readthedocs.io/en/latest/",
+      "scope": "https://pynlo.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:56.973672+00:00",
+      "reported_versions": [
+        "0.1"
+      ]
+    }
+  },
+  "rights_references": {
+    "gnlse_python": [
+      "https://choosealicense.com/licenses/mit/"
+    ],
+    "pynlo": [
+      "http://choosealicense.com/licenses/gpl-3.0/",
+      "http://www.gnu.org/licenses/",
+      "https://pynlo.readthedocs.io/en/latest/readme_link.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "gnlse_python:2",
+      "url": "https://gnlse.readthedocs.io/en/latest/examples/example_supercontinuum.html",
+      "original_sha256": "95070eae944a3314df5704ff77b0a82bf8fd894760c8713d8fac291e74af12e1"
+    },
+    {
+      "id": "gnlse_python:3",
+      "url": "https://gnlse.readthedocs.io/en/latest/examples/example_soliton.html",
+      "original_sha256": "4bf9efe6b326e47331e1f7ab7454e557d8853319c4c94943fcae2784917f44fd"
+    },
+    {
+      "id": "gnlse_python:4",
+      "url": "https://gnlse.readthedocs.io/en/latest/examples/example_dispersive_wave.html",
+      "original_sha256": "fd534b80673978227c52c248587fe8b66faf966148f72cb27b347a4dc85e8ff6"
+    },
+    {
+      "id": "pynlo:6",
+      "url": "https://pynlo.readthedocs.io/en/latest/example_simple.html",
+      "original_sha256": "591e92d12e455dae6fdcd91872aec66187ce8e31c534c5fff28f8da6cb123b39"
+    }
+  ]
+}

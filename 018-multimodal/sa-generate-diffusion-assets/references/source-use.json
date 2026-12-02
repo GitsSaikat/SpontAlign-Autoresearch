@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-generate-diffusion-assets",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "0b3989a1ee9e3eb623f3e8c81eb8bade6e9cebaaa27c3eb1f819f29e2145a66a"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "31c495edd3199d07af0ab2e599c2e7c389dcd543707218e7927cfeb20af30476"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "7f57e84427c5a66ca9be11ad1b79e4ce6d53cb0f5c303b72c34632de46fa91d6"
+    }
+  ]
+}

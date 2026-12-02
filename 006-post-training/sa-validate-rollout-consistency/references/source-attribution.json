@@ -1,0 +1,102 @@
+{
+  "source_pins": {
+    "gymnasium": [
+      {
+        "component": "main",
+        "repository": "https://github.com/Farama-Foundation/Gymnasium.git",
+        "commit": "c08564bb8edd741ff20430d3b500b2e76966772d",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:07.219513+00:00"
+      }
+    ],
+    "torchrl": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pytorch/rl.git",
+        "commit": "8dfa9c98f182564d9ee1978651335cb4799fe6ff",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:03.763526+00:00"
+      },
+      {
+        "component": "tensordict",
+        "repository": "https://github.com/pytorch/tensordict.git",
+        "commit": "331d77f1c0bf84b7ee499bb4cacb902c924857de",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:20.431799+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "gymnasium": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/CITATION.cff",
+        "component": "main",
+        "sha256": "9587ed7033ddf0e1bb63f935ada2ea271427d219ee9fb7c861e76ca01227eee2",
+        "git_object_id": "ab362c8746e31b1cd281193911b1df397b04955c",
+        "retrieved_at": "2026-11-06T02:18:07.903675+00:00",
+        "original": "originals/gymnasium/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/LICENSE",
+        "component": "main",
+        "sha256": "7dacaa9772e856aee6943b32ef663d3634d91d72ec7bbc74d136943673f91e18",
+        "git_object_id": "ac10bf443756cdc02724943ac09021092ce9e737",
+        "retrieved_at": "2026-11-06T02:18:07.911885+00:00",
+        "original": "originals/gymnasium/main/LICENSE"
+      }
+    ],
+    "torchrl": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/CITATION.cff",
+        "component": "main",
+        "sha256": "2b5622128ff438da6555b7b89309bd31b6791b8d27925133705cec0af544de92",
+        "git_object_id": "a5d98f72e1e901130905e96120e54ff408160019",
+        "retrieved_at": "2026-11-06T02:18:04.648304+00:00",
+        "original": "originals/torchrl/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/LICENSE",
+        "component": "main",
+        "sha256": "c5d8d2e3fc64f88c272ee2050af4d84e5f58f1a5d17a3aa99a47b77466a6fe72",
+        "git_object_id": "426ba7a3fc3dacaa7bed9159c49b5a989654a14a",
+        "retrieved_at": "2026-11-06T02:18:04.651914+00:00",
+        "original": "originals/torchrl/main/LICENSE"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pytorch/tensordict/blob/331d77f1c0bf84b7ee499bb4cacb902c924857de/LICENSE",
+        "component": "tensordict",
+        "sha256": "c5d8d2e3fc64f88c272ee2050af4d84e5f58f1a5d17a3aa99a47b77466a6fe72",
+        "git_object_id": "426ba7a3fc3dacaa7bed9159c49b5a989654a14a",
+        "retrieved_at": "2026-11-06T02:18:21.066388+00:00",
+        "original": "originals/torchrl/tensordict/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

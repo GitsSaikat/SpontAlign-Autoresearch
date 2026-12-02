@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-compare-sequences-and-annotations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "biopython:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 7769,
+      "end_line": 8802,
+      "source_label": "Doc/Tutorial/chapter_seq_objects.rst",
+      "excerpt_sha256": "af0e48d61f5f35e2b037da7d975c6ae1f6af568cdfcc3af5cca09ef41f6fdd4f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biopython:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 2281,
+      "end_line": 3491,
+      "source_label": "Doc/Tutorial/chapter_seq_annot.rst",
+      "excerpt_sha256": "e2164c62b44c9a36bb45f57143cc6f6d79f8fecee548a9b27544d4848e1df9ad",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "Biostrings:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/Biostrings.txt",
+      "source_sha256": "c9608bf2637962c9ef0fb40d0beb235fb67bd075bbc7a229f4ffd0d65ce08623",
+      "start_line": 460,
+      "end_line": 520,
+      "source_label": "vignettes/PairwiseAlignments.Rnw",
+      "excerpt_sha256": "d2b24916522d8c50f3ccc8f2b45a0546a02bd8d5dde8b3af1d8dfb6773e157a2"
+    },
+    {
+      "source_id": "Biostrings:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/Biostrings.txt",
+      "source_sha256": "c9608bf2637962c9ef0fb40d0beb235fb67bd075bbc7a229f4ffd0d65ce08623",
+      "start_line": 2076,
+      "end_line": 2383,
+      "source_label": "vignettes/MultipleAlignments.Rmd",
+      "excerpt_sha256": "d1daae1dc2cbefdc2bea6de64eb2f0b0dcce6454d513ab0d61e2892b536c3891",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_bio:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 365,
+      "end_line": 378,
+      "source_label": "doc/source/sequence.rst",
+      "excerpt_sha256": "e2ef460ad2ce3c53aee973970f1fc69fd10ff2165d610fe259dc539bb945b164"
+    },
+    {
+      "source_id": "scikit_bio:25",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/scikit_bio.txt",
+      "source_sha256": "a58e329bb1c212e5af34e0e81d90d71d1c438eac2a3b788385d2e9913a590a92",
+      "start_line": 5427,
+      "end_line": 6690,
+      "source_label": "skbio/sequence/_grammared_sequence.py",
+      "excerpt_sha256": "5429294bfbfa89d3d24b502d998176ea5be1cf1bbb34e636df88993d54434889",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

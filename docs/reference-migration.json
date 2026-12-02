@@ -1,0 +1,178 @@
+{
+  "missing_seed_references": [
+    {
+      "file": "001-model-architecture/sa-build-mamba/references/seed-guide.md",
+      "target": "references/selective-ssm.md"
+    },
+    {
+      "file": "001-model-architecture/sa-build-mamba/references/seed-guide.md",
+      "target": "references/mamba2-details.md"
+    },
+    {
+      "file": "001-model-architecture/sa-build-mamba/references/seed-guide.md",
+      "target": "references/performance.md"
+    },
+    {
+      "file": "004-mechanistic-interpretability/sa-analyze-sparse-features/references/README.md",
+      "target": "papers.md"
+    },
+    {
+      "file": "004-mechanistic-interpretability/sa-inspect-transformerlens/references/README.md",
+      "target": "papers.md"
+    },
+    {
+      "file": "006-post-training/sa-train-verl/references/seed-guide.md",
+      "target": "references/multi-turn.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-design-constitutional-feedback/references/seed-guide.md",
+      "target": "references/constitution-design.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-design-constitutional-feedback/references/seed-guide.md",
+      "target": "references/rlaif-comparison.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-design-constitutional-feedback/references/seed-guide.md",
+      "target": "references/cot-critique.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-evaluate-llamaguard/references/seed-guide.md",
+      "target": "references/custom-categories.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-evaluate-llamaguard/references/seed-guide.md",
+      "target": "references/benchmarks.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-evaluate-llamaguard/references/seed-guide.md",
+      "target": "references/deployment.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-configure-nemo-rails/references/seed-guide.md",
+      "target": "references/colang-guide.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-configure-nemo-rails/references/seed-guide.md",
+      "target": "references/integrations.md"
+    },
+    {
+      "file": "007-safety-alignment/sa-configure-nemo-rails/references/seed-guide.md",
+      "target": "references/performance.md"
+    },
+    {
+      "file": "008-distributed-training/sa-lead-ray-train/references/seed-guide.md",
+      "target": "references/hyperparameter-tuning.md"
+    },
+    {
+      "file": "008-distributed-training/sa-lead-ray-train/references/seed-guide.md",
+      "target": "references/custom-loops.md"
+    },
+    {
+      "file": "010-optimization/sa-optimize-attention/references/seed-guide.md",
+      "target": "references/algorithm.md"
+    },
+    {
+      "file": "010-optimization/sa-optimize-attention/references/seed-guide.md",
+      "target": "references/advanced-features.md"
+    }
+  ],
+  "cross_skill_links_replaced_with_public_names": [
+    {
+      "file": "006-post-training/sa-train-miles/references/seed-guide.md",
+      "target": "../slime/references/api-reference.md",
+      "skill": "sa-train-slime"
+    },
+    {
+      "file": "006-post-training/sa-train-miles/references/seed-guide.md",
+      "target": "../slime/references/api-reference.md",
+      "skill": "sa-train-slime"
+    },
+    {
+      "file": "006-post-training/sa-train-miles/references/api-reference.md",
+      "target": "../../slime/references/api-reference.md",
+      "skill": "sa-train-slime"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/seed-guide.md",
+      "target": "../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/templates/README.md",
+      "target": "../../systems-paper-writing/templates/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/templates/README.md",
+      "target": "../../systems-paper-writing/templates/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/templates/README.md",
+      "target": "../../systems-paper-writing/templates/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/templates/README.md",
+      "target": "../../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/reviewer-guidelines.md",
+      "target": "../../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/sources.md",
+      "target": "../../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/sources.md",
+      "target": "../../systems-paper-writing/references/systems-conferences.md",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/checklists.md",
+      "target": "../../systems-paper-writing/",
+      "skill": "sa-write-systems-manuscripts"
+    },
+    {
+      "file": "020-ml-paper-writing/sa-write-evidence-manuscripts/references/checklists.md",
+      "target": "../../systems-paper-writing/templates/",
+      "skill": "sa-write-systems-manuscripts"
+    }
+  ],
+  "fenced_code_blocks_preserved": 6860
+}

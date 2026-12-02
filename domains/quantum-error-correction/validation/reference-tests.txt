@@ -1,0 +1,13 @@
+test_anticommuting_generators_rejected (test_qec_reference.QecReferenceTests.test_anticommuting_generators_rejected) ... ok
+test_bit_flip_noise_uses_z_checks (test_qec_reference.QecReferenceTests.test_bit_flip_noise_uses_z_checks) ... ok
+test_exact_steane_distance_and_single_errors (test_qec_reference.QecReferenceTests.test_exact_steane_distance_and_single_errors) ... ok
+test_gf2_rank_differs_from_real_rank (test_qec_reference.QecReferenceTests.test_gf2_rank_differs_from_real_rank) ... ok
+test_invalid_budget_does_not_create_output (test_qec_reference.QecReferenceTests.test_invalid_budget_does_not_create_output) ... ok
+test_noiseless_memory_lifecycle_and_no_overwrite (test_qec_reference.QecReferenceTests.test_noiseless_memory_lifecycle_and_no_overwrite) ... ok
+test_syndrome_zero_is_not_success (test_qec_reference.QecReferenceTests.test_syndrome_zero_is_not_success) ... ok
+test_zero_failure_bound_and_count_validation (test_qec_reference.QecReferenceTests.test_zero_failure_bound_and_count_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.346s
+
+OK

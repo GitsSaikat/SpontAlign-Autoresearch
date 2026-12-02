@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-generate-research-ideas",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "biopython:28",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 7769,
+      "end_line": 8802,
+      "source_label": "Doc/Tutorial/chapter_seq_objects.rst",
+      "excerpt_sha256": "6a1eeed37221195da2b0c78ce02ab8a195b05d4614ab71a9674fbe8f815c0e95",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "biopython:26",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/biopython.txt",
+      "source_sha256": "4e751234ca0d8c38430cc04a51ea8d660651249b255cca4755f3ddfb0290bc1a",
+      "start_line": 2281,
+      "end_line": 3491,
+      "source_label": "Doc/Tutorial/chapter_seq_annot.rst",
+      "excerpt_sha256": "4143949306f47fa71d585d3af07d4871e301805139e2c93110998e3379fa4e26",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pysb:15",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 210,
+      "end_line": 248,
+      "source_label": "doc/examples/mymodel4.py",
+      "excerpt_sha256": "dbce6fecdd334e38dff69ca094d210c17ee67d462ea24028c9fb248d0048c31e"
+    },
+    {
+      "source_id": "pysb:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pysb.txt",
+      "source_sha256": "7dce47c74b0d9bfaf95fe0f1a6d41e56582a7e0b2b0594200fae4f424197a95b",
+      "start_line": 321,
+      "end_line": 376,
+      "source_label": "doc/examples/mymodel5.py",
+      "excerpt_sha256": "bd6843549672aeef1ae17be2a4b3809b59d4b93e61c736f8ab0b3c447c6d2552",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pymc.txt",
+      "source_sha256": "726ea0b3a22a92c2bf84cd2ccb1fb1d6c0622c898f1d7f573fc77587c4726be4",
+      "start_line": 7174,
+      "end_line": 7427,
+      "source_label": "examples/case_studies/hierarchical_partial_pooling.ipynb",
+      "excerpt_sha256": "47b9aa6552ea8e2c83dd69650c9491be547d222410715f04871a1499ae7c0db1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pymc:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/pymc.txt",
+      "source_sha256": "726ea0b3a22a92c2bf84cd2ccb1fb1d6c0622c898f1d7f573fc77587c4726be4",
+      "start_line": 672,
+      "end_line": 1338,
+      "source_label": "docs/source/learn/core_notebooks/posterior_predictive.ipynb",
+      "excerpt_sha256": "cac91e43d689dafa957a590ed03cc1ced85adae335a8c41b8256440157016da2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

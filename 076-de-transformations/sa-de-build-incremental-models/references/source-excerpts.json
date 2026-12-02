@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "dbt-0002",
+      "file": "dbt.txt",
+      "title": "website/docs/docs/build/incremental-models-overview.md",
+      "url": "https://github.com/dbt-labs/docs.getdbt.com/blob/442ed7f60e646ab1243fc7ed6d6dd73300f17668/website/docs/docs/build/incremental-models-overview.md",
+      "reported_payload_sha256": "c5059bfdc295224d924a4f9885290ebe0147538214d23297507a819b073f1c64",
+      "commit": "442ed7f60e646ab1243fc7ed6d6dd73300f17668",
+      "exported": "2026-11-04T18:11:29.725345+00:00",
+      "start_line": 446,
+      "end_line": 506,
+      "source_sha256": "3ff4cad4bff53c998a2809a3f795e9ccf0b1f7528cc2e986bd9339a64a64a236",
+      "excerpt_start_line": 480,
+      "excerpt_end_line": 506,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dlt-0001",
+      "file": "dlt.txt",
+      "title": "docs/website/docs/examples/incremental_loading.md",
+      "url": "https://github.com/dlt-hub/dlt/blob/ad4ec2d752dde7dea80506b4be2d345e3e3667ad/docs/website/docs/examples/incremental_loading.md",
+      "reported_payload_sha256": "2c4b059da7bc8715204f09019bf1a958f28dc1bc9553c171d9fe642d2caefb54",
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "exported": "2026-11-04T18:11:21.016102+00:00",
+      "start_line": 21,
+      "end_line": 192,
+      "source_sha256": "229c843fff3e2ba80574f32d259e83dec0414ec18b5192c4971fc0d5cd1e2bfd",
+      "excerpt_start_line": 81,
+      "excerpt_end_line": 116,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

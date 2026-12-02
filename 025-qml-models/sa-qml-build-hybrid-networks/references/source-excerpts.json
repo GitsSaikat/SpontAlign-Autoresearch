@@ -1,0 +1,71 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pennylane-0059",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: PyTorch interface",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/torch.rst",
+      "start_line": 1482,
+      "end_line": 1491,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1482,
+      "excerpt_end_line": 1491,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0017",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Declare a QNode with the torch interface",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces.rst",
+      "start_line": 378,
+      "end_line": 391,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 378,
+      "excerpt_end_line": 391,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0066",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1701,
+      "end_line": 1730,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1701,
+      "excerpt_end_line": 1730,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0072",
+      "file": "pennylane.txt",
+      "title": "CODE EXAMPLE: Optax Adam optimization of a QNode",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/interfaces/jax.rst",
+      "start_line": 1866,
+      "end_line": 1901,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 1866,
+      "excerpt_end_line": 1901,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0009",
+      "file": "mitiq.txt",
+      "title": "Changelog \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/changelog.html",
+      "start_line": 6345,
+      "end_line": 8843,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 6457,
+      "excerpt_end_line": 6526,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

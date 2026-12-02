@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-validate-inference-contracts",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "openvino:3",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 829,
+      "end_line": 1070,
+      "source_label": "docs/articles_en/assets/snippets/ov_preprocessing.py",
+      "excerpt_sha256": "ca66334db395ef5c91f789e61928b718357c91db34e0aa8aa26e5958927dd740",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:5",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 2294,
+      "end_line": 2315,
+      "source_label": "docs/articles_en/assets/snippets/dynamic_shape.py",
+      "excerpt_sha256": "d247ae4a785f562f93d638d6d0af222c54da79652866168141f31ee03811ecc6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openvino:2",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/openvino.txt",
+      "source_sha256": "91831a3a63f8717b91706351f82556a2bbcca9768d0b53cf5fa15dac17759c83",
+      "start_line": 6691,
+      "end_line": 6800,
+      "source_label": "src/bindings/python/src/openvino/tools/ovc/convert.pyi",
+      "excerpt_sha256": "8115ba806eefb985ab28a8686d7e90f2b14b436df04a23d36fbb0eb0fafdb5df",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "skill": "sa-provision-lambda",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "advanced-usage.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "276e8dda5667076e23ee51c9882dd0b109c53fc62b29f763a191855747343509"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "4e0ca4b55d7fcc46b7ed7353c74433c38b37cb034146ea878b97da8309d2ff59"
+    },
+    {
+      "resource": "troubleshooting.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "792d1c1981ad537a566f09abe9699abcbc95d9a14f51fcacd396366c6c744fc7"
+    }
+  ]
+}

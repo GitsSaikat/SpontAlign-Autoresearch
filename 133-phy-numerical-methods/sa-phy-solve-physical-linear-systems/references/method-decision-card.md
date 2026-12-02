@@ -1,0 +1,3 @@
+# Scientific decision card: Numerical methods
+
+For A*x=b inspect residual r=b-A*x and conditioning; ||delta x||/||x|| can scale as condition(A)*||r||/||b||. Do not use residual alone as physical accuracy. Refine grid, timestep, domain and solver tolerance separately. For A*v=lambda*B*v verify constraints, B-inner product, residual and mode identity through degeneracy. Check time integration against exact limits and accumulated invariants. For gradients compare scaled finite differences at several steps and account for solver convergence and nonsmooth events. Profile one case before parallel scaling; preserve deterministic reduction and seed policies.

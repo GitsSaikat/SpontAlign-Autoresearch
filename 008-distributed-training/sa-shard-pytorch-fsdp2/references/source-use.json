@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skill": "sa-shard-pytorch-fsdp2",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "pytorch_dcp_async_recipe.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "a8f11c400aec2703e1e87bb7112f76022e0e0e29aa0ae341726851835d3bab66"
+    },
+    {
+      "resource": "pytorch_dcp_overview.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "621969f901f792b995956a43eb94c31cff96ccbebc04c113bb4d6e7f771d7442"
+    },
+    {
+      "resource": "pytorch_dcp_recipe.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "576a76b69379149c0675ee7257ef46b1ac07061537d8100803faeeef45749300"
+    },
+    {
+      "resource": "pytorch_ddp_notes.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "31e90526b4ddf86bf3a9fe5c83b97f5836e3a3d19c1d5910ed30ed46cd4f194d"
+    },
+    {
+      "resource": "pytorch_device_mesh_tutorial.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3ec5502d5634b66e62a4ed532853149b4f380e3304fe22f68982bf1ab074571a"
+    },
+    {
+      "resource": "pytorch_examples_fsdp2.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "1d2f6f9ea2ebf1a1866ecc22b4bb93fac45ef8ae7c5f9624f351e7257eda4b26"
+    },
+    {
+      "resource": "pytorch_fsdp1_api.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ad839391be94ebf87ad6fc01b3d6b6cbed03c322e4ca57abf85ab4cdf62b0b1b"
+    },
+    {
+      "resource": "pytorch_fsdp2_tutorial.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "7d0ddc57352cb7fa1a40c1fc0e0da795ca3f7719d769d775313f57e556aa80bc"
+    },
+    {
+      "resource": "pytorch_fully_shard_api.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "65f79e108aaac2b721a2e4237d5b38147b374d17c7d8a5350e13e86c81d43fd8"
+    },
+    {
+      "resource": "pytorch_tp_tutorial.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "94ca495b608b7cf1d9128ef602e60de08d9a8868f553369840b8dcadc3c44469"
+    },
+    {
+      "resource": "ray_train_fsdp2_example.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ce94c6e6c2815650f5aed6740f03ba3facfc12be229f56e20d2c3929848438d3"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "4a363c34c73b36a48c3f9f621f6f7a6caff57a94295b77eddacfbce0ff447ff9"
+    },
+    {
+      "resource": "torchtitan_fsdp_notes.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "b3725a981bef6a11e26ae393924309e15d378fbe38a17493d366a085a85c7791"
+    }
+  ]
+}

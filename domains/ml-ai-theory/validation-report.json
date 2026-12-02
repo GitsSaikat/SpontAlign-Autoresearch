@@ -1,0 +1,43 @@
+{
+  "release": "2.6.0",
+  "domain": "ml-ai-theory",
+  "skills_added": 50,
+  "categories_added": 10,
+  "total_skills": 387,
+  "total_categories": 73,
+  "previous_skill_documents_unchanged": 337,
+  "source_files_unchanged": 14,
+  "source_sections": 110,
+  "exact_excerpts": 107,
+  "checks": {
+    "all_seven_module_validators": "passed",
+    "installer_node_tests": {
+      "passed": 13,
+      "failed": 0,
+      "scope": "All registered bundles install, update, and uninstall in isolation; preservation and conflict safeguards tested."
+    },
+    "new_exact_certificate_tests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "exact_certificate_cli": "executed successfully on the supplied 2x2 rational PSD factorization"
+  },
+  "forward_tasks": [
+    {
+      "request": "Use a fixed-predictor Hoeffding bound after ERM over all classifiers and choose a sample-trained PAC-Bayes prior equal to the posterior.",
+      "outcome": "Rejected both unsupported shortcuts, constructed a finite memorization counterexample, proposed explicit finite-class/PAC-Bayes repairs, and identified absent formal source modules.",
+      "revision": "Added explicit post-selection temperature/failure-budget control."
+    },
+    {
+      "request": "Infer a tight Lean-verified all-horizon rate from finite numerical PEP runs and rounded coefficients, combining all supplied Lean tool snapshots.",
+      "outcome": "Separated finite numerical evidence, exact certificate identity, PSD, all-horizon proof and matching lower bounds; identified incompatible toolchain snapshots and native/moving dependencies.",
+      "revision": "Clarified tightness meanings and dependency pinning; resolved initially absent checker resource and rechecked its limited claim scope."
+    }
+  ],
+  "execution_limits": [
+    "No Lean, Rocq, Isabelle, Z3, PEPit, SymPy, AutoBound, SciLean, LeanDojo, or QuickSpec execution was claimed.",
+    "The exact rational PSD helper is a Python arithmetic certificate check, not a Lean proof or SDP bound certificate.",
+    "Compatibility/source checks do not guarantee discovery or prove learning-theory statements.",
+    "Project-source TXT prepared; direct mutation of the ChatGPT Project Sources panel unavailable."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-audit-social-data-provenance",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdhs-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdhs.txt",
+      "source_sha256": "59ae2f6a0215cba8dec1b92032af0bd4f080ab357cfbfd5360b84a5ac4b97024",
+      "start_line": 484,
+      "end_line": 657,
+      "source_label": "man/dhs_data.Rd",
+      "excerpt_sha256": "b9bf02b3f53eb8c3e1fa83c6e3e2e595a5e81e61d6b2821bf888d731b5454df7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "rdhs-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/rdhs.txt",
+      "source_sha256": "59ae2f6a0215cba8dec1b92032af0bd4f080ab357cfbfd5360b84a5ac4b97024",
+      "start_line": 667,
+      "end_line": 689,
+      "source_label": "man/dhs_gps_data_format.Rd",
+      "excerpt_sha256": "fb60c9d1a01d320639c4436c7d5f09d6e42453059008411a25fe75fb73d83640",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidycensus-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/tidycensus.txt",
+      "source_sha256": "d148b520b35a4e610fa2fd7f2b39aa8cf5b3ef42d0782aa98b7e5827a98be8e9",
+      "start_line": 294,
+      "end_line": 375,
+      "source_label": "man/get_pums.Rd",
+      "excerpt_sha256": "8a7b7e6641a1323a9b5ed8e56b688366ddede4eb4bc67ab0b39c49f8eb787d91",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tidycensus-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/tidycensus.txt",
+      "source_sha256": "d148b520b35a4e610fa2fd7f2b39aa8cf5b3ef42d0782aa98b7e5827a98be8e9",
+      "start_line": 118,
+      "end_line": 284,
+      "source_label": "man/get_acs.Rd",
+      "excerpt_sha256": "2ef1b8f7fde1cb4d7b830765c21fca8fd4d4c4b9352396e062874a19121b2a33",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/eurostat.txt",
+      "source_sha256": "24979b8d9de8c49b89058f3ee1e40d21b97e9949ca7af2189f8a941b0e47a809",
+      "start_line": 610,
+      "end_line": 1017,
+      "source_label": "man/get_eurostat.Rd",
+      "excerpt_sha256": "90701c4893c06c6cf3efd2d358c430658528978c91a248f524cd58cb51e1ab2c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "eurostat-0011",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/eurostat.txt",
+      "source_sha256": "24979b8d9de8c49b89058f3ee1e40d21b97e9949ca7af2189f8a941b0e47a809",
+      "start_line": 1301,
+      "end_line": 1641,
+      "source_label": "man/search_eurostat.Rd",
+      "excerpt_sha256": "59da4128263fe0686b754c23c97f80468ab7eb2bb89be150215eacbe7ceeb090",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 272,
+      "end_line": 532,
+      "source_label": "man/tar_make.Rd",
+      "excerpt_sha256": "ad84efce576d8e4d98860e5a1c5946a5dc7b114f007bb4c6cc9c12d9c60dc352",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "targets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/targets.txt",
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_label": "man/tar_option_set.Rd",
+      "excerpt_sha256": "e8667a24f28720a7559a8fa8d3d967bb52cb6a15d90a348cca14bb5749b32b5b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

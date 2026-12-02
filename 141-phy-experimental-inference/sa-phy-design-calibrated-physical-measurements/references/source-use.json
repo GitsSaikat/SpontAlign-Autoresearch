@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-design-calibrated-physical-measurements",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyvisa:9",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pyvisa.txt",
+      "source_sha256": "2c84522d74d62d0aabc281aafc59a260d95a2e75dd6cbf19e6bc939704f72943",
+      "start_line": 128,
+      "end_line": 339,
+      "source_label": "docs/source/advanced/backends.rst",
+      "excerpt_sha256": "8686813472a003ce8d46b2e33a7f937ebdc1ff61dbd610543cc764b18fe0b374",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyvisa:14",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pyvisa.txt",
+      "source_sha256": "2c84522d74d62d0aabc281aafc59a260d95a2e75dd6cbf19e6bc939704f72943",
+      "start_line": 340,
+      "end_line": 403,
+      "source_label": "docs/source/substitutions.sub",
+      "excerpt_sha256": "0843b7be2201320ccbf912b70edae586b92c8692a4c63aa58d24db6e00c30189"
+    },
+    {
+      "source_id": "pint:7",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 619,
+      "end_line": 654,
+      "source_label": "docs/ecosystem.rst",
+      "excerpt_sha256": "17007fb137a19c5b05227e9cc59ac89a77e09d609ff8a237adb3fb1084670d5c"
+    },
+    {
+      "source_id": "pint:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "source_label": "docs/user/quantity-to.rst",
+      "excerpt_sha256": "ab38613d09fca7fea4f4066d08f78a067b629cdc0fbfbebebea734cf02be2e10",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:10",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lmfit.txt",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 1350,
+      "end_line": 2768,
+      "source_label": "doc/model.rst",
+      "excerpt_sha256": "3c49aee5564f6227c84c7ea405d8eb8039283b70c449a59efcf7200006e87bca",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lmfit:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/lmfit.txt",
+      "source_sha256": "fb5556d1a0a371e137668a22bdd627f5c4d3b7f64422edcdd8be82acf6d31b23",
+      "start_line": 1124,
+      "end_line": 1349,
+      "source_label": "doc/constraints.rst",
+      "excerpt_sha256": "caf3d24d9e7cc112bc5729559349293e9ca216df8d85f4f2febcc9c85fdc149e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

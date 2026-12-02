@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate rollout consistency"
+  short_description: "Validate rollout consistency"
+  default_prompt: "Use $sa-validate-rollout-consistency to Check training-policy and rollout agreement in online learning."

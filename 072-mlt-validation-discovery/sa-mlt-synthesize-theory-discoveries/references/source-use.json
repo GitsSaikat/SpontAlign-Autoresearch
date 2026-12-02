@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-synthesize-theory-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mathlib-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 4779,
+      "end_line": 5500,
+      "source_label": "Mathlib/Analysis/InnerProductSpace/Projection/Basic.lean",
+      "excerpt_sha256": "a5d370ee3d3214be3bdb36edae32e3e57793ac3922556266e52920126309607c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "formalml-0003",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/formalml.txt",
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "start_line": 80,
+      "end_line": 94,
+      "source_label": "rocq/CertRL/refs.md",
+      "excerpt_sha256": "cddc259d6f0612bb5e2d61db9b33b2eb7dc7509419418a7fb739fa9c2c9f179c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pepit-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/pepit.txt",
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "start_line": 27,
+      "end_line": 734,
+      "source_label": "https://pepit.readthedocs.io/en/latest/notebooks_folder/PEPit_demo.html",
+      "excerpt_sha256": "13d9cacabd362e73288cbacfad7345f0eb21edeb01e2c3d6fc84001dc215bba4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit peptide and protein identification"
+  short_description: "Audit peptide and protein identification"
+  default_prompt: "Use $sa-bio-audit-protein-identification to investigate this biological question. Recover state, derive rival predictions, run a bounded informative study, challenge findings and preserve biological-unit evidence."

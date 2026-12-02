@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-verify-space-time-coordinates",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "astropy:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 3544,
+      "end_line": 3906,
+      "source_label": "docs/coordinates/angles.rst",
+      "excerpt_sha256": "dc250f02b43f1e979d7e007392900495f45511cb9536ae72725a523f3bae7c64",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "astropy:13",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/astropy.txt",
+      "source_sha256": "1ce554ab2ca60086bf4681bebb569919374631b4c67e4af57fd7472e70bed95c",
+      "start_line": 1809,
+      "end_line": 1834,
+      "source_label": "docs/coordinates/example_gallery_index.rst",
+      "excerpt_sha256": "52c84d1592ceb9f6ab791fa46bcbb01bb76e4a42d95ebf0c5d2bc81832e4cc64"
+    },
+    {
+      "source_id": "sunpy:43",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/sunpy.txt",
+      "source_sha256": "c0f563491ded66852a5c26d009b16d6445647ea4ff2cc64be47914bedbf82bbc",
+      "start_line": 843,
+      "end_line": 898,
+      "source_label": "examples/units_and_coordinates/north_offset_frame.py",
+      "excerpt_sha256": "0e2ef70fe01f1d76da7819446b1e7722c9cf67ce6501410b802816c9d8aa0f9b"
+    },
+    {
+      "source_id": "sunpy:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/sunpy.txt",
+      "source_sha256": "c0f563491ded66852a5c26d009b16d6445647ea4ff2cc64be47914bedbf82bbc",
+      "start_line": 4154,
+      "end_line": 4310,
+      "source_label": "docs/tutorial/coordinates.rst",
+      "excerpt_sha256": "e9ff8d1ea161305744b39c457c423668ee6a202281337dc20f3995728c5d9e7d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 49,
+      "end_line": 390,
+      "source_label": "docs/user/quantity-to.rst",
+      "excerpt_sha256": "8b4fa2180c2cf6eda8f84f45d908a08a84f675a9300706c707549efbac1743d8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pint:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/physics/pint.txt",
+      "source_sha256": "8c5ced8bc623097546d4f9b115df3290321bf0c405f76811825fdc3c02e58b3f",
+      "start_line": 391,
+      "end_line": 516,
+      "source_label": "docs/dev/pint-convert.rst",
+      "excerpt_sha256": "9698d9b429a0bf8f1fb59bb2884b41fee7318eb3969de3c8fc222f5f68ee54c7"
+    }
+  ]
+}

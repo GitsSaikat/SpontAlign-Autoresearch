@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-audit-documented-data-operations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "datasets-0005",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/features/features.py",
+      "file": "datasets.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "datasets-0007",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 1739,
+      "end_line": 2052,
+      "url": "https://github.com/huggingface/datasets/blob/efe6ea4f88260b1a5066f28a9c90d82365a29f42/src/datasets/splits.py",
+      "file": "datasets.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nemo_data_designer-0005",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 1037,
+      "end_line": 1299,
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "file": "nemo_data_designer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "nemo_data_designer-0003",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 479,
+      "end_line": 813,
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/docs/assets/recipes/code_generation/text_to_sql.py",
+      "file": "nemo_data_designer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "evaluate-0004",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 528,
+      "end_line": 854,
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/loading.py",
+      "file": "evaluate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "evaluate-0003",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 331,
+      "end_line": 519,
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/evaluator/base.py",
+      "file": "evaluate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

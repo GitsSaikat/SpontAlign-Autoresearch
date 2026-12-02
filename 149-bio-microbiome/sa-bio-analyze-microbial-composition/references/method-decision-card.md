@@ -1,0 +1,3 @@
+# Scientific decision card: Microbial communities
+
+Preserve locus/primer/orientation, read-retention steps, taxonomy version, blanks, extraction batch and biological sample identity. An amplicon variant need not identify a species or viable organism. Relative abundance p_i = N_i/sum_j N_j changes when other taxa change; it does not identify absolute N_i without external information. Zeros can mean absence or detection failure. Compare prespecified compositional/count assumptions and controls, avoiding rules that remove every rare taxon or every blank-associated taxon. Diversity depends on sampling coverage. A distance/ordination pattern or co-occurrence edge does not establish an ecological mechanism.

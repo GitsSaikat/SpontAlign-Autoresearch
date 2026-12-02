@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-design-chemical-simulations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ase:11",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 884,
+      "end_line": 1519,
+      "source_label": "doc/ase/optimize.rst",
+      "excerpt_sha256": "3c999c84065151362df44c1e74199d4babaa7cc845585a94884e34d4a5955ba5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ase:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/ase.txt",
+      "source_sha256": "cb4f7d18de94544741763cb0bd19dc4e41c7c1431c8302eddd382adbccbba90c",
+      "start_line": 1520,
+      "end_line": 1824,
+      "source_label": "doc/ase/neb.rst",
+      "excerpt_sha256": "e340528725e3745bca916c9dd1ea8bd6bcb5a9b8533d457adf45736c3f9bbc78",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openmm:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openmm.txt",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 4,
+      "end_line": 108,
+      "source_label": "docs-source/api-c++/integrators.rst",
+      "excerpt_sha256": "71b1868054b155af8e0832a5c86d18cd2c89f3a878470b848e3a245001cce1c1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "openmm:4",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/openmm.txt",
+      "source_sha256": "983a3119abd3be1b79bffd8473cbc855125abff22bae1c668aa11946f8a8cfab",
+      "start_line": 3095,
+      "end_line": 3301,
+      "source_label": "wrappers/python/openmm/mtsintegrator.py",
+      "excerpt_sha256": "cc077b276a7cd3d3fc72c5c8a12c5df5400e3ac9d9fdde3b0420aa60aeb66225",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gromacs:7",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/gromacs.txt",
+      "source_sha256": "a332684f9da2c3622f12d11652493719b9371ee88252968f76c0a4e34c0a7901",
+      "start_line": 683,
+      "end_line": 726,
+      "source_label": "docs/reference-manual/algorithms/expanded-ensemble.rst",
+      "excerpt_sha256": "7d544f44c17b6fb008a230bb75ba5f311cf15aaadaad42db3092c7ddc6f10d0d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gromacs:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/gromacs.txt",
+      "source_sha256": "a332684f9da2c3622f12d11652493719b9371ee88252968f76c0a4e34c0a7901",
+      "start_line": 727,
+      "end_line": 869,
+      "source_label": "docs/user-guide/force-fields.rst",
+      "excerpt_sha256": "3b9ef61dacb093798d3bff153f2a6320f4d6267751379d9e450ddf5115f5ac1e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lammps:4",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lammps.txt",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 455,
+      "end_line": 983,
+      "source_label": "doc/src/atom_style.rst",
+      "excerpt_sha256": "2bff5073aeb0ff075723a391a8cc1679db22b6c6789d2a63924f27c81309c8a2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lammps:9",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/lammps.txt",
+      "source_sha256": "a29f98d828b8e553e45e8d6fbe78389b780ed7444c8b36064c36dbea412fff28",
+      "start_line": 984,
+      "end_line": 1112,
+      "source_label": "doc/src/Howto_thermostat.rst",
+      "excerpt_sha256": "40cf5d0e195e1b9e9a9338c57f20ceae09642bd97c74157a4674db6c768d8bcc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

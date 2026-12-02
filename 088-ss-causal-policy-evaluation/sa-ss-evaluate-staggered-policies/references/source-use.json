@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-ss-evaluate-staggered-policies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "did-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/did.txt",
+      "source_sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "start_line": 1061,
+      "end_line": 1732,
+      "source_label": "vignettes/did-basics.Rmd",
+      "excerpt_sha256": "52bd9badc96a43a2636b8f693f8565893d13890c51c0688f351fe46a6e555d18",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "did-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/did.txt",
+      "source_sha256": "a7e8634694a0b14187cc8cfe2e6ddfd9158761ffce26e85a2a305f04e8e5f2e7",
+      "start_line": 640,
+      "end_line": 1051,
+      "source_label": "man/att_gt.Rd",
+      "excerpt_sha256": "ad33da9405eae02df0a1096be557e1d3adf42b4f15850cdc2d527b2ece160542",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 1125,
+      "end_line": 1967,
+      "source_label": "man/feols.Rd",
+      "excerpt_sha256": "32263c24e6c0c14d1bb89cd48207c88a4d3f1e7c1cb479504c9210d8fc6f572c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "fixest-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/fixest.txt",
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "start_line": 2430,
+      "end_line": 2640,
+      "source_label": "man/sunab.Rd",
+      "excerpt_sha256": "eecfcf3ea95b5be5a4ebde45b7a8d729d626a3e7dfcd7de1ad539439da8aa8d3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/HonestDiD.txt",
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "start_line": 321,
+      "end_line": 535,
+      "source_label": "man/createSensitivityResults_relativeMagnitudes.Rd",
+      "excerpt_sha256": "b78f22e455699816e3ff7eb179dff99629cbcc460486de195489580389d1c17b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ai-social-science/HonestDiD.txt",
+      "source_sha256": "47039e0e1358170a64c2b691ae471af215799b5266aff1a3ebe69105ed1800cf",
+      "start_line": 217,
+      "end_line": 311,
+      "source_label": "man/createSensitivityResults.Rd",
+      "excerpt_sha256": "6ce05dd2005f06c368cea10c3683447992cc13e3a98621da58358d6659da665f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

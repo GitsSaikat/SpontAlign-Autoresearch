@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-accelerate-array-computations",
+  "definitions": [
+    {
+      "source_id": "cupy:21",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 1,
+      "end_line": 257,
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/docs/source/user_guide/memory.rst",
+      "file": "cupy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cupy:24",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 779,
+      "end_line": 821,
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/examples/stream/cupy_event.py",
+      "file": "cupy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cupy:29",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 822,
+      "end_line": 850,
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/examples/stream/cupy_kernel.py",
+      "file": "cupy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cupy:33",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 721,
+      "end_line": 778,
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/examples/stream/map_reduce.py",
+      "file": "cupy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cupy:30",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 1113,
+      "end_line": 1173,
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/examples/stream/cupy_memcpy.py",
+      "file": "cupy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cupy:19",
+      "source_sha256": "8c240598d2b124b37e34446f78e8915cf497fffdb311cf7833ffeee5c1a93883",
+      "start_line": 13489,
+      "end_line": 13524,
+      "url": "https://github.com/cupy/cupy/blob/6efc0a44886930ac21ebf1ee78019fe812557307/cupy/_binary/elementwise.py",
+      "file": "cupy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

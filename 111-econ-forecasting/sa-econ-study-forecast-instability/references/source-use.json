@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-study-forecast-instability",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "arch-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/arch.txt",
+      "source_sha256": "f204f27fd423686e4246a3f80e838f64f50d924ff3df38553c2824b49c4f2fb2",
+      "start_line": 468,
+      "end_line": 494,
+      "source_label": "multiple-comparisons.rst",
+      "excerpt_sha256": "c118e09221ee2f81015c796b38710824b3e4c72610069e44cd6732f987afab87"
+    },
+    {
+      "source_id": "arch-0013",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/arch.txt",
+      "source_sha256": "f204f27fd423686e4246a3f80e838f64f50d924ff3df38553c2824b49c4f2fb2",
+      "start_line": 1181,
+      "end_line": 1418,
+      "source_label": "multiple-comparison_examples.ipynb",
+      "excerpt_sha256": "17f133e368d0b0ac07b8038d409ac78980bb7c32707e402b715ce24f68d308aa",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsforecast-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsforecast.txt",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 1611,
+      "end_line": 1909,
+      "source_label": "MultipleSeasonalities.ipynb",
+      "excerpt_sha256": "28eb9fa53ab176db9e90d7f33cab29c72ed000b27f00ccfefa0c14a16c5de484",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsforecast-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/statsforecast.txt",
+      "source_sha256": "e258a8f20bf92ea2c8047b27ef1933f9513511ebd0db6166fe7797f70e3fe8ca",
+      "start_line": 694,
+      "end_line": 1368,
+      "source_label": "models.html.md",
+      "excerpt_sha256": "57b3b43c58124c1c36e219753ba8f89cf569c312a7f4dc764e760cfd779d89a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "feasts-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/feasts.txt",
+      "source_sha256": "15eecf090d6adcd63986250440d5e28ccc4df93c9b965ff7892783f46e6bf8c6",
+      "start_line": 407,
+      "end_line": 495,
+      "source_label": "man/STL.Rd",
+      "excerpt_sha256": "3647179dccc2aa48c2ad1dcf2cf932ffdf9de96bc73351a5a7476e6ecb2df470",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "feasts-0002",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/feasts.txt",
+      "source_sha256": "15eecf090d6adcd63986250440d5e28ccc4df93c9b965ff7892783f46e6bf8c6",
+      "start_line": 78,
+      "end_line": 280,
+      "source_label": "README.md",
+      "excerpt_sha256": "700f8278c49cc0b01baf5aec06ba5da0b15b166d4c5e1599c15652e76336c76e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

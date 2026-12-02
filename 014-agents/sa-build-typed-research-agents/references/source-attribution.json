@@ -1,0 +1,75 @@
+{
+  "source_pins": {
+    "pydantic_ai": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pydantic/pydantic-ai.git",
+        "commit": "dddd205cf0cf0f1f785090d2acd4bfad0071ebe9",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null,
+          "pydantic_ai_slim/pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:26:01.008994+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/pyproject.toml",
+            "component": "main",
+            "sha256": "4ecbc83a8191645e30d416374c9d6da00505424967d13721f578786c0c5610a4",
+            "git_object_id": "fa0dedf37bc39e3e88f849baf8fc6f163392a176",
+            "retrieved_at": "2026-11-06T20:26:01.841032+00:00",
+            "original": "originals/pydantic_ai/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          },
+          "pydantic_ai_slim/pyproject.toml": {
+            "path": "pydantic_ai_slim/pyproject.toml",
+            "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/pydantic_ai_slim/pyproject.toml",
+            "component": "main",
+            "sha256": "088a866124e587181724c89035c60c76f9a739b50897d8b2b1268ea528579813",
+            "git_object_id": "93c40fc5bb3979d0900fa2ac5555e462afb01820",
+            "retrieved_at": "2026-11-06T20:26:01.891922+00:00",
+            "original": "originals/pydantic_ai/main/pydantic_ai_slim/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "pydantic_ai": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/CITATION.cff",
+        "component": "main",
+        "sha256": "ba02e88f0348abd40bd091d08b7ffba093b8b15bd0751acd225ccaa1dd906267",
+        "git_object_id": "0b96b14fb974ee58eda3f7b515893097bbc33210",
+        "retrieved_at": "2026-11-06T20:26:01.795692+00:00",
+        "original": "originals/pydantic_ai/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/dddd205cf0cf0f1f785090d2acd4bfad0071ebe9/LICENSE",
+        "component": "main",
+        "sha256": "bc0e89738f36944c8106e1947c3d69631f9c33b8f1bcb60ec4f89d677d2dfcf4",
+        "git_object_id": "1bf1f55e6d1736b499ded961ec6b94bfebb17aec",
+        "retrieved_at": "2026-11-06T20:26:01.817998+00:00",
+        "original": "originals/pydantic_ai/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "pydantic_ai:1",
+    "pydantic_ai:4",
+    "pydantic_ai:7",
+    "pydantic_ai:8",
+    "pydantic_ai:13",
+    "pydantic_ai:26",
+    "pydantic_ai:39"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

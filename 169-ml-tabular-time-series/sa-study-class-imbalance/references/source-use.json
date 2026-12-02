@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-study-class-imbalance",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "imbalanced_learn:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 66,
+      "end_line": 409,
+      "source_label": "doc/over_sampling.rst",
+      "excerpt_sha256": "e2d56c925958195e104c1a4da0f916f16a7286fbea28353146d91453db417459",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "imbalanced_learn:4",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 410,
+      "end_line": 939,
+      "source_label": "doc/under_sampling.rst",
+      "excerpt_sha256": "629298ab4523a6ce25d7ee295377999bae29c3a8cd2b125dbc119b94e727f8f4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "imbalanced_learn:12",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 1,
+      "end_line": 65,
+      "source_label": "doc/combine.rst",
+      "excerpt_sha256": "f25457b0ce8888b62766c95771aad557eb3b6e31740ba6fcf90440d2fc4791ac",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "imbalanced_learn:14",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 940,
+      "end_line": 1071,
+      "source_label": "doc/ensemble.rst",
+      "excerpt_sha256": "dba1bcd86fd6acf2b2083f256ce21f78b179a75cf419b83238982e55b179873d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "imbalanced_learn:20",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 4870,
+      "end_line": 6336,
+      "source_label": "imblearn/pipeline.py",
+      "excerpt_sha256": "fad555df7e7da97cd751aa119499ad6eccc2d4c20ccb23ff8c02a7a5834f5eb1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "imbalanced_learn:33",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 1264,
+      "end_line": 1347,
+      "source_label": "examples/pipeline/plot_pipeline_classification.py",
+      "excerpt_sha256": "75229075fd891f8bb2c74d8b2b9deb0194773566e161375a06aac0f2bd138631",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "imbalanced_learn:21",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/imbalanced_learn.txt",
+      "source_sha256": "649abbcef308e5226c84e2028a27ac85971831d1a2d21f210c0201df151cff25",
+      "start_line": 1103,
+      "end_line": 1263,
+      "source_label": "doc/metrics.rst",
+      "excerpt_sha256": "695c91fa457d3ad65abe6ab78df84fb6fbbd872c3ace7ae84617baa1bf4999f4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

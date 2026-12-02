@@ -1,0 +1,3 @@
+# Scientific decision card: Quantum chemistry
+
+Match observable and chemical state before comparing methods. Inspect electronic occupations, spin and state continuity; SCF convergence is not a ground-state proof. Separate basis/ECP, correlation/functional, grid, solvent and geometry errors. Keep electronic energies apart from zero-point/thermal/solvation/standard-state terms. Soft modes require numerical and physical interpretation. One imaginary frequency must correspond to the intended reaction coordinate and appropriate connectivity before a transition-state assignment. Track excited states by character, not sorted energies alone. Semiempirical parameter coverage and reference comparisons constrain screening claims.

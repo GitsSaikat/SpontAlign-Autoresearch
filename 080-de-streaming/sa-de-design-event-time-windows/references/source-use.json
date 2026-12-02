@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-event-time-windows",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "beam-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/beam.txt",
+      "source_sha256": "b9cc4367b49248a7d717d7c9c5bf8d4a8d81a92dbd006ee6ffac572b7724bc1a",
+      "start_line": 21,
+      "end_line": 8959,
+      "source_label": "website/www/site/content/en/documentation/programming-guide.md",
+      "excerpt_sha256": "3bd524685526061c901dfbb2eb334b83446b0ab8553192fa1a223287ecbd07ac",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyspark-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pyspark.txt",
+      "source_sha256": "405c3b3539effd8aedf24eb91fae97eb258663886809dda161a375cbc9f8b3de",
+      "start_line": 2706,
+      "end_line": 6306,
+      "source_label": "docs/streaming/apis-on-dataframes-and-datasets.md",
+      "excerpt_sha256": "57e7d11b7c602b457f7bd20ca4b53cd21ad1bd61ccac570501c09973f95f2f5f",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

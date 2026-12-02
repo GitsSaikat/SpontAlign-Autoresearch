@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pepit-0008",
+      "file": "pepit.txt",
+      "title": "PEPit/examples/monotone_inclusions_variational_inequalities/proximal_point.py",
+      "url": "https://github.com/PerformanceEstimation/PEPit/blob/5a061a1b2dbe450b6bac42e2442942748f3b1f32/PEPit/examples/monotone_inclusions_variational_inequalities/proximal_point.py",
+      "fetched": "2026-11-04T17:14:55.046235+00:00",
+      "version_or_commit": "5a061a1b2dbe450b6bac42e2442942748f3b1f32",
+      "reported_payload_sha256": "95f861af37ae812c2ab30d205e165c9dca259402b33a1de1447a49efcd6ccfbc",
+      "start_line": 3135,
+      "end_line": 3261,
+      "source_sha256": "2ba6d2744f1603b470c6eca2c5407e09054292f5ab0ec8473626eae4ba3b0fab",
+      "excerpt_start_line": 3208,
+      "excerpt_end_line": 3243,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mathlib-0005",
+      "file": "mathlib.txt",
+      "title": "Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Analysis/Calculus/FDeriv/Basic.lean",
+      "fetched": "2026-11-04T17:14:33.732213+00:00",
+      "version_or_commit": "a84939a26903163e1b98ee002bc94e9563e75c12",
+      "reported_payload_sha256": "caada192c72a83d606c2e722b5c7f996f94244554dc9dfdcdb323f9661a6733a",
+      "start_line": 1420,
+      "end_line": 2403,
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "excerpt_start_line": 1420,
+      "excerpt_end_line": 1455,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

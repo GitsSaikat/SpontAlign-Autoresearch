@@ -1,0 +1,3 @@
+# Scientific decision card: Electromagnetics
+
+Specify constitutive laws, geometry, units, source bandwidth/polarization and boundary conditions. Check power balance including absorption, reflection, transmission, source work and leakage. Refine mesh/time/domain/PML separately; late-time transients can mimic resonances. Normalize scattering to a matched reference with the same monitor conventions. Track photonic modes and sample the relevant Brillouin region: a directional gap is not a complete gap. For supplied band tables, preserve the solver normalization and reciprocal-space sampling; use documented mode operations for mode-level calculations. Challenge an optimized structure under perturbations and an independent solver.

@@ -1,0 +1,85 @@
+{
+  "source_pins": {
+    "mmdetection": [
+      {
+        "component": "main",
+        "repository": "https://github.com/open-mmlab/mmdetection.git",
+        "commit": "cfd5d3a985b0249de009b67d04f37263e11cdf3d",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {},
+        "pinned_at": "2026-11-06T02:17:26.686490+00:00"
+      },
+      {
+        "component": "mmengine",
+        "repository": "https://github.com/open-mmlab/mmengine.git",
+        "commit": "f8a8b1b3b3051175a8babe5df9c753a981919087",
+        "requested_ref": "HEAD",
+        "exact_tags": [
+          "v0.11.0rc3"
+        ],
+        "snapshot_class": "tagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {},
+        "pinned_at": "2026-11-06T02:17:53.164765+00:00"
+      },
+      {
+        "component": "mmcv",
+        "repository": "https://github.com/open-mmlab/mmcv.git",
+        "commit": "d2111bda571f3b3eb53954af6f9cff25f34e626f",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {},
+        "pinned_at": "2026-11-06T02:18:04.828449+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "mmdetection": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/open-mmlab/mmdetection/blob/cfd5d3a985b0249de009b67d04f37263e11cdf3d/CITATION.cff",
+        "component": "main",
+        "sha256": "925ca8453f8ce1d5b9942822766e5c1e6714c3e515e03ddef75834dfb92cc1e3",
+        "git_object_id": "aac9313724a7db498f279ee094b784d8f8462c63",
+        "retrieved_at": "2026-11-06T02:17:27.454061+00:00",
+        "original": "originals/mmdetection/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/open-mmlab/mmdetection/blob/cfd5d3a985b0249de009b67d04f37263e11cdf3d/LICENSE",
+        "component": "main",
+        "sha256": "874b8b2e6f12306a1ff7812c068a0dbf880418b8ac1f7190382bd6c6da9f23a1",
+        "git_object_id": "1bfc23e48f92245b229cdd57c77e79bc10a1cc27",
+        "retrieved_at": "2026-11-06T02:17:27.457402+00:00",
+        "original": "originals/mmdetection/main/LICENSE"
+      },
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/open-mmlab/mmengine/blob/f8a8b1b3b3051175a8babe5df9c753a981919087/CITATION.cff",
+        "component": "mmengine",
+        "sha256": "c28dce0ed4bff492bac1141b025481516f4d0b61bc236e6bd4b6a05506226b3c",
+        "git_object_id": "9c0b5acd9fe55e0a6cf5a8004d75bfd69e89069b",
+        "retrieved_at": "2026-11-06T02:17:53.859275+00:00",
+        "original": "originals/mmdetection/mmengine/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/open-mmlab/mmengine/blob/f8a8b1b3b3051175a8babe5df9c753a981919087/LICENSE",
+        "component": "mmengine",
+        "sha256": "874b8b2e6f12306a1ff7812c068a0dbf880418b8ac1f7190382bd6c6da9f23a1",
+        "git_object_id": "1bfc23e48f92245b229cdd57c77e79bc10a1cc27",
+        "retrieved_at": "2026-11-06T02:17:53.865637+00:00",
+        "original": "originals/mmdetection/mmengine/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

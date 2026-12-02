@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-study-policy-spillovers",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "spreg-0003",
+      "source_sha256": "45b51e3befb069134c5fb5c1d2e67f39e06fb7ae6f60a2cf84d60d0b8f62f67f",
+      "start_line": 98,
+      "end_line": 221,
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/docs/tutorials.rst",
+      "file": "spreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "spreg-0004",
+      "source_sha256": "45b51e3befb069134c5fb5c1d2e67f39e06fb7ae6f60a2cf84d60d0b8f62f67f",
+      "start_line": 227,
+      "end_line": 560,
+      "url": "https://github.com/pysal/spreg/blob/b1350d4beeba3eec3c7388d2ffc7a71521736196/notebooks/GM_Lag_example.ipynb",
+      "file": "spreg.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "did-0004",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 418,
+      "end_line": 638,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/aggte.Rd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "did-0005",
+      "source_sha256": "7f7d1caf893fc119fb079601c29e2ba80114713208e6076c4d124d081ca1db89",
+      "start_line": 644,
+      "end_line": 1060,
+      "url": "https://cran.r-project.org/src/contrib/did_2.5.1.tar.gz#man/att_gt.Rd",
+      "file": "did.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dowhy-0007",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 779,
+      "end_line": 961,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/dowhy_estimation_methods.ipynb",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dowhy-0008",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 967,
+      "end_line": 1396,
+      "url": "https://github.com/py-why/dowhy/blob/178ecc9c690a02f2801c1f70da2695f5744186cc/docs/source/example_notebooks/dowhy_refuter_notebook.ipynb",
+      "file": "dowhy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

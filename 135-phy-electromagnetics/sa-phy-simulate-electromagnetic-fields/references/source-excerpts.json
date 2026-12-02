@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "execution_status": "collected_not_executed",
+  "excerpts": [
+    {
+      "id": "meep:20",
+      "file": "meep.txt",
+      "source_path": "python/examples/bend-flux.py",
+      "url": "https://github.com/NanoComp/meep/blob/93edc0fb9234952b0e224221cd58f007d362a9c3/python/examples/bend-flux.py",
+      "start_line": 2174,
+      "end_line": 2315,
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "original_file": null,
+      "original_sha256": "1b976439cbdf0695e7f79f7df4299287a08637742100093412fc37c61c414786",
+      "native_original_in_zip": false,
+      "source_component": "main",
+      "pin_reference": "meep/main",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": true,
+        "api_tested": false,
+        "numerically_verified": false,
+        "independently_reproduced": false,
+        "hardware_executed": false
+      },
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 2174,
+      "excerpt_end_line": 2253,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "meep:15",
+      "file": "meep.txt",
+      "source_path": "python/examples/pw-source.py",
+      "url": "https://github.com/NanoComp/meep/blob/93edc0fb9234952b0e224221cd58f007d362a9c3/python/examples/pw-source.py",
+      "start_line": 2101,
+      "end_line": 2173,
+      "source_sha256": "6b0ab9ae7faebfc9bfe9e84146e0cb6a93155d85eb1fb2fd6594b4c9784e0df2",
+      "original_file": null,
+      "original_sha256": "a22e9743fdd4e95a04aea5c02aa6a030c49a8c9a9bfe86219fdd1f80eae7d315",
+      "native_original_in_zip": false,
+      "source_component": "main",
+      "pin_reference": "meep/main",
+      "role": "selected_document",
+      "methodological_coverage": "not_verified",
+      "execution_evidence": {
+        "collected": true,
+        "syntax_checked": true,
+        "api_tested": false,
+        "numerically_verified": false,
+        "independently_reproduced": false,
+        "hardware_executed": false
+      },
+      "support_scope": "selected_method_or_api_context_requires_task_verification",
+      "excerpt_start_line": 2101,
+      "excerpt_end_line": 2173,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

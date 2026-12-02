@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "openlineage-0004",
+      "file": "openlineage.txt",
+      "title": "website/docs/integrations/spark/configuration/transport.md",
+      "url": "https://github.com/OpenLineage/OpenLineage/blob/a5fba2187b4d34bd7b8b792b35eacf9089474486/website/docs/integrations/spark/configuration/transport.md",
+      "reported_payload_sha256": "36973bf551ab182beb222928f8e61e5709c7adcccc39d8da9eaf2833967cc9fe",
+      "commit": "a5fba2187b4d34bd7b8b792b35eacf9089474486",
+      "exported": "2026-11-04T18:11:53.335664+00:00",
+      "start_line": 2750,
+      "end_line": 2759,
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "excerpt_start_line": 2750,
+      "excerpt_end_line": 2759,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "dagster-0001",
+      "file": "dagster.txt",
+      "title": "docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+      "url": "https://github.com/dagster-io/dagster/blob/a0120d20a284b4f133cec75b2477a66ce869b6df/docs/docs/dagster-basics-tutorial/4-asset-checks.md",
+      "reported_payload_sha256": "64bfe0c262333379c9d7975bd84f6e697c373643c58b785bd1f46979d015c0f3",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported": "2026-11-04T18:11:25.907669+00:00",
+      "start_line": 21,
+      "end_line": 73,
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "excerpt_start_line": 21,
+      "excerpt_end_line": 56,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

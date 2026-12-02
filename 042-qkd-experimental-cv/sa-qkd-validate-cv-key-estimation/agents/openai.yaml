@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate CV-QKD key estimators"
+  short_description: "Validate CV-QKD key estimators"
+  default_prompt: "Use $sa-qkd-validate-cv-key-estimation to cross-check QOSST or independent CV key-rate calculations against applicable theory."

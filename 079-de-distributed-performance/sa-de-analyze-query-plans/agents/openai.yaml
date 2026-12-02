@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze query plans and pushdown"
+  short_description: "Analyze query plans and pushdown"
+  default_prompt: "Use $sa-de-analyze-query-plans to identify expensive data operations without changing their scientific semantics."

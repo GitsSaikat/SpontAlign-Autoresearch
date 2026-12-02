@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "skill": "sa-study-control-baselines",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "stable_baselines3:1",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 1922,
+      "end_line": 2129,
+      "source_label": "docs/modules/ppo.md",
+      "excerpt_sha256": "8ca9ce607d2654dc8cd935e58ee02f5f549f135fb7dabd4cc69dfe3b6d8434b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stable_baselines3:2",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 7022,
+      "end_line": 7348,
+      "source_label": "stable_baselines3/ppo/ppo.py",
+      "excerpt_sha256": "e03e8b96fde1fa5fb04b6154a60edd4086f3f2fde310c4b9e4be5ff9746dde89",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stable_baselines3:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 2277,
+      "end_line": 2462,
+      "source_label": "docs/modules/sac.md",
+      "excerpt_sha256": "2cca24d34814c7d2ed7a45ebe8034e0084dbfccba479fbe6a8a78c612378dc2c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stable_baselines3:8",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 5368,
+      "end_line": 5711,
+      "source_label": "stable_baselines3/sac/sac.py",
+      "excerpt_sha256": "1f6e4bffa6d97f4d42f53ab51148d47c20abe33e555fbde0802a24bf39dab5a5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stable_baselines3:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 1230,
+      "end_line": 1556,
+      "source_label": "docs/guide/vec_envs.md",
+      "excerpt_sha256": "da019202e2bd7e0b414bc9fad5ed4e031bc03eacb10e4fd7455f097bf337e114",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stable_baselines3:20",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 11340,
+      "end_line": 11680,
+      "source_label": "stable_baselines3/common/vec_env/vec_normalize.py",
+      "excerpt_sha256": "80054643ddd033010073fdc7af1a4fb5a6ecef866c8c32bcc407224ba675cb99",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stable_baselines3:27",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/stable_baselines3.txt",
+      "source_sha256": "0581b1bd3cf0ae28eea6f13ae837ffc2ddf7b8cceaa504aad889dceb6a0403d9",
+      "start_line": 10993,
+      "end_line": 11144,
+      "source_label": "stable_baselines3/common/evaluation.py",
+      "excerpt_sha256": "2e3be61a4edb606bebc275fb6d6310544d8e5e2df8c292bbff237ac25fe65428",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

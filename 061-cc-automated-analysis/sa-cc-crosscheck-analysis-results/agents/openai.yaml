@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-check analyzer bounds and certificates"
+  short_description: "Cross-check analyzer bounds and certificates"
+  default_prompt: "Use $sa-cc-crosscheck-analysis-results to investigate agreement or disagreement between automatic analyses and independent arguments."

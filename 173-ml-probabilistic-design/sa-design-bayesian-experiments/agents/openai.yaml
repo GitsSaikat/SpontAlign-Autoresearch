@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Bayesian experiments"
+  short_description: "Select informative feasible experiments with BoTorch"
+  default_prompt: "Use $sa-design-bayesian-experiments to select informative feasible experiments with BoTorch; select retained definitions, test a tiny case and record the scientific evidence."

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-communicate-policy-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "41551f7c9b78fbe011ce0304d58f2c038b173eb331f5a5c2faff660be4cfc8cc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1688,
+      "end_line": 2364,
+      "source_label": "man/predictions.Rd",
+      "excerpt_sha256": "c1a594193776de7c130325769129b312b46bc2c00c0fc6a9cfb0a16f29856f53",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 96,
+      "end_line": 981,
+      "source_label": "calculator.md",
+      "excerpt_sha256": "8d4ae19b24464eeb239eb8c7f1494fcae2add6ce6419305da3cb98051ecd3128",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tax_calculator-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/tax_calculator.txt",
+      "source_sha256": "60e4d4ea2117e693177e934ec87f2e290f0a221e9b76584efc15bd8ac4994c75",
+      "start_line": 1382,
+      "end_line": 1658,
+      "source_label": "Differences_Explained.md",
+      "excerpt_sha256": "187cad2a353a2ddedfea5378678856daf3095ec326bcc054f32a3c3933215a19",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 883,
+      "end_line": 1047,
+      "source_label": "man/robustness_value.Rd",
+      "excerpt_sha256": "72939d053f87da45eddaf3d5f70840494e0ed25c0a6b7a76cc3f61ea84d8f37b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 1251,
+      "end_line": 1607,
+      "source_label": "vignettes/sensemakr.Rmd",
+      "excerpt_sha256": "70ab9594a279159e4e4c046d2cb583785b8599cc8efbe5b5a19f7372c730d382",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

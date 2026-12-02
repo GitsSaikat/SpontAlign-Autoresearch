@@ -1,0 +1,41 @@
+{
+  "source_pins": {
+    "aotools": {
+      "requested_url": "https://aotools.readthedocs.io/en/latest/",
+      "resolved_url": "https://aotools.readthedocs.io/en/latest/",
+      "scope": "https://aotools.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:08:30.127224+00:00",
+      "reported_versions": [
+        "latest"
+      ]
+    }
+  },
+  "rights_references": {
+    "aotools": []
+  },
+  "selected_sources": [
+    {
+      "id": "aotools:5",
+      "url": "https://aotools.readthedocs.io/en/latest/_modules/aotools/turbulence/phasescreen.html",
+      "original_sha256": "92f3b2a7ddf630b7a6547ffbae3a82803f57b5c0dfdbb035ddff40666efc803d"
+    },
+    {
+      "id": "aotools:6",
+      "url": "https://aotools.readthedocs.io/en/latest/_modules/aotools/turbulence/infinitephasescreen.html",
+      "original_sha256": "600f164a210a625b6ac3011dccb016b9336c03287aa5b729be4a541c3b43eb8f"
+    },
+    {
+      "id": "aotools:4",
+      "url": "https://aotools.readthedocs.io/en/latest/fft.html",
+      "original_sha256": "337bb128b80c72df967deec8c00095fa63ffc507cc8a427bb8fe02a74d0b6a98"
+    },
+    {
+      "id": "aotools:7",
+      "url": "https://aotools.readthedocs.io/en/latest/_modules/aotools/functions/zernike.html",
+      "original_sha256": "6ed70be687c96afc00b75438d0f60d2b006dd374b0b4b30fb09b1aa5243ba6aa"
+    }
+  ]
+}

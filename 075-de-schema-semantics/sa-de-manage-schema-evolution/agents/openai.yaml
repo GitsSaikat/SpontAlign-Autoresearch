@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage schema evolution"
+  short_description: "Manage schema evolution research workflow"
+  default_prompt: "Use $sa-de-manage-schema-evolution to change dataset structure without silently breaking consumers or scientific definitions."

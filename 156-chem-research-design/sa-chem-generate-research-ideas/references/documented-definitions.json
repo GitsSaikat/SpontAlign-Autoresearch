@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-generate-research-ideas",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyscf:34",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 607,
+      "end_line": 1076,
+      "url": "https://github.com/pyscf/pyscf.github.io/blob/005f13fd29318a2bb432882fce09fc52e5acfe7f/source/user/scf.rst",
+      "file": "pyscf.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyscf:49",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1737,
+      "end_line": 2453,
+      "url": "https://github.com/pyscf/pyscf.github.io/blob/005f13fd29318a2bb432882fce09fc52e5acfe7f/source/user/gto.rst",
+      "file": "pyscf.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cantera:23",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2553,
+      "end_line": 2671,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/samples/python/kinetics/extract_submechanism.py",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "cantera:27",
+      "source_sha256": "aa7fe23bf99d37bf3e30051b37bc6e32843018933c2acb9b50b6c931c1da1cd1",
+      "start_line": 2672,
+      "end_line": 2805,
+      "url": "https://github.com/Cantera/cantera/blob/25c1ab1c397e2991c77560b1ad5154919a12c733/samples/python/kinetics/mechanism_reduction.py",
+      "file": "cantera.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "botorch:4",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 3526,
+      "end_line": 4251,
+      "url": "https://github.com/pytorch/botorch/blob/6a8d09d9197b70dcda2544df6bb14b02213f56d6/tutorials/custom_model/custom_model.ipynb",
+      "file": "botorch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "botorch:3",
+      "source_sha256": "d11d8486b8d1ac410878163370fd08134e3b04301e75a78bf55d23d6f7b9f269",
+      "start_line": 487,
+      "end_line": 682,
+      "url": "https://github.com/pytorch/botorch/blob/6a8d09d9197b70dcda2544df6bb14b02213f56d6/docs/models.md",
+      "file": "botorch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

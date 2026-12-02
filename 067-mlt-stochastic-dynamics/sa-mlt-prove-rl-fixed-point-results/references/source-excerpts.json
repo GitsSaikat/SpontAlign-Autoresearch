@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "formalml-0004",
+      "file": "formalml.txt",
+      "title": "rocq/CertRL/README.md",
+      "url": "https://github.com/IBM/FormalML/blob/8ee433dc802fca35f6bceb6dacb69d3c1315e886/rocq/CertRL/README.md",
+      "fetched": "2026-11-04T17:14:58.473488+00:00",
+      "version_or_commit": "8ee433dc802fca35f6bceb6dacb69d3c1315e886",
+      "reported_payload_sha256": "933ccc12225430d4293dba6c389b834933e716fed70f3246fe00ee16f79e452a",
+      "start_line": 102,
+      "end_line": 128,
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "excerpt_start_line": 108,
+      "excerpt_end_line": 128,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mathlib-0026",
+      "file": "mathlib.txt",
+      "title": "Mathlib/Tactic/FunProp.lean",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Tactic/FunProp.lean",
+      "fetched": "2026-11-04T17:14:41.800602+00:00",
+      "version_or_commit": "a84939a26903163e1b98ee002bc94e9563e75c12",
+      "reported_payload_sha256": "8913738bcf16901e2de78c0e393fcb7dd55089dbde70faf866be4b34d337d30a",
+      "start_line": 18788,
+      "end_line": 19146,
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "excerpt_start_line": 18834,
+      "excerpt_end_line": 18869,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

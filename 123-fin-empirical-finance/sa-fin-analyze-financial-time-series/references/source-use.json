@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-analyze-financial-time-series",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "statsmodels:22",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 4991,
+      "end_line": 5597,
+      "source_label": "examples/python/statespace_sarimax_faq.py",
+      "excerpt_sha256": "6f894f958c070b74a193303882edbac5625be8530b4bb048f62f87017b68b66b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "statsmodels:23",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/statsmodels.txt",
+      "source_sha256": "a43240001efc7dd4831d70172ed0ca12a301dbbb3d0288f3e043005cdbf7f5bc",
+      "start_line": 5610,
+      "end_line": 6056,
+      "source_label": "examples/python/statespace_sarimax_pymc.py",
+      "excerpt_sha256": "f1e106627844081c349e890db9a31195ca810cd91a939f752e3bfd45f9bfaa83",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:29",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 14707,
+      "end_line": 14901,
+      "source_label": "examples/unitroot_cointegration_examples.ipynb",
+      "excerpt_sha256": "3ca326d318e7242394ebeeb2614821609baae28c8fb9d19f52295f62fafaf489",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "arch:30",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/arch.txt",
+      "source_sha256": "1c485d63f4b6ed75a3e1cd1aeeecc2af232ecbd8e8d81072169adce4dc6a28f1",
+      "start_line": 14914,
+      "end_line": 16378,
+      "source_label": "arch/unitroot/cointegration.py",
+      "excerpt_sha256": "5b1e9e49ec40334d361ca048e9cb27b67c67b88894462192d75d42edee34ee8a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

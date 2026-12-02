@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill": "sa-index-faiss",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "index_types.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "2a77ddd9ae4cb469a7221275688e31934d72c793b1c687499545e196e66b0d73"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "70f9538bd84f1b1c6b513cc713ad03f9b68653a3567ebf9fdd75bf5ed9bb9782"
+    }
+  ]
+}

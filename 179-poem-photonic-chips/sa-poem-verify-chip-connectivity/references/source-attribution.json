@@ -1,0 +1,64 @@
+{
+  "source_pins": {
+    "gdsfactory": {
+      "requested_url": "https://gdsfactory.github.io/gdsfactory/",
+      "resolved_url": "https://gdsfactory.github.io/gdsfactory/",
+      "scope": "https://gdsfactory.github.io/gdsfactory/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.003788+00:00",
+      "reported_versions": []
+    },
+    "klayout_python_api": {
+      "requested_url": "https://www.klayout.de/doc/",
+      "resolved_url": "https://www.klayout.de/doc/",
+      "scope": "https://www.klayout.de/doc/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:59.146256+00:00",
+      "reported_versions": []
+    },
+    "siepic_tools": {
+      "repository": "SiEPIC/SiEPIC-Tools",
+      "commit": "2fe876ae8748289b48db628aece3a6bd759de059",
+      "requested_ref": "HEAD",
+      "release_tag": null,
+      "snapshot": "commit_pinned; release status unverified",
+      "retrieved_at": "2026-11-07T02:07:57.875197+00:00"
+    }
+  },
+  "rights_references": {
+    "gdsfactory": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gdsfactory"
+    ],
+    "klayout_python_api": [],
+    "siepic_tools": [
+      "https://github.com/SiEPIC/SiEPIC-Tools/blob/2fe876ae8748289b48db628aece3a6bd759de059/LICENSE.md"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "gdsfactory:2",
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/01_references/",
+      "original_sha256": "be33dc5439e6a5bdd72e930fa8f662dd24d0dce2f3a20bc50a36ceee289fe6f6"
+    },
+    {
+      "id": "gdsfactory:3",
+      "url": "https://gdsfactory.github.io/gdsfactory/api_routing/",
+      "original_sha256": "dfa656a3e5d542f5e63ec38093484e6cd3ccf379f7fdd4146c7154a7e082ef97"
+    },
+    {
+      "id": "klayout_python_api:7",
+      "url": "https://www.klayout.de/doc/about/drc_ref_netter.html",
+      "original_sha256": "cb64038c1f98e08efa9a1410bbbbdd2fb5ac53449eed0fadf22c0c9999d416dd"
+    },
+    {
+      "id": "siepic_tools:1",
+      "url": "https://github.com/SiEPIC/SiEPIC-Tools/blob/2fe876ae8748289b48db628aece3a6bd759de059/Examples/GSiP/RingModTransceiver/GSiP_Transceiver_Tutorial.md",
+      "original_sha256": "e3e731980b9fd9cfa045cb6f2ba883c229568d96f3bacd0e39cb0ffea9461245"
+    }
+  ]
+}

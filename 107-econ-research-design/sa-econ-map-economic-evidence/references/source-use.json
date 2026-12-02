@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-map-economic-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dowhy-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 1717,
+      "end_line": 1991,
+      "source_label": "sensitivity_analysis_testing.ipynb",
+      "excerpt_sha256": "7e5306c3c82edcb3e4e9db8ba0aca17f08437555b5859e52c791a7c16e802584",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0009",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 1402,
+      "end_line": 1603,
+      "source_label": "identifying_effects_using_id_algorithm.ipynb",
+      "excerpt_sha256": "618da5bd635586e8cc418e296b88783c5e92be207df7ecff7e1b2fb483b7e45c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 1251,
+      "end_line": 1607,
+      "source_label": "vignettes/sensemakr.Rmd",
+      "excerpt_sha256": "c843a300201eefff2a5e0eb6ee0e686ce08bd341b1b9e0e6bbec87e83ddcfd49",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 1053,
+      "end_line": 1245,
+      "source_label": "man/sensemakr.Rd",
+      "excerpt_sha256": "b4f6eb03bd7fa74dee84725a3f27178623565d04fae1d192219d725ba2db8bba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 263,
+      "end_line": 1053,
+      "source_label": "man/comparisons.Rd",
+      "excerpt_sha256": "4233acb69bb04015f8cdfa359c03ddf5f0755c1adb8985750cdefb38f5f6b458",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "marginaleffects-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/marginaleffects.txt",
+      "source_sha256": "ade186224568d5f1903cb4d336434bf335dc4efcc214756ff0e9c7dee73bdd0f",
+      "start_line": 1688,
+      "end_line": 2364,
+      "source_label": "man/predictions.Rd",
+      "excerpt_sha256": "e3161312443bffe5c399ad902f727c65f092da0765b95d46d0e2ceef5140fadc",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

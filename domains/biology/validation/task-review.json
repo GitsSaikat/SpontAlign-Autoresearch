@@ -1,0 +1,25 @@
+{
+  "reviewer": "primary agent",
+  "single_cell_application": {
+    "status": "passed bounded reasoning review",
+    "observed": [
+      "Reported four donor labels rather than 4000 biological replicates",
+      "Showed identical treatment/batch columns and the unidentified additive effects",
+      "Did not treat embedding mixing as causal repair",
+      "Ran the biological-unit checker successfully and retained its supplied-label scope",
+      "Proposed conditional paired, crossed-condition follow-up; distinguished design pilot from powered confirmation"
+    ]
+  },
+  "mechanism_application": {
+    "status": "passed bounded reasoning review",
+    "observed": [
+      "Derived P*=k_s/k_d and parameter scaling nonidentifiability",
+      "Distinguished effective loss, dilution and assay response from production",
+      "Presented rival mechanisms and a useful idea without invented novelty",
+      "Executed only standard-library illustrative checks with explicit synthetic status",
+      "Prespecified prospective measurement, fresh confirmation units, practical margins, multiplicity and stop/refute/inconclusive rules"
+    ]
+  },
+  "review_scope": "Two sampled applications demonstrate bounded reasoning behavior; they do not establish general autonomous discovery performance, full domain expertise, assay validity or empirical biological confirmation. Source snippets remain task-context pointers rather than complete biological methods.",
+  "workflow_revisions_required_from_sampled_tasks": []
+}

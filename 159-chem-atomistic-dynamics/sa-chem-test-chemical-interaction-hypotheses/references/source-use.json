@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-test-chemical-interaction-hypotheses",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 42,
+      "end_line": 58,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+      "excerpt_sha256": "5eaf2f92bcf53ac8e2d20ce50914ec3aae45c0ed167ed0e9e4bbfe540adef709"
+    },
+    {
+      "source_id": "rdkit:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 59,
+      "end_line": 75,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdChemReactions.rst",
+      "excerpt_sha256": "0ce919425e1b6b859ab6c57fe2c563ba78853b0d4fd15e07cb3493cea5aee6eb"
+    },
+    {
+      "source_id": "mdanalysis:38",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdanalysis.txt",
+      "source_sha256": "227ee622db11f6387640fa2c31e6e19cd40ce35ad3cce33a16a9e635f20eba5d",
+      "start_line": 4364,
+      "end_line": 4520,
+      "source_label": "doc/source/examples/analysis/distances_and_contacts/contacts_within_cutoff.ipynb",
+      "excerpt_sha256": "767ea3e7b49bfdf45c88d252261a82f4fbea6e81dba4a66756905988fd54eb32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdanalysis:35",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdanalysis.txt",
+      "source_sha256": "227ee622db11f6387640fa2c31e6e19cd40ce35ad3cce33a16a9e635f20eba5d",
+      "start_line": 4521,
+      "end_line": 4686,
+      "source_label": "doc/source/examples/analysis/distances_and_contacts/contacts_custom.ipynb",
+      "excerpt_sha256": "3cd6503e94717ed7953614983949e4c77d1bf3cf1f8d12a75bb97c9a00c9f509",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdtraj.txt",
+      "source_sha256": "3f4879bc48a861010102b893ede1bbd934bc8b07639572d0f0e24ca679519bd8",
+      "start_line": 3646,
+      "end_line": 4257,
+      "source_label": "mdtraj/geometry/distance.py",
+      "excerpt_sha256": "8770fa8b54d0a4c8f6d1ad805881b15d1c30131cdd7514d0d96d3fe6399f0936",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mdtraj:3",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/mdtraj.txt",
+      "source_sha256": "3f4879bc48a861010102b893ede1bbd934bc8b07639572d0f0e24ca679519bd8",
+      "start_line": 515,
+      "end_line": 888,
+      "source_label": "docs/hdf5_format.rst",
+      "excerpt_sha256": "3f8751650f1105ea6148cdd269f531d995579030f69d9e929d24e681db635128",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

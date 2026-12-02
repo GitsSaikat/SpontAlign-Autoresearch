@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-simulate-dependence-and-clusters",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "simstudy-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 607,
+      "end_line": 1125,
+      "source_label": "vignettes/simstudy.Rmd",
+      "excerpt_sha256": "7f81f39cd96f36ebc15564662611656a8ec80122a8cdc9a97372ebe6ab3af2fc",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "simstudy-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/simstudy.txt",
+      "source_sha256": "a1d1aac274faee23e01d2e74586411141596c5f766635c93546264bc969f6d8f",
+      "start_line": 315,
+      "end_line": 406,
+      "source_label": "man/genCorGen.Rd",
+      "excerpt_sha256": "a1f0d58ad149e0eb57ce8fa44ddf75148a66a04bab5eb4470cfdf6d5df0a57f7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "copulas-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/copulas.txt",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 474,
+      "end_line": 632,
+      "source_label": "copulas/multivariate/vine.py",
+      "excerpt_sha256": "569ebd58b02f8a9ee152fd81bc0e925f01bc5a44dd765dc38e2b3576b9c3d21d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "copulas-0008",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/copulas.txt",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 1220,
+      "end_line": 1378,
+      "source_label": "copulas/visualization.py",
+      "excerpt_sha256": "203905adc4bd46fa8377cb7e0024afaabc0d9592fe6e6b231b040689b2f3aa8e",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

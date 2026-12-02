@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-quantize-superconducting-circuits",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "scqubits-0573",
+      "source_sha256": "f206fc5a22f2a86175a4ba08207f9fb54fa586ff4b1ba6a1761f5c62b80a4420",
+      "start_line": 41076,
+      "end_line": 41096,
+      "url": "https://scqubits.readthedocs.io/en/latest/api-doc/_autosummary/scqubits.core.circuit_utils.truncation_template.html",
+      "title": "scqubits.core.circuit\\_utils.truncation\\_template",
+      "file": "scqubits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0117",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 6760,
+      "end_line": 6770,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.simulations.epr.circular_transmon_single_island.html",
+      "title": "kqcircuits.simulations.epr.circular\\_transmon\\_single\\_island",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyepr-0158",
+      "source_sha256": "bdaa417dbd5c8e4fc497019fef2304fbd7e1dd0b5f90c5ad925e5f7cb4e65817",
+      "start_line": 10481,
+      "end_line": 10494,
+      "url": "https://pyepr-docs.readthedocs.io/en/latest/_tutorial_notebooks/Tutorial%203.%20%20toolbox_circuits.html",
+      "title": "Tutorial 3: Circuit QED Parameters \u2014 Josephson Junctions, Transmons, and Unit Conversions",
+      "file": "pyepr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "kqcircuits-0105",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 6154,
+      "end_line": 6205,
+      "url": "https://iqm-finland.github.io/KQCircuits/api/kqcircuits.qubits.concentric_transmon.html",
+      "title": "kqcircuits.qubits.concentric\\_transmon",
+      "file": "kqcircuits.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "palace-0192",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5511,
+      "end_line": 5630,
+      "url": "https://awslabs.github.io/palace/stable/features/circuit_extraction/",
+      "title": "[Running the Transmon Model with Circuit Synthesis](#Running-the-Transmon-Model-with-Circuit-Synthesis)",
+      "file": "palace.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

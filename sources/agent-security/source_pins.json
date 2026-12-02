@@ -1,0 +1,477 @@
+{
+  "adversarial_robustness_toolbox": [
+    {
+      "component": "main",
+      "repository": "https://github.com/Trusted-AI/adversarial-robustness-toolbox.git",
+      "commit": "3011c66d1c0010de802f77a1b3e20f6bab2faaa6",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:41.594677+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "garak": [
+    {
+      "component": "main",
+      "repository": "https://github.com/NVIDIA/garak.git",
+      "commit": "42badcdef40d569a7ce53db0286e3e6f177a0607",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "0.17.2.pre1",
+      "declared_versions": {
+        "pyproject.toml": "0.17.2.pre1"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:21.475377+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "inspect_ai": [
+    {
+      "component": "main",
+      "repository": "https://github.com/UKGovernmentBEIS/inspect_ai.git",
+      "commit": "3acc0a50e6765f4a857dc72f3c8ab31fba6616ff",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:08.393005+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "langgraph": [
+    {
+      "component": "main",
+      "repository": "https://github.com/langchain-ai/langgraph.git",
+      "commit": "e5e37b5d70dbfd93c7006bd90a658c6179a95946",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "libs/langgraph/pyproject.toml": "1.2.20"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:01.004726+00:00",
+      "package_metadata": {
+        "libs/langgraph/pyproject.toml": {
+          "present": true
+        }
+      }
+    },
+    {
+      "component": "manual",
+      "repository": "https://github.com/langchain-ai/docs.git",
+      "commit": "a9ed1dc928a88f8f7b58ea0886e15970768d44ff",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "0.1.0",
+      "declared_versions": {
+        "package.json": "1.0.0",
+        "pyproject.toml": "0.1.0"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:04.083198+00:00",
+      "package_metadata": {
+        "package.json": {
+          "present": true
+        },
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "lightgbm": [
+    {
+      "component": "main",
+      "repository": "https://github.com/microsoft/LightGBM.git",
+      "commit": "3ee03c26ba8c9e8ddc05fa8687717cae8a7d61d9",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {},
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:21.878040+00:00"
+    }
+  ],
+  "litellm": [
+    {
+      "component": "main",
+      "repository": "https://github.com/BerriAI/litellm.git",
+      "commit": "0057804dca663cb751cf66a2bd08348d88c79af3",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "1.110.0",
+      "declared_versions": {
+        "package.json": null,
+        "pyproject.toml": "1.110.0"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:16.685143+00:00",
+      "package_metadata": {
+        "package.json": {
+          "present": true
+        },
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "mapie": [
+    {
+      "component": "main",
+      "repository": "https://github.com/scikit-learn-contrib/MAPIE.git",
+      "commit": "c073876f271d28a05e4c2b53639293ff3a805203",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:23.402894+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "mcp_python": [
+    {
+      "component": "main",
+      "repository": "https://github.com/modelcontextprotocol/python-sdk.git",
+      "commit": "77001c96f9507be0f4d009b83210a384a5e08bda",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:00.951678+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "ortools": [
+    {
+      "component": "main",
+      "repository": "https://github.com/google/or-tools.git",
+      "commit": "100f66e6242ab8bf8d32feb8f3bf086db66ae2b5",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {},
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:32.715360+00:00"
+    }
+  ],
+  "presidio": [
+    {
+      "component": "main",
+      "repository": "https://github.com/microsoft/presidio.git",
+      "commit": "05b60e1a6805f3b2c0ad6cbe7526ccd226647971",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:53.413961+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "promptfoo": [
+    {
+      "component": "main",
+      "repository": "https://github.com/promptfoo/promptfoo.git",
+      "commit": "53f1dfc44d2c112b71a36884e91d38e90bfb4801",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "0.125.1",
+      "declared_versions": {
+        "package.json": "0.125.1"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:25.640572+00:00",
+      "package_metadata": {
+        "package.json": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "pydantic_ai": [
+    {
+      "component": "main",
+      "repository": "https://github.com/pydantic/pydantic-ai.git",
+      "commit": "dddd205cf0cf0f1f785090d2acd4bfad0071ebe9",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null,
+        "pydantic_ai_slim/pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:01.008994+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        },
+        "pydantic_ai_slim/pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "pyod": [
+    {
+      "component": "main",
+      "repository": "https://github.com/yzhao062/pyod.git",
+      "commit": "7e1330e10ac5c56ed402fbbaa41b225efb4bbc5c",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:25.892864+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "pyrit": [
+    {
+      "component": "main",
+      "repository": "https://github.com/microsoft/PyRIT.git",
+      "commit": "0f5f6589e92824268b5151409ad19c8593e1dc5a",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "1.2.0.dev0",
+      "declared_versions": {
+        "pyproject.toml": "1.2.0.dev0"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:24.194306+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "pytorch_geometric": [
+    {
+      "component": "main",
+      "repository": "https://github.com/pyg-team/pytorch_geometric.git",
+      "commit": "d1f2f8642387b6e0563d6aee227c39130746c738",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "2.9.0",
+      "declared_versions": {
+        "pyproject.toml": "2.9.0"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:30.473705+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "river": [
+    {
+      "component": "main",
+      "repository": "https://github.com/online-ml/river.git",
+      "commit": "4768de0579f977315e65cd23ee658534c1d62c26",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "0.26.1",
+      "declared_versions": {
+        "pyproject.toml": "0.26.1"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:27.351927+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "skops": [
+    {
+      "component": "main",
+      "repository": "https://github.com/skops-dev/skops.git",
+      "commit": "5f0fc47f45d67457285b1dac4a0bb46452b2a0a3",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:06.238504+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "temporal": [
+    {
+      "component": "main",
+      "repository": "https://github.com/temporalio/sdk-python.git",
+      "commit": "0b545ef1d11e531d5de40dda40be010f4998ed54",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "1.35.0",
+      "declared_versions": {
+        "pyproject.toml": "1.35.0"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:05.288691+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    },
+    {
+      "component": "manual",
+      "repository": "https://github.com/temporalio/documentation.git",
+      "commit": "3fcf3f34596030d06979e9e3c68ab4964900b4a9",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "0.0.0",
+      "declared_versions": {
+        "package.json": "0.0.0"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:06.779356+00:00",
+      "package_metadata": {
+        "package.json": {
+          "present": true
+        }
+      }
+    },
+    {
+      "component": "examples",
+      "repository": "https://github.com/temporalio/samples-python.git",
+      "commit": "c46e6156694e93a12d6e666cec1691fd02a067a7",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": "0.1a1",
+      "declared_versions": {
+        "pyproject.toml": "0.1a1"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:26:08.402358+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "triton": [
+    {
+      "component": "main",
+      "repository": "https://github.com/triton-lang/triton.git",
+      "commit": "c778adfa78b1f5cd17674eda81740b67ba74c32a",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "pyproject.toml": null
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:30.733975+00:00",
+      "package_metadata": {
+        "pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ],
+  "xgboost": [
+    {
+      "component": "main",
+      "repository": "https://github.com/dmlc/xgboost.git",
+      "commit": "ee6432316f56b4fb96a9787ef7c6463953830126",
+      "requested_ref": "HEAD",
+      "exact_tags": [],
+      "package_version": null,
+      "declared_versions": {
+        "python-package/pyproject.toml": "3.5.0-dev"
+      },
+      "documentation_edition": "source documentation at this commit",
+      "snapshot_class": "development_or_untagged",
+      "pinned_at": "2026-11-06T20:27:16.126314+00:00",
+      "package_metadata": {
+        "python-package/pyproject.toml": {
+          "present": true
+        }
+      }
+    }
+  ]
+}

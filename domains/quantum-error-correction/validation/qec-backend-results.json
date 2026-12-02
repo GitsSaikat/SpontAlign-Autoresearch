@@ -1,0 +1,59 @@
+[
+  {
+    "backend": "stim",
+    "version": "1.16.0",
+    "status": "passed",
+    "result": {
+      "detectors": 24,
+      "observables": 1,
+      "checks": [
+        "noiseless detectors",
+        "noiseless logical frame"
+      ]
+    }
+  },
+  {
+    "backend": "pymatching",
+    "version": "2.4.0",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "known detector-to-observable mapping",
+        "batch shape",
+        "exact logical predictions on one-fault toy"
+      ],
+      "shots": 128,
+      "scope": "The toy is an API/convention check, not evidence of general decoding performance."
+    }
+  },
+  {
+    "backend": "ldpc",
+    "version": "2.4.1",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "three single-bit syndromes",
+        "actual residual recovery on tiny repetition example"
+      ],
+      "decoders": [
+        "bp_osd",
+        "bp_lsd"
+      ],
+      "scope": "Classical component check; general quantum logical success requires separate logical operators."
+    }
+  },
+  {
+    "backend": "sinter",
+    "version": "1.16.0",
+    "status": "passed",
+    "result": {
+      "checks": [
+        "one-worker collection",
+        "noiseless outcome",
+        "CSV round-trip"
+      ],
+      "shots": 32,
+      "note": "Noiseless zero errors is a correctness check, not a reliability estimate at nonzero noise."
+    }
+  }
+]

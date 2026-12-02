@@ -1,0 +1,71 @@
+{
+  "source_pins": {
+    "gdsfactory": {
+      "requested_url": "https://gdsfactory.github.io/gdsfactory/",
+      "resolved_url": "https://gdsfactory.github.io/gdsfactory/",
+      "scope": "https://gdsfactory.github.io/gdsfactory/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:23.003788+00:00",
+      "reported_versions": []
+    },
+    "ipkiss": {
+      "requested_url": "https://academy.lucedaphotonics.com/ipkiss/reference/",
+      "resolved_url": "https://academy.lucedaphotonics.com/ipkiss/reference/",
+      "scope": "https://academy.lucedaphotonics.com/ipkiss/reference/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:49.561141+00:00",
+      "reported_versions": [
+        "2026.09"
+      ]
+    },
+    "sax": {
+      "requested_url": "https://gdsfactory.github.io/sax/",
+      "resolved_url": "https://gdsfactory.github.io/sax/",
+      "scope": "https://gdsfactory.github.io/sax/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:07:33.934968+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "gdsfactory": [
+      "https://choosealicense.com/licenses/mit/",
+      "https://img.shields.io/github/license/gdsfactory/gdsfactory"
+    ],
+    "ipkiss": [
+      "https://academy.lucedaphotonics.com/ipkiss/reference/circuitmodels/ref/ipkiss3.all.circuit_sim.map_terms.html",
+      "https://academy.lucedaphotonics.com/ipkiss/reference/netlist/index.html"
+    ],
+    "sax": [
+      "https://github.com/gdsfactory/sax/blob/main/LICENSE"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "gdsfactory:2",
+      "url": "https://gdsfactory.github.io/gdsfactory/notebooks/01_references/",
+      "original_sha256": "be33dc5439e6a5bdd72e930fa8f662dd24d0dce2f3a20bc50a36ceee289fe6f6"
+    },
+    {
+      "id": "gdsfactory:3",
+      "url": "https://gdsfactory.github.io/gdsfactory/api_routing/",
+      "original_sha256": "dfa656a3e5d542f5e63ec38093484e6cd3ccf379f7fdd4146c7154a7e082ef97"
+    },
+    {
+      "id": "sax:6",
+      "url": "https://gdsfactory.github.io/sax/nbs/examples/03_circuit_from_yaml/",
+      "original_sha256": "926e96a9c623127d1a1bcb9bcfb8fd89c6c3311878934393d2ffba95e86c2588"
+    },
+    {
+      "id": "ipkiss:3",
+      "url": "https://academy.lucedaphotonics.com/ipkiss/reference/circuitmodels/ref/ipkiss3.all.CompactModel",
+      "original_sha256": "d10a97af50335d0c8ce04480ae2174e35be61fe327f1aa34e5720136b8944fc4"
+    }
+  ]
+}

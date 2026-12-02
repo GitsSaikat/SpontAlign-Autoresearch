@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "skill": "sa-assess-uncertainty-robustness",
+  "definitions": [
+    {
+      "source_id": "gpytorch:2",
+      "source_sha256": "cd4d8a47fda3767da09dc761046f67d56aeb2da6e145e70bdae42da83832516e",
+      "start_line": 2026,
+      "end_line": 2324,
+      "url": "https://github.com/cornellius-gp/gpytorch/blob/e1302d24cbd334649ada70608cbe98e903a47a83/examples/01_Exact_GPs/Simple_GP_Regression.ipynb",
+      "file": "gpytorch.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyro:23",
+      "source_sha256": "a9d805921b458b76232905124a217b175c9481ce33ee9b20ada6156ea80be838",
+      "start_line": 5963,
+      "end_line": 6613,
+      "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/pyro/infer/predictive.py",
+      "file": "pyro.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

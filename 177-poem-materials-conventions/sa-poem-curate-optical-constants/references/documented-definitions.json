@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "refractiveindex_info_dataset:1",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Si/nk/Aspnes.yml",
+      "file": "refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:2",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/SiO2/nk/Arosa.yml",
+      "file": "refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:3",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Au/nk/Babar.yml",
+      "file": "refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "refractiveindex_info_dataset:4",
+      "url": "https://github.com/polyanskiy/refractiveindex.info-database/blob/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/Ag/nk/Babar.yml",
+      "file": "refractiveindex_info_dataset.txt",
+      "source_sha256": "7e2031cf51e5df3b34f7841b04d6814e7cde8eb33eeb6697f57b68b8cbeaae7a",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyelli:3",
+      "url": "https://pyelli.readthedocs.io/en/latest/dispersions.html",
+      "file": "pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

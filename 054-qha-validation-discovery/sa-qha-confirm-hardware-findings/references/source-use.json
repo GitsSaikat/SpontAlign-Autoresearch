@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qha-confirm-hardware-findings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "qtcad-1307",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 73103,
+      "end_line": 73148,
+      "source_label": "4.3.3. Simulation parameters",
+      "excerpt_sha256": "636d9ac1b22f858292d21fc641f45008c77b25820881574341e36e70f571fafd",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qtcad-1014",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/qtcad.txt",
+      "source_sha256": "21c8c96a90d28b9a55a25c818b29ab2628889184f384ebfddf6c127a1487a7ef",
+      "start_line": 55527,
+      "end_line": 55622,
+      "source_label": "4.6. NEGF-specific simulation parameters",
+      "excerpt_sha256": "9fdecf765acdcbb2ccbe9c4c6086d8ab9a44ce7e09f8d49ae165137b1f236034",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "palace-0178",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/palace.txt",
+      "source_sha256": "0181916cbf9a32fcc47302abdf2ba58a8831869116cf17be790d8bcb61695f88",
+      "start_line": 5208,
+      "end_line": 5218,
+      "source_label": "[Tuning parameters](#Tuning-parameters)",
+      "excerpt_sha256": "5013b28390fcf928dfffa634b1cf0edfbc891684d670b597daf07b6a01023df3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "kqcircuits-0382",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 16449,
+      "end_line": 16720,
+      "source_label": "kqcircuits.simulations.export.elmer.elmer\\_solution",
+      "excerpt_sha256": "1e40923eafb4ad8d01883f3c49e784880bd8160cf67d8c6424928273150f453d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0374",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 15383,
+      "end_line": 15656,
+      "source_label": "Simulation",
+      "excerpt_sha256": "b698d569c2f5cdcadff19110c890e05abb1537bc85409b1ba84a443c28818d0d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "meep-0502",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-hardware-architectures/meep.txt",
+      "source_sha256": "11eeea3a66f39c5a45edabd13d8bac1a6e13adbd6667ad4abdc9f1da6d30171b",
+      "start_line": 22467,
+      "end_line": 22473,
+      "source_label": "Improving Temporal Convergence",
+      "excerpt_sha256": "27cd2de6b6468c820043a8049a8cc8816491fc4ce07565252d18c05dc280a694"
+    },
+    {
+      "source_id": "kqcircuits-0377",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-hardware-architectures/kqcircuits.txt",
+      "source_sha256": "ac12f74b39682f1151b66f7ff2e89fad656df74ad03b73c5b9dff8acdb87b15f",
+      "start_line": 15950,
+      "end_line": 16168,
+      "source_label": "kqcircuits.simulations.export.ansys.ansys\\_solution",
+      "excerpt_sha256": "77eb1a71e413535b7c6d1249e5ed4b927654a05135d665e399d6813e31731c7b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

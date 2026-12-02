@@ -1,0 +1,4 @@
+interface:
+  display_name: "Execute Qiskit Aer studies"
+  short_description: "Execute Qiskit Aer studies"
+  default_prompt: "Use $sa-qml-execute-aer to Simulate QML circuits with Qiskit Aer and inspect exact/noisy/shot execution."

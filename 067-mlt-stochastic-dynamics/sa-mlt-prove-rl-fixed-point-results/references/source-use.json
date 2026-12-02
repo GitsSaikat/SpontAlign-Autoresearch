@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-mlt-prove-rl-fixed-point-results",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "formalml-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/formalml.txt",
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "start_line": 102,
+      "end_line": 128,
+      "source_label": "rocq/CertRL/README.md",
+      "excerpt_sha256": "77fedb388f412643ef3ce141b6ae331780747b4d3692c553dd96fd62f34d3efb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mathlib-0026",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/ml-ai-theory/mathlib.txt",
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "start_line": 18788,
+      "end_line": 19146,
+      "source_label": "Mathlib/Tactic/FunProp.lean",
+      "excerpt_sha256": "e3bb27190a245e0ba140072f866fcbfd505655f3d280b9ef02f672f1dfa5ab98",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

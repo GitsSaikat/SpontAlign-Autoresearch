@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify retrieved evidence"
+  short_description: "Verify retrieved evidence"
+  default_prompt: "Use $sa-verify-retrieved-evidence to Check whether retrieved passages support a proposed claim."

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-challenge-chemical-model-explanations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "rdkit:10",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 42,
+      "end_line": 58,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+      "excerpt_sha256": "5eaf2f92bcf53ac8e2d20ce50914ec3aae45c0ed167ed0e9e4bbfe540adef709"
+    },
+    {
+      "source_id": "rdkit:17",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/rdkit.txt",
+      "source_sha256": "5a7739d4c3d4f5a0216ef63cfbf9ab77d1a0d381ddce27dad8ab78895f339973",
+      "start_line": 59,
+      "end_line": 75,
+      "source_label": "Docs/Book/source/rdkit.Chem.rdChemReactions.rst",
+      "excerpt_sha256": "0ce919425e1b6b859ab6c57fe2c563ba78853b0d4fd15e07cb3493cea5aee6eb"
+    },
+    {
+      "source_id": "chemprop:46",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemprop.txt",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 106,
+      "end_line": 506,
+      "source_label": "docs/source/tutorial/cli/train.rst",
+      "excerpt_sha256": "a87699a2faa3b59af2b7760fafc1a60c53f43346725f195d1fff6f0ee2b4156b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "chemprop:16",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/chemprop.txt",
+      "source_sha256": "b5b37ea3bd1a080f124beba0650998bf2f0a905fd0fc982c66f3ae22b834e0da",
+      "start_line": 714,
+      "end_line": 879,
+      "source_label": "docs/source/tutorial/python/scaling.ipynb",
+      "excerpt_sha256": "8b0c1bf4cf3121cbeaec7b009eb95279714c01ba06cd1e0c8c47aac12543b48b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:15",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/scikit_learn.txt",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 1420,
+      "end_line": 1779,
+      "source_label": "doc/modules/feature_selection.rst",
+      "excerpt_sha256": "3d9c9aa9eb9a53ae1f682c86385a189e23edbe3f932e2ab70a6d53686a78168f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "scikit_learn:39",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/scikit_learn.txt",
+      "source_sha256": "628f631844dc0fb06f1a40389c00dc444c3987c2720269e807bf184a6e254408",
+      "start_line": 3571,
+      "end_line": 3636,
+      "source_label": "examples/feature_selection/plot_rfe_digits.py",
+      "excerpt_sha256": "b77dfe5862cc29956871565f2f680831b55190b5ce229d94dfedeec79117bfd7"
+    }
+  ]
+}

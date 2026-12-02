@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-build-parameterized-photonic-layouts",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "gdsfactory:2",
+      "role": "definition",
+      "use_for": "build parameterized photonic layouts",
+      "source_file": "sources/photonics/gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "start_line": 1,
+      "end_line": 1212,
+      "source_label": "Instances and ports - GDSFactory",
+      "excerpt_sha256": "eaa35aa91d5c5548f332aec7c5ec728ef4e1417e832b97e4b0382e2130ec114a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "gdsfactory:7",
+      "role": "definition",
+      "use_for": "build parameterized photonic layouts",
+      "source_file": "sources/photonics/gdsfactory.txt",
+      "source_sha256": "d89c9610a01e0df00acb82d57432af40988f1bdb7a4d9f4951765a86b7be6d8f",
+      "start_line": 2970,
+      "end_line": 3230,
+      "source_label": "Components with hierarchy - GDSFactory",
+      "excerpt_sha256": "d88bd0d0f5b96e7f163e3a842bd290037b0cb61bdcee9ee4f2aadda3019f6feb",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "phidl:2",
+      "role": "definition",
+      "use_for": "build parameterized photonic layouts",
+      "source_file": "sources/photonics/phidl.txt",
+      "source_sha256": "312ceadca55598bb9cb8724359156ff8572f45ecd269d2319dff7563c39cc219",
+      "start_line": 5600,
+      "end_line": 5620,
+      "source_label": "Tutorials — PHIDL  documentation",
+      "excerpt_sha256": "1a86bc7a48e69b1ee182a1520b696f9f857a7210acd42d799f3b822d445abdb2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "photonforge:8",
+      "role": "definition",
+      "use_for": "build parameterized photonic layouts",
+      "source_file": "sources/photonics/photonforge.txt",
+      "source_sha256": "733a49adf77f6924c66935fbbbb5a194f680c36d4763c48f995b29a0f9861893",
+      "start_line": 110,
+      "end_line": 901,
+      "source_label": "Optical_IO_Technology.ipynb",
+      "excerpt_sha256": "9f5e2b13d2ed0c10ec2b299c52dfb21aec20d86bb1ca00da29f4d9c67acc85c3",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nazca:5",
+      "role": "definition",
+      "use_for": "build parameterized photonic layouts",
+      "source_file": "sources/photonics/nazca.txt",
+      "source_sha256": "83a9fee7e84536d357100f11de081f182c6a81215de3091f52e90bcbde00e421",
+      "start_line": 41,
+      "end_line": 127,
+      "source_label": "Create a cross section - Nazca Design",
+      "excerpt_sha256": "fc06cc35c712d5d9089714954f104052b7cec9a4ea588894c28aff1eb178f943",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

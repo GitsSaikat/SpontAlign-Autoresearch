@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-mixture-experts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "architectures.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "502b471b4f38b63e8b399c60faba44bc58a4a91b914ce67dfbea7222364c2a50"
+    },
+    {
+      "resource": "inference.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "09b2a7a382f816dc5e6540129de137e1566ec97f50a61de6e29cd0a3370ee755"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "76ddf89d4f9145ac53e57c65c39392538e8287fa80db5acd4681af3f52044b28"
+    },
+    {
+      "resource": "training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "3d500170963d23d9f29309a8722eb59528c2ed80192d54ff4bccf5c40e5091b0"
+    }
+  ]
+}

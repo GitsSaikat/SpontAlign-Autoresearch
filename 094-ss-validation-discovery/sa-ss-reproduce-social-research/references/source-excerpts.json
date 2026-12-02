@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "targets-0007",
+      "file": "targets.txt",
+      "source_path": "man/tar_option_set.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_option_set.Rd",
+      "reported_payload_sha256": "9a2b6952878cefabb3e018f5a8bdd639f4fe2ff6abf4339af1d89ca4b6e811ac",
+      "start_line": 729,
+      "end_line": 1308,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 729,
+      "excerpt_end_line": 778,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "targets-0005",
+      "file": "targets.txt",
+      "source_path": "man/tar_make.Rd",
+      "url": "https://cran.r-project.org/src/contrib/targets_1.12.0.tar.gz#man/tar_make.Rd",
+      "reported_payload_sha256": "5af980a3576c675f93d2c4aea6854c2b2324d494e5ee55b1d8801f2d1e4b0af8",
+      "start_line": 272,
+      "end_line": 532,
+      "source_sha256": "9ec91829008ff9d846926c721a96d4c8ca930c1f116b5daec63ae368b1a16542",
+      "excerpt_start_line": 272,
+      "excerpt_end_line": 321,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "renv-0010",
+      "file": "renv.txt",
+      "source_path": "vignettes/package-sources.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/renv_1.3.1.tar.gz#vignettes/package-sources.Rmd",
+      "reported_payload_sha256": "f83dd830cb3723db0fef78050b715ecdba156765a1da8f4ff0ebbbc1edfb45ca",
+      "start_line": 1160,
+      "end_line": 1671,
+      "source_sha256": "664d85d1100e3138c028842f8ba0ad6e5d20d26af6311ff5b936345e9c76f8ee",
+      "excerpt_start_line": 1160,
+      "excerpt_end_line": 1209,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "renv-0007",
+      "file": "renv.txt",
+      "source_path": "man/restore.Rd",
+      "url": "https://cran.r-project.org/src/contrib/renv_1.3.1.tar.gz#man/restore.Rd",
+      "reported_payload_sha256": "9552b985daa557bb7302e365a5fc72ccd61e95ec5994aeb569176a8e9fa13a54",
+      "start_line": 595,
+      "end_line": 750,
+      "source_sha256": "664d85d1100e3138c028842f8ba0ad6e5d20d26af6311ff5b936345e9c76f8ee",
+      "excerpt_start_line": 595,
+      "excerpt_end_line": 644,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

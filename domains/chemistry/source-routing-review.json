@@ -1,0 +1,3140 @@
+{
+  "review_type": "task-aware selection, explicit numerical/context roles and omitted task routes where relevant methods were not retained; no methodological certification",
+  "routes": [
+    {
+      "skill": "sa-chem-lead-discovery",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-lead-discovery",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-lead-discovery",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:17"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.rdChemReactions.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-generate-research-ideas",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:34",
+        "pyscf:49"
+      ],
+      "paths": [
+        "source/user/scf.rst",
+        "source/user/gto.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-generate-research-ideas",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:23",
+        "cantera:27"
+      ],
+      "paths": [
+        "samples/python/kinetics/extract_submechanism.py",
+        "samples/python/kinetics/mechanism_reduction.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-generate-research-ideas",
+      "collection": "botorch",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "botorch:4",
+        "botorch:3"
+      ],
+      "paths": [
+        "tutorials/custom_model/custom_model.ipynb",
+        "docs/models.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-competing-chemical-mechanisms",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:6",
+        "cantera:27"
+      ],
+      "paths": [
+        "doc/sphinx/yaml/reactions.md",
+        "samples/python/kinetics/mechanism_reduction.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-competing-chemical-mechanisms",
+      "collection": "rmg_py",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rmg_py:8",
+        "rmg_py:6"
+      ],
+      "paths": [
+        "rmgpy/reaction.py",
+        "documentation/source/reference/pdep/reaction.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-competing-chemical-mechanisms",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-chemical-studies",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-chemical-studies",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-design-chemical-studies",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-select-chemical-observables",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:4",
+        "lmfit:5"
+      ],
+      "paths": [
+        "doc/parameters.rst",
+        "lmfit/parameter.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-select-chemical-observables",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-select-chemical-observables",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-audit-chemistry-source-support",
+      "collection": "vasp",
+      "coverage_status": "failed_collection",
+      "source_ids": [],
+      "paths": []
+    },
+    {
+      "skill": "sa-chem-audit-chemistry-source-support",
+      "collection": "pymatgen",
+      "coverage_status": "narrow_cli_and_interface_source",
+      "source_ids": [
+        "pymatgen:5",
+        "pymatgen:4"
+      ],
+      "paths": [
+        "src/pymatgen/analysis/interfaces/zsl.py",
+        "src/pymatgen/cli/pmg_structure.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemistry-source-support",
+      "collection": "spglib",
+      "coverage_status": "narrow_magnetic_symmetry_material",
+      "source_ids": [
+        "spglib:5",
+        "spglib:4"
+      ],
+      "paths": [
+        "docs/magnetic_dataset.md",
+        "docs/development/magnetic_symmetry_flags.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemistry-source-support",
+      "collection": "cclib",
+      "coverage_status": "narrow_attributes_and_orbitals",
+      "source_ids": [
+        "cclib:5",
+        "cclib:4"
+      ],
+      "paths": [
+        "cclib/method/orbitals.py",
+        "doc/sphinx/attributes.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-chemical-systems",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:19",
+        "rdkit:7"
+      ],
+      "paths": [
+        "Code/GraphMol/ChemReactions/Reaction.h",
+        "Code/GraphMol/Aromaticity.cpp"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-chemical-systems",
+      "collection": "openbabel",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openbabel:23",
+        "openbabel:7"
+      ],
+      "paths": [
+        "Stereochemistry/stereo.rst",
+        "doc/examples/obforcefield_energy.cpp"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-chemical-systems",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-standardize-chemical-structures",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:8"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.EnumerateStereoisomers.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-standardize-chemical-structures",
+      "collection": "openbabel",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openbabel:23",
+        "openbabel:4"
+      ],
+      "paths": [
+        "Stereochemistry/stereo.rst",
+        "include/openbabel/stereo/stereo.h"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemical-units",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:9",
+        "ase:10"
+      ],
+      "paths": [
+        "doc/ase/units.rst",
+        "ase/units.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemical-units",
+      "collection": "chemicals",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "chemicals:10",
+        "chemicals:9"
+      ],
+      "paths": [
+        "chemicals/viscosity.py",
+        "docs/chemicals.viscosity.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemical-units",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-construct-chemical-datasets",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-construct-chemical-datasets",
+      "collection": "numpy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "numpy:7",
+        "numpy:10"
+      ],
+      "paths": [
+        "doc/source/user/basics.broadcasting.rst",
+        "doc/source/reference/random/c-api.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-construct-chemical-datasets",
+      "collection": "cclib",
+      "coverage_status": "narrow_attributes_and_orbitals",
+      "source_ids": [
+        "cclib:4",
+        "cclib:3"
+      ],
+      "paths": [
+        "doc/sphinx/attributes.py",
+        "cclib/parser/data.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemical-measurement-quality",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:11"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/confidence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-chemical-measurement-quality",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-measurement-quality",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-map-chemical-representations",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:19",
+        "rdkit:6"
+      ],
+      "paths": [
+        "Code/GraphMol/ChemReactions/Reaction.h",
+        "Code/GraphMol/ChemReactions/SanitizeRxn.h"
+      ]
+    },
+    {
+      "skill": "sa-chem-map-chemical-representations",
+      "collection": "openbabel",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openbabel:23",
+        "openbabel:4"
+      ],
+      "paths": [
+        "Stereochemistry/stereo.rst",
+        "include/openbabel/stereo/stereo.h"
+      ]
+    },
+    {
+      "skill": "sa-chem-map-chemical-representations",
+      "collection": "openff",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openff:5",
+        "openff:3"
+      ],
+      "paths": [
+        "openff/toolkit/topology/molecule.py",
+        "docs/users/molecule_conversion.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-specify-electronic-states",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:34",
+        "pyscf:49"
+      ],
+      "paths": [
+        "source/user/scf.rst",
+        "source/user/gto.rst"
+      ],
+      "task_support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-specify-electronic-states",
+      "collection": "psi4",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "psi4:8",
+        "psi4:9"
+      ],
+      "paths": [
+        "doc/sphinxman/source/scf.rst",
+        "samples/scf1/test.in"
+      ]
+    },
+    {
+      "skill": "sa-chem-specify-electronic-states",
+      "collection": "orca",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "orca:12",
+        "orca:3"
+      ],
+      "paths": [
+        "pages/14902ad48a4cd02cf4b8736eecdb86a94a6d0ed0566db1a4115f11da497c0440.html",
+        "pages/c856ba73d70fbe1e89eda13d33a958c3cf54112773e89b33e4ff739103a8d60f.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-choose-electronic-structure-methods",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:37",
+        "pyscf:39"
+      ],
+      "paths": [
+        "source/user/dft.rst",
+        "source/user/cc.rst"
+      ],
+      "task_support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-choose-electronic-structure-methods",
+      "collection": "psi4",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "psi4:5",
+        "psi4:21"
+      ],
+      "paths": [
+        "doc/sphinxman/source/basissets.rst",
+        "samples/basis-ecp/input.dat"
+      ]
+    },
+    {
+      "skill": "sa-chem-choose-electronic-structure-methods",
+      "collection": "basis_set_exchange",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "basis_set_exchange:3",
+        "basis_set_exchange:11"
+      ],
+      "paths": [
+        "basis_set_exchange/api.py",
+        "basis_set_exchange/references.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-compute-comparable-chemical-energies",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:37",
+        "pyscf:39"
+      ],
+      "paths": [
+        "source/user/dft.rst",
+        "source/user/cc.rst"
+      ],
+      "task_support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-compute-comparable-chemical-energies",
+      "collection": "psi4",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "psi4:8",
+        "psi4:5"
+      ],
+      "paths": [
+        "doc/sphinxman/source/scf.rst",
+        "doc/sphinxman/source/basissets.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-compute-comparable-chemical-energies",
+      "collection": "gaussian",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "gaussian:2",
+        "gaussian:8"
+      ],
+      "paths": [
+        "pages/cb92a02a009446c3c4bf5cc96c6acf918f44a69f6bd43220831c03fcf40225da.html",
+        "pages/557787059b037f1772658c4dba1eb29f1ae3c3427ea0b729c6e9076823556638.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-compute-comparable-chemical-energies",
+      "collection": "qchem",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "qchem:3",
+        "qchem:6"
+      ],
+      "paths": [
+        "pages/2da8058faef48800970750a7256699e4e77b79299cf8a69d91ce7ee4ac980fed.html",
+        "pages/5a2bd53c81e7d71d9ef7260c779b51ff317c69487f7a2d861f6bf2a1f66fd50c.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-molecular-stationary-points",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:11",
+        "ase:15"
+      ],
+      "paths": [
+        "doc/ase/optimize.rst",
+        "doc/ase/neb.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-molecular-stationary-points",
+      "collection": "psi4",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "psi4:14",
+        "psi4:8"
+      ],
+      "paths": [
+        "doc/sphinxman/source/freq.rst",
+        "doc/sphinxman/source/scf.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-molecular-stationary-points",
+      "collection": "gaussian",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "gaussian:4",
+        "gaussian:5"
+      ],
+      "paths": [
+        "pages/dbfabb569b190db1f92190d918841abb53f07ae3e86f32741b0561b29374e2d6.html",
+        "pages/11a5a9f7bdd7a3bf9c794dd40b7656eddf7d9a7be72f633c98432e2fd13e698f.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-molecular-vibrations",
+      "collection": "psi4",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "psi4:14",
+        "psi4:8"
+      ],
+      "paths": [
+        "doc/sphinxman/source/freq.rst",
+        "doc/sphinxman/source/scf.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-molecular-vibrations",
+      "collection": "gaussian",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "gaussian:4",
+        "gaussian:3"
+      ],
+      "paths": [
+        "pages/dbfabb569b190db1f92190d918841abb53f07ae3e86f32741b0561b29374e2d6.html",
+        "pages/1d0bb19c8024daabb23d2142264e86e2a0da5a37c3df2bf692807c3ac03a4277.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-molecular-vibrations",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:49",
+        "pyscf:34"
+      ],
+      "paths": [
+        "source/user/gto.rst",
+        "source/user/scf.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-electronic-excitations",
+      "collection": "orca",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "orca:13",
+        "orca:12"
+      ],
+      "paths": [
+        "pages/5973d84184cd30f1987d5edcdc25659977b60557da28b0b948976e1898ae907f.html",
+        "pages/14902ad48a4cd02cf4b8736eecdb86a94a6d0ed0566db1a4115f11da497c0440.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-electronic-excitations",
+      "collection": "qchem",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "qchem:9",
+        "qchem:6"
+      ],
+      "paths": [
+        "pages/1d1f33f9ff830d3c21f9dd47638b5d4cf14425d30caa8e873d25bbef84d3960f.html",
+        "pages/5a2bd53c81e7d71d9ef7260c779b51ff317c69487f7a2d861f6bf2a1f66fd50c.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-electronic-excitations",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:17",
+        "pyscf:34"
+      ],
+      "paths": [
+        "examples/geomopt/12-excited_states.py",
+        "source/user/scf.rst"
+      ],
+      "task_support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-test-quantum-reaction-paths",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:15",
+        "ase:16"
+      ],
+      "paths": [
+        "doc/ase/neb.rst",
+        "ase/mep/neb.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-quantum-reaction-paths",
+      "collection": "orca",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "orca:14",
+        "orca:1"
+      ],
+      "paths": [
+        "pages/2da3e27897c185ac2ccc76b8aa53c09cc58d5612e568e530098df8c17aa02ef1.html",
+        "pages/784b58962eecb0993b02d5456e377abb4755363915bcd41e9410312b1c4d5e07.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-quantum-reaction-paths",
+      "collection": "gaussian",
+      "coverage_status": "selected_web_pages_equations_and_editions_require_review",
+      "source_ids": [
+        "gaussian:6",
+        "gaussian:3"
+      ],
+      "paths": [
+        "pages/db17ef28c21bc9aad9f5e2ebd5581a201e5811c6fe5efcd238db996c05e4cf9f.html",
+        "pages/1d0bb19c8024daabb23d2142264e86e2a0da5a37c3df2bf692807c3ac03a4277.html"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-quantum-reaction-paths",
+      "collection": "psi4",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "psi4:8",
+        "psi4:16"
+      ],
+      "paths": [
+        "doc/sphinxman/source/scf.rst",
+        "doc/sphinxman/source/sapt.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-assess-semiempirical-models",
+      "collection": "xtb",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "xtb:6",
+        "xtb:9"
+      ],
+      "paths": [
+        "src/freq/io.f90",
+        "source/optimization.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-assess-semiempirical-models",
+      "collection": "tblite",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "tblite:6",
+        "tblite:3"
+      ],
+      "paths": [
+        "doc/spec/parameter.rst",
+        "doc/spec/hamiltonian.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-assess-semiempirical-models",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:11",
+        "ase:15"
+      ],
+      "paths": [
+        "doc/ase/optimize.rst",
+        "doc/ase/neb.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-chemical-simulations",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:11",
+        "ase:15"
+      ],
+      "paths": [
+        "doc/ase/optimize.rst",
+        "doc/ase/neb.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-chemical-simulations",
+      "collection": "openmm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openmm:3",
+        "openmm:4"
+      ],
+      "paths": [
+        "docs-source/api-c++/integrators.rst",
+        "wrappers/python/openmm/mtsintegrator.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-chemical-simulations",
+      "collection": "gromacs",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "gromacs:7",
+        "gromacs:4"
+      ],
+      "paths": [
+        "docs/reference-manual/algorithms/expanded-ensemble.rst",
+        "docs/user-guide/force-fields.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-chemical-simulations",
+      "collection": "lammps",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lammps:4",
+        "lammps:9"
+      ],
+      "paths": [
+        "doc/src/atom_style.rst",
+        "doc/src/Howto_thermostat.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-parameterize-chemical-models",
+      "collection": "openff",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openff:5",
+        "openff:8"
+      ],
+      "paths": [
+        "openff/toolkit/topology/molecule.py",
+        "openff/toolkit/data/test_forcefields/ion_charges.offxml"
+      ]
+    },
+    {
+      "skill": "sa-chem-parameterize-chemical-models",
+      "collection": "openmm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openmm:4",
+        "openmm:2"
+      ],
+      "paths": [
+        "wrappers/python/openmm/mtsintegrator.py",
+        "wrappers/python/tests/TestForceField.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-parameterize-chemical-models",
+      "collection": "gromacs",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "gromacs:3",
+        "gromacs:6"
+      ],
+      "paths": [
+        "docs/how-to/topology.rst",
+        "docs/reference-manual/functions/long-range-electrostatics.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-verify-chemical-simulation-numerics",
+      "collection": "openmm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openmm:5",
+        "openmm:3"
+      ],
+      "paths": [
+        "wrappers/python/tests/validateConstraints.py",
+        "docs-source/api-c++/integrators.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-verify-chemical-simulation-numerics",
+      "collection": "lammps",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lammps:3",
+        "lammps:4"
+      ],
+      "paths": [
+        "doc/src/units.rst",
+        "doc/src/atom_style.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-verify-chemical-simulation-numerics",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:13",
+        "ase:14"
+      ],
+      "paths": [
+        "doc/ase/constraints.rst",
+        "ase/gui/constraints.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-estimate-chemical-trajectory-observables",
+      "collection": "mdanalysis",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "mdanalysis:28",
+        "mdanalysis:31"
+      ],
+      "paths": [
+        "doc/source/examples/analysis/trajectory_similarity/harmonic_ensemble_similarity.ipynb",
+        "doc/source/examples/analysis/alignment_and_rms/aligning_trajectory_to_frame.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-estimate-chemical-trajectory-observables",
+      "collection": "mdtraj",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "mdtraj:3",
+        "mdtraj:6"
+      ],
+      "paths": [
+        "docs/hdf5_format.rst",
+        "docs/atom_selection.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-estimate-chemical-trajectory-observables",
+      "collection": "numpy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "numpy:10",
+        "numpy:7"
+      ],
+      "paths": [
+        "doc/source/reference/random/c-api.rst",
+        "doc/source/user/basics.broadcasting.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-chemical-interaction-hypotheses",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:17"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.rdChemReactions.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-chemical-interaction-hypotheses",
+      "collection": "mdanalysis",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "mdanalysis:38",
+        "mdanalysis:35"
+      ],
+      "paths": [
+        "doc/source/examples/analysis/distances_and_contacts/contacts_within_cutoff.ipynb",
+        "doc/source/examples/analysis/distances_and_contacts/contacts_custom.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-chemical-interaction-hypotheses",
+      "collection": "mdtraj",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "mdtraj:8",
+        "mdtraj:3"
+      ],
+      "paths": [
+        "mdtraj/geometry/distance.py",
+        "docs/hdf5_format.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-condensed-phase-chemistry",
+      "collection": "lammps",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lammps:4",
+        "lammps:9"
+      ],
+      "paths": [
+        "doc/src/atom_style.rst",
+        "doc/src/Howto_thermostat.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-condensed-phase-chemistry",
+      "collection": "gromacs",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "gromacs:7",
+        "gromacs:4"
+      ],
+      "paths": [
+        "docs/reference-manual/algorithms/expanded-ensemble.rst",
+        "docs/user-guide/force-fields.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-condensed-phase-chemistry",
+      "collection": "openmm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openmm:7",
+        "openmm:3"
+      ],
+      "paths": [
+        "wrappers/python/tests/TestExpandedEnsembleSampler.py",
+        "docs-source/api-c++/integrators.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-free-energy-studies",
+      "collection": "openfe",
+      "coverage_status": "narrow_mapping_and_health_documentation",
+      "source_ids": [
+        "openfe:7",
+        "openfe:5"
+      ],
+      "paths": [
+        "docs/guide/protocols/index.rst",
+        "docs/guide/setup/creating_atom_mappings_and_scores.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-free-energy-studies",
+      "collection": "openff",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "openff:9",
+        "openff:3"
+      ],
+      "paths": [
+        "docs/users/smirnoff.md",
+        "docs/users/molecule_conversion.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-free-energy-studies",
+      "collection": "pymbar",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymbar:5",
+        "pymbar:11"
+      ],
+      "paths": [
+        "examples/alchemical-free-energy/README.md",
+        "examples/umbrella-sampling-fes/umbrella-sampling.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-estimate-free-energy-differences",
+      "collection": "alchemlyb",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "alchemlyb:11",
+        "alchemlyb:10"
+      ],
+      "paths": [
+        "src/alchemlyb/estimators/mbar_.py",
+        "docs/estimators/alchemlyb.estimators.MBAR.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-estimate-free-energy-differences",
+      "collection": "pymbar",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymbar:4",
+        "pymbar:3"
+      ],
+      "paths": [
+        "pymbar/fes.py",
+        "docs/mbar.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-free-energy-corrections",
+      "collection": "openfe",
+      "coverage_status": "narrow_mapping_and_health_documentation",
+      "source_ids": [
+        "openfe:7",
+        "openfe:8"
+      ],
+      "paths": [
+        "docs/guide/protocols/index.rst",
+        "docs/guide/results/simulation_health.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-free-energy-corrections",
+      "collection": "alchemlyb",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "alchemlyb:4",
+        "alchemlyb:13"
+      ],
+      "paths": [
+        "docs/parsing.rst",
+        "docs/convergence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-free-energy-corrections",
+      "collection": "pymbar",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymbar:3",
+        "pymbar:11"
+      ],
+      "paths": [
+        "docs/mbar.rst",
+        "examples/umbrella-sampling-fes/umbrella-sampling.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-free-energy-sampling",
+      "collection": "alchemlyb",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "alchemlyb:13",
+        "alchemlyb:12"
+      ],
+      "paths": [
+        "docs/convergence.rst",
+        "docs/visualisation/alchemlyb.visualisation.plot_mbar_overlap_matrix.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-free-energy-sampling",
+      "collection": "pymbar",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymbar:11",
+        "pymbar:10"
+      ],
+      "paths": [
+        "examples/umbrella-sampling-fes/umbrella-sampling.py",
+        "examples/umbrella-sampling-fes/umbrella-sampling-advanced-fes.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-free-energy-sampling",
+      "collection": "openfe",
+      "coverage_status": "narrow_mapping_and_health_documentation",
+      "source_ids": [
+        "openfe:8",
+        "openfe:7"
+      ],
+      "paths": [
+        "docs/guide/results/simulation_health.rst",
+        "docs/guide/protocols/index.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-computed-chemical-affinities",
+      "collection": "openfe",
+      "coverage_status": "narrow_mapping_and_health_documentation",
+      "source_ids": [
+        "openfe:8",
+        "openfe:7"
+      ],
+      "paths": [
+        "docs/guide/results/simulation_health.rst",
+        "docs/guide/protocols/index.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-computed-chemical-affinities",
+      "collection": "pymbar",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymbar:10",
+        "pymbar:4"
+      ],
+      "paths": [
+        "examples/umbrella-sampling-fes/umbrella-sampling-advanced-fes.py",
+        "pymbar/fes.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-computed-chemical-affinities",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:11",
+        "lmfit:8"
+      ],
+      "paths": [
+        "doc/confidence.rst",
+        "doc/model.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-thermodynamic-states",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:6",
+        "thermo:8"
+      ],
+      "paths": [
+        "thermo/activity.py",
+        "thermo/mixture.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-thermodynamic-states",
+      "collection": "chemicals",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "chemicals:10",
+        "chemicals:8"
+      ],
+      "paths": [
+        "chemicals/viscosity.py",
+        "chemicals/heat_capacity.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-thermodynamic-states",
+      "collection": "coolprop",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "coolprop:8",
+        "coolprop:7"
+      ],
+      "paths": [
+        "include/PhaseEnvelope.h",
+        "include/AbstractState.h"
+      ]
+    },
+    {
+      "skill": "sa-chem-model-chemical-phase-equilibria",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:10",
+        "thermo:4"
+      ],
+      "paths": [
+        "thermo/flash/flash_vl.py",
+        "thermo/eos.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-model-chemical-phase-equilibria",
+      "collection": "coolprop",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "coolprop:8",
+        "coolprop:9"
+      ],
+      "paths": [
+        "include/PhaseEnvelope.h",
+        "Web/fluid_properties/Mixtures.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-property-models",
+      "collection": "chemicals",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "chemicals:10",
+        "chemicals:8"
+      ],
+      "paths": [
+        "chemicals/viscosity.py",
+        "chemicals/heat_capacity.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-property-models",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:8",
+        "thermo:4"
+      ],
+      "paths": [
+        "thermo/mixture.py",
+        "thermo/eos.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-property-models",
+      "collection": "coolprop",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "coolprop:5",
+        "coolprop:9"
+      ],
+      "paths": [
+        "Web/fluid_properties/IF97.rst",
+        "Web/fluid_properties/Mixtures.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-chemical-speciation",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:5",
+        "thermo:6"
+      ],
+      "paths": [
+        "docs/thermo.activity.rst",
+        "thermo/activity.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-chemical-speciation",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "paths": [
+        "doc/source/tutorial/integrate.rst",
+        "scipy/integrate/_bvp.py"
+      ],
+      "task_support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-study-chemical-speciation",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-audit-thermodynamic-consistency",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:4",
+        "thermo:6"
+      ],
+      "paths": [
+        "thermo/eos.py",
+        "thermo/activity.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-audit-thermodynamic-consistency",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:5",
+        "cantera:6"
+      ],
+      "paths": [
+        "interfaces/cython/cantera/thermo.py",
+        "doc/sphinx/yaml/reactions.md"
+      ],
+      "task_support_scope": "thermodynamic_and_reaction_definition_context_not_cycle_validation"
+    },
+    {
+      "skill": "sa-chem-audit-thermodynamic-consistency",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-infer-chemical-thermodynamic-parameters",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:4",
+        "lmfit:5"
+      ],
+      "paths": [
+        "doc/parameters.rst",
+        "lmfit/parameter.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-infer-chemical-thermodynamic-parameters",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-infer-chemical-thermodynamic-parameters",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-construct-chemical-kinetic-models",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:6",
+        "cantera:21"
+      ],
+      "paths": [
+        "doc/sphinx/yaml/reactions.md",
+        "samples/python/kinetics/custom_reactions.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-construct-chemical-kinetic-models",
+      "collection": "rmg_py",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rmg_py:8",
+        "rmg_py:13"
+      ],
+      "paths": [
+        "rmgpy/reaction.py",
+        "rmgpy/data/thermo.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-infer-chemical-rate-parameters",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:16",
+        "cantera:17"
+      ],
+      "paths": [
+        "samples/python/reactors/sensitivity1.py",
+        "doc/sphinx/reference/onedim/nonlinear-solver.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-infer-chemical-rate-parameters",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:4",
+        "lmfit:5"
+      ],
+      "paths": [
+        "doc/parameters.rst",
+        "lmfit/parameter.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-infer-chemical-rate-parameters",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-separate-reaction-and-transport",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:13",
+        "cantera:11"
+      ],
+      "paths": [
+        "doc/sphinx/matlab/transport.rst",
+        "samples/python/reactors/pfr.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-separate-reaction-and-transport",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "paths": [
+        "doc/source/tutorial/integrate.rst",
+        "scipy/integrate/_bvp.py"
+      ],
+      "task_support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-test-catalytic-mechanisms",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:6",
+        "cantera:8"
+      ],
+      "paths": [
+        "doc/sphinx/yaml/reactions.md",
+        "interfaces/cython/cantera/reaction.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-catalytic-mechanisms",
+      "collection": "rmg_py",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rmg_py:8",
+        "rmg_py:6"
+      ],
+      "paths": [
+        "rmgpy/reaction.py",
+        "documentation/source/reference/pdep/reaction.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-catalytic-mechanisms",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:34",
+        "pyscf:41"
+      ],
+      "paths": [
+        "source/user/scf.rst",
+        "source/user/pbcgto.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-analyze-chemical-reactor-models",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:16",
+        "cantera:12"
+      ],
+      "paths": [
+        "samples/python/reactors/sensitivity1.py",
+        "interfaces/cython/cantera/reactor.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-analyze-chemical-reactor-models",
+      "collection": "rmg_py",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rmg_py:18",
+        "rmg_py:22"
+      ],
+      "paths": [
+        "examples/arkane/species/H/H_cbsqb3.log",
+        "examples/arkane/reactions/CH3OH+HCO/hco.out"
+      ]
+    },
+    {
+      "skill": "sa-chem-analyze-chemical-reactor-models",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "paths": [
+        "doc/source/tutorial/integrate.rst",
+        "scipy/integrate/_bvp.py"
+      ],
+      "task_support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-challenge-kinetic-explanations",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:16",
+        "cantera:23"
+      ],
+      "paths": [
+        "samples/python/reactors/sensitivity1.py",
+        "samples/python/kinetics/extract_submechanism.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-kinetic-explanations",
+      "collection": "rmg_py",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rmg_py:13",
+        "rmg_py:3"
+      ],
+      "paths": [
+        "rmgpy/data/thermo.py",
+        "documentation/source/users/rmg/species.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-kinetic-explanations",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "paths": [
+        "doc/source/tutorial/integrate.rst",
+        "scipy/integrate/_bvp.py"
+      ],
+      "task_support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-define-crystalline-chemical-models",
+      "collection": "pymatgen",
+      "coverage_status": "narrow_cli_and_interface_source",
+      "source_ids": [
+        "pymatgen:4",
+        "pymatgen:5"
+      ],
+      "paths": [
+        "src/pymatgen/cli/pmg_structure.py",
+        "src/pymatgen/analysis/interfaces/zsl.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-crystalline-chemical-models",
+      "collection": "spglib",
+      "coverage_status": "narrow_magnetic_symmetry_material",
+      "source_ids": [
+        "spglib:4",
+        "spglib:5"
+      ],
+      "paths": [
+        "docs/development/magnetic_symmetry_flags.md",
+        "docs/magnetic_dataset.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-crystalline-chemical-models",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:19",
+        "ase:11"
+      ],
+      "paths": [
+        "doc/ase/fix_symmetry_example.py",
+        "doc/ase/optimize.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-solid-state-electronic-structure",
+      "collection": "cp2k",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cp2k:35",
+        "cp2k:10"
+      ],
+      "paths": [
+        "docs/methods/dft/hartree-fock/ri_kpoints.md",
+        "docs/methods/dft/cutoff.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-solid-state-electronic-structure",
+      "collection": "quantum_espresso",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "quantum_espresso:5",
+        "quantum_espresso:4"
+      ],
+      "paths": [
+        "PW/Doc/INPUT_PW.def",
+        "PHonon/Doc/INPUT_PH.def"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-solid-state-electronic-structure",
+      "collection": "pyscf",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyscf:40",
+        "pyscf:38"
+      ],
+      "paths": [
+        "source/user/pbc.rst",
+        "source/user/pbc/dft-settings.md"
+      ],
+      "task_support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-study-solid-state-electronic-structure",
+      "collection": "vasp",
+      "coverage_status": "failed_collection",
+      "source_ids": [],
+      "paths": []
+    },
+    {
+      "skill": "sa-chem-compare-material-phase-stability",
+      "collection": "pymatgen",
+      "coverage_status": "narrow_cli_and_interface_source",
+      "source_ids": [
+        "pymatgen:4",
+        "pymatgen:5"
+      ],
+      "paths": [
+        "src/pymatgen/cli/pmg_structure.py",
+        "src/pymatgen/analysis/interfaces/zsl.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-material-phase-stability",
+      "collection": "phonopy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "phonopy:15",
+        "phonopy:4"
+      ],
+      "paths": [
+        "doc/aniso-thermal-expansion.md",
+        "doc/random-displacements.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-material-phase-stability",
+      "collection": "cp2k",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cp2k:19",
+        "cp2k:34"
+      ],
+      "paths": [
+        "docs/getting-started/foreword-and-faq.md",
+        "docs/methods/electronic_structure/molecular_orbitals.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-lattice-vibrations",
+      "collection": "phonopy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "phonopy:25",
+        "phonopy:3"
+      ],
+      "paths": [
+        "example/SiO2-CP2K-xyz/gen_supercell_xyz.py",
+        "example/Si-QE/supercell-001.out"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-lattice-vibrations",
+      "collection": "quantum_espresso",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "quantum_espresso:5",
+        "quantum_espresso:4"
+      ],
+      "paths": [
+        "PW/Doc/INPUT_PW.def",
+        "PHonon/Doc/INPUT_PH.def"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-lattice-vibrations",
+      "collection": "cp2k",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cp2k:22",
+        "cp2k:35"
+      ],
+      "paths": [
+        "docs/methods/sampling/molecular_dynamics.md",
+        "docs/methods/dft/hartree-fock/ri_kpoints.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-chemical-diffraction",
+      "collection": "pyfai",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyfai:8",
+        "pyfai:6"
+      ],
+      "paths": [
+        "doc/source/calibration.rst",
+        "doc/source/geometry.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-chemical-diffraction",
+      "collection": "gsas_ii",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "gsas_ii:10",
+        "gsas_ii:5"
+      ],
+      "paths": [
+        "GSASII/GSASIIscriptable.py",
+        "GSASII/NIST_profile/profile_functions_class.py"
+      ],
+      "task_support_scope": "selected_scripting_and_profile_context_requires_refinement_method_review"
+    },
+    {
+      "skill": "sa-chem-interpret-chemical-diffraction",
+      "collection": "spglib",
+      "coverage_status": "narrow_magnetic_symmetry_material",
+      "source_ids": [
+        "spglib:5",
+        "spglib:4"
+      ],
+      "paths": [
+        "docs/magnetic_dataset.md",
+        "docs/development/magnetic_symmetry_flags.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-chemical-interfaces",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:13",
+        "ase:14"
+      ],
+      "paths": [
+        "doc/ase/constraints.rst",
+        "ase/gui/constraints.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-chemical-interfaces",
+      "collection": "pymatgen",
+      "coverage_status": "narrow_cli_and_interface_source",
+      "source_ids": [
+        "pymatgen:5",
+        "pymatgen:4"
+      ],
+      "paths": [
+        "src/pymatgen/analysis/interfaces/zsl.py",
+        "src/pymatgen/cli/pmg_structure.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-chemical-interfaces",
+      "collection": "cp2k",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cp2k:21",
+        "cp2k:19"
+      ],
+      "paths": [
+        "docs/methods/optimization/geometry_and_cell_opt.md",
+        "docs/getting-started/foreword-and-faq.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-process-chemical-spectra",
+      "collection": "nmrglue",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "nmrglue:5",
+        "nmrglue:11"
+      ],
+      "paths": [
+        "doc/source/examples/peakpick.rst",
+        "doc/source/examples/fitting_t1_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-process-chemical-spectra",
+      "collection": "pyopenms",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyopenms:3",
+        "pyopenms:2"
+      ],
+      "paths": [
+        "docs/source/user_guide/mzml_files.rst",
+        "docs/source/user_guide/scoring_spectra_hyperscore.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-process-chemical-spectra",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst"
+      ],
+      "task_support_scope": "signal_processing_context_only_not_a_complete_chemical_inference_method"
+    },
+    {
+      "skill": "sa-chem-interpret-nmr-evidence",
+      "collection": "nmrglue",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "nmrglue:4",
+        "nmrglue:7"
+      ],
+      "paths": [
+        "nmrglue/process/proc_autophase.py",
+        "nmrglue/analysis/peakpick.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-nmr-evidence",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:17"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.rdChemReactions.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-nmr-evidence",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:6"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/constraints.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-mass-spectra",
+      "collection": "pyopenms",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyopenms:2",
+        "pyopenms:4"
+      ],
+      "paths": [
+        "docs/source/user_guide/scoring_spectra_hyperscore.rst",
+        "docs/source/user_guide/identification_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-mass-spectra",
+      "collection": "matchms",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "matchms:4",
+        "matchms:9"
+      ],
+      "paths": [
+        "matchms/Spectrum.py",
+        "matchms/similarity/BlinkCosine.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-mass-spectra",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:17"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.rdChemReactions.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-quantify-chemical-analytes",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:11"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/confidence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-quantify-chemical-analytes",
+      "collection": "pyopenms",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyopenms:3",
+        "pyopenms:2"
+      ],
+      "paths": [
+        "docs/source/user_guide/mzml_files.rst",
+        "docs/source/user_guide/scoring_spectra_hyperscore.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-quantify-chemical-analytes",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-compare-chemical-structure-hypotheses",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:20",
+        "rdkit:10"
+      ],
+      "paths": [
+        "Code/GraphMol/FMCS/SubstructureCache.h",
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-chemical-structure-hypotheses",
+      "collection": "nmrglue",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "nmrglue:5",
+        "nmrglue:11"
+      ],
+      "paths": [
+        "doc/source/examples/peakpick.rst",
+        "doc/source/examples/fitting_t1_data.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-compare-chemical-structure-hypotheses",
+      "collection": "matchms",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "matchms:4",
+        "matchms:9"
+      ],
+      "paths": [
+        "matchms/Spectrum.py",
+        "matchms/similarity/BlinkCosine.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-analytical-discoveries",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:11"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/confidence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-analytical-discoveries",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst"
+      ],
+      "task_support_scope": "signal_processing_context_only_not_a_complete_chemical_inference_method"
+    },
+    {
+      "skill": "sa-chem-challenge-analytical-discoveries",
+      "collection": "pyopenms",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pyopenms:3",
+        "pyopenms:2"
+      ],
+      "paths": [
+        "docs/source/user_guide/mzml_files.rst",
+        "docs/source/user_guide/scoring_spectra_hyperscore.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-electrochemical-conventions",
+      "collection": "pybamm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pybamm:13",
+        "pybamm:9"
+      ],
+      "paths": [
+        "docs/source/examples/notebooks/models/Validating_mechanical_models_Enertech_DFN.ipynb",
+        "docs/source/examples/notebooks/models/coupled-degradation.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-electrochemical-conventions",
+      "collection": "impedance",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "impedance:5",
+        "impedance:9"
+      ],
+      "paths": [
+        "docs/source/validation.rst",
+        "docs/source/fitting.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-define-electrochemical-conventions",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:8",
+        "thermo:9"
+      ],
+      "paths": [
+        "thermo/mixture.py",
+        "docs/thermo.flash.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-electrochemical-impedance",
+      "collection": "impedance",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "impedance:7",
+        "impedance:9"
+      ],
+      "paths": [
+        "docs/source/circuits.rst",
+        "docs/source/fitting.rst"
+      ],
+      "task_support_scope": "selected_circuit_and_fit_context_requires_physical_validation"
+    },
+    {
+      "skill": "sa-chem-interpret-electrochemical-impedance",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:11"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/confidence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-interpret-electrochemical-impedance",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:12"
+      ],
+      "paths": [
+        "doc/source/tutorial/signal.rst"
+      ],
+      "task_support_scope": "signal_processing_context_only_not_a_complete_chemical_inference_method"
+    },
+    {
+      "skill": "sa-chem-study-battery-models",
+      "collection": "pybamm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pybamm:7",
+        "pybamm:16"
+      ],
+      "paths": [
+        "docs/source/api/parameters/thermal_parameters.rst",
+        "docs/source/model_zoo/models/multilayer_3d_thermal.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-study-battery-models",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-infer-electrochemical-parameters",
+      "collection": "pybamm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pybamm:7",
+        "pybamm:5"
+      ],
+      "paths": [
+        "docs/source/api/parameters/thermal_parameters.rst",
+        "docs/source/api/parameters/index.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-infer-electrochemical-parameters",
+      "collection": "impedance",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "impedance:5",
+        "impedance:9"
+      ],
+      "paths": [
+        "docs/source/validation.rst",
+        "docs/source/fitting.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-infer-electrochemical-parameters",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-test-electrochemical-mechanisms",
+      "collection": "pybamm",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pybamm:9",
+        "pybamm:13"
+      ],
+      "paths": [
+        "docs/source/examples/notebooks/models/coupled-degradation.ipynb",
+        "docs/source/examples/notebooks/models/Validating_mechanical_models_Enertech_DFN.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-electrochemical-mechanisms",
+      "collection": "impedance",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "impedance:5",
+        "impedance:9"
+      ],
+      "paths": [
+        "docs/source/validation.rst",
+        "docs/source/fitting.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-test-electrochemical-mechanisms",
+      "collection": "cantera",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "cantera:15",
+        "cantera:8"
+      ],
+      "paths": [
+        "interfaces/cython/cantera/transport.py",
+        "interfaces/cython/cantera/reaction.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-chemical-predictors",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:17"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.rdChemReactions.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-chemical-predictors",
+      "collection": "deepchem",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "deepchem:10",
+        "deepchem:11"
+      ],
+      "paths": [
+        "examples/splitters/scaffold_split.py",
+        "deepchem/splits/tests/test_scaffold_splitter.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-chemical-predictors",
+      "collection": "chemprop",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "chemprop:14",
+        "chemprop:12"
+      ],
+      "paths": [
+        "docs/source/tutorial/python/data/splitting.ipynb",
+        "docs/source/tutorial/python/models/message_passing.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-build-chemical-predictors",
+      "collection": "scikit_learn",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scikit_learn:41",
+        "scikit_learn:15"
+      ],
+      "paths": [
+        "examples/feature_selection/plot_select_from_model_diabetes.py",
+        "doc/modules/feature_selection.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-generalization",
+      "collection": "chemprop",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "chemprop:14",
+        "chemprop:17"
+      ],
+      "paths": [
+        "docs/source/tutorial/python/data/splitting.ipynb",
+        "examples/uncertainty.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-generalization",
+      "collection": "deepchem",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "deepchem:10",
+        "deepchem:11"
+      ],
+      "paths": [
+        "examples/splitters/scaffold_split.py",
+        "deepchem/splits/tests/test_scaffold_splitter.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-generalization",
+      "collection": "scikit_learn",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scikit_learn:18",
+        "scikit_learn:44"
+      ],
+      "paths": [
+        "doc/modules/calibration.rst",
+        "examples/calibration/plot_calibration_multiclass.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-chemical-optimization",
+      "collection": "botorch",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "botorch:28",
+        "botorch:12"
+      ],
+      "paths": [
+        "docs/objectives.md",
+        "docs/constraints.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-chemical-optimization",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-chemical-optimization",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-model-explanations",
+      "collection": "rdkit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "rdkit:10",
+        "rdkit:17"
+      ],
+      "paths": [
+        "Docs/Book/source/rdkit.Chem.rdTautomerQuery.rst",
+        "Docs/Book/source/rdkit.Chem.rdChemReactions.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-model-explanations",
+      "collection": "chemprop",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "chemprop:46",
+        "chemprop:16"
+      ],
+      "paths": [
+        "docs/source/tutorial/cli/train.rst",
+        "docs/source/tutorial/python/scaling.ipynb"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-model-explanations",
+      "collection": "scikit_learn",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scikit_learn:15",
+        "scikit_learn:39"
+      ],
+      "paths": [
+        "doc/modules/feature_selection.rst",
+        "examples/feature_selection/plot_rfe_digits.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-candidate-impact",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-candidate-impact",
+      "collection": "botorch",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "botorch:16",
+        "botorch:28"
+      ],
+      "paths": [
+        "tutorials/multi_objective_bo/multi_objective_bo.ipynb",
+        "docs/objectives.md"
+      ]
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-candidate-impact",
+      "collection": "thermo",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "thermo:9",
+        "thermo:3"
+      ],
+      "paths": [
+        "docs/thermo.flash.rst",
+        "docs/thermo.eos.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-verify-chemical-reference-cases",
+      "collection": "numpy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "numpy:10",
+        "numpy:16"
+      ],
+      "paths": [
+        "doc/source/reference/random/c-api.rst",
+        "numpy/conftest.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-verify-chemical-reference-cases",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "paths": [
+        "doc/source/tutorial/integrate.rst",
+        "scipy/integrate/_bvp.py"
+      ],
+      "task_support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-verify-chemical-reference-cases",
+      "collection": "ase",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "ase:9",
+        "ase:10"
+      ],
+      "paths": [
+        "doc/ase/units.rst",
+        "ase/units.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-findings",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-findings",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-findings",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:11"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/confidence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-orthogonal-chemical-validation",
+      "collection": "lmfit",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "lmfit:8",
+        "lmfit:11"
+      ],
+      "paths": [
+        "doc/model.rst",
+        "doc/confidence.rst"
+      ]
+    },
+    {
+      "skill": "sa-chem-design-orthogonal-chemical-validation",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-orthogonal-chemical-validation",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-replicate-chemical-studies",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-replicate-chemical-studies",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-replicate-chemical-studies",
+      "collection": "cclib",
+      "coverage_status": "narrow_attributes_and_orbitals",
+      "source_ids": [
+        "cclib:4",
+        "cclib:3"
+      ],
+      "paths": [
+        "doc/sphinx/attributes.py",
+        "cclib/parser/data.py"
+      ]
+    },
+    {
+      "skill": "sa-chem-confirm-chemical-discoveries",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-confirm-chemical-discoveries",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-confirm-chemical-discoveries",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-discovery-evidence",
+      "collection": "pandas",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "paths": [
+        "pandas/core/reshape/merge.py",
+        "doc/source/reference/groupby.rst"
+      ],
+      "task_support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-discovery-evidence",
+      "collection": "pymc",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "paths": [
+        "examples/case_studies/hierarchical_partial_pooling.ipynb",
+        "docs/source/learn/core_notebooks/posterior_predictive.ipynb"
+      ],
+      "task_support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-discovery-evidence",
+      "collection": "scipy",
+      "coverage_status": "selected_sources_not_methodologically_verified",
+      "source_ids": [],
+      "paths": [],
+      "task_support_scope": "task_method_not_retained_in_compact_capture"
+    }
+  ],
+  "refinements": [
+    {
+      "skill": "sa-chem-lead-discovery",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-lead-discovery",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-build-competing-chemical-mechanisms",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-chemical-studies",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-chemical-studies",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-design-chemical-studies",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-select-chemical-observables",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-select-chemical-observables",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-define-chemical-systems",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-units",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-construct-chemical-datasets",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-measurement-quality",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-measurement-quality",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-specify-electronic-states",
+      "collection": "pyscf",
+      "selected_ids": [
+        "pyscf:34",
+        "pyscf:49"
+      ],
+      "support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-choose-electronic-structure-methods",
+      "collection": "pyscf",
+      "selected_ids": [
+        "pyscf:37",
+        "pyscf:39"
+      ],
+      "support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-compute-comparable-chemical-energies",
+      "collection": "pyscf",
+      "selected_ids": [
+        "pyscf:37",
+        "pyscf:39"
+      ],
+      "support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-study-electronic-excitations",
+      "collection": "pyscf",
+      "selected_ids": [
+        "pyscf:17",
+        "pyscf:34"
+      ],
+      "support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-study-chemical-speciation",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-study-chemical-speciation",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-audit-thermodynamic-consistency",
+      "collection": "cantera",
+      "selected_ids": [
+        "cantera:5",
+        "cantera:6"
+      ],
+      "support_scope": "thermodynamic_and_reaction_definition_context_not_cycle_validation"
+    },
+    {
+      "skill": "sa-chem-audit-thermodynamic-consistency",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-infer-chemical-thermodynamic-parameters",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-infer-chemical-thermodynamic-parameters",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-infer-chemical-rate-parameters",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-separate-reaction-and-transport",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-analyze-chemical-reactor-models",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-challenge-kinetic-explanations",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-study-solid-state-electronic-structure",
+      "collection": "pyscf",
+      "selected_ids": [
+        "pyscf:40",
+        "pyscf:38"
+      ],
+      "support_scope": "selected_electronic_structure_context_requires_task_verification"
+    },
+    {
+      "skill": "sa-chem-interpret-chemical-diffraction",
+      "collection": "gsas_ii",
+      "selected_ids": [
+        "gsas_ii:10",
+        "gsas_ii:5"
+      ],
+      "support_scope": "selected_scripting_and_profile_context_requires_refinement_method_review"
+    },
+    {
+      "skill": "sa-chem-process-chemical-spectra",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:12"
+      ],
+      "support_scope": "signal_processing_context_only_not_a_complete_chemical_inference_method"
+    },
+    {
+      "skill": "sa-chem-quantify-chemical-analytes",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-challenge-analytical-discoveries",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:12"
+      ],
+      "support_scope": "signal_processing_context_only_not_a_complete_chemical_inference_method"
+    },
+    {
+      "skill": "sa-chem-interpret-electrochemical-impedance",
+      "collection": "impedance",
+      "selected_ids": [
+        "impedance:7",
+        "impedance:9"
+      ],
+      "support_scope": "selected_circuit_and_fit_context_requires_physical_validation"
+    },
+    {
+      "skill": "sa-chem-interpret-electrochemical-impedance",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:12"
+      ],
+      "support_scope": "signal_processing_context_only_not_a_complete_chemical_inference_method"
+    },
+    {
+      "skill": "sa-chem-study-battery-models",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-infer-electrochemical-parameters",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-design-chemical-optimization",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-chemical-optimization",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-evaluate-chemical-candidate-impact",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-verify-chemical-reference-cases",
+      "collection": "scipy",
+      "selected_ids": [
+        "scipy:8",
+        "scipy:9"
+      ],
+      "support_scope": "integration_context_only_requires_task_specific_equations_and_inference"
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-findings",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-challenge-chemical-findings",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-design-orthogonal-chemical-validation",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-design-orthogonal-chemical-validation",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-replicate-chemical-studies",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-replicate-chemical-studies",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-confirm-chemical-discoveries",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    },
+    {
+      "skill": "sa-chem-confirm-chemical-discoveries",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-confirm-chemical-discoveries",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-discovery-evidence",
+      "collection": "pandas",
+      "selected_ids": [
+        "pandas:5",
+        "pandas:8"
+      ],
+      "support_scope": "data_alignment_and_grouping_context_only"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-discovery-evidence",
+      "collection": "pymc",
+      "selected_ids": [
+        "pymc:13",
+        "pymc:8"
+      ],
+      "support_scope": "hierarchical_and_predictive_check_context_not_a_chemical_measurement_protocol"
+    },
+    {
+      "skill": "sa-chem-audit-chemical-discovery-evidence",
+      "collection": "scipy",
+      "selected_ids": [],
+      "support_scope": "task_method_not_retained_in_compact_capture"
+    }
+  ]
+}

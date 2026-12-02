@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "gymnasium": [
+      {
+        "component": "main",
+        "repository": "https://github.com/Farama-Foundation/Gymnasium.git",
+        "commit": "c08564bb8edd741ff20430d3b500b2e76966772d",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:07.219513+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "gymnasium": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/CITATION.cff",
+        "component": "main",
+        "sha256": "9587ed7033ddf0e1bb63f935ada2ea271427d219ee9fb7c861e76ca01227eee2",
+        "git_object_id": "ab362c8746e31b1cd281193911b1df397b04955c",
+        "retrieved_at": "2026-11-06T02:18:07.903675+00:00",
+        "original": "originals/gymnasium/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/Farama-Foundation/Gymnasium/blob/c08564bb8edd741ff20430d3b500b2e76966772d/LICENSE",
+        "component": "main",
+        "sha256": "7dacaa9772e856aee6943b32ef663d3634d91d72ec7bbc74d136943673f91e18",
+        "git_object_id": "ac10bf443756cdc02724943ac09021092ce9e737",
+        "retrieved_at": "2026-11-06T02:18:07.911885+00:00",
+        "original": "originals/gymnasium/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

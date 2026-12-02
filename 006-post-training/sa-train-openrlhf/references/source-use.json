@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "sa-train-openrlhf",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "algorithm-comparison.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "747d7532a40f5ebedc94c3b8537314f305db5e0fec39c9c5581d97f8cce3c85c"
+    },
+    {
+      "resource": "custom-rewards.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "384c190f5c80c5980cad090c742bd9841f4d7a4c3c3d083e3eec8430eb8e6520"
+    },
+    {
+      "resource": "hybrid-engine.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "81743dab21ca5f3fa85bd97b5ca39818d16586c9828d5acd1dbf115ac5947edb"
+    },
+    {
+      "resource": "multi-node-training.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "819abc73d382809db9ebef4abb884439655595721134756a655fc9f265c77624"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "e00379067f747c62aa3f9dcc5c50c25dba2ced101f4e0044c8aef548a40e6d8d"
+    }
+  ]
+}

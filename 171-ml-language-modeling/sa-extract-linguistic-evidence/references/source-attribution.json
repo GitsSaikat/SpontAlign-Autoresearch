@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "spacy": [
+      {
+        "component": "main",
+        "repository": "https://github.com/explosion/spaCy.git",
+        "commit": "7ff14d4da84817f84c32b980882178ddacc066a1",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:37.830432+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "spacy": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/explosion/spaCy/blob/7ff14d4da84817f84c32b980882178ddacc066a1/CITATION.cff",
+        "component": "main",
+        "sha256": "faa2329751b8e28a1d12ea59545c3101fa778fd4d7784d53a13ce502fdec2472",
+        "git_object_id": "88c05b2a3e3188851348fd3931a86380b759b58f",
+        "retrieved_at": "2026-11-06T02:17:38.566354+00:00",
+        "original": "originals/spacy/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/explosion/spaCy/blob/7ff14d4da84817f84c32b980882178ddacc066a1/LICENSE",
+        "component": "main",
+        "sha256": "3f4378e67708fecacd3e27651c8bc0f977cf20789e19da0d81a2840e7cf573a2",
+        "git_object_id": "6cb7810c6ee4ca32c79e68b9f39fbbce2183243a",
+        "retrieved_at": "2026-11-06T02:17:38.570531+00:00",
+        "original": "originals/spacy/main/LICENSE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

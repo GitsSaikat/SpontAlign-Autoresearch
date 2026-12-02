@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-design-population-genetic-simulations",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "msprime:7",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 801,
+      "end_line": 3968,
+      "url": "https://github.com/tskit-dev/msprime/blob/0d2c3be2a7a0f4f8305d16dce4bf961825f21b8f/docs/ancestry.md",
+      "file": "msprime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "msprime:5",
+      "source_sha256": "acbf10b94b2f2af3fe4b710e26caddce621de04f0919aa87a1390db5b9661d2d",
+      "start_line": 5283,
+      "end_line": 7384,
+      "url": "https://github.com/tskit-dev/msprime/blob/0d2c3be2a7a0f4f8305d16dce4bf961825f21b8f/docs/demography.md",
+      "file": "msprime.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tskit:4",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 37,
+      "end_line": 972,
+      "url": "https://github.com/tskit-dev/tskit/blob/f29bfa1ca9c3bd3d1fcebf41850ece1a3e9f0170/docs/metadata.md",
+      "file": "tskit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tskit:5",
+      "source_sha256": "22ceca707a776fe36fd8db1dd4246e9bf17831bd0320b97a7da9cd4e001dde23",
+      "start_line": 1811,
+      "end_line": 3132,
+      "url": "https://github.com/tskit-dev/tskit/blob/f29bfa1ca9c3bd3d1fcebf41850ece1a3e9f0170/python/tskit/metadata.py",
+      "file": "tskit.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-integrate-biological-modalities",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "muon:5",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/muon.txt",
+      "source_sha256": "266a2b6df0d21bf322fd1f45f20e3be96e3f048fcea31addf8dc2deaa3c3067c",
+      "start_line": 86,
+      "end_line": 210,
+      "source_label": "docs/omics/atac.md",
+      "excerpt_sha256": "5601861022906502947eb1a76f5684941417ed9ffe197b2c4458bb45d7fcee0b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "muon:6",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/muon.txt",
+      "source_sha256": "266a2b6df0d21bf322fd1f45f20e3be96e3f048fcea31addf8dc2deaa3c3067c",
+      "start_line": 437,
+      "end_line": 576,
+      "source_label": "src/muon/atac/io.py",
+      "excerpt_sha256": "ed90b70b400d539a2e54e95d42b208271a67f87857c58d0d1a26a8d5cbce52b2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mudata:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/biology/mudata.txt",
+      "source_sha256": "1a2967e3d081b5e389dd8873502b524844e8d7d8caa9389ac80193275065f04c",
+      "start_line": 300,
+      "end_line": 445,
+      "source_label": "README.md",
+      "excerpt_sha256": "84367d38fab377d85edb60e800bf6d3fa95d99b3ecb3341c7b6c88c6a35c8c2f"
+    },
+    {
+      "source_id": "seurat:14",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "source_label": "vignettes/integration_rpca.Rmd",
+      "excerpt_sha256": "bbf0643d8ba9b81aad35bb4f1f6f3168cb054191c390c48c601f69bc8242e7b8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "seurat:20",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/biology/seurat.txt",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "source_label": "vignettes/multimodal_vignette.Rmd",
+      "excerpt_sha256": "e274d5be2eca9d3350e78f4b57c1d8d68a62186531c21e967531f869c3a14fc4",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

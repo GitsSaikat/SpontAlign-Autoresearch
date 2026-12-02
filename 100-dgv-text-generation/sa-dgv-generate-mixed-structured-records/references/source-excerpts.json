@@ -1,0 +1,138 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "nemo_data_designer-0003",
+      "file": "nemo_data_designer.txt",
+      "source_path": "docs/assets/recipes/code_generation/text_to_sql.py",
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/docs/assets/recipes/code_generation/text_to_sql.py",
+      "reported_payload_sha256": "25ea797dba60b5b0a10c5f2da7bb696184728f6828610cf488cb06169b27c4a7",
+      "start_line": 479,
+      "end_line": 813,
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/DataDesigner",
+        "ref": "v0.10.0",
+        "commit": "4d311265a7247e8be9d9acb7c5b2991be4f59204",
+        "version_identity": "v0.10.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 479,
+      "excerpt_end_line": 528,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "nemo_data_designer-0005",
+      "file": "nemo_data_designer.txt",
+      "source_path": "packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "url": "https://github.com/NVIDIA-NeMo/DataDesigner/blob/4d311265a7247e8be9d9acb7c5b2991be4f59204/packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "reported_payload_sha256": "9449a7e46b31f9e3e0b000b965c6dcddbdb7150103b20c97412db3b4e3642261",
+      "start_line": 1037,
+      "end_line": 1299,
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "source_pin": {
+        "kind": "git",
+        "repository": "NVIDIA-NeMo/DataDesigner",
+        "ref": "v0.10.0",
+        "commit": "4d311265a7247e8be9d9acb7c5b2991be4f59204",
+        "version_identity": "v0.10.0",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1037,
+      "excerpt_end_line": 1086,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "distilabel-0010",
+      "file": "distilabel.txt",
+      "source_path": "docs/sections/how_to_guides/advanced/structured_generation.md",
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/docs/sections/how_to_guides/advanced/structured_generation.md",
+      "reported_payload_sha256": "65e819c8c25dafa8406984546737a6ee0bde1673d2c0b6ffdf7aee324a159bf8",
+      "start_line": 654,
+      "end_line": 881,
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 654,
+      "excerpt_end_line": 703,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "distilabel-0017",
+      "file": "distilabel.txt",
+      "source_path": "src/distilabel/utils/template.py",
+      "url": "https://github.com/argilla-io/distilabel/blob/1b6c101c3012c9d1306227566ed9ad8dd463309b/src/distilabel/utils/template.py",
+      "reported_payload_sha256": "586fda5917c3515e3b49ca316f8f416566ed1f018088d4c96aae407e763e2059",
+      "start_line": 1631,
+      "end_line": 1994,
+      "source_sha256": "18af568c0c066b3e3663f8efb046a72c3f282ae326faf955debfeb9af5ad48a4",
+      "source_pin": {
+        "kind": "git",
+        "repository": "argilla-io/distilabel",
+        "ref": "1.5.3",
+        "commit": "1b6c101c3012c9d1306227566ed9ad8dd463309b",
+        "version_identity": "1.5.3",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 1631,
+      "excerpt_end_line": 1680,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0007",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/models.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/models.md",
+      "reported_payload_sha256": "3d8210fe984cec759df225703ef9159c744bcc3063b15e7c8fd5ca74afb1f502",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 472,
+      "excerpt_end_line": 521,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pydantic-0010",
+      "file": "pydantic.txt",
+      "source_path": "docs/concepts/unions.md",
+      "url": "https://github.com/pydantic/pydantic/blob/aa540acc29960fb394312cf97d888c99f9686814/docs/concepts/unions.md",
+      "reported_payload_sha256": "5b1e65ced2a072abc6fa12418d7a60bf2f3df5a0f827986bd8b45bf705d9feb1",
+      "start_line": 3502,
+      "end_line": 4123,
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "source_pin": {
+        "kind": "git",
+        "repository": "pydantic/pydantic",
+        "ref": "core-v2.50.2",
+        "commit": "aa540acc29960fb394312cf97d888c99f9686814",
+        "version_identity": "core-v2.50.2",
+        "reused_previous_checkout": false
+      },
+      "excerpt_start_line": 3502,
+      "excerpt_end_line": 3551,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

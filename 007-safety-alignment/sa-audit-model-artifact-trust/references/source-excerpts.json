@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "excerpts": [
+    {
+      "id": "skops:1",
+      "file": "skops.txt",
+      "source_path": "docs/persistence.rst",
+      "url": "https://github.com/skops-dev/skops/blob/5f0fc47f45d67457285b1dac4a0bb46452b2a0a3/docs/persistence.rst",
+      "start_line": 1,
+      "end_line": 343,
+      "source_sha256": "a154233bb5df0df7c2517cbd36e875ff2db8060b3f11e4e5272805f67931b703",
+      "original_sha256": "81bea599562e1708b8cbde0ccf97aff4924d6e98a99b205494ae7ea5b46086da",
+      "original_file": "originals/skops/main/docs/persistence.rst",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_sha256": "9312bf21e81c1179a24815f11f6735ae776b5f2764158da91e8060a9164fa3a2",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "skops:2",
+      "file": "skops.txt",
+      "source_path": "skops/io/_persist.py",
+      "url": "https://github.com/skops-dev/skops/blob/5f0fc47f45d67457285b1dac4a0bb46452b2a0a3/skops/io/_persist.py",
+      "start_line": 344,
+      "end_line": 590,
+      "source_sha256": "a154233bb5df0df7c2517cbd36e875ff2db8060b3f11e4e5272805f67931b703",
+      "original_sha256": "9341b02c640b2a8c66aae693ab9cbd582e79f669c17e68cb0ef92a560c41f149",
+      "original_file": "originals/skops/main/skops/io/_persist.py",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_sha256": "8ea6d0959accfd9bb7edf3bcedc3f1f2942052d8d363888f4f3b7ae64a026501",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "skops:3",
+      "file": "skops.txt",
+      "source_path": "skops/io/_trusted_types.py",
+      "url": "https://github.com/skops-dev/skops/blob/5f0fc47f45d67457285b1dac4a0bb46452b2a0a3/skops/io/_trusted_types.py",
+      "start_line": 591,
+      "end_line": 736,
+      "source_sha256": "a154233bb5df0df7c2517cbd36e875ff2db8060b3f11e4e5272805f67931b703",
+      "original_sha256": "c34a26cf4b2ec9b835ae7b4b94b32eb5cc56662febee0826c3ba8d851e42a885",
+      "original_file": "originals/skops/main/skops/io/_trusted_types.py",
+      "source_component": "main",
+      "role": "definition",
+      "excerpt_sha256": "3ef4ec2ea0d79020f6c71f3a0e57eadc78593c46f19cbae354ae06833faa628b",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

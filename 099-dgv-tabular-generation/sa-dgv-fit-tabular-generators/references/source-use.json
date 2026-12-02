@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-fit-tabular-generators",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "ctgan-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ctgan.txt",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 316,
+      "end_line": 360,
+      "source_label": "ctgan/data_sampler.py",
+      "excerpt_sha256": "162b6a1b8419c8ef82f5026ff6d42d43357298cb89dc43c61f5e99013cc70c8f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ctgan-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/ctgan.txt",
+      "source_sha256": "dccc63c9386e7e708427d4bdda3ba0df21a7e543b9606462a62db3944503f572",
+      "start_line": 482,
+      "end_line": 657,
+      "source_label": "ctgan/synthesizers/ctgan.py",
+      "excerpt_sha256": "88968d07ee9d6fa177572178a66c2b138e0a1bce84020f7aea9a8bcf58f3a4ba",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "copulas-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/copulas.txt",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 642,
+      "end_line": 1173,
+      "source_label": "copulas/univariate/base.py",
+      "excerpt_sha256": "62e824b17fd87f9f914bb3a7c74b12cf862c9fae19195ebbc655d26ad53f3c68",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "copulas-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/copulas.txt",
+      "source_sha256": "14a26f28f7fcbdc583700500f4c6e690f37bfe3684efc3d0bec191151a0cfa89",
+      "start_line": 474,
+      "end_line": 632,
+      "source_label": "copulas/multivariate/vine.py",
+      "excerpt_sha256": "569ebd58b02f8a9ee152fd81bc0e925f01bc5a44dd765dc38e2b3576b9c3d21d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0006",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 874,
+      "end_line": 1001,
+      "source_label": "src/synthcity/metrics/eval_privacy.py",
+      "excerpt_sha256": "540a49a775cb4b0b749c030dd31577a8a3cb02dcd652090df3a8036d5e44d688",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "synthcity-0015",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/synthcity.txt",
+      "source_sha256": "43629162d7531f885fb1a3283675a29d8da4e56545fa5a06f4f2e111540591a9",
+      "start_line": 2117,
+      "end_line": 2297,
+      "source_label": "tutorials/tutorial5_differential_privacy.ipynb",
+      "excerpt_sha256": "fb6646e871959c497f6dea385588bde501473eafda2031d68c16bdaddc790fca",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

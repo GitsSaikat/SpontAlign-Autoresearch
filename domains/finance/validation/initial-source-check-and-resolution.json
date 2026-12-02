@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "errors": [
+    "Native-file inventory mismatch from a non-source temporary copy artifact",
+    "Nonempty collection dsge_jl lacked a task route"
+  ],
+  "resolution": [
+    "Removed only the confirmed non-archive, non-manifest temporary artifact; all original files remain byte-exact",
+    "Added exact DSGE.jl model-design/run-model excerpts and source notes to the mechanisms workflow"
+  ],
+  "subsequent_source_validation": "passed: 46 collections, 1294 native files, 1304 sections, 384 exact task excerpts, 665 prior entries"
+}

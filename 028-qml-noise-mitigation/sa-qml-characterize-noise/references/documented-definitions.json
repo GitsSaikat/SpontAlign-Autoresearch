@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-characterize-noise",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pennylane-0108",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2730,
+      "end_line": 2750,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.12.0.md",
+      "title": "CODE EXAMPLE: QNode with AmplitudeDamping channel on default.mixed",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qiskit_aer-0030",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 802,
+      "end_line": 847,
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "title": "Define Thermal Relaxation Noise Model",
+      "file": "qiskit_aer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0109",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2751,
+      "end_line": 2778,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.39.0.md",
+      "title": "CODE EXAMPLE: Create NoiseModel with meas_map for readout noise",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pennylane-0112",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2848,
+      "end_line": 2878,
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/releases/changelog-0.38.0.md",
+      "title": "CODE EXAMPLE: Convert Qiskit noise model to PennyLane NoiseModel",
+      "file": "pennylane.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qiskit_aer-0027",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 766,
+      "end_line": 785,
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "title": "Add All-Qubit Quantum Error to Noise Model",
+      "file": "qiskit_aer.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

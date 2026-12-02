@@ -1,0 +1,36 @@
+{
+  "source_pins": {
+    "pyro": [
+      {
+        "component": "main",
+        "repository": "https://github.com/pyro-ppl/pyro.git",
+        "commit": "a31bc1784707268cd79df77ead4c7a47062f0193",
+        "requested_ref": "HEAD",
+        "exact_tags": [
+          "1.9.2"
+        ],
+        "snapshot_class": "tagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:22.858189+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "pyro": [
+      {
+        "path": "LICENSE.md",
+        "url": "https://github.com/pyro-ppl/pyro/blob/a31bc1784707268cd79df77ead4c7a47062f0193/LICENSE.md",
+        "component": "main",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "git_object_id": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "retrieved_at": "2026-11-06T02:18:24.078848+00:00",
+        "original": "originals/pyro/main/LICENSE.md"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

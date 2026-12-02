@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-fin-map-financial-evidence",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "linearmodels:13",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 2764,
+      "end_line": 4486,
+      "source_label": "linearmodels/asset_pricing/model.py",
+      "excerpt_sha256": "1cf512c3fd7d07ab4d5d9d22485ba7b4ddfe8d1feefd220b7a86bcc5af294b91",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "linearmodels:7",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/linearmodels.txt",
+      "source_sha256": "c72f30bbe9b42be2caad8ec2b514e69d81ee3b26794605fd7c3bc4a993342ff1",
+      "start_line": 874,
+      "end_line": 1592,
+      "source_label": "linearmodels/iv/gmm.py",
+      "excerpt_sha256": "135d1097faff611800b1426fc6197fb748aa4b73e08483eed11807fe056b6b8d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:12",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 21764,
+      "end_line": 31163,
+      "source_label": "Examples/XvaRisk/Input/marketdata.csv",
+      "excerpt_sha256": "c60a28b7637cda2d2a9031052e6fc670deceff5ac0fd655a87daf822356b7c26",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "ore:49",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ore.txt",
+      "source_sha256": "3b571f1aff8d71008e155b3f81b68231ab5ac9a27e0cd7ed888ffce795469c8c",
+      "start_line": 45733,
+      "end_line": 46073,
+      "source_label": "Docs/Models/OpenXVA_Models.tex",
+      "excerpt_sha256": "6277b0b4660c659a0e2f0d74c2eb798dbf98388a4b8d971b898bc674e2226ad3"
+    },
+    {
+      "source_id": "ecb_stress:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 216,
+      "end_line": 351,
+      "source_label": "/ecb/pub/pdf/ssm.macrofinancialscenariosclimateriskstresstest2022~bcac934986.en.pdf",
+      "excerpt_sha256": "a287a2e5fafd53a634ff0b8e3ff47aab6e2b91ce26f11b35dab92dd42dec59ea"
+    },
+    {
+      "source_id": "ecb_stress:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/finance/ecb_stress.txt",
+      "source_sha256": "bcd47fa9e911d8c817ff62c5baaa60051958c68ca24b37d1ca2f181349de7f1d",
+      "start_line": 4659,
+      "end_line": 4730,
+      "source_label": "/press/letterstobanks/shared/pdf/2021/ssm.2021_letter_on_participation_in_the_2022_ECB_climate_risk_stress_test~48b409406e.en.pdf",
+      "excerpt_sha256": "98a830ea60149b0bc5601a8530cbed1958d5424926c27b9a74ce99e562b871c2"
+    }
+  ]
+}

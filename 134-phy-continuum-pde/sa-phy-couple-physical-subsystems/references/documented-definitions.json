@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-phy-couple-physical-subsystems",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "dolfinx:9",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 3559,
+      "end_line": 4370,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/python/demo/demo_scattering-boundary-conditions.py",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "dolfinx:11",
+      "source_sha256": "2d6c70e4df34833ac4f49aa0de6ec1b0932b8a92e3933791ff1c41c8aa8f20bc",
+      "start_line": 1303,
+      "end_line": 1708,
+      "url": "https://github.com/FEniCS/dolfinx/blob/effa172a11b7841a9be06e9a50f1221a4e068869/cpp/demo/mixed_poisson/main.cpp",
+      "file": "dolfinx.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mfem:6",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 165,
+      "end_line": 517,
+      "url": "https://github.com/mfem/mfem/blob/7576462eff973959f9b3b000a38d8b1cb566c001/examples/ex1p.cpp",
+      "file": "mfem.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "mfem:29",
+      "source_sha256": "aa643f2126708f5edf2bfb48c6679643ba9bcbc4280ace587cb95b5ec417e2ca",
+      "start_line": 518,
+      "end_line": 1005,
+      "url": "https://github.com/mfem/mfem/blob/7576462eff973959f9b3b000a38d8b1cb566c001/miniapps/autodiff/seq_example.cpp",
+      "file": "mfem.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "fipy:22",
+      "source_sha256": "a85d811c4028a921c54e644a5ea7a6104eb81aed5ab447051b76ac7233e69587",
+      "start_line": 5475,
+      "end_line": 5575,
+      "url": "https://github.com/usnistgov/fipy/blob/82ad8122e2dfb2016b1ca3d3ad5538c5214f5720/fipy/boundaryConditions/fixedFlux.py",
+      "file": "fipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

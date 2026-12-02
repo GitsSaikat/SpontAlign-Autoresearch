@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-extract-linguistic-evidence",
+  "selection_policy": "Use exact retained definitions for the selected operation, context for interpretation and provenance for identity. Keep derivation, execution and confirmation distinct.",
+  "sources": [
+    {
+      "source_id": "spacy:20",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 1,
+      "end_line": 1732,
+      "source_label": "website/docs/usage/training.mdx",
+      "excerpt_sha256": "3f06790d8348495c239a9657e676a96e30d404461261551fb60da6b35bd72791",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy:7",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 2835,
+      "end_line": 3179,
+      "source_label": "website/docs/api/entityruler.mdx",
+      "excerpt_sha256": "9e850166c18dc5ab4c1ee3a991877c021f09cf61c32e3344be9701029ce27b59",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy:11",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 5246,
+      "end_line": 5523,
+      "source_label": "website/docs/api/matcher.mdx",
+      "excerpt_sha256": "913f277ba70662e4d815aebbb136e1227f37269b772e05e0718bf9b54bc87ca4",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy:25",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 3658,
+      "end_line": 4000,
+      "source_label": "website/docs/api/scorer.mdx",
+      "excerpt_sha256": "a52836fbbaaccc0f697d629bb7565f52890a3dbae4c3db537427ef277a83c363",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy:27",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 6105,
+      "end_line": 6142,
+      "source_label": "website/docs/usage/101/_serialization.mdx",
+      "excerpt_sha256": "7c1ed932d6f92f7a09a213017622e09b2e2dc8bfffaf72999cd983365d076bc1",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "spacy:18",
+      "role": "definition",
+      "use_for": "Use the explicitly defined operation and conventions in the retained unit.",
+      "source_file": "sources/ml-gpu/spacy.txt",
+      "source_sha256": "f702298072f928acad120929deab1e62090e4c171f30893dbeac3b2cce3148c5",
+      "start_line": 1733,
+      "end_line": 1818,
+      "source_label": "website/docs/usage/101/_pipelines.mdx",
+      "excerpt_sha256": "1f52da560c9699897f5bb1c064278b7c506edff1487aadb816834efb31ec66a8",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

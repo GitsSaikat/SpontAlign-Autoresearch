@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "collections": 46,
+  "source_sections": 1315,
+  "native_files": 167,
+  "export_policy": {
+    "max_archive_bytes": 20000000,
+    "max_method_unit_bytes": 2500000,
+    "global_uncompressed_text_budget": 40000000,
+    "required_scientific_review_fields": {
+      "biological_model": [
+        "biological assumptions",
+        "mechanism versus inferred activity",
+        "validity regime",
+        "identifiability"
+      ],
+      "statistics": [
+        "statistical model",
+        "equations",
+        "effect size",
+        "likelihood",
+        "prior",
+        "normalization",
+        "multiple testing",
+        "uncertainty"
+      ],
+      "experimental_design": [
+        "biological versus technical replication",
+        "donor/sample identity",
+        "controls",
+        "pairing",
+        "confounding",
+        "batch effects",
+        "contamination",
+        "selection bias"
+      ],
+      "data_conventions": [
+        "coordinate indexing",
+        "reference assembly/version",
+        "strand",
+        "ploidy",
+        "missing values",
+        "gene universe",
+        "database versions",
+        "cell/modality matching",
+        "pixel/voxel scale",
+        "reaction units",
+        "population/generation conventions"
+      ],
+      "validation": [
+        "diagnostics",
+        "sensitivity",
+        "independent experimental units",
+        "scaffold/specimen/donor leakage safeguards",
+        "independent biological validation"
+      ],
+      "examples": [
+        "complete imports/setup",
+        "fixtures/input identities",
+        "parameters",
+        "expected outputs",
+        "dependencies",
+        "execution state"
+      ],
+      "rights": [
+        "source/documentation/data licences",
+        "canonical URLs",
+        "citations",
+        "attribution"
+      ]
+    },
+    "limitations": [
+      "Keyword/path matches, README files and landing pages do not establish substantive method coverage.",
+      "Complete selected source units preserve equations, assumptions, statistical/biological conventions and code where present; these are not independently verified.",
+      "Biological and technical replication, donor identities, confounding, batch effects, contamination, selection bias, multiple testing, uncertainty, identifiability and leakage require explicit review.",
+      "Examples and published outputs are collected, not executed. Numerical checks and independent biological validation are not inferred.",
+      "Large datasets, model weights, binaries and trajectories are excluded. Small essential figures/fixtures may be retained; missing dependencies are recorded.",
+      "Separate documentation/example components are independently pinned; compatibility with the primary package release requires review.",
+      "Plain text may lose PDF/figure/table structure; flagged originals require visual review. Size-related omissions are listed explicitly."
+    ],
+    "full_local_output_directory": "/content/biology_selected_documentation/output",
+    "coverage_reduced_for_size": true
+  },
+  "coverage_notes": [
+    "All 46 collections are preserved; the compact export is size-reduced and no collection is certified methodologically complete.",
+    "MuData is overview-only. Muon contains narrow ATAC input/documentation coverage, not a full multimodal method manual.",
+    "Tskit retains mainly metadata and interval source; obtain actual tree-statistics/simplification methods before dependent execution.",
+    "SnapATAC2 has unmaterialized Git LFS inputs, failed extractions and narrow integration coverage. Cyvcf2 mainly retains README and writer tests.",
+    "Scanpy includes failed files and selected API implementations rather than a complete workflow. Multiple documentation/example components may have different pins.",
+    "Collector missing includes, submodules, failed downloads, unresolved references and unexecuted dependencies remain recorded.",
+    "Binary/figure markers, historical notebook outputs and extracted PDF text are not verified biological evidence. Inspect original figures/PDFs when available; absent native files remain absent.",
+    "Only explicitly retained native originals are supplied. The external collector cache and omitted originals are unavailable.",
+    "Upstream rights notices were not located for several R captures; preserve package metadata and resolve task-specific licensing rather than assuming MIT.",
+    "No collected example was biologically validated; authored workflows do not establish autonomous discovery performance."
+  ],
+  "source_statuses": [
+    {
+      "file": "Biostrings.txt",
+      "source_count": 27,
+      "original_collected_source_count": 27,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "DESeq2.txt",
+      "source_count": 16,
+      "original_collected_source_count": 16,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "MSstats.txt",
+      "source_count": 25,
+      "original_collected_source_count": 25,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "SummarizedExperiment.txt",
+      "source_count": 11,
+      "original_collected_source_count": 12,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "anndata.txt",
+      "source_count": 28,
+      "original_collected_source_count": 28,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "biopython.txt",
+      "source_count": 92,
+      "original_collected_source_count": 100,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "cellpose.txt",
+      "source_count": 8,
+      "original_collected_source_count": 8,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "clusterProfiler.txt",
+      "source_count": 14,
+      "original_collected_source_count": 14,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "cobrapy.txt",
+      "source_count": 14,
+      "original_collected_source_count": 14,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "cyvcf2.txt",
+      "source_count": 5,
+      "original_collected_source_count": 5,
+      "coverage_status": "narrow_readme_and_writer_test"
+    },
+    {
+      "file": "dada2.txt",
+      "source_count": 20,
+      "original_collected_source_count": 20,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "decoupler.txt",
+      "source_count": 8,
+      "original_collected_source_count": 8,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "deepchem.txt",
+      "source_count": 49,
+      "original_collected_source_count": 49,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "edgeR.txt",
+      "source_count": 17,
+      "original_collected_source_count": 17,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "gseapy.txt",
+      "source_count": 13,
+      "original_collected_source_count": 13,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "limma.txt",
+      "source_count": 26,
+      "original_collected_source_count": 26,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "mdanalysis.txt",
+      "source_count": 52,
+      "original_collected_source_count": 57,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "mdtraj.txt",
+      "source_count": 29,
+      "original_collected_source_count": 29,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "msprime.txt",
+      "source_count": 11,
+      "original_collected_source_count": 11,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "mudata.txt",
+      "source_count": 5,
+      "original_collected_source_count": 5,
+      "coverage_status": "overview_only"
+    },
+    {
+      "file": "muon.txt",
+      "source_count": 6,
+      "original_collected_source_count": 6,
+      "coverage_status": "narrow_atac_io"
+    },
+    {
+      "file": "napari.txt",
+      "source_count": 22,
+      "original_collected_source_count": 28,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "numpy.txt",
+      "source_count": 44,
+      "original_collected_source_count": 44,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "openmm.txt",
+      "source_count": 90,
+      "original_collected_source_count": 94,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "pandas.txt",
+      "source_count": 32,
+      "original_collected_source_count": 32,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "pertpy.txt",
+      "source_count": 8,
+      "original_collected_source_count": 8,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "phyloseq.txt",
+      "source_count": 29,
+      "original_collected_source_count": 31,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "pymc.txt",
+      "source_count": 77,
+      "original_collected_source_count": 80,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "pyopenms.txt",
+      "source_count": 31,
+      "original_collected_source_count": 31,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "pysam.txt",
+      "source_count": 12,
+      "original_collected_source_count": 12,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "pysb.txt",
+      "source_count": 19,
+      "original_collected_source_count": 19,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "rdkit.txt",
+      "source_count": 99,
+      "original_collected_source_count": 100,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scanpy.txt",
+      "source_count": 22,
+      "original_collected_source_count": 22,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scater.txt",
+      "source_count": 7,
+      "original_collected_source_count": 7,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scikit_bio.txt",
+      "source_count": 26,
+      "original_collected_source_count": 26,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scikit_image.txt",
+      "source_count": 93,
+      "original_collected_source_count": 93,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scipy.txt",
+      "source_count": 70,
+      "original_collected_source_count": 70,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scirpy.txt",
+      "source_count": 12,
+      "original_collected_source_count": 12,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scran.txt",
+      "source_count": 8,
+      "original_collected_source_count": 8,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "scvi_tools.txt",
+      "source_count": 14,
+      "original_collected_source_count": 14,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "seurat.txt",
+      "source_count": 24,
+      "original_collected_source_count": 24,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "snapatac2.txt",
+      "source_count": 7,
+      "original_collected_source_count": 7,
+      "coverage_status": "narrow_integration_with_unmaterialized_lfs"
+    },
+    {
+      "file": "spatialdata.txt",
+      "source_count": 13,
+      "original_collected_source_count": 13,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "squidpy.txt",
+      "source_count": 8,
+      "original_collected_source_count": 8,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "tellurium.txt",
+      "source_count": 66,
+      "original_collected_source_count": 67,
+      "coverage_status": "selected_sources_not_methodologically_verified"
+    },
+    {
+      "file": "tskit.txt",
+      "source_count": 6,
+      "original_collected_source_count": 6,
+      "coverage_status": "narrow_metadata_and_intervals"
+    }
+  ]
+}

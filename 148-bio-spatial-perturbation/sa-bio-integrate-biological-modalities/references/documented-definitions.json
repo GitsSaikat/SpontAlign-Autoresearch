@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-bio-integrate-biological-modalities",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "muon:5",
+      "source_sha256": "266a2b6df0d21bf322fd1f45f20e3be96e3f048fcea31addf8dc2deaa3c3067c",
+      "start_line": 86,
+      "end_line": 210,
+      "url": "https://github.com/scverse/muon/blob/150cb428394fb4810b18881689459a82231744fe/docs/omics/atac.md",
+      "file": "muon.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "muon:6",
+      "source_sha256": "266a2b6df0d21bf322fd1f45f20e3be96e3f048fcea31addf8dc2deaa3c3067c",
+      "start_line": 437,
+      "end_line": 576,
+      "url": "https://github.com/scverse/muon/blob/150cb428394fb4810b18881689459a82231744fe/src/muon/atac/io.py",
+      "file": "muon.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:14",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1279,
+      "end_line": 1474,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/vignettes/integration_rpca.Rmd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "seurat:20",
+      "source_sha256": "2bb24c600806465136bac7665d1c7e70bfbd7e09ed25c95befdb9694d5571a55",
+      "start_line": 1694,
+      "end_line": 1946,
+      "url": "https://github.com/satijalab/seurat/blob/6b9bb6fbec9b6c8bd6d37ae148b58081566e4215/vignettes/multimodal_vignette.Rmd",
+      "file": "seurat.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

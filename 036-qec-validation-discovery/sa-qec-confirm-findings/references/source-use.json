@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-confirm-findings",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sinter-api-0027",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 879,
+      "end_line": 897,
+      "source_label": "sinter.TaskStats.with_edits",
+      "excerpt_sha256": "fde1ef05b7d3ade97263cbdb0f0e57449d713cc3461e9d274a08c2552a96200a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0031",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 1104,
+      "end_line": 1147,
+      "source_label": "sinter.fit_binomial",
+      "excerpt_sha256": "89f4eed8716fa7682b309ab10c200551c97b6fb32a4eeea988232ce050cb3d32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0025",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 826,
+      "end_line": 851,
+      "source_label": "sinter.TaskStats.to_anon_stats",
+      "excerpt_sha256": "a304a1cdc6a2565db7ba61625c1fadddc4eea4efd0f08f4bd2e4d0d90ad0230e",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0200",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 7571,
+      "end_line": 7638,
+      "source_label": "8. Use `sinter` to streamline the Monte Carlo sampling process",
+      "excerpt_sha256": "0eb19fc921e1fd7f394a8d956d755250d274e0598f54329847d7f8aa82fa3ef9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-0201",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 7639,
+      "end_line": 7860,
+      "source_label": "9. Estimate the threshold and footprint of a surface code",
+      "excerpt_sha256": "cbbe0a14e820dd02397b3c0215c8ec4064bebd4cf5c607f6335ecf87ab1e53d6",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "source_pins": {
+    "inspect_ai": [
+      {
+        "component": "main",
+        "repository": "https://github.com/UKGovernmentBEIS/inspect_ai.git",
+        "commit": "3acc0a50e6765f4a857dc72f3c8ab31fba6616ff",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:08.393005+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/pyproject.toml",
+            "component": "main",
+            "sha256": "ff08dfb7c3da33f33c99aad102bdc4b5e4dd6b4d3b23c704b66bbe08c1237178",
+            "git_object_id": "6f515c1f1aa29f02f67b1505294f191d3cfcd691",
+            "retrieved_at": "2026-11-06T20:27:08.937718+00:00",
+            "original": "originals/inspect_ai/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "inspect_ai": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/CITATION.cff",
+        "component": "main",
+        "sha256": "468e79ef52400bd121231338d7146d408c8be27cbcec57dab68ddd54879f1d65",
+        "git_object_id": "5ae4de08eeaf7ead77508e13476a56fd7ec8ac77",
+        "retrieved_at": "2026-11-06T20:27:08.905842+00:00",
+        "original": "originals/inspect_ai/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/3acc0a50e6765f4a857dc72f3c8ab31fba6616ff/LICENSE",
+        "component": "main",
+        "sha256": "c593c2afc81388521eaeb03f0d1a4b01bc3e5147ed9cb16c1f129e5be353b6af",
+        "git_object_id": "72fc87742ef8a944fab4f28fe6231696c62f2fa4",
+        "retrieved_at": "2026-11-06T20:27:08.921657+00:00",
+        "original": "originals/inspect_ai/main/LICENSE"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "inspect_ai:1",
+    "inspect_ai:6",
+    "inspect_ai:18",
+    "inspect_ai:21",
+    "inspect_ai:25",
+    "inspect_ai:30",
+    "inspect_ai:37"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

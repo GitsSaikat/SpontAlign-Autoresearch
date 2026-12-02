@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-build-torchrl-learning-loops",
+  "definitions": [
+    {
+      "source_id": "torchrl:28",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 1,
+      "end_line": 402,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/docs/source/reference/recurrent_state_lifecycle.rst",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:13",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 1090,
+      "end_line": 1385,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/docs/source/reference/collectors_replay.rst",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:23",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 9702,
+      "end_line": 13087,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/torchrl/objectives/value/advantages.py",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:25",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 13088,
+      "end_line": 15186,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/torchrl/objectives/ppo.py",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:24",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 3616,
+      "end_line": 4451,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/examples/menagerie/ppo.py",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "torchrl:45",
+      "source_sha256": "4a2ea77b62f019afec7d8d44328abb390a72ae1d1567659c9b7d7ffd68a57060",
+      "start_line": 6278,
+      "end_line": 6444,
+      "url": "https://github.com/pytorch/rl/blob/8dfa9c98f182564d9ee1978651335cb4799fe6ff/examples/collectors/weight_sync_collectors.py",
+      "file": "torchrl.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

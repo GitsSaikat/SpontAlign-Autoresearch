@@ -1,0 +1,90 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "statsmodels-0010",
+      "file": "statsmodels.txt",
+      "source_path": "examples/python/count_hurdle.py",
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/examples/python/count_hurdle.py",
+      "reported_payload_sha256": "9df6295e6c0514d81102a1897f3ce9d005a095c8428a703d0c0777aa07d6456b",
+      "start_line": 1854,
+      "end_line": 2178,
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "excerpt_start_line": 1854,
+      "excerpt_end_line": 1903,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "statsmodels-0003",
+      "file": "statsmodels.txt",
+      "source_path": "docs/source/contrasts.rst",
+      "url": "https://github.com/statsmodels/statsmodels/blob/278ff9950636cdd4939b4055e339a8e681d79cab/docs/source/contrasts.rst",
+      "reported_payload_sha256": "9e285bc2b0d5e9dfc1d0f95828086888fc23bd32a48b38642310bc988f253dbf",
+      "start_line": 117,
+      "end_line": 353,
+      "source_sha256": "29667e90521f2fd08198c0ed99a8a13ce169d5e98c617cc8faa0d04e0c4ac5e6",
+      "excerpt_start_line": 117,
+      "excerpt_end_line": 166,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0012",
+      "file": "fixest.txt",
+      "source_path": "vignettes/collinearity.Rmd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#vignettes/collinearity.Rmd",
+      "reported_payload_sha256": "3cc0a40e033c984330767edb9be34cff38705102bf6ffe1172ce348fdfc6f72f",
+      "start_line": 2809,
+      "end_line": 3658,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 2809,
+      "excerpt_end_line": 2858,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fixest-0005",
+      "file": "fixest.txt",
+      "source_path": "man/feglm.Rd",
+      "url": "https://cran.r-project.org/src/contrib/fixest_0.14.2.tar.gz#man/feglm.Rd",
+      "reported_payload_sha256": "8c8b3628b34710f33e81f9686f9e72772c80ae77950829c4a8071dbfffd5da88",
+      "start_line": 368,
+      "end_line": 1115,
+      "source_sha256": "abae98fad0b11f4ee8479be7ef2ca3d0c5f090b2e58e9800fec67983e41dfee4",
+      "excerpt_start_line": 368,
+      "excerpt_end_line": 417,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0009",
+      "file": "marginaleffects.txt",
+      "source_path": "man/slopes.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/slopes.Rd",
+      "reported_payload_sha256": "81458727986eb50579c7a3c921b3177d0ddb6b567be4a1193a715fa53c434119",
+      "start_line": 2362,
+      "end_line": 4044,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 2362,
+      "excerpt_end_line": 2411,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "marginaleffects-0008",
+      "file": "marginaleffects.txt",
+      "source_path": "man/predictions.Rd",
+      "url": "https://cran.r-project.org/src/contrib/marginaleffects_1.0.0.tar.gz#man/predictions.Rd",
+      "reported_payload_sha256": "839ab6018e503042cd63390205dd60b1a9ac3992c13411cd318b23a340d4e390",
+      "start_line": 1681,
+      "end_line": 2352,
+      "source_sha256": "731079d5b8b0d07ed5546df646c3e58c6f60d1bb7f2c3d9fdbb260488365b77a",
+      "excerpt_start_line": 1681,
+      "excerpt_end_line": 1730,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

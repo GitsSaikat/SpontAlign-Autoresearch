@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-design-recoverable-workflows",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "dagster-0008",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 730,
+      "end_line": 817,
+      "source_label": "docs/docs/guides/build/assets/defining-assets-with-asset-dependencies.md",
+      "excerpt_sha256": "b686161f64a5df34294628be3662be1dd7e519ef3a19817e97f43bb5887261b3"
+    },
+    {
+      "source_id": "airflow-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/airflow.txt",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 1173,
+      "end_line": 1728,
+      "source_label": "airflow-core/docs/core-concepts/tasks.rst",
+      "excerpt_sha256": "7cad631e25d23cb8192b56c2f468b9a505551add8caf04d3d284625b921b1ad2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

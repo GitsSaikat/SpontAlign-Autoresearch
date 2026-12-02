@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-audit-optical-power-budgets",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "meep:8",
+      "role": "definition",
+      "use_for": "audit optical power and passivity budgets",
+      "source_file": "sources/photonics/meep.txt",
+      "source_sha256": "192c3ff8b45b4f0e49ecdd84c0356ae4d433d8adc8baa2ea64d9664b55b1d3ed",
+      "start_line": 742,
+      "end_line": 2078,
+      "source_label": "Tutorial/Mode Decomposition - MEEP Documentation",
+      "excerpt_sha256": "ff698a1bcd16c1de4c3aef463f9f319287418b062c4feedb4ed8ab252d2179d6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "s4:4",
+      "role": "definition",
+      "use_for": "audit optical power and passivity budgets",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 1,
+      "end_line": 825,
+      "source_label": "Python API reference — S4 1.1 documentation",
+      "excerpt_sha256": "db2915f8e858e69dd702650637cba2943e81751ce3049e583b9679f1587b4baf",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "s4:6",
+      "role": "definition",
+      "use_for": "audit optical power and passivity budgets",
+      "source_file": "sources/photonics/s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "start_line": 2403,
+      "end_line": 2436,
+      "source_label": "Units & Coordinates — S4 1.1 documentation",
+      "excerpt_sha256": "cdefe6d7a22f8653c3312e9ec7318e30a0662388f93102a79fa27910668407ae",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tmm:3",
+      "role": "definition",
+      "use_for": "audit optical power and passivity budgets",
+      "source_file": "sources/photonics/tmm.txt",
+      "source_sha256": "2af8b8b4b86b6db98e4a952f0f0089b72865726d20c7d2f56ea60cb32a408f61",
+      "start_line": 1,
+      "end_line": 266,
+      "source_label": "examples.py",
+      "excerpt_sha256": "f4969f11fc1989cb850173cc0e9341abc4ec9c0af64e0cf3ef8d221ed3e521bf",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

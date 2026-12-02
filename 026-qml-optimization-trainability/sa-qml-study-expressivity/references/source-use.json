@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-study-expressivity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0090",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2285,
+      "end_line": 2294,
+      "source_label": "DOCUMENTATION: Templates > Layer templates",
+      "excerpt_sha256": "46aefde707e8c1c75d8132e9290e90cec1afe69f3804513a041d8a142287223b"
+    },
+    {
+      "source_id": "pennylane-0030",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 770,
+      "end_line": 777,
+      "source_label": "DOCUMENTATION: Release 0.9.0 > New templates",
+      "excerpt_sha256": "5cf7a031366a0f08f4323572726fe0ae591119156bb14f7bd120a9041c7acc3e"
+    },
+    {
+      "source_id": "pennylane-0031",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 778,
+      "end_line": 787,
+      "source_label": "DOCUMENTATION: Templates > Embedding templates",
+      "excerpt_sha256": "9802cccae8634cf386760bf108a4632ad0bf26badb773d525b99eb6745b06a43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0091",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2295,
+      "end_line": 2309,
+      "source_label": "CODE EXAMPLE: Compute Fourier coefficients with pennylane.fourier.coefficients",
+      "excerpt_sha256": "7a145c1b6b9bcc62f5fdbcff2556d4965fed92c6c23150c91f9f53204e54e694",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

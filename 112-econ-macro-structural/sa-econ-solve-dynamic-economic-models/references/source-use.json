@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-solve-dynamic-economic-models",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "quantecon-0005",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 274,
+      "end_line": 291,
+      "source_label": "markov.rst",
+      "excerpt_sha256": "2e44e2f99de8d454bf967db05ec204e0928a4c01ba66e625e94570502d9a198c"
+    },
+    {
+      "source_id": "quantecon-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/quantecon.txt",
+      "source_sha256": "13ef30a0092076febcaf11a27d77fa20e8979eae03691c753d1b275c030f23e1",
+      "start_line": 297,
+      "end_line": 308,
+      "source_label": "approximation.rst",
+      "excerpt_sha256": "f37d8586aa116a0634a1e9d96c8216d14fc87b21ee0df97d44ea9d832f7f8fc2"
+    },
+    {
+      "source_id": "hark-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "source_label": "ConsumptionSavingModels.pdf",
+      "excerpt_sha256": "c51d34cd8caf149cff5f4bc5723670f483e4ba5d2f4a9e52a737b7940cb74723",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "hark-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/hark.txt",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 1000,
+      "end_line": 1206,
+      "source_label": "simulation.md",
+      "excerpt_sha256": "2a20dddbef3cee1f29a86b616a475a05c92ca4946cdcd61c2c0079a3046be251",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

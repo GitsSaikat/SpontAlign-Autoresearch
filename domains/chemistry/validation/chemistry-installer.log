@@ -1,0 +1,36 @@
+✔ every seed name and old path resolve to the documented renamed skill (35.502169ms)
+✔ dry run validates source but creates no destination (32.091159ms)
+✔ install, idempotent update, and uninstall preserve unrelated files (42.255245ms)
+✔ locally modified files block both update and uninstall without data loss (25.957909ms)
+✔ unowned same-name directory is never overwritten (0.865817ms)
+✔ batch preflight detects later conflict before installing earlier skills (20.395362ms)
+✔ symlink destinations are refused (0.786247ms)
+✔ tampered ownership cannot traverse outside the target (0.499534ms)
+✔ dangling unowned symlinks are preserved rather than treated as missing (0.530681ms)
+✔ edited release content fails integrity check (11.228662ms)
+✔ CLI rejects unknown options and supports alias selection without network (167.704171ms)
+✔ all registered bundles install, update, and uninstall in an isolated destination (17039.332577ms)
+✔ generated Python bytecode does not block update or enter installed bundles (44.897979ms)
+✔ all previous release selectors resolve after the authorized revision (143.30011ms)
+✔ social-science names and paths resolve and instrument resources install together (37.466352ms)
+✔ every pre-social-science selector retains its exact target (196.436294ms)
+✔ data-generation names and paths resolve and feature resources install together (30.338123ms)
+✔ every pre-data-generation selector retains its exact target (214.30163ms)
+✔ economics selectors resolve and standalone policy resources install together (40.584078ms)
+✔ every pre-economics selector retains its exact target (155.82817ms)
+✔ finance selectors resolve and institutional policy resources install together (33.776914ms)
+✔ every pre-finance selector retains its exact target (202.89629ms)
+✔ physics selectors resolve and standalone scientific resources install together (37.469006ms)
+✔ every pre-physics selector retains its exact target (218.606328ms)
+✔ biology selectors resolve and standalone unit-audit resources install together (37.64336ms)
+✔ every pre-biology selector retains its exact target (252.935375ms)
+✔ chemistry selectors resolve and standalone thermodynamic resources install together (47.618621ms)
+✔ every pre-chemistry selector retains its exact target (277.807447ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21039.070893

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-diagnose-trainability",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0066",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1701,
+      "end_line": 1730,
+      "source_label": "CODE EXAMPLE: JAXopt GradientDescent optimization of a jitted QNode",
+      "excerpt_sha256": "2c66c982063b8928cb976816da9555a0a97ff90866a5c30e221a9de8f184abc8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0036",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 884,
+      "end_line": 914,
+      "source_label": "CODE EXAMPLE: Parameter initialization with BasicEntanglerLayers.shape",
+      "excerpt_sha256": "7431d8b9eb9372f775b6eaa30f858d1481d7a5ebb418a866dcd39da634915d1b",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0108",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 2730,
+      "end_line": 2750,
+      "source_label": "CODE EXAMPLE: QNode with AmplitudeDamping channel on default.mixed",
+      "excerpt_sha256": "7eafe109cc8d2d16372ebf0520bcd4d029bbc64900b80c83e74aa727ae3938f8",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0069",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 1801,
+      "end_line": 1824,
+      "source_label": "DOCUMENTATION: NumPy interface > Quantum gradients > Differentiable and non-differentiable arguments",
+      "excerpt_sha256": "5683f452e751f5b4b18a0794159c4e62414cd1a6c28141465f12ba5e06a57a43",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

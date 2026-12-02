@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qec-lock-study-protocol",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "sinter-api-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 191,
+      "end_line": 225,
+      "source_label": "sinter.CollectionOptions.combine",
+      "excerpt_sha256": "c507e670bcbfb4005933a8c4ac8f5eec08116293f90cd0190681cfc3b695c048",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0027",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 879,
+      "end_line": 897,
+      "source_label": "sinter.TaskStats.with_edits",
+      "excerpt_sha256": "fde1ef05b7d3ade97263cbdb0f0e57449d713cc3461e9d274a08c2552a96200a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sinter-api-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/sinter.txt",
+      "source_sha256": "2137d5b5dffac90c856db9ff31465f1451000c69d17b55e7f530354d1c3de42f",
+      "start_line": 154,
+      "end_line": 190,
+      "source_label": "sinter.CollectionOptions",
+      "excerpt_sha256": "b8bc4015d381d8f693125979f845b1bff65810cabeb47909be6774c8b55ad066",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0129",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 10863,
+      "end_line": 10901,
+      "source_label": "stim.Circuit.reference_sample",
+      "excerpt_sha256": "8abca7c08cbfca1f4f3790e3a281cdd2c80476bdbc16061e6e317faac9ec31a0",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0132",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 11076,
+      "end_line": 11152,
+      "source_label": "stim.Circuit.shortest_graphlike_error",
+      "excerpt_sha256": "26742ac1faaf613ffe34e18b0d0b0edd1685523c1b92d28f2ee7d67d0a4cd786",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "stim-api-0130",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-error-correction/stim.txt",
+      "source_sha256": "6f1ad66c90dba96d1f81995529175094efabae624d32ab48bd0f741b54d8f4dd",
+      "start_line": 10902,
+      "end_line": 11001,
+      "source_label": "stim.Circuit.search_for_undetectable_logical_errors",
+      "excerpt_sha256": "06b99d52286b3e830b4b210c452807d665e8aeac1c3f21bdfc9c8f4009565d48",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

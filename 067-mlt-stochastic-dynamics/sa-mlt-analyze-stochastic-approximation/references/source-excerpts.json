@@ -1,0 +1,38 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "formalml-0003",
+      "file": "formalml.txt",
+      "title": "rocq/CertRL/refs.md",
+      "url": "https://github.com/IBM/FormalML/blob/8ee433dc802fca35f6bceb6dacb69d3c1315e886/rocq/CertRL/refs.md",
+      "fetched": "2026-11-04T17:14:58.097978+00:00",
+      "version_or_commit": "8ee433dc802fca35f6bceb6dacb69d3c1315e886",
+      "reported_payload_sha256": "9a5dea7f5857c856b2dc81aef451f11ba17dcd6ec19e5ee6c78d1c0b9ad39b38",
+      "start_line": 80,
+      "end_line": 94,
+      "source_sha256": "b18c3fef4b91be70b7fba007d33bf4cad61658869631bd8045d20e771c8c8f4f",
+      "excerpt_start_line": 80,
+      "excerpt_end_line": 94,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mathlib-0024",
+      "file": "mathlib.txt",
+      "title": "Mathlib/Probability/StrongLaw.lean",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/a84939a26903163e1b98ee002bc94e9563e75c12/Mathlib/Probability/StrongLaw.lean",
+      "fetched": "2026-11-04T17:14:41.068905+00:00",
+      "version_or_commit": "a84939a26903163e1b98ee002bc94e9563e75c12",
+      "reported_payload_sha256": "62b835f324f8ddca0dca4d2eb3fc05f08325957f27bec7964cd04d3dce47ec7c",
+      "start_line": 17093,
+      "end_line": 17964,
+      "source_sha256": "a44a342de340e8e347fc1822909d15bb53848efed2a252178eb8c972d6d3f9c2",
+      "excerpt_start_line": 17574,
+      "excerpt_end_line": 17609,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

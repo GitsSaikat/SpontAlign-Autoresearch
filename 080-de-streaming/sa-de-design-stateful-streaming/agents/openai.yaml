@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design stateful streaming computations"
+  short_description: "Design stateful streaming computations"
+  default_prompt: "Use $sa-de-design-stateful-streaming to maintain bounded correct per-key state under event replay and expiration."

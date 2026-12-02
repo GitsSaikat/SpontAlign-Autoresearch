@@ -1,0 +1,108 @@
+{
+  "source_pins": {
+    "gpytorch": [
+      {
+        "component": "main",
+        "repository": "https://github.com/cornellius-gp/gpytorch.git",
+        "commit": "e1302d24cbd334649ada70608cbe98e903a47a83",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:18:30.944970+00:00"
+      }
+    ],
+    "sktime": [
+      {
+        "component": "main",
+        "repository": "https://github.com/sktime/sktime.git",
+        "commit": "db29709473f95d0cedb421c3be0e6d3fe5992ce3",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "snapshot_class": "development_or_untagged",
+        "package_version": "1.2.0",
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": "1.2.0"
+        },
+        "pinned_at": "2026-11-06T02:17:09.164087+00:00"
+      }
+    ],
+    "stable_baselines3": [
+      {
+        "component": "main",
+        "repository": "https://github.com/DLR-RM/stable-baselines3.git",
+        "commit": "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+        "requested_ref": "HEAD",
+        "exact_tags": [
+          "v2.9.2"
+        ],
+        "snapshot_class": "tagged",
+        "package_version": null,
+        "documentation_edition": "repository documentation at this commit",
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "pinned_at": "2026-11-06T02:17:45.733988+00:00"
+      }
+    ]
+  },
+  "rights": {
+    "gpytorch": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/cornellius-gp/gpytorch/blob/e1302d24cbd334649ada70608cbe98e903a47a83/LICENSE",
+        "component": "main",
+        "sha256": "56de43b0c207a90111c081397829a0ff00c941b79395e250fe56108267dc2cf3",
+        "git_object_id": "e0942c5e70f41b3f636f9292c2390bc35e1d15eb",
+        "retrieved_at": "2026-11-06T02:18:31.636129+00:00",
+        "original": "originals/gpytorch/main/LICENSE"
+      }
+    ],
+    "sktime": [
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/sktime/sktime/blob/db29709473f95d0cedb421c3be0e6d3fe5992ce3/LICENSE",
+        "component": "main",
+        "sha256": "4f5bdd0f809b9e09f22eab0459a5b8f35fc18fc0207eeadbc2f6107288d2132d",
+        "git_object_id": "e321b92c174d19654c0bf83f6ee73f50b024f92c",
+        "retrieved_at": "2026-11-06T02:17:11.555693+00:00",
+        "original": "originals/sktime/main/LICENSE"
+      }
+    ],
+    "stable_baselines3": [
+      {
+        "path": "CITATION.bib",
+        "url": "https://github.com/DLR-RM/stable-baselines3/blob/0cdcd200deef06b9ad0af72f6ddfb07c06c6df39/CITATION.bib",
+        "component": "main",
+        "sha256": "bd74e51d815f5022890e966cede17fefe975755aa0dd2f5ee3a2c17746f8b5f9",
+        "git_object_id": "0b60adbd4954f969bafa6794b603fa23b275ac7d",
+        "retrieved_at": "2026-11-06T02:17:46.401442+00:00",
+        "original": "originals/stable_baselines3/main/CITATION.bib"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/DLR-RM/stable-baselines3/blob/0cdcd200deef06b9ad0af72f6ddfb07c06c6df39/LICENSE",
+        "component": "main",
+        "sha256": "2d8fbeee75e0acd13e75b30470b3521b12fb55c26c90c2060c6bd525345870a9",
+        "git_object_id": "0951e29b4f9a29265d8f805f8fbba6e948030b17",
+        "retrieved_at": "2026-11-06T02:17:46.405313+00:00",
+        "original": "originals/stable_baselines3/main/LICENSE"
+      },
+      {
+        "path": "NOTICE",
+        "url": "https://github.com/DLR-RM/stable-baselines3/blob/0cdcd200deef06b9ad0af72f6ddfb07c06c6df39/NOTICE",
+        "component": "main",
+        "sha256": "853198a6c2bf9e144710a5e9122ff72793a15a3ef3567de794c1ecd5b322bed0",
+        "git_object_id": "5b480ad342f9d505cecdf4d4041a6b1ef81bd6c9",
+        "retrieved_at": "2026-11-06T02:17:46.408797+00:00",
+        "original": "originals/stable_baselines3/main/NOTICE"
+      }
+    ]
+  },
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-serve-llamacpp",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "optimization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "9659caf4a31f9358494f07d19970f2677e87b1af8c668886f0cc937427bbbee6"
+    },
+    {
+      "resource": "quantization.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "14fb9718ad737311cb3f8b0ac6ef16e648217b00cc0c9df8e4b19e720ef13565"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "6ebd35b533686487227cdb1797aee020918e3529fb5dcb02d7010378720f439c"
+    },
+    {
+      "resource": "server.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "8b50fde3bef71cbd821f43938505b7cff284024c5adc2ee0a943218ba85f0568"
+    }
+  ]
+}

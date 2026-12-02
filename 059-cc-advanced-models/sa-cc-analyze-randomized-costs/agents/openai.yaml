@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze randomized runtime and error"
+  short_description: "Analyze randomized runtime and error"
+  default_prompt: "Use $sa-cc-analyze-randomized-costs to derive probabilistic guarantees with explicit randomness, stopping, and adversarial assumptions."

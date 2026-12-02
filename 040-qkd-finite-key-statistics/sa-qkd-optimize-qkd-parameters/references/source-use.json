@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qkd-optimize-qkd-parameters",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "tno_qkd_key_rate-0159",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2093,
+      "end_line": 2123,
+      "source_label": "solve_finite_lp(target_vacuum: float, target_single: float, probabilities_intensity_j: NDArray[np.float64], mu: NDArray[np.float64], max_num_photons: int, number_of_pulses: int, observed_count: NDArray[np.float64], epsilon_mu_j: NDArray[np.float64], epsilon_num_photons_M: float, epsilon_num_photons_M_in_basis_B: NDArray[np.float64]) -> scipy.optimize.OptimizeResult",
+      "excerpt_sha256": "755b5e925ca7e34bdafd0308943a254f05268d573c903753674d93fee436182a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0163",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2156,
+      "end_line": 2172,
+      "source_label": "BB84FullyAsymptoticKeyRateEstimate.optimize_rate(self, *, attenuation: float, x0: ArrayLike | None=None, bounds: list[tuple[float, float]] | None=None) -> tuple[dict[str, NDArray[np.float64]], float]",
+      "excerpt_sha256": "d9cd9d6314746fd45197c9119fc83cf5d3b1a844d1106bc1e9bd241e2bb3936a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0546",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 8975,
+      "end_line": 8981,
+      "source_label": "GaussianModulation.__init__(self, variance: float, **_kwargs) -> None",
+      "excerpt_sha256": "13821d2e624e555ebbfa5f128dc44d6c81ad4d6cf4d2d50721b50da069617a92"
+    },
+    {
+      "source_id": "tno_qkd_key_rate-0187",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/tno_qkd_key_rate.txt",
+      "source_sha256": "1d7d5e0945d491579b1c34fe1e50bfdce5e7d426221a4c4b2349a7c2f6782258",
+      "start_line": 2650,
+      "end_line": 2666,
+      "source_label": "BBM92AsymptoticKeyRateEstimate.optimize_rate(self, *, attenuation: float, x0: ArrayLike | None=None, bounds: list[tuple[float, float]] | None=None) -> tuple[dict[str, NDArray[np.float64]], float]",
+      "excerpt_sha256": "43a2aefd08e5a0e8222e731ca2eb976fcd449339d242a579a4a76a6af5abf75d",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-0559",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 9109,
+      "end_line": 9116,
+      "source_label": "class PCSQAMModulation",
+      "excerpt_sha256": "7c99dc87c7f989da690b0b83ab7f0f605621da3fd323a4f50b5c2a1d1966e7fe",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qosst-1417",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-key-distribution/qosst.txt",
+      "source_sha256": "cc3b6ba982bb619f213ff13397519c6a5225a9bbd5d1f2cfdcbb2a88d2202a80",
+      "start_line": 25622,
+      "end_line": 25629,
+      "source_label": "GaussianModulationAsymptoticCalculator.snr(self) -> float",
+      "excerpt_sha256": "579aea03d0d206e4d144c74d68580e6a266a83513353babcc0f921bef5383ce2"
+    },
+    {
+      "source_id": "openqkdsecurity-0025",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-key-distribution/openqkdsecurity.txt",
+      "source_sha256": "ad60afb87f937f75658b047b0d6d94848886f98862780a8727eec118abf5dd6d",
+      "start_line": 1545,
+      "end_line": 1609,
+      "source_label": "3.2.9 Optimizer Modules",
+      "excerpt_sha256": "40b75e9ca37e1eaa940bf815b4622ef6edc2aec51f08a95f48dbe5b0ac8cf85a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

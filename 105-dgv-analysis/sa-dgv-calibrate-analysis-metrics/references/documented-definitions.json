@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-calibrate-analysis-metrics",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "evaluate-0003",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 331,
+      "end_line": 519,
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/evaluator/base.py",
+      "file": "evaluate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "evaluate-0004",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 528,
+      "end_line": 854,
+      "url": "https://github.com/huggingface/evaluate/blob/a4fcb45252709bd07fba897afd4575735716664f/src/evaluate/loading.py",
+      "file": "evaluate.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ragas-0007",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 1120,
+      "end_line": 1268,
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/faithfulness.md",
+      "file": "ragas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "ragas-0005",
+      "source_sha256": "56e887a23daeaa7df9481b251ca6cba9a79d405e458d98ad77bed28477f9d65f",
+      "start_line": 705,
+      "end_line": 961,
+      "url": "https://github.com/explodinggradients/ragas/blob/4ecab384fda829ca50bec3f07cc49589d756e172/docs/concepts/metrics/available_metrics/context_precision.md",
+      "file": "ragas.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "scipy-0006",
+      "source_sha256": "a36d81290bebbdb51999c3f6bb7d7562256b9d889045d033a4db915c84744fd7",
+      "start_line": 251,
+      "end_line": 362,
+      "url": "https://github.com/scipy/scipy/blob/e4e854eaa8f18d807cd3496028e257e36caa93cc/doc/source/tutorial/stats/resampling.rst",
+      "file": "scipy.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

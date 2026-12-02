@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-synthesize-data-discoveries",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "openlineage-0002",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/openlineage.txt",
+      "source_sha256": "ed49ce0f426f5bedcf55815c368553e21193b1e0007640dac2b90e789c1afd0d",
+      "start_line": 32,
+      "end_line": 2314,
+      "source_label": "website/docs/client/python/configuration.md",
+      "excerpt_sha256": "2814ac3046659bce6f4867effc9b12a13f98c43dd5d7e4cc6d556ca562e0efa6",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pandera-0005",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/pandera.txt",
+      "source_sha256": "a22cf6cc6858978ec1a8463d66aa6ac6dd9bdd2e7b7144419baa06c0a9a4aa89",
+      "start_line": 2476,
+      "end_line": 2572,
+      "source_label": "docs/source/lazy_validation.md",
+      "excerpt_sha256": "bf45494554456f7b7ad0a2ee2f9f90bed88bc1aade7c114f0328d0ff3ab7a191",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dask-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/dask.txt",
+      "source_sha256": "2f56dddab3f201f22dd1142f79f643c3589c088a17a271d896b7e689576803d2",
+      "start_line": 21,
+      "end_line": 395,
+      "source_label": "docs/source/best-practices.rst",
+      "excerpt_sha256": "833fb09b18d7caaca4f57fc4cc1f7bb8a34184c81893474104e59e5ad42bb0f4"
+    }
+  ]
+}

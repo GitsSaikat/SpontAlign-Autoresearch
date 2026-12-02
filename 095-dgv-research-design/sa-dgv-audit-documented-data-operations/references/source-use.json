@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-audit-documented-data-operations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "datasets-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 741,
+      "end_line": 1594,
+      "source_label": "src/datasets/features/features.py",
+      "excerpt_sha256": "55fe9526c37356cca867c7f1fdcc4213c3625dfdf80c9bbb6aa39127be6a2997",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "datasets-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/datasets.txt",
+      "source_sha256": "a0701a0e24bebf1d2f37a5e496f8121bc3076a04e60b0454813800a95a033923",
+      "start_line": 1739,
+      "end_line": 2052,
+      "source_label": "src/datasets/splits.py",
+      "excerpt_sha256": "597af0b8ba385d5c301c5665a68fa43dcf1bf714d16e494b5380925311f5ab8a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_data_designer-0005",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_data_designer.txt",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 1037,
+      "end_line": 1299,
+      "source_label": "packages/data-designer-config/src/data_designer/config/sampler_params.py",
+      "excerpt_sha256": "9e540a10736c03a9b7e4c2e9ecbabf0d5bc41e60716f6bb7490d239fc04d6b94",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "nemo_data_designer-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/nemo_data_designer.txt",
+      "source_sha256": "023625debf23337ad7f93f9be7f619f8f8857c5391fd438381c1a8e56624be3e",
+      "start_line": 479,
+      "end_line": 813,
+      "source_label": "docs/assets/recipes/code_generation/text_to_sql.py",
+      "excerpt_sha256": "83fa7fbb9befe724b4652b50141c480d9309d311cebce9fd3b02f2191639be6c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evaluate-0004",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evaluate.txt",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 528,
+      "end_line": 854,
+      "source_label": "src/evaluate/loading.py",
+      "excerpt_sha256": "43bfa3a8f95e6ac9dc542189daa13f2fc44253bdd0cdcb4fbd63fd179e35df84",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "evaluate-0003",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/evaluate.txt",
+      "source_sha256": "840695d3bcc66dc507e0647a027680253b53a54cf4187e9ddbe93cf04d153943",
+      "start_line": 331,
+      "end_line": 519,
+      "source_label": "src/evaluate/evaluator/base.py",
+      "excerpt_sha256": "c27a6a4351567eb29e746e968065f1c608012aceb6db84e899cbde1ca8e064b3",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

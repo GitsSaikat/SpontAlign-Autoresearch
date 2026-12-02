@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "skill": "sa-poem-study-beam-shaping-controls",
+  "selection_policy": "Select retained substantive definitions for actual operations, context for interpretation and attribution for source identity; keep analytic, executed and confirmed evidence distinct.",
+  "sources": [
+    {
+      "source_id": "lightpipes:2",
+      "role": "definition",
+      "use_for": "study beam shaping with controlled references",
+      "source_file": "sources/photonics/lightpipes.txt",
+      "source_sha256": "7e8c2e0710b57c796ab59422504bf82084d191d127e36f5e3740efcfa969d97b",
+      "start_line": 217,
+      "end_line": 2009,
+      "source_label": "4. Command Reference. — LightPipes for Python 2.1.5 documentation",
+      "excerpt_sha256": "797c2d4b018740f77e366822f020f5eb53c490f9e9adc9804ce14f1013af373f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lightpipes:5",
+      "role": "definition",
+      "use_for": "study beam shaping with controlled references",
+      "source_file": "sources/photonics/lightpipes.txt",
+      "source_sha256": "7e8c2e0710b57c796ab59422504bf82084d191d127e36f5e3740efcfa969d97b",
+      "start_line": 20,
+      "end_line": 100,
+      "source_label": "7.3.1. Generation of a 2-dimensional Airy beam from a Gaussian laser beam. — LightPipes for Python 2.1.5 documentation",
+      "excerpt_sha256": "8016fcfb3b43fa75b4947d5324f09b0eff41729b859cbd1bc44b497135f81a5a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "lightpipes:8",
+      "role": "definition",
+      "use_for": "study beam shaping with controlled references",
+      "source_file": "sources/photonics/lightpipes.txt",
+      "source_sha256": "7e8c2e0710b57c796ab59422504bf82084d191d127e36f5e3740efcfa969d97b",
+      "start_line": 2010,
+      "end_line": 2030,
+      "source_label": "7.4.2. Generation of a Bessel beam with an axicon. — LightPipes for Python 2.1.5 documentation",
+      "excerpt_sha256": "f806076459411d02dae439a7628bbb37e4e4df9adcc0ded85fe895585647ba8f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "diffractio:5",
+      "role": "definition",
+      "use_for": "study beam shaping with controlled references",
+      "source_file": "sources/photonics/diffractio.txt",
+      "source_sha256": "6c50547825cbbcddf07aaff07122fddf87bdd7ead6263ac1199d06c9c56e9b27",
+      "start_line": 639,
+      "end_line": 1065,
+      "source_label": "6.3.3. Example of light sources — Python diffraction and interference 1.0.0 documentation",
+      "excerpt_sha256": "0aee7106cadee1ab561d102652edd6487cd717d93f851fd85541b91a9001b13a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "diffractio:6",
+      "role": "definition",
+      "use_for": "study beam shaping with controlled references",
+      "source_file": "sources/photonics/diffractio.txt",
+      "source_sha256": "6c50547825cbbcddf07aaff07122fddf87bdd7ead6263ac1199d06c9c56e9b27",
+      "start_line": 1689,
+      "end_line": 2559,
+      "source_label": "6.3.4. Examples of masks — Python diffraction and interference 1.0.0 documentation",
+      "excerpt_sha256": "23b5704ea91e064b02a2c9f54964966ba1b05687206b738859f473745ebaa966",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "diffractsim:2",
+      "role": "definition",
+      "use_for": "study beam shaping with controlled references",
+      "source_file": "sources/photonics/diffractsim.txt",
+      "source_sha256": "72615be9ea568b573648fa21c223070a3ffaf61e91b0b55df77b274bd3102954",
+      "start_line": 57,
+      "end_line": 129,
+      "source_label": "Simulations%20with%20lenses.md",
+      "excerpt_sha256": "6e136b6661be796f98d8e8a0269bbd6a4d315f048c11384d707ad70dfd66c64b",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

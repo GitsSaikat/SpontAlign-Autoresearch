@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate sequential research datasets"
+  short_description: "Generate sequential research datasets"
+  default_prompt: "Use $sa-dgv-generate-sequential-datasets to synthesize sequences while preserving declared temporal structure."

@@ -1,0 +1,54 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "pyiceberg-0001",
+      "file": "pyiceberg.txt",
+      "title": "mkdocs/docs/api.md",
+      "url": "https://github.com/apache/iceberg-python/blob/e3564a54c10960307147377c578680276865ed18/mkdocs/docs/api.md",
+      "reported_payload_sha256": "f2c914eaaae74f1a32a14bffdd29f765ca35259386c3b6a21af4b102923a22ad",
+      "commit": "e3564a54c10960307147377c578680276865ed18",
+      "exported": "2026-11-04T18:11:46.534249+00:00",
+      "start_line": 21,
+      "end_line": 2400,
+      "source_sha256": "3a942c216a5ae1b502122998ec4ac9a8098abc23cd984c070c708530697c1eeb",
+      "excerpt_start_line": 1416,
+      "excerpt_end_line": 1451,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "delta_rs-0006",
+      "file": "delta_rs.txt",
+      "title": "docs/usage/loading-table.md",
+      "url": "https://github.com/delta-io/delta-rs/blob/dc415dc0a0d2467334c6438c6e098b76d54b7b20/docs/usage/loading-table.md",
+      "reported_payload_sha256": "645ac74fd802df0e13cf732a28de8b1318d95db955ccbeb665058153c4b5acd0",
+      "commit": "dc415dc0a0d2467334c6438c6e098b76d54b7b20",
+      "exported": "2026-11-04T18:11:52.128200+00:00",
+      "start_line": 317,
+      "end_line": 627,
+      "source_sha256": "545d5cf36268190fd5e79b6246131a16903bef80242b9a6c8654684f50079dbf",
+      "excerpt_start_line": 386,
+      "excerpt_end_line": 421,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "fsspec-0001",
+      "file": "fsspec.txt",
+      "title": "docs/source/features.rst",
+      "url": "https://github.com/fsspec/filesystem_spec/blob/b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe/docs/source/features.rst",
+      "reported_payload_sha256": "e4213a546ddca4b1a869c1c8ca2a7fffc89115207b2c59c7b4bde03e442e3a2e",
+      "commit": "b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe",
+      "exported": "2026-11-04T18:11:23.274695+00:00",
+      "start_line": 21,
+      "end_line": 493,
+      "source_sha256": "28fdc65ecd68d195c86bd8d4c4c5900587cdb4cb7fa746aa2839c86a2599007d",
+      "excerpt_start_line": 71,
+      "excerpt_end_line": 106,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "collections": 20,
+  "exported_source_files": 138,
+  "tools": {
+    "polars": {
+      "repository": "pola-rs/polars",
+      "commit": "35a2cb73fdf81d89b2117bec152c3530eb3e4146",
+      "exported_files": 9,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "pandas": {
+      "repository": "pandas-dev/pandas",
+      "commit": "129921e3220ed0ed0b598ffaae14d2f5a0459e8c",
+      "exported_files": 8,
+      "missing_guides": [],
+      "issues": [
+        "doc/source/user_guide/io.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "duckdb": {
+      "repository": "duckdb/duckdb-web",
+      "commit": "e0f08cb1ee0fa684a5b733e34a2d233e817ca53b",
+      "exported_files": 0,
+      "missing_guides": [
+        "python_api",
+        "sql_transformations",
+        "csv",
+        "json",
+        "parquet",
+        "query_plans",
+        "memory_limits",
+        "transactions",
+        "extensions"
+      ],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "pyarrow": {
+      "repository": "apache/arrow",
+      "commit": "6bddeb67e992f0c73da27e864bc986955719d7bb",
+      "exported_files": 5,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "dlt": {
+      "repository": "dlt-hub/dlt",
+      "commit": "ad4ec2d752dde7dea80506b4be2d345e3e3667ad",
+      "exported_files": 7,
+      "missing_guides": [
+        "pagination"
+      ],
+      "issues": [
+        "No documentation extracted: dlt/extract/exceptions.py"
+      ],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "sqlalchemy": {
+      "repository": "sqlalchemy/sqlalchemy",
+      "commit": "9a77da02712315f27baa6952be289631e60c65d5",
+      "exported_files": 9,
+      "missing_guides": [],
+      "issues": [
+        "doc/build/core/connections.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/dml.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/engines.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/pooling.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/reflection.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/core/selectable.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "doc/build/dialects/sqlite.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "fsspec": {
+      "repository": "fsspec/filesystem_spec",
+      "commit": "b13312fc1f3634e2f3c5cd5dcaf812a11d03bdfe",
+      "exported_files": 3,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "pandera": {
+      "repository": "unionai-oss/pandera",
+      "commit": "853ce6bbdbc6c623d6515cab2500624fe0939cde",
+      "exported_files": 7,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "dagster": {
+      "repository": "dagster-io/dagster",
+      "commit": "a0120d20a284b4f133cec75b2477a66ce869b6df",
+      "exported_files": 16,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "dbt": {
+      "repository": "dbt-labs/docs.getdbt.com",
+      "commit": "442ed7f60e646ab1243fc7ed6d6dd73300f17668",
+      "exported_files": 10,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "airflow": {
+      "repository": "apache/airflow",
+      "commit": "6920d2c25f47d4e813710e2882c2d0941eb465fc",
+      "exported_files": 9,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "pyspark": {
+      "repository": "apache/spark",
+      "commit": "668ef05db4b178cfb939d4362b87120429d5b386",
+      "exported_files": 8,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "beam": {
+      "repository": "apache/beam",
+      "commit": "673cf71f830be049871b3e010778e82890f1ce6b",
+      "exported_files": 2,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "confluent_kafka": {
+      "repository": "confluentinc/confluent-kafka-python",
+      "commit": "4d306865a29fdec0162136265ed02ef2a745b146",
+      "exported_files": 4,
+      "missing_guides": [],
+      "issues": [
+        "docs/index.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "pyiceberg": {
+      "repository": "apache/iceberg-python",
+      "commit": "e3564a54c10960307147377c578680276865ed18",
+      "exported_files": 4,
+      "missing_guides": [
+        "partitioning"
+      ],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "great_expectations": {
+      "repository": "great-expectations/great_expectations",
+      "commit": "e9adc77e24df0feb4ecdbdf80508f33f12eee414",
+      "exported_files": 8,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "dask": {
+      "repository": "dask/dask",
+      "commit": "6ce3740fa79bfa051ecc74c3641f8c6a46dfdc30",
+      "exported_files": 8,
+      "missing_guides": [],
+      "issues": [
+        "docs/source/best-practices.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "docs/source/delayed.rst: generated API directives retained; their expanded API text is not guaranteed.",
+        "docs/source/diagnostics-local.rst: generated API directives retained; their expanded API text is not guaranteed."
+      ],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "delta_rs": {
+      "repository": "delta-io/delta-rs",
+      "commit": "dc415dc0a0d2467334c6438c6e098b76d54b7b20",
+      "exported_files": 7,
+      "missing_guides": [
+        "reads",
+        "vacuum"
+      ],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "openlineage": {
+      "repository": "OpenLineage/OpenLineage",
+      "commit": "a5fba2187b4d34bd7b8b792b35eacf9089474486",
+      "exported_files": 8,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    },
+    "sqlglot": {
+      "repository": "tobymao/sqlglot",
+      "commit": "bdaf7d1610ba95497e93e7ee0c00dc62a8f0baab",
+      "exported_files": 6,
+      "missing_guides": [],
+      "issues": [],
+      "unresolved_reference_scope": "Source includes, generated API directives and external examples are not executed or guaranteed rendered."
+    }
+  },
+  "compatibility_status": "No jointly tested twenty-tool environment. Inspect installed APIs, backends, native dependencies and protocols before execution.",
+  "scientific_boundary": "Research data engineering supports mathematical ML/AI theory but does not replace its theorem-proof skills."
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "skill": "sa-chem-compute-comparable-chemical-energies",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pyscf:37",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1301,
+      "end_line": 1530,
+      "source_label": "source/user/dft.rst",
+      "excerpt_sha256": "a2bdc8ae372b66710294a1021c8f27c19dd53d2f041ce433b0afc78433b94e2a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pyscf:39",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/pyscf.txt",
+      "source_sha256": "27f07dbae23d02a92bd22be3caffa231b40fe27c1332c96794e930e3e84a95e4",
+      "start_line": 1077,
+      "end_line": 1300,
+      "source_label": "source/user/cc.rst",
+      "excerpt_sha256": "d36b18fffa6906132cb3ab599c07f8f5a06a56156aa9dc0463d57917cec8008f",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:8",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 2371,
+      "end_line": 3697,
+      "source_label": "doc/sphinxman/source/scf.rst",
+      "excerpt_sha256": "54ea13068b80a47e403a96b3450ac14629e732a3b62794d7d690f4c4df0681b5",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "psi4:5",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/psi4.txt",
+      "source_sha256": "08a373691422f9fe754ec80c2a6d4c7dda0d214c7dddebc9341172332758f567",
+      "start_line": 4574,
+      "end_line": 4944,
+      "source_label": "doc/sphinxman/source/basissets.rst",
+      "excerpt_sha256": "bd51fab233830db9441388aa233572bc00c0f7251cf2098d5f73238cdad773e2"
+    },
+    {
+      "source_id": "gaussian:2",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 7889,
+      "end_line": 8265,
+      "source_label": "pages/cb92a02a009446c3c4bf5cc96c6acf918f44a69f6bd43220831c03fcf40225da.html",
+      "excerpt_sha256": "fe79a0e32b7eefda4b809b44b9db3f6bbf31eafb0ed6aa9a5ddf971ca35d8265"
+    },
+    {
+      "source_id": "gaussian:8",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/gaussian.txt",
+      "source_sha256": "5716a0c2cd67c9dcfd0c347e7e6c8b1ddb56eb5d892febd057618da5a0c0198c",
+      "start_line": 7621,
+      "end_line": 7800,
+      "source_label": "pages/557787059b037f1772658c4dba1eb29f1ae3c3427ea0b729c6e9076823556638.html",
+      "excerpt_sha256": "c142a9c6b8ffe7774ee5aba555a1b928fa92d539c51c2bab34808741efd83ed0"
+    },
+    {
+      "source_id": "qchem:3",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/qchem.txt",
+      "source_sha256": "efe5d80a1b5bae6317f971d65da3280b034211210b15080cb3ab5f24b449e73f",
+      "start_line": 4219,
+      "end_line": 4636,
+      "source_label": "pages/2da8058faef48800970750a7256699e4e77b79299cf8a69d91ce7ee4ac980fed.html",
+      "excerpt_sha256": "72fc5495992358e034d5c88578fefc9cbf3762fa2e85930de3cc5ce422797c95"
+    },
+    {
+      "source_id": "qchem:6",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/chemistry/qchem.txt",
+      "source_sha256": "efe5d80a1b5bae6317f971d65da3280b034211210b15080cb3ab5f24b449e73f",
+      "start_line": 4,
+      "end_line": 215,
+      "source_label": "pages/5a2bd53c81e7d71d9ef7260c779b51ff317c69487f7a2d861f6bf2a1f66fd50c.html",
+      "excerpt_sha256": "e6551ab579440e8cbb77ad296673fc8743da4b7781b2a1ab00b67c19c52b4ac1"
+    }
+  ]
+}

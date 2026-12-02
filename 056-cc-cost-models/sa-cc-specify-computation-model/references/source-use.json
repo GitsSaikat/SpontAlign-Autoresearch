@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "skill": "sa-cc-specify-computation-model",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "coq_complexity-0001",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/coq_complexity.txt",
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "start_line": 19,
+      "end_line": 78,
+      "source_label": "README.md",
+      "excerpt_sha256": "742af04e07c43bd1b32e78bd97b83389e80907ad91c25bd8986cb6781f4742f7",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "koat-0001",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/computational-complexity/koat.txt",
+      "source_sha256": "ae641cd791ed0593ad2848877087cf4acfa2f4653c77a67f1c776c0f72f09d48",
+      "start_line": 19,
+      "end_line": 123,
+      "source_label": "README.md",
+      "excerpt_sha256": "70228fccf0f44219e37a428c7f5b931d88714e74940be824d60fbe34971de69a",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

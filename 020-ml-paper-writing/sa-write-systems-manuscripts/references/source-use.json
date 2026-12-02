@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "skill": "sa-write-systems-manuscripts",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "resource": "checklist.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "f2d74a911325ec5ac12e28ef401993b1c971324dc749796a3ab78023c92d7302"
+    },
+    {
+      "resource": "reviewer-guidelines.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "2320d701befbb94fe8f1158a978d114a3d2856e5391a03e3392c4fdffeaad921"
+    },
+    {
+      "resource": "section-blueprints.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "1593872fe445897cb62972f6faa2eb0de571a5605ee61249cb04015506de43da"
+    },
+    {
+      "resource": "seed-guide.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "7980e9203914863e124ef3c08b4af17a8ff7c3672b132cab4f7782f802e71183"
+    },
+    {
+      "resource": "systems-conferences.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "d39dbd4c09c042ec3f948ce04985214214bdf4bccae8ad9a65204744c9344d20"
+    },
+    {
+      "resource": "writing-patterns.md",
+      "role": "context",
+      "use_for": "Read the retained definitions and examples; select only the operation with explicit inputs, conventions and outputs.",
+      "sha256": "ab6f3adb48cbd948ed5a80f65f73949b77e0d1143f4a9a1b4c3a49733fb49c5b"
+    }
+  ]
+}

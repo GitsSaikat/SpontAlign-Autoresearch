@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-compile-profile-circuits",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pennylane-0038",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 940,
+      "end_line": 956,
+      "source_label": "CODE EXAMPLE: QNode with BasicEntanglerLayers",
+      "excerpt_sha256": "89bc2845cd6bd74cc3c7a05b548dfb09790ff8e58b01e66fd60f3da8a712bf0c",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0134",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3429,
+      "end_line": 3454,
+      "source_label": "CODE EXAMPLE: Estimate resources for TrotterCDF Hamiltonian",
+      "excerpt_sha256": "1d304f719e9c307c18210a339cd730fecbe98f654468f3e3bf77ca1eeefebfb9",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0018",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 504,
+      "end_line": 511,
+      "source_label": "Simulating your first Qiskit circuit with Aer",
+      "excerpt_sha256": "5e84244aeab3b6c2ee6d22b698f14428be000102f3815ce0fb68e397d62ad707"
+    },
+    {
+      "source_id": "pennylane-0151",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3900,
+      "end_line": 3922,
+      "source_label": "CODE EXAMPLE: Override Device.execute for a custom PennyLane device",
+      "excerpt_sha256": "7b10696497bd206ac3d684acb01137bf694e0cddc8e0ff7b45f6dce257ddae43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0121",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 3101,
+      "end_line": 3124,
+      "source_label": "CODE EXAMPLE: Stack compilation transforms on a QNode",
+      "excerpt_sha256": "7d4b5a47fdf9fa87f6133e21616b7a2833515b5c0a40a755d84c1725e807b706",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0044",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 1017,
+      "end_line": 1031,
+      "source_label": "Enable GPU Simulation with Blocking",
+      "excerpt_sha256": "a27ff62ab64664d0e27386ca0c2c977b02d029180a708984e0f3e66034ff25ec",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

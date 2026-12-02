@@ -1,0 +1,4 @@
+interface:
+  display_name: "Control partitions joins and skew"
+  short_description: "Control partitions joins and skew"
+  default_prompt: "Use $sa-de-control-partitions-and-skew to diagnose uneven work and expensive shuffles with an explicit equivalence check."

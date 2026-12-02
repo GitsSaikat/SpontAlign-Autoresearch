@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "skill": "sa-compile-numerical-python",
+  "definitions": [
+    {
+      "source_id": "numba:1",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 735,
+      "end_line": 966,
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/docs/source/user/jit.rst",
+      "file": "numba.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numba:10",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 1,
+      "end_line": 734,
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/docs/source/user/parallel.rst",
+      "file": "numba.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numba:8",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 967,
+      "end_line": 1507,
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/docs/source/user/vectorize.rst",
+      "file": "numba.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numba:18",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 1508,
+      "end_line": 1787,
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/docs/source/user/performance-tips.rst",
+      "file": "numba.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numba:15",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 1788,
+      "end_line": 2105,
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/docs/source/user/threading-layer.rst",
+      "file": "numba.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "numba:11",
+      "source_sha256": "d4713ac76460c9d98d2f3d6ba0ad0da10b319cb26371a7bc4695c95835e5e69d",
+      "start_line": 3918,
+      "end_line": 4048,
+      "url": "https://github.com/numba/numba/blob/dc36a43c4226f34032c82b720d8d5dcb16beac39/numba/tests/doc_examples/test_parallel_chunksize.py",
+      "file": "numba.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

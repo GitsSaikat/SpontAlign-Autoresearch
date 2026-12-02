@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-causal-sensitivity",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "HonestDiD-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/HonestDiD.txt",
+      "source_sha256": "f28a5acf7187d84c3ec5db5cb8c4be42df4ed5e456555fc7febf4b8a9dbbc2be",
+      "start_line": 326,
+      "end_line": 545,
+      "source_label": "man/createSensitivityResults_relativeMagnitudes.Rd",
+      "excerpt_sha256": "939bf2f6b74a28ec9859c4eba507ed9ee3c247cb25cda4bc66d919b3506abf93",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "HonestDiD-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/HonestDiD.txt",
+      "source_sha256": "f28a5acf7187d84c3ec5db5cb8c4be42df4ed5e456555fc7febf4b8a9dbbc2be",
+      "start_line": 152,
+      "end_line": 215,
+      "source_label": "man/createSensitivityPlot.Rd",
+      "excerpt_sha256": "b1ab0047e179af13ce1bb68a98c33c76f68437df3c98e5b87cee9a8a211f105a",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0006",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 883,
+      "end_line": 1047,
+      "source_label": "man/robustness_value.Rd",
+      "excerpt_sha256": "07901dcb078570bdcbf5b546a6b6103313376782510da29b8d3f4ab2deb36b32",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "sensemakr-0008",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/sensemakr.txt",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 1251,
+      "end_line": 1607,
+      "source_label": "vignettes/sensemakr.Rmd",
+      "excerpt_sha256": "c843a300201eefff2a5e0eb6ee0e686ce08bd341b1b9e0e6bbec87e83ddcfd49",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0011",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 1717,
+      "end_line": 1991,
+      "source_label": "sensitivity_analysis_testing.ipynb",
+      "excerpt_sha256": "7e5306c3c82edcb3e4e9db8ba0aca17f08437555b5859e52c791a7c16e802584",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "dowhy-0005",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/economics/dowhy.txt",
+      "source_sha256": "c81251987c3e281ef0e260105afecf7a39c523f36fbbdcc929c26c76fc42dce9",
+      "start_line": 581,
+      "end_line": 726,
+      "source_label": "dowhy.causal_refuters.rst",
+      "excerpt_sha256": "3b1a5674c9c71f91cd426bdec78ea09dccf8fe1ac5a780c0c56ddd49b96c04a5"
+    }
+  ]
+}

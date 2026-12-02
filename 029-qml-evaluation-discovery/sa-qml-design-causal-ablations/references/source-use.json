@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "skill": "sa-qml-design-causal-ablations",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "mitiq-0024",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_label": "Resource Requirements — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "3c6761cd4f3c2d4b69df7085bbedad1966a9c2674eb1b231c966b18548c22ce2",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "mitiq-0129",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/mitiq.txt",
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "start_line": 32080,
+      "end_line": 32420,
+      "source_label": "Composing techniques: Digital Dynamical Decoupling and Zero Noise Extrapolation — Mitiq 1.1.0 documentation",
+      "excerpt_sha256": "1dc3c13d64bd69cdaf3ca6dcfc02e1675b51332f5e2ff29422966bc1fa919f82",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pennylane-0031",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/quantum-machine-learning/pennylane.txt",
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "start_line": 778,
+      "end_line": 787,
+      "source_label": "DOCUMENTATION: Templates > Embedding templates",
+      "excerpt_sha256": "9802cccae8634cf386760bf108a4632ad0bf26badb773d525b99eb6745b06a43",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "qiskit_aer-0028",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 786,
+      "end_line": 793,
+      "source_label": "Noise Model Examples > Example 2: T1/T2 thermal relaxation",
+      "excerpt_sha256": "f9aefe40bd5f05795a74a0845fc2cd1a66868e61d0ca3f3734bb9cb5112dfe58"
+    },
+    {
+      "source_id": "qiskit_aer-0029",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 794,
+      "end_line": 801,
+      "source_label": "Quantum Errors",
+      "excerpt_sha256": "4292d648e37c9fa11c59353d02454a864703dce019a839639f87c0c8866da883"
+    },
+    {
+      "source_id": "qiskit_aer-0031",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "start_line": 848,
+      "end_line": 855,
+      "source_label": "Device Backend Noise Model",
+      "excerpt_sha256": "74fa60f54849e9e80cb2b4273915072bcdaf2f3c9c3a7a3548be9987725d83c8"
+    }
+  ]
+}

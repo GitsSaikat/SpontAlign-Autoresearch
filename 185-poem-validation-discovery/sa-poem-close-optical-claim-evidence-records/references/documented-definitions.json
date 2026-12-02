@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "source_id": "s4:6",
+      "url": "https://web.stanford.edu/group/fan/S4/units.html",
+      "file": "s4.txt",
+      "source_sha256": "506976866da2c6388529ffb98f7ec5cbce0ff1a9d8ad76f718058256c428e6c0",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "pyelli:6",
+      "url": "https://pyelli.readthedocs.io/en/latest/auto_examples/plot_01_basic_usage.html",
+      "file": "pyelli.txt",
+      "source_sha256": "0f1216282f0e1f3fc1ae512e4c555e01a6e038a29ec54e3c23f8bdb95575f5d3",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "qcodes:5",
+      "url": "https://microsoft.github.io/Qcodes/examples/writing_drivers/A-ParameterWithSetpoints-Example-with-Dual-Setpoints.html",
+      "file": "qcodes.txt",
+      "source_sha256": "83df87316fc297b92ef5e2c8993d8e9ca953720dc580633a1eab046f3cc7b0c5",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "tttrlib:7",
+      "url": "https://tttrlib.readthedocs.io/en/latest/auto_examples/tttr/plot_tttr_file_conversion.html",
+      "file": "tttrlib.txt",
+      "source_sha256": "3052bdde2e0120752b46e95136cb9b5bc4030038593e582e7819ceb5f1c8d115",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

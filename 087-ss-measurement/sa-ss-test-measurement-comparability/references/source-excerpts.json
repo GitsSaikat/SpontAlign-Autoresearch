@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "lavaan-0006",
+      "file": "lavaan.txt",
+      "source_path": "man/lavOptions.Rd",
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/lavOptions.Rd",
+      "reported_payload_sha256": "8aacca349c4deb9721a0d66fcb724d003b5d2bb1c2dfbc1626242c571397e35e",
+      "start_line": 645,
+      "end_line": 1750,
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "excerpt_start_line": 645,
+      "excerpt_end_line": 694,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "lavaan-0007",
+      "file": "lavaan.txt",
+      "source_path": "man/model.syntax.Rd",
+      "url": "https://cran.r-project.org/src/contrib/lavaan_0.7-3.tar.gz#man/model.syntax.Rd",
+      "reported_payload_sha256": "71f0c6ab82083f7926fcea99808a70def34b802afe41ea5e83dd3e7cb87a00bb",
+      "start_line": 1760,
+      "end_line": 2464,
+      "source_sha256": "73c8fc24f4ceeea419058a43a4ba064a2386f5297a71971d534eb4a4b3141124",
+      "excerpt_start_line": 1760,
+      "excerpt_end_line": 1809,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mirt-0007",
+      "file": "mirt.txt",
+      "source_path": "man/mirt.model.Rd",
+      "url": "https://cran.r-project.org/src/contrib/mirt_1.48.tar.gz#man/mirt.model.Rd",
+      "reported_payload_sha256": "a555ff6e495ff51d58103588e734abbda9e3b82bc79bea6a254a072f0959e844",
+      "start_line": 812,
+      "end_line": 1085,
+      "source_sha256": "d0b4d7adf61c6e0dccb3007b99aff7f91f1e809a120ebf2408b2d39672f3a7dc",
+      "excerpt_start_line": 812,
+      "excerpt_end_line": 861,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mirt-0008",
+      "file": "mirt.txt",
+      "source_path": "man/multipleGroup.Rd",
+      "url": "https://cran.r-project.org/src/contrib/mirt_1.48.tar.gz#man/multipleGroup.Rd",
+      "reported_payload_sha256": "7c3d3425aec9ff9ce6b0fcf0809275e14c4ef208e7bc23db5c1e5f26a673b94b",
+      "start_line": 1095,
+      "end_line": 1716,
+      "source_sha256": "d0b4d7adf61c6e0dccb3007b99aff7f91f1e809a120ebf2408b2d39672f3a7dc",
+      "excerpt_start_line": 1095,
+      "excerpt_end_line": 1144,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

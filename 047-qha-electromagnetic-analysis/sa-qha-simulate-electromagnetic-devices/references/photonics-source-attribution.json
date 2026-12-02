@@ -1,0 +1,59 @@
+{
+  "source_pins": {
+    "femwell": {
+      "requested_url": "https://helgegehring.github.io/femwell/",
+      "resolved_url": "https://helgegehring.github.io/femwell/",
+      "scope": "https://helgegehring.github.io/femwell/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.300492+00:00",
+      "reported_versions": []
+    },
+    "meep": {
+      "requested_url": "https://meep.readthedocs.io/en/stable/",
+      "resolved_url": "https://meep.readthedocs.io/en/stable/",
+      "scope": "https://meep.readthedocs.io/en/stable/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:06:59.347988+00:00",
+      "reported_versions": []
+    },
+    "pylumerical_lumapi_lumopt_family": {
+      "requested_url": "https://lumerical.docs.pyansys.com/",
+      "resolved_url": "https://lumerical.docs.pyansys.com/",
+      "scope": "https://lumerical.docs.pyansys.com/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:34.378417+00:00",
+      "reported_versions": []
+    }
+  },
+  "rights_references": {
+    "femwell": [],
+    "meep": [
+      "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+      "https://meep.readthedocs.io/en/stable/License_and_Copyright/"
+    ],
+    "pylumerical_lumapi_lumopt_family": []
+  },
+  "selected_sources": [
+    {
+      "id": "femwell:3",
+      "url": "https://helgegehring.github.io/femwell/photonics/examples/waveguide_modes.html",
+      "original_sha256": "e46e2622c40dce6c65214e3cbd3e42ddbdb822d4750bc53ded2fb7ba5db83aa6"
+    },
+    {
+      "id": "meep:8",
+      "url": "https://meep.readthedocs.io/en/stable/Python_Tutorials/Mode_Decomposition/",
+      "original_sha256": "9b5a397be551421e23664e447b1e19f4906bc3261ae8e7354db103c15b1c5af6"
+    },
+    {
+      "id": "pylumerical_lumapi_lumopt_family:5",
+      "url": "https://lumerical.docs.pyansys.com/version/stable/examples/Sessions_and_Objects/fdtd_example1_lsf/fdtd_example1_lsf.html",
+      "original_sha256": "28c53872a54a1cf290c31735708e6fa31a6ff0b68ba1c635614265c550dac889"
+    }
+  ]
+}

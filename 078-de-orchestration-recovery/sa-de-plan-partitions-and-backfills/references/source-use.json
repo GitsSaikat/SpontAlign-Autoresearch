@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "skill": "sa-de-plan-partitions-and-backfills",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "airflow-0001",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-engineering/airflow.txt",
+      "source_sha256": "5baa0256a3e8120c933a5f0efd6c83f27bcc1504518915cca4455ceb8a49168f",
+      "start_line": 21,
+      "end_line": 143,
+      "source_label": "airflow-core/docs/core-concepts/backfill.rst",
+      "excerpt_sha256": "8c392dd6095d4b0f871c2ef3b5818402ce130efb08194f577597f0029beca61c"
+    },
+    {
+      "source_id": "dagster-0004",
+      "role": "definition",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-engineering/dagster.txt",
+      "source_sha256": "ea1bf2bce78b73123e8d001023cd3081cec4d8691662ae16ba9f4bb0b4472c4e",
+      "start_line": 240,
+      "end_line": 377,
+      "source_label": "docs/docs/examples/best-practices/partition-backfill-strategies.md",
+      "excerpt_sha256": "dc9c78b9ebc27d39f11e20c99711131f68c66e7d1bd5c5ae7b2878cee9db5ec2",
+      "bundled_definition": "documented-definitions.json"
+    }
+  ]
+}

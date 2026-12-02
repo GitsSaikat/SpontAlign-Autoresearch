@@ -1,0 +1,84 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mitiq-0024",
+      "file": "mitiq.txt",
+      "title": "Resource Requirements \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/guide/resource-requirements.html",
+      "start_line": 10994,
+      "end_line": 11107,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 11008,
+      "excerpt_end_line": 11077,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mitiq-0129",
+      "file": "mitiq.txt",
+      "title": "Composing techniques: Digital Dynamical Decoupling and Zero Noise Extrapolation \u2014 Mitiq 1.1.0 documentation",
+      "url": "https://mitiq.readthedocs.io/en/stable/examples/combine_ddd_zne.html",
+      "start_line": 32080,
+      "end_line": 32420,
+      "source_sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "excerpt_start_line": 32080,
+      "excerpt_end_line": 32149,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "pennylane-0031",
+      "file": "pennylane.txt",
+      "title": "DOCUMENTATION: Templates > Embedding templates",
+      "url": "https://github.com/pennylaneai/pennylane/blob/main/doc/introduction/templates.rst",
+      "start_line": 778,
+      "end_line": 787,
+      "source_sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "excerpt_start_line": 778,
+      "excerpt_end_line": 787,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0028",
+      "file": "qiskit_aer.txt",
+      "title": "Noise Model Examples > Example 2: T1/T2 thermal relaxation",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 786,
+      "end_line": 793,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 786,
+      "excerpt_end_line": 793,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0029",
+      "file": "qiskit_aer.txt",
+      "title": "Quantum Errors",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/3_building_noise_models.ipynb",
+      "start_line": 794,
+      "end_line": 801,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 794,
+      "excerpt_end_line": 801,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "qiskit_aer-0031",
+      "file": "qiskit_aer.txt",
+      "title": "Device Backend Noise Model",
+      "url": "https://github.com/qiskit/qiskit-aer/blob/main/docs/tutorials/2_device_noise_simulation.ipynb",
+      "start_line": 848,
+      "end_line": 855,
+      "source_sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "excerpt_start_line": 848,
+      "excerpt_end_line": 855,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

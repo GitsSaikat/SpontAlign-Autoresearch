@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "files": {
+    "originals/Biostrings/main/R/AMINO_ACID_CODE.R": {
+      "bytes": 1235,
+      "sha256": "b59b28153ed4696aa975a9260e26e53cbdacdebaa47b63f11bf3288f8a3798f2"
+    },
+    "originals/Biostrings/main/R/IUPAC_CODE_MAP.R": {
+      "bytes": 886,
+      "sha256": "4ba19c127c956a1303f552975ffdc60a8aa70f97a07a3302a4224c92adfb9a9e"
+    },
+    "originals/Biostrings/main/R/XStringSet-io.R": {
+      "bytes": 18846,
+      "sha256": "b757acbc351a5d6690aabd875966c84f06dd64bc0cf7825a4ec76ed96a604f67"
+    },
+    "originals/Biostrings/main/R/matchPattern.R": {
+      "bytes": 18430,
+      "sha256": "948599b45f469fe9d19bee4c13eed57d9c9daa318ccdc1fa95225b6abf295f7c"
+    },
+    "originals/Biostrings/main/R/reverseComplement.R": {
+      "bytes": 3272,
+      "sha256": "cc2ba0daf8a2dd8835363104194cd25566be9d8547a2377c6f5b1533cd833df6"
+    },
+    "originals/Biostrings/main/README.md": {
+      "bytes": 676,
+      "sha256": "0fd31e8c78421ef9fff82fc97a6e4f4dd9cb7c51492c5ae10d15c8e9514095e3"
+    },
+    "originals/Biostrings/main/inst/doc/matchprobes.R": {
+      "bytes": 3304,
+      "sha256": "cf00f836a425c728feeb054d052122227e20002ea03df18e694a206c0d5a196e"
+    },
+    "originals/Biostrings/main/man/AMINO_ACID_CODE.Rd": {
+      "bytes": 553,
+      "sha256": "2a6de3bbb7387888a683e4906a46d6790f3199e2472da47b959e1632bf868156"
+    },
+    "originals/Biostrings/main/man/Biostrings-internals.Rd": {
+      "bytes": 992,
+      "sha256": "a48291d3ba3b3a4f7a0cd285b1959d1560c76fa5fcd421151d98eb68c6793ee5"
+    },
+    "originals/Biostrings/main/man/DNAString-class.Rd": {
+      "bytes": 3044,
+      "sha256": "dd98fe0d85dc09f8bc7acc74b34f7361623f1a3c9ddf3db67da1a398955a01f2"
+    },
+    "originals/Biostrings/main/man/IUPAC_CODE_MAP.Rd": {
+      "bytes": 1768,
+      "sha256": "87d8bdf75739ee3d7cea0ae30e5c3d261000f89911935504bd7703142cb619ff"
+    },
+    "originals/Biostrings/main/man/RNAString-class.Rd": {
+      "bytes": 3091,
+      "sha256": "c2dcbd528d3c737746d3f358348d157326e1d629f18ee44b719298b12ec19a6f"
+    },
+    "originals/Biostrings/main/man/XStringSet-class.Rd": {
+      "bytes": 16907,
+      "sha256": "95af42a9262304f40a1c73a724f8ff5c9c4c952bcf4f55bce06f276bade72923"
+    },
+    "originals/Biostrings/main/man/XStringSet-io.Rd": {
+      "bytes": 18986,
+      "sha256": "e9236e8e8ac596437c215ad58b47f24452f076c7074f1cdc57a2f2f3823c0085"
+    },
+    "originals/Biostrings/main/man/match-utils.Rd": {
+      "bytes": 3233,
+      "sha256": "30632b35b174b1fa808e9b8aa644f9eaefe73c8fffa45478ec971386954166a8"
+    },
+    "originals/Biostrings/main/man/matchPWM.Rd": {
+      "bytes": 6650,
+      "sha256": "472d7e6f7c54babe69746fdda72e2c7b0ec56f08dd44db008d3efbd86647a0a6"
+    },
+    "originals/Biostrings/main/man/matchPattern.Rd": {
+      "bytes": 11019,
+      "sha256": "6a6c74da855bbdf2e82550c7482659ba72b1870a8bc4cc676b19f2cd6632dc04"
+    },
+    "originals/Biostrings/main/man/reverseComplement.Rd": {
+      "bytes": 5457,
+      "sha256": "7c841d651ef85a25cb6ba6d813e3a9ff83dfaa169e561906aadf18ef394d1782"
+    },
+    "originals/Biostrings/main/man/trimLRPatterns.Rd": {
+      "bytes": 6042,
+      "sha256": "64c5e830d0f0a41bae7db15096888cfae14bf437aec6fb1cba97b618bceecbee"
+    },
+    "originals/Biostrings/main/vignettes/Biostrings2Classes.Rnw": {
+      "bytes": 8514,
+      "sha256": "fe414ab58a12c63c4f4ce44b71550aede4b97d6ee25d55b81f62e0811d754fbe"
+    },
+    "originals/Biostrings/main/vignettes/BiostringsQuickOverview.Rnw": {
+      "bytes": 9332,
+      "sha256": "34c5febea83e3d3a5620255b328f27e3cfe75823c664bbe02db5175e845638d2"
+    },
+    "originals/Biostrings/main/vignettes/MultipleAlignments.Rmd": {
+      "bytes": 9955,
+      "sha256": "36bae98e6590637bffed3a2ae87fb8ee15ed773a5e499243a64b9f297c3be6bb"
+    },
+    "originals/Biostrings/main/vignettes/PairwiseAlignments.Rnw": {
+      "bytes": 1206,
+      "sha256": "c46622167f23930adf24bd2aa257f1d2ec7ba4048486ee16d52b395cfe43db24"
+    },
+    "originals/Biostrings/main/vignettes/SolexaYi2-benchmark.txt": {
+      "bytes": 16707,
+      "sha256": "c9c1463567a664e3105f55b0f1ca97e6d73897874a0b8a9f3b979453ce7dcc23"
+    },
+    "originals/Biostrings/main/vignettes/matchprobes.Rmd": {
+      "bytes": 7906,
+      "sha256": "83887d5ca0002a03d683bf3f45791c3f85b6e4cffae54cb2930a1aa64e3156a7"
+    },
+    "originals/DESeq2/main/R/lfcShrink.R": {
+      "bytes": 22142,
+      "sha256": "2c80efb84a7ad8e062ce974bc154e10ddf95033101120044764fc56987c8781e"
+    },
+    "originals/DESeq2/main/man/counts.Rd": {
+      "bytes": 1410,
+      "sha256": "9023785b073bf26ab56d3484e47522c4994d2e4b17ed5d67d655dd11653d6176"
+    },
+    "originals/DESeq2/main/man/design.Rd": {
+      "bytes": 884,
+      "sha256": "7f82facf2126d9e02b3940af113af89c7d2f35f311a6b33ebe16855b306be482"
+    },
+    "originals/DESeq2/main/man/dispersionFunction.Rd": {
+      "bytes": 1276,
+      "sha256": "5d1795f25a70e3f6e686ff2bf9672f9b0bca892449069a16f32b7714c1aeec5e"
+    },
+    "originals/DESeq2/main/man/dispersions.Rd": {
+      "bytes": 883,
+      "sha256": "6f54050f7d265a1dbf1f5b42573a82eab4776bc5d8f92680bfbc01cdb5490b41"
+    },
+    "originals/DESeq2/main/man/lfcShrink.Rd": {
+      "bytes": 7444,
+      "sha256": "20afb5217ef0eac21d723d93b67b13f39eaad08ed6c309e27b9c19490ad1a361"
+    },
+    "originals/DESeq2/main/man/nbinomWaldTest.Rd": {
+      "bytes": 6297,
+      "sha256": "11aa8179d3ce1d0527ccc249b8fa7d5398107f635f0308595441a2cf16e18328"
+    },
+    "originals/DESeq2/main/man/normalizationFactors.Rd": {
+      "bytes": 2424,
+      "sha256": "b6d5717b08eb8a2333972843403dbc193381a80b254eaf1dc968a38115319b7a"
+    },
+    "originals/DESeq2/main/man/normalizeGeneLength.Rd": {
+      "bytes": 466,
+      "sha256": "7099ac498c146ad7b58595635c5958cd4c381b82a32300fd95e71210730dfe75"
+    },
+    "originals/DESeq2/main/man/plotCounts.Rd": {
+      "bytes": 1335,
+      "sha256": "2392770bf82f72fe145a45bfffeeeb3f255c2238d1a4c0898b1f52726d630830"
+    },
+    "originals/DESeq2/main/man/replaceOutliers.Rd": {
+      "bytes": 3387,
+      "sha256": "0fd989f51f725fbe31e8d4fc6255f2bb93ec0bd960e01aa057f8641274502643"
+    },
+    "originals/MSstats/main/R/SDRFconverter.R": {
+      "bytes": 5006,
+      "sha256": "c8febaa266e9a73fe1d83b942da93dfbc20735f064c2f44d47f3765b6896371c"
+    },
+    "originals/MSstats/main/R/converters.R": {
+      "bytes": 1136,
+      "sha256": "0db734f0333539399f8c8193f4f5bfae565bd07d2469d632551d4574342299d8"
+    },
+    "originals/MSstats/main/R/designSampleSize.R": {
+      "bytes": 16126,
+      "sha256": "96c4c2481e400fa493fa9bb267b99b50bb36d2ff9fd4c8e0dc984ba285b2749f"
+    },
+    "originals/MSstats/main/R/groupComparisonQCPlots.R": {
+      "bytes": 13298,
+      "sha256": "4e6d94285805ecb1e80d2939d5b0f829e4d201b38223ccc40fd6f97370639858"
+    },
+    "originals/MSstats/main/R/utils_groupcomparison_contrasts.R": {
+      "bytes": 3655,
+      "sha256": "89e6f352148251354ebc97fe8948b705bfad341aebd382ffcf03835f3505295b"
+    },
+    "originals/MSstats/main/R/utils_normalize.R": {
+      "bytes": 15906,
+      "sha256": "f1e920a0ad6cf00e47602629e3e704d9348000f7d2486362e4cc4161954abc70"
+    },
+    "originals/MSstats/main/R/utils_summarization.R": {
+      "bytes": 8699,
+      "sha256": "af595335561a580707f558bd4b11254587eada1314c01503e3b7bbeb0bda5b29"
+    },
+    "originals/MSstats/main/README.md": {
+      "bytes": 965,
+      "sha256": "332169d01eb2cf2ea737daaf7f320792c2ba1397ea85d8ddfb3a44b4784fe5e7"
+    },
+    "originals/MSstats/main/man/MSstatsContrastMatrix.Rd": {
+      "bytes": 888,
+      "sha256": "7cd0bd77d9edabaaa9bbc3f5786988972228e48fa1dfce4955edd9dacde45439"
+    },
+    "originals/MSstats/main/man/MSstatsHandleMissing.Rd": {
+      "bytes": 1100,
+      "sha256": "4e6a164a7d9df8035da0ec184299cbd2ea6425f2038dda77a2ea368cc4a09a05"
+    },
+    "originals/MSstats/main/man/MSstatsNormalize.Rd": {
+      "bytes": 1159,
+      "sha256": "a4b3cb55e2854967399ecac9402be5e638741d3286cc2971188bd5f82aa26df1"
+    },
+    "originals/MSstats/main/man/checkRepeatedDesign.Rd": {
+      "bytes": 676,
+      "sha256": "82c0c363e7d70905ee4bda4173bec3914f00514b4b6bca0fd78ea3c3de0a905b"
+    },
+    "originals/MSstats/main/man/designSampleSize.Rd": {
+      "bytes": 3922,
+      "sha256": "577c05b30379937f9c7c92679afa67bddf24ca9c94ff3ee7bbe51f46063e7365"
+    },
+    "originals/MSstats/main/man/dot-getContrast.Rd": {
+      "bytes": 581,
+      "sha256": "d250155535ccf552a12d34c077c488bfb9f84795b9d1d7f993fa51f967490d5c"
+    },
+    "originals/MSstats/main/man/dot-isSummarizable.Rd": {
+      "bytes": 504,
+      "sha256": "c14e2ac4b108079160d001843f350e84127b3fc41df9a2613013ca46b8c61fc9"
+    },
+    "originals/MSstats/main/man/dot-logMissingness.Rd": {
+      "bytes": 354,
+      "sha256": "17f583b4432a06bc57fe7cdfafbc147ea02405f399575799e7a68ef01fb7968c"
+    },
+    "originals/MSstats/main/man/dot-normalizeMedian.Rd": {
+      "bytes": 332,
+      "sha256": "186d0bc83bc8222dd11503732e2e594dac288ef8aed870cadebb028f55180c35"
+    },
+    "originals/MSstats/main/man/dot-prepareSummary.Rd": {
+      "bytes": 737,
+      "sha256": "6f96351fde86c8d6abd130101c303ebd971f8eef347361e037e3055958293ea7"
+    },
+    "originals/MSstats/main/vignettes/MSstats.Rmd": {
+      "bytes": 34775,
+      "sha256": "113970de8efde8cc486a4f919378955a406d244498806d8614c1d1eeabdda6cc"
+    },
+    "originals/MSstats/main/vignettes/MSstatsPlus.Rmd": {
+      "bytes": 20321,
+      "sha256": "c2177ed063f62f694be4070ce0534ff2c2bcbea8aef91c447d44fab8595693f6"
+    },
+    "originals/MSstats/main/vignettes/MSstatsWorkflow.Rmd": {
+      "bytes": 24373,
+      "sha256": "fcdce00a15a736fb07c4c1b9516d96eec51e860c441d48c954dfa1b4c7a1e8da"
+    },
+    "originals/SummarizedExperiment/main/R/Assays-class.R": {
+      "bytes": 15653,
+      "sha256": "e445d3df00d327aa17b340d979a4e24f9976cd1d716e24123c2df2f51e4b5801"
+    },
+    "originals/SummarizedExperiment/main/R/combine-methods.R": {
+      "bytes": 10494,
+      "sha256": "86afc356daf5d3ed94b09f078f16f16533f4c8da83062034aa70f2c0effd7bd4"
+    },
+    "originals/SummarizedExperiment/main/R/inter-range-methods.R": {
+      "bytes": 498,
+      "sha256": "cb2716785ae75323e7d0fe6655d06f3f636cf02edcbef46fa7d56da448196cc8"
+    },
+    "originals/SummarizedExperiment/main/README.md": {
+      "bytes": 743,
+      "sha256": "eb7642fb016337c20415ce5fe3b269e588b1e450370072d02a944545a0e1970f"
+    },
+    "originals/SummarizedExperiment/main/man/Assays-class.Rd": {
+      "bytes": 6586,
+      "sha256": "ec68ac9711361e4096685594807268ae6873c93263bd198c23074e386ae11de1"
+    },
+    "originals/SummarizedExperiment/main/man/inter-range-methods.Rd": {
+      "bytes": 2760,
+      "sha256": "679b4b3b6c8bfa4f7b7a44da9ae510a18c7313702f6f2d8aaf41085e913f274d"
+    },
+    "originals/SummarizedExperiment/main/man/intra-range-methods.Rd": {
+      "bytes": 4441,
+      "sha256": "5079eb4e468a32deb6c107047ef058715382b52517636b70929111893c3336d5"
+    },
+    "originals/SummarizedExperiment/main/vignettes/Extensions.Rmd": {
+      "bytes": 37561,
+      "sha256": "89febff54cabd49618130312178a8ab1fb7a71a8abfe2e4cb59bd0b6a4c548ec"
+    },
+    "originals/SummarizedExperiment/main/vignettes/SummarizedExperiment.Rmd": {
+      "bytes": 11384,
+      "sha256": "fb0b87900bf5b3af308102be5ea3f40ce9f39e3ff04ea2d2f75733f9481c204e"
+    },
+    "originals/anndata/main/README.md": {
+      "bytes": 4815,
+      "sha256": "e82c86414545cdee727580c7f40b77f673391b141dd820cb5ba9c06597b0b63c"
+    },
+    "originals/anndata/main/docs/tutorials/concatenation.rst": {
+      "bytes": 13051,
+      "sha256": "db9864833f20ef137a0b6f06ff6ab02a45ba2a160d2c20c32e4a046e874ffb20"
+    },
+    "originals/anndata/main/docs/tutorials/index.md": {
+      "bytes": 400,
+      "sha256": "b68f9d1c62fbcdf3b49ec35b0a04787f35fac975f9be5ce2195bdaf531757ab6"
+    },
+    "originals/anndata/main/docs/tutorials/zarr-v3.md": {
+      "bytes": 8534,
+      "sha256": "d29790dfa68193cd004172bbfb5a0bc0a6192caf913e01ca8691b7a57af83a88"
+    },
+    "originals/anndata/main/pyproject.toml": {
+      "bytes": 11216,
+      "sha256": "60e32dd9c30dfc7ba7e22e0f46c4bd41658a734e9a85c0606ac0464d3efa8c44"
+    },
+    "originals/anndata/main/src/anndata/_core/access.py": {
+      "bytes": 893,
+      "sha256": "06269ebef2a121382b26c75a2bc7801485ba6549e0752c93f13760aca8bb990a"
+    },
+    "originals/anndata/main/src/anndata/_core/aligned_df.py": {
+      "bytes": 4588,
+      "sha256": "00175ba28b628e22256689bf95aabf2347d3de1398ded9577f34d633df799f1e"
+    },
+    "originals/anndata/main/src/anndata/_core/aligned_mapping.py": {
+      "bytes": 22592,
+      "sha256": "61887934e566dba4f0da598b5378e85898b8c83b8f36638b741d7178dc78aa17"
+    },
+    "originals/anndata/main/src/anndata/_core/file_backing.py": {
+      "bytes": 5642,
+      "sha256": "c94b7a77d9ef344e34a26b28b604db4318c7f7d699de78479c0d5c191ab7a055"
+    },
+    "originals/anndata/main/src/anndata/_core/index.py": {
+      "bytes": 22547,
+      "sha256": "ee10327fa691b3ac9438eccb4b5751b4ece016d42eccb1678ef0e138bc81e5d8"
+    },
+    "originals/anndata/main/src/anndata/_core/raw.py": {
+      "bytes": 10571,
+      "sha256": "1ce1a78f0e7692827e42eaff1ae4d1aba9d4a562921ae43f9ab5a030529eff17"
+    },
+    "originals/anndata/main/src/anndata/_core/sparse_dataset.py": {
+      "bytes": 26827,
+      "sha256": "84018750f956f126b8054eb45980cf92138a91080926cfa790e19ce6a9ce7f45"
+    },
+    "originals/anndata/main/src/anndata/_core/storage.py": {
+      "bytes": 4307,
+      "sha256": "d0514f27073ea2ccd57d69f13e91075fbd6efef6ac89cfe68dd156b17b31f5df"
+    },
+    "originals/anndata/main/src/anndata/_core/views.py": {
+      "bytes": 18907,
+      "sha256": "43b8a0dcd3ed5b11bc52a22ebb3c6e6b732fea5a8d0e95225dd1d9a1e96242b7"
+    },
+    "originals/anndata/main/src/anndata/_core/xarray.py": {
+      "bytes": 19147,
+      "sha256": "a5a0285f3884456fc7e841e211393298cccec2b82a336fde7999fae4ddafa9ea"
+    },
+    "originals/anndata/main/src/anndata/_io/h5ad.py": {
+      "bytes": 15101,
+      "sha256": "ac0b50d18a8a75c7513054488707e717c047bee651301b36c2e5e3fef608f6f4"
+    },
+    "originals/anndata/main/src/anndata/_io/specs/registry.py": {
+      "bytes": 19305,
+      "sha256": "904e963eaff8a2d2f2c0423ccd290bea7368c8df6bf8fa31cdea03c34b48336c"
+    },
+    "originals/anndata/main/src/anndata/_io/utils.py": {
+      "bytes": 14481,
+      "sha256": "952d4f30a2921915c69ea91c9876a3c214c4b824905f754882efddfc014512dc"
+    },
+    "originals/anndata/main/src/anndata/experimental/backed/_compat.py": {
+      "bytes": 519,
+      "sha256": "accec29d2244642928e703c11517ef640f592944a968e55c585cb9bb4f69d60a"
+    },
+    "originals/anndata/main/src/anndata/experimental/backed/_io.py": {
+      "bytes": 7098,
+      "sha256": "0c5e9ff721c414a2c7a1689f17dd1df5ab58201d986a7978d27e74d242ad1e04"
+    },
+    "originals/biopython/main/Bio/Align/a2m.py": {
+      "bytes": 4523,
+      "sha256": "2cc47c33e84c2e7e369068d37fa4497bd507873b0316c5c64ba30e0e8d35e9a8"
+    },
+    "originals/biopython/main/Bio/Align/fasta.py": {
+      "bytes": 3141,
+      "sha256": "ce427b4e9750ba7aacf27f3761958c8061e02a9343e81139527509ca42e7c6b9"
+    },
+    "originals/biopython/main/Bio/Entrez/Parser.py": {
+      "bytes": 46942,
+      "sha256": "db8138ed014e94d062372a0127195d5dcd2b692b5aee732195bbd1433d3ce6ea"
+    },
+    "originals/biopython/main/Bio/GenBank/Record.py": {
+      "bytes": 23318,
+      "sha256": "5c4fbaebd148daf4111d58e03986e89c7a030acf357c6888fb577b08f4f050ed"
+    },
+    "originals/biopython/main/Bio/GenBank/utils.py": {
+      "bytes": 2229,
+      "sha256": "fdcf4fa34a7e032d71a9c3260b9c9a6362b0a2431d66a8af07e90c139f92a84e"
+    },
+    "originals/biopython/main/Bio/PDB/Structure.py": {
+      "bytes": 2147,
+      "sha256": "fbd692a0a165c7da7bb06c3d840cf63ff6c614e5f543ce8072896dcbc963bddb"
+    },
+    "originals/biopython/main/Bio/PDB/StructureBuilder.py": {
+      "bytes": 12137,
+      "sha256": "cd33f0237fd2fdaf1232f957a670f13660a9d3527484ab0d4afad972c20289d0"
+    },
+    "originals/biopython/main/Bio/Phylo/_io.py": {
+      "bytes": 2678,
+      "sha256": "82edff99e947b705461d57b4a5c2df0712a48905b4876c64704776b05db0f982"
+    },
+    "originals/biopython/main/Bio/SeqIO/IgIO.py": {
+      "bytes": 4068,
+      "sha256": "b6449afafb94f357328f15f814c5369fe43ff12b7a7af2d04136f48aa77029ff"
+    },
+    "originals/biopython/main/Bio/SeqIO/Interfaces.py": {
+      "bytes": 8419,
+      "sha256": "ef612a6f00be1e50b8f78ae2a0a246af3eeb30f75206ba402c551d2cabc1a7a1"
+    },
+    "originals/biopython/main/Bio/motifs/_pwm.c": {
+      "bytes": 5793,
+      "sha256": "d6f3b352ed2d87e3597475dce746f822167244cd21407e22b6332f2014e7c788"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_appendix.rst": {
+      "bytes": 4131,
+      "sha256": "a9c98d725df69041780451a85e9604a4dc538e4f16bd2c770cdf3fadc74039bb"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_bibliography.rst": {
+      "bytes": 13175,
+      "sha256": "c5d86b1793e5e0c1ff3a3be6130b7d8a7a576f6b5c429deb05903b8ef9be4069"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_blast.rst": {
+      "bytes": 74499,
+      "sha256": "f2bd29abd23d8bcd9eba0e9a58be50a095e14070ccf2c11239c36c4597f41942"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_cluster.rst": {
+      "bytes": 67770,
+      "sha256": "1601472050feadb161dbd47db5ed9def148c54e890fd746038604a0af1f522a0"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_contributing.rst": {
+      "bytes": 7337,
+      "sha256": "b8863327fa888bae18904e947a94b7f5be2a8391621be58ddf4d04258ff255ac"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_cookbook.rst": {
+      "bytes": 54396,
+      "sha256": "1872d9c0c863e58b666afc44659b4caed0949df58e12c9de40c924c38d5e4289"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_graphics.rst": {
+      "bytes": 40831,
+      "sha256": "2fd89ebab3df05e6f44b3f2d8f3c0c4ab43bf2b8ccdf5af10b9dbd4e5a882e24"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_introduction.rst": {
+      "bytes": 12228,
+      "sha256": "327a49e7d714bba3249a52cdd5253eae71eb29efc480751671d29be70d955c7d"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_kegg.rst": {
+      "bytes": 5187,
+      "sha256": "2f8ce563d44e07b76ab1d0a741d9979b4c20490de52b8a66c5ae3e0c10735bf2"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_msa.rst": {
+      "bytes": 56098,
+      "sha256": "ea06f822c38b46c546cbea085fef8a6339e2b1be4183ab78940cefe71d660723"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_pairwise2.rst": {
+      "bytes": 8211,
+      "sha256": "d92391da2ca7e73905bdafa7f696538163b84487d585b081a58a3a8cbc8396d7"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_phenotype.rst": {
+      "bytes": 9886,
+      "sha256": "2bc787ae010d3ada5b2f00e2ccdae4bbc806f2c2170a115827217cb6313edc34"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_phylo.rst": {
+      "bytes": 32356,
+      "sha256": "0ee112719181cbaea640bf0dd6e182561f32d22e5ff1c4fef734bd09b445f46f"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_popgen.rst": {
+      "bytes": 4237,
+      "sha256": "bbfeb6b8c349ce4a779080d17252f5ada13f7dcb9e9d1cf11869fb272605dd08"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_quick_start.rst": {
+      "bytes": 13808,
+      "sha256": "6482285fbcf19f7157e5243053ea9b5ee21436afe02bcd60b3870578edb20a43"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_searchio.rst": {
+      "bytes": 52240,
+      "sha256": "7fd8453f3a927b00c35ae84c0cd27c6515a99c8b9aebeac73c7f94aaf6714586"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_seq_annot.rst": {
+      "bytes": 41828,
+      "sha256": "89867157ca43c7af5b6493e8a34545932ad1495d5f882474dc34f8ad17fda310"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_seq_objects.rst": {
+      "bytes": 30353,
+      "sha256": "a2b2badeff96e76cf9ac456b45912041b0b88ead215e87bbee26b6772d0152f6"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_seqio.rst": {
+      "bytes": 58926,
+      "sha256": "f67cf34255375ed6b95de883e0146b4d240d901e33431368f478972957d97ddb"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_testing.rst": {
+      "bytes": 14531,
+      "sha256": "22a19f081e0f755045dbdaeb4f66cf7b42adbde25f296c3a05616488c54c9d51"
+    },
+    "originals/biopython/main/Doc/Tutorial/chapter_uniprot.rst": {
+      "bytes": 24709,
+      "sha256": "456140105ac234e86ad9e476ff291d9519f063656f7362c32b07fabc21cd02f8"
+    },
+    "originals/biopython/main/Doc/Tutorial/index.rst": {
+      "bytes": 818,
+      "sha256": "4cc29dc18955f6c6daf91f4bd49e185ad4bbcbad94e3a30f071fffcfdc319f4d"
+    },
+    "originals/biopython/main/Doc/examples/ACT_example.py": {
+      "bytes": 4467,
+      "sha256": "51d04634765271dd0878a2793827a390807b6c404e50fe961be1fb2c65ab8bde"
+    },
+    "originals/biopython/main/Doc/examples/Proux_et_al_2002_Figure_6.py": {
+      "bytes": 7276,
+      "sha256": "1f240aea7b236ff902c6c1ba8e81b9a16b995606fbd4ce145f91a35e355fd643"
+    },
+    "originals/biopython/main/Doc/examples/clustal_run.py": {
+      "bytes": 1617,
+      "sha256": "2ff4776db889fe07d399e07ada122b66e55deb6269cd12463cb4d793ac7964f3"
+    },
+    "originals/biopython/main/Doc/examples/fasta_dictionary.py": {
+      "bytes": 2093,
+      "sha256": "e4bb92b3f9a32c4930fc1ccbbb61eca6f8d64bfe77a9abe1e96bac140c6b31da"
+    },
+    "originals/biopython/main/Doc/examples/fasta_iterator.py": {
+      "bytes": 940,
+      "sha256": "f016ba6f7bb881e80b45aade3ad8193cdbf45107c7437ff7a29a5917e03aee2a"
+    },
+    "originals/biopython/main/Doc/images/GD_sigil_labels.png": {
+      "bytes": 20502,
+      "sha256": "2982ba53c032de17a56ec0927bb516f7245a8b6ddae108a6964e67b957e9ffc1"
+    },
+    "originals/biopython/main/Doc/images/GD_sigils.png": {
+      "bytes": 19950,
+      "sha256": "3bb00023c19b63c923256b61fb31bff8e5bd5c50ebd78778c8c543f784b75a72"
+    },
+    "originals/biopython/main/Doc/images/biopython_logo_m.png": {
+      "bytes": 64156,
+      "sha256": "48d47f64c4902a8a61c2237837723690c40055051cf39104b8c525c9b16113aa"
+    },
+    "originals/biopython/main/Doc/images/dot_plot.png": {
+      "bytes": 29392,
+      "sha256": "4adf0ffb75791fe2a705088bccb92e50d94e9cffd4bcdab646a2fbbe0058b922"
+    },
+    "originals/biopython/main/Doc/images/dot_plot_scatter.png": {
+      "bytes": 40974,
+      "sha256": "b437c0b432a1014ae4e0fc54023cfa81d1316f9eb6aac7d1ab03bb629e443526"
+    },
+    "originals/biopython/main/Doc/images/gc_plot.png": {
+      "bytes": 18633,
+      "sha256": "b53c22caa580e406ef6c6d4eaa1e53029a5c8fde981707a1fb6202e7018c5d89"
+    },
+    "originals/biopython/main/Doc/images/hist_plot.png": {
+      "bytes": 16158,
+      "sha256": "5132b062710c7aa696d669cc292e13f4d9c42444b00663fbc6056f42e101843f"
+    },
+    "originals/biopython/main/Doc/images/phylo-color-draw.png": {
+      "bytes": 11714,
+      "sha256": "928c48417b2abea15082b48454e6e11932fa1318ae2ef266ef80820a17974bb4"
+    },
+    "originals/biopython/main/Doc/images/phylo-color-iplotx.png": {
+      "bytes": 7354,
+      "sha256": "0f466b23fe9be1910d38945a1a680ed90f695dde611bd7e5232fe6bc8b5c2d8b"
+    },
+    "originals/biopython/main/Doc/images/phylo-draw-example.png": {
+      "bytes": 23575,
+      "sha256": "2ec4c6924ebda2c9f9dbca7c8075eb8b933a29713c8e1e53552511fd0ab2a828"
+    },
+    "originals/biopython/main/Doc/images/phylo-simple-draw.png": {
+      "bytes": 11739,
+      "sha256": "f16aeb74a272b7b753e15d7a2ce089dc9810fa9b81cd3b0f563a92aed38bc0ff"
+    },
+    "originals/biopython/main/Doc/images/plasmid_circular.png": {
+      "bytes": 17436,
+      "sha256": "2c03491651edc08e774cb452906934fa918f54d9502df4665406579f17920231"
+    },
+    "originals/biopython/main/Doc/images/plasmid_linear.png": {
+      "bytes": 5301,
+      "sha256": "64e5acfde9bf0149d98b8b505178440b5ce0a5bae6c83c02f0321e91f9ace979"
+    },
+    "originals/biopython/main/Doc/images/plasmid_linear_nice.png": {
+      "bytes": 14401,
+      "sha256": "e961f6836440abfa7fb9c901ab2957d9e08cfb9b574ea63e5726c55947f15ec6"
+    },
+    "originals/biopython/main/Doc/images/simple_chrom.png": {
+      "bytes": 13699,
+      "sha256": "4f2675fcd6f5907e8e8f54b9ef7150e3983f609a9c91b0dba4ccb50b4f3769bc"
+    },
+    "originals/biopython/main/Doc/images/smcra.png": {
+      "bytes": 17774,
+      "sha256": "45aea500ad3b1e3a8b5a2e833f69cab72a827749ddaea2f3f9e8da1cfeee9351"
+    },
+    "originals/biopython/main/Doc/images/three_track_cl.png": {
+      "bytes": 70957,
+      "sha256": "3acad5edf8703c9d2b9dfeabfc3851f78531168b226a4fec05482c1dd19f9570"
+    },
+    "originals/biopython/main/LICENSE.rst": {
+      "bytes": 3267,
+      "sha256": "ce261228bf68b0239cecbc7c0a9004d315c0bc70150930a3fd6d60da6f66dd56"
+    },
+    "originals/biopython/main/Tests/Align/cow.txt": {
+      "bytes": 140,
+      "sha256": "a2aca2e3a71c430bbdb3da26a85a2749419a3cf0f65cb279605f02f6ca880eec"
+    },
+    "originals/biopython/main/Tests/PhyloXML/example.xml": {
+      "bytes": 882,
+      "sha256": "8e3d99331e770f103fa07688cdebe04234b9b0a3149fa95a3512e9cacc17f77f"
+    },
+    "originals/biopython/main/Tests/PhyloXML/phyloxml_examples.xml": {
+      "bytes": 15867,
+      "sha256": "617eb05ad2987f44205dfc7fb2a15e37e3b86d41d0b8fec03d82c79efc6f3573"
+    },
+    "originals/biopython/main/Tests/Registry/EDD_RAT.dat": {
+      "bytes": 24498,
+      "sha256": "d3b6f0d535288099e83bc787bc379f4ec4e7fc5fdc7089f334cdf6261877cb01"
+    },
+    "originals/biopython/main/Tests/SeqXML/dna_example.xml": {
+      "bytes": 3481,
+      "sha256": "74995436be4341fd911e9cb22f6aab7bc137c0ec8e4b4264b5f3a4b67bbbe937"
+    },
+    "originals/biopython/main/Tests/SeqXML/protein_example.xml": {
+      "bytes": 2011,
+      "sha256": "1a22ce4a47dd15fc96bd65e4b74228eb5e55f37c81c5e8f4ac374fb1c0a21ef3"
+    },
+    "originals/biopython/main/Tests/SeqXML/rna_example.xml": {
+      "bytes": 1117,
+      "sha256": "c3a1b5242b3aadd55892620f7d81faabfa59fae81f50cee06805e99dfd5c20a4"
+    },
+    "originals/biopython/main/Tests/SwissProt/F2CXE6.xml": {
+      "bytes": 6405,
+      "sha256": "53be2f314eeb0b22e6eceec9f5fae30fc8fb0b22fa5c44f1d3413bed6e9cd24c"
+    },
+    "originals/biopython/main/Tests/SwissProt/H2CNN8.xml": {
+      "bytes": 3804,
+      "sha256": "58ef06efc701328bc3bb31086aaf342c4ca3107ae31ab94a3273bba67a971cd8"
+    },
+    "originals/biopython/main/Tests/SwissProt/Q13639.xml": {
+      "bytes": 22752,
+      "sha256": "06501a1349315a2d8afc7dde36a70d526ca7074b9bd01a00832ae4abef8c7c08"
+    },
+    "originals/biopython/main/Tests/SwissProt/UniRef90_P99999.xml": {
+      "bytes": 15234,
+      "sha256": "01cfb2d4f2ff96b7a8507ff0914ce0735c9d6adab294e7dd6531de686cf50865"
+    },
+    "originals/biopython/main/Tests/test_Entrez.py": {
+      "bytes": 16226,
+      "sha256": "d410c6e67017f2df4f699bdd2a33b9d8a321943c2e57ace8e1a1b688fa4b47da"
+    },
+    "originals/biopython/main/Tests/test_PDB_StructureAlignment.py": {
+      "bytes": 8861,
+      "sha256": "4b73562ddcb5315547a9a7e3a4be58d2966227b29e3f1b5a71528179a4aa0a89"
+    },
+    "originals/biopython/main/Tests/test_translate.py": {
+      "bytes": 3286,
+      "sha256": "b710f9268f2a2cb155e83dfa8184ae19875721f742abfde7a1734b5fbd2096a6"
+    },
+    "originals/biopython/main/pyproject.toml": {
+      "bytes": 4379,
+      "sha256": "d198109d38a46668a5d2797da64c4c199370e7a859cefb50396bfe8ec3701742"
+    },
+    "originals/clusterProfiler/main/man/GSEA.Rd": {
+      "bytes": 1886,
+      "sha256": "dfe998a13536ea1d2e10e9fe5cc46b4536a51772130c2c2daf99cbf8a3f87d39"
+    },
+    "originals/clusterProfiler/main/man/bitr.Rd": {
+      "bytes": 436,
+      "sha256": "8a867d1a69383ead46a5ec82c9898dba4c170424ca8d265d1966022b381ac304"
+    },
+    "originals/clusterProfiler/main/man/bitr_kegg.Rd": {
+      "bytes": 530,
+      "sha256": "aaa8977735021dc0dd7d9aba3b9ac44b438ac3ced4a9211d346b2f82457f158d"
+    },
+    "originals/clusterProfiler/main/man/enrichPC.Rd": {
+      "bytes": 531,
+      "sha256": "b48653051898dd2197d93af9aca7498d89e9cc0efb98c4683f9b5f671d27b3ee"
+    },
+    "originals/cyvcf2/main/requirements.txt": {
+      "bytes": 52,
+      "sha256": "f2f3b9d198e5e6f4d3a2aea643eb9000fb0da356bf730a4bf7ef5fc648e6f8c5"
+    },
+    "originals/deepchem/main/examples/datasets/README.md": {
+      "bytes": 92,
+      "sha256": "1eac46f5b34de41cbac0ae2c9208315aeb7d3bc4decb906f2505922abd5eb812"
+    },
+    "originals/gseapy/main/README-rust.md": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/gseapy/main/test-requirements.txt": {
+      "bytes": 42,
+      "sha256": "77811af02981bb000bef86f928e62dddbc09a2e1dfbacee5950245bf23551b54"
+    },
+    "originals/mdanalysis/main/mypy_requirements.txt": {
+      "bytes": 29,
+      "sha256": "2b41cb8afa1ef9725081f1d1770f63e6e7423e4a3631d4677bdc41fc0567a4d0"
+    },
+    "originals/pysam/main/pysam/libcvcf.pyi": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

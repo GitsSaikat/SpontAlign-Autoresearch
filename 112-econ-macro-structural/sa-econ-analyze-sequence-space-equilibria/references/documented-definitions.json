@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-analyze-sequence-space-equilibria",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "sequence_jacobian-0009",
+      "source_sha256": "11fc79dea8168cac32fc8f660015edb68f205f1d48a08d68bab747c09ff9be92",
+      "start_line": 336,
+      "end_line": 548,
+      "url": "https://github.com/shade-econ/sequence-jacobian/blob/7f3f95c617af2b30ae9370d5e34a0e009ea4f24f/src/sequence_jacobian/examples/rbc.py",
+      "file": "sequence_jacobian.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sequence_jacobian-0004",
+      "source_sha256": "11fc79dea8168cac32fc8f660015edb68f205f1d48a08d68bab747c09ff9be92",
+      "start_line": 142,
+      "end_line": 196,
+      "url": "https://github.com/shade-econ/sequence-jacobian/blob/7f3f95c617af2b30ae9370d5e34a0e009ea4f24f/src/sequence_jacobian/blocks/block.py",
+      "file": "sequence_jacobian.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark-0003",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 505,
+      "end_line": 994,
+      "url": "https://github.com/econ-ark/HARK/blob/269085077b84cb50feb49d0cd54bbf4da5fa3199/docs/ConsumptionSavingModels.pdf",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "hark-0012",
+      "source_sha256": "c88c43ac65b1338f835388d7ff2e1f5097add016fd5081a055dab602dae5d5f6",
+      "start_line": 1765,
+      "end_line": 2401,
+      "url": "https://github.com/econ-ark/HARK/blob/269085077b84cb50feb49d0cd54bbf4da5fa3199/examples/Gentle-Intro/Simulation-Intro.ipynb",
+      "file": "hark.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

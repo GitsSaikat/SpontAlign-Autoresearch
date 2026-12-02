@@ -1,0 +1,62 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "mice-0007",
+      "file": "mice.txt",
+      "source_path": "man/mice.Rd",
+      "url": "https://cran.r-project.org/src/contrib/mice_3.19.0.tar.gz#man/mice.Rd",
+      "reported_payload_sha256": "32f17dc144791f394feffd277ff828693ac6a89fdb2af26178e6bae73464f331",
+      "start_line": 670,
+      "end_line": 1173,
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "excerpt_start_line": 670,
+      "excerpt_end_line": 719,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "mice-0010",
+      "file": "mice.txt",
+      "source_path": "man/pool.Rd",
+      "url": "https://cran.r-project.org/src/contrib/mice_3.19.0.tar.gz#man/pool.Rd",
+      "reported_payload_sha256": "848e96d0763ab2f2541e26a03fd1e0d0d8f14980f9fa32e187059a98c5cb6e19",
+      "start_line": 1399,
+      "end_line": 1567,
+      "source_sha256": "1cdfbf6edc5e68aa92d5e37e8a0490d650286adb1993a30c0187268445f6bd9b",
+      "excerpt_start_line": 1399,
+      "excerpt_end_line": 1448,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0004",
+      "file": "survey.txt",
+      "source_path": "man/calibrate.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/calibrate.Rd",
+      "reported_payload_sha256": "f4c9e14226c85aeb7d75a146ce392153dc7576152e3c37ee9e6869c59d7c1b6c",
+      "start_line": 128,
+      "end_line": 487,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 128,
+      "excerpt_end_line": 177,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "id": "survey-0008",
+      "file": "survey.txt",
+      "source_path": "man/svydesign.Rd",
+      "url": "https://cran.r-project.org/src/contrib/survey_4.5.tar.gz#man/svydesign.Rd",
+      "reported_payload_sha256": "a757abb0179218ab0353cf4678502dd5de744e0b4915867a6a76116bc4c6156d",
+      "start_line": 1064,
+      "end_line": 1287,
+      "source_sha256": "414f80105c69caa918821cc62b7c5bd2bd6b58a1494107c9ee0f039971d7b86c",
+      "excerpt_start_line": 1064,
+      "excerpt_end_line": 1113,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

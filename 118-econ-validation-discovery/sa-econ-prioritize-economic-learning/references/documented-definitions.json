@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "skill": "sa-econ-prioritize-economic-learning",
+  "selection": "Exact retained definition units. Select the task-relevant operation and verify a tiny case before execution.",
+  "definitions": [
+    {
+      "source_id": "pyomo-0003",
+      "source_sha256": "2aae5b6e03a9d125a5a1f620804468a078abba8e324d356bf4ae9fcd250353c5",
+      "start_line": 412,
+      "end_line": 527,
+      "url": "https://github.com/Pyomo/pyomo/blob/a656fd2342dda53cc7b4e53fb1a1dce64a3bf488/README.md",
+      "file": "pyomo.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sensemakr-0004",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 521,
+      "end_line": 765,
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#man/ovb_contour_plot.Rd",
+      "file": "sensemakr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    },
+    {
+      "source_id": "sensemakr-0005",
+      "source_sha256": "7bc3a1313d26f49ac3e07bf14830f1b30acf5c649abfcac96200e87246f25516",
+      "start_line": 771,
+      "end_line": 877,
+      "url": "https://cran.r-project.org/src/contrib/sensemakr_0.1.6.tar.gz#man/partial_r2.Rd",
+      "file": "sensemakr.txt",
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "skill": "sa-dgv-format-structured-text-records",
+  "selection_policy": "Use explicit retained definitions. Context is for interpretation; provenance is for identity. Derivations must state their equations and assumptions. Source inspection is separate from execution.",
+  "sources": [
+    {
+      "source_id": "pydantic-0007",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 472,
+      "end_line": 2323,
+      "source_label": "docs/concepts/models.md",
+      "excerpt_sha256": "99b8c33de0937c0ee31684d8d50ef79d2238d93529fd6b579b30bb6d748706ce",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "pydantic-0010",
+      "role": "defined_operation",
+      "use_for": "Apply only the explicit definitions/signatures, inputs, conventions and outputs in this retained unit; verify the selected operation on a tiny fixture.",
+      "source_file": "sources/data-generation-verification-analysis/pydantic.txt",
+      "source_sha256": "1b736b3d825a2d81db82597ae1a1b4086f28b73ad6a458417f797e27be90b055",
+      "start_line": 3502,
+      "end_line": 4123,
+      "source_label": "docs/concepts/unions.md",
+      "excerpt_sha256": "4f7c81d03b023a6af940088b997247b596af3d093913c135fbb589e7c5821f56",
+      "bundled_definition": "documented-definitions.json"
+    },
+    {
+      "source_id": "jsonschema-0004",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "source_sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "start_line": 248,
+      "end_line": 654,
+      "source_label": "docs/errors.rst",
+      "excerpt_sha256": "2c53dee1979160cacd3deea473a92e3f518e164f49e8a7ad147d157eb953061f"
+    },
+    {
+      "source_id": "jsonschema-0006",
+      "role": "context",
+      "use_for": "Read for terminology, data-model or scientific context.",
+      "source_file": "sources/data-generation-verification-analysis/jsonschema.txt",
+      "source_sha256": "bed9240789ee5d8334f1a248198ba84b13fd263653f0b4b440be589c25b72885",
+      "start_line": 1063,
+      "end_line": 1368,
+      "source_label": "docs/validate.rst",
+      "excerpt_sha256": "b0b8bab6b6cc07a629f0ce6c3a352d3ff47c640bf7d3a668c71dc8353facdb8c"
+    }
+  ]
+}

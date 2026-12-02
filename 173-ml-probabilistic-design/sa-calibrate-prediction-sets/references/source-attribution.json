@@ -1,0 +1,72 @@
+{
+  "source_pins": {
+    "mapie": [
+      {
+        "component": "main",
+        "repository": "https://github.com/scikit-learn-contrib/MAPIE.git",
+        "commit": "c073876f271d28a05e4c2b53639293ff3a805203",
+        "requested_ref": "HEAD",
+        "exact_tags": [],
+        "package_version": null,
+        "declared_versions": {
+          "pyproject.toml": null
+        },
+        "documentation_edition": "source documentation at this commit",
+        "snapshot_class": "development_or_untagged",
+        "pinned_at": "2026-11-06T20:27:23.402894+00:00",
+        "package_metadata": {
+          "pyproject.toml": {
+            "path": "pyproject.toml",
+            "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/pyproject.toml",
+            "component": "main",
+            "sha256": "24dcbfd0eb54aec35c3990ea6bd890092f2e0214aabe83e41f395415287bbd83",
+            "git_object_id": "202f70d41f95d63fcc1809698c836b7b7be40974",
+            "retrieved_at": "2026-11-06T20:27:23.765830+00:00",
+            "original": "originals/mapie/main/pyproject.toml",
+            "content_status": "external_reference_only"
+          }
+        }
+      }
+    ]
+  },
+  "rights": {
+    "mapie": [
+      {
+        "path": "CITATION.cff",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/CITATION.cff",
+        "component": "main",
+        "sha256": "d32572198863f1523328b9b7d91f8aca3de9c5cc43dc86ab5ce95f353b1d8d9c",
+        "git_object_id": "95dae699a89deba3ed357086646a690b5deec862",
+        "retrieved_at": "2026-11-06T20:27:23.741495+00:00",
+        "original": "originals/mapie/main/CITATION.cff"
+      },
+      {
+        "path": "LICENSE",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/LICENSE",
+        "component": "main",
+        "sha256": "92372faa472615c49bd4255fb56d998644e60b255b1093c7dad969ac70c1a60c",
+        "git_object_id": "b21fc64411494ec1f50371e8b530fd792a84a1d2",
+        "retrieved_at": "2026-11-06T20:27:23.750654+00:00",
+        "original": "originals/mapie/main/LICENSE"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "url": "https://github.com/scikit-learn-contrib/MAPIE/blob/c073876f271d28a05e4c2b53639293ff3a805203/THIRD_PARTY_NOTICES.md",
+        "component": "main",
+        "sha256": "f3cca56cbe051c6162c8ff1923941e851cc1c3997780e28733787f6be0bb1b11",
+        "git_object_id": "111e328dfc8b580bc12e74475e13d33f074b8aa2",
+        "retrieved_at": "2026-11-06T20:27:23.760318+00:00",
+        "original": "originals/mapie/main/THIRD_PARTY_NOTICES.md"
+      }
+    ]
+  },
+  "selected_source_ids": [
+    "mapie:22",
+    "mapie:23",
+    "mapie:24",
+    "mapie:25",
+    "mapie:26",
+    "mapie:55"
+  ],
+  "distribution_mode": "provenance_reference_only"
+}

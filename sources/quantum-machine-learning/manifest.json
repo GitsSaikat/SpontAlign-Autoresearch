@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "pennylane.txt",
+      "path": "sources/quantum-machine-learning/pennylane.txt",
+      "sha256": "f1050c20fe646e0734e6882df8d856ed1b2aa0f8be421b9012678e2fbcdd9216",
+      "bytes": 157797,
+      "lines": 3986,
+      "library_file_id": "libfile_e9a85e536af88191bbe81f14817038e3",
+      "limitations": "Partial Context7 snippets; mixed versions and release notes"
+    },
+    {
+      "file": "qiskit_aer.txt",
+      "path": "sources/quantum-machine-learning/qiskit_aer.txt",
+      "sha256": "f93fddbfee128684d67d9a09f9c43d1f9a9b147db814f0ecfbd3fff283b230ee",
+      "bytes": 52336,
+      "lines": 1208,
+      "library_file_id": "libfile_c8b2f3f2df008191abb3ccb1967f7705",
+      "limitations": "Partial Context7 snippets; not Qiskit Machine Learning documentation"
+    },
+    {
+      "file": "mitiq.txt",
+      "path": "sources/quantum-machine-learning/mitiq.txt",
+      "sha256": "3140927aa4236731a2934a0a131f03233a3ede18658555a065947541ec87a4e7",
+      "bytes": 2167475,
+      "lines": 35506,
+      "library_file_id": "libfile_d6d46da551cc8191a9ad845b7a3ef8a7",
+      "limitations": "Linked stable documentation crawl; completeness not established"
+    }
+  ],
+  "scope": "User-supplied reference collections; exact originals preserved; not installed packages or a complete literature review.",
+  "authored_skill_compendium": "sources/quantum-machine-learning/SpontAlign-Autoresearch-QML-Skills.txt"
+}

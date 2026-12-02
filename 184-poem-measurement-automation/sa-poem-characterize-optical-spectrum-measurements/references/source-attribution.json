@@ -1,0 +1,43 @@
+{
+  "source_pins": {
+    "pymeasure": {
+      "requested_url": "https://pymeasure.readthedocs.io/en/latest/",
+      "resolved_url": "https://pymeasure.readthedocs.io/en/latest/",
+      "scope": "https://pymeasure.readthedocs.io/en/latest/",
+      "release": null,
+      "commit": null,
+      "pin_type": "retrieved content hashes; upstream version not guaranteed",
+      "snapshot_started_at": "2026-11-07T02:09:15.549008+00:00",
+      "reported_versions": [
+        "0.1.dev560+ge4bdd4a11.d20261030"
+      ]
+    }
+  },
+  "rights_references": {
+    "pymeasure": [
+      "https://pymeasure.readthedocs.io/en/latest/about/license.html"
+    ]
+  },
+  "selected_sources": [
+    {
+      "id": "pymeasure:3",
+      "url": "https://pymeasure.readthedocs.io/en/latest/api/instruments/anritsu/anritsuMS9710C.html",
+      "original_sha256": "2c56cbf1299ec8a18a858fff59d1031ed1c78c654cd244eb653e6e615a50fb31"
+    },
+    {
+      "id": "pymeasure:4",
+      "url": "https://pymeasure.readthedocs.io/en/latest/api/instruments/anritsu/anritsuMS9740A.html",
+      "original_sha256": "1516cb38d4759378fc4b2bf8b525c92f70ecdf010199d2933e3268d1c4f121c8"
+    },
+    {
+      "id": "pymeasure:5",
+      "url": "https://pymeasure.readthedocs.io/en/latest/api/instruments/yokogawa/aq6370series.html",
+      "original_sha256": "535e111b4cea76be775020c40adc4a2fad38ebaf9b593e1078019f53cca55f6c"
+    },
+    {
+      "id": "pymeasure:6",
+      "url": "https://pymeasure.readthedocs.io/en/latest/tutorial/connecting.html",
+      "original_sha256": "00c1e08358e41348acfa41923573a1085f523fb54d2be6cba3cb553564d24576"
+    }
+  ]
+}

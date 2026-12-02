@@ -1,0 +1,21 @@
+{
+  "selection": "Exact task-related source passages with recorded locations, revisions and hashes.",
+  "excerpts": [
+    {
+      "id": "coq_complexity-0001",
+      "file": "coq_complexity.txt",
+      "title": "README.md",
+      "url": "https://github.com/uds-psl/coq-library-complexity/blob/14b5f413d2fb7adecde79c5451b483f9a1af59a8/README.md",
+      "upstream_payload_sha256": "418df96d3fa959a23c9b72ef1de11634a24485cffae2f9d9b8f1b94fced5c82a",
+      "collected": "2026-11-04T15:07:45.832486+00:00",
+      "start_line": 19,
+      "end_line": 78,
+      "source_sha256": "505a6ef9c8862079a3b9d8af2b6913d4e0b1d926be3d3d2549c385ad47d58500",
+      "excerpt_start_line": 55,
+      "excerpt_end_line": 78,
+      "content_status": "external_reference_only",
+      "reference_note": "Verbatim third-party documentation text is omitted from public distribution; consult the upstream URL and verify installed package APIs before execution."
+    }
+  ],
+  "distribution_mode": "provenance_reference_only"
+}
