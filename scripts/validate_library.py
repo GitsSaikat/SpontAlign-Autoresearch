@@ -3,6 +3,7 @@
 from pathlib import Path
 import collections, hashlib, json, re, sys
 from provenance_check import KEEP_AUTHORED_TXT
+from apply_link_updates import LOCAL_FILE, REGISTRY, entry_errors, record_annotation_errors
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -17,6 +18,19 @@ def validate(root=ROOT):
 
     catalog = json.loads((root / 'catalog.json').read_text(encoding='utf-8'))
     migration = json.loads((root / 'migration.json').read_text(encoding='utf-8'))
+    contract = (root / 'docs/RESEARCH_CONTRACT.md').read_bytes()
+    registry_path = root / REGISTRY
+    check(registry_path.is_file(), f'Missing link-update registry: {REGISTRY}')
+    if registry_path.is_file():
+        registry = json.loads(registry_path.read_text(encoding='utf-8'))
+        check(registry.get('schema_version') == 1 and isinstance(registry.get('updates'), list), f'Malformed link-update registry: {REGISTRY}')
+        seen_links = set()
+        for item in registry.get('updates', []):
+            for problem in entry_errors(item):
+                errors.append(f'Invalid link-update registry entry: {problem}')
+            original = item.get('original_url') if isinstance(item, dict) else None
+            check(original not in seen_links, f'Duplicate link-update registry entry: {original}')
+            seen_links.add(original)
     entries = catalog['skills']
     categories = catalog['categories']
     release = json.loads((root / 'domains/release-counts.json').read_text(encoding='utf-8'))
@@ -56,6 +70,18 @@ def validate(root=ROOT):
             check('## ' + heading in text, f'Missing {heading}: {name}')
         check(len(re.findall(r'^\d+\. ', text, re.M)) >= 4, f'Insufficient workflow: {name}')
         check((folder / 'references/research-contract.md').is_file(), f'Missing bundled contract: {name}')
+        if (folder / 'references/research-contract.md').is_file():
+            check((folder / 'references/research-contract.md').read_bytes() == contract, f'Bundled contract differs from docs/RESEARCH_CONTRACT.md: {name}')
+        for ref in sorted((folder / 'references').glob('*.json')):
+            stack = [json.loads(ref.read_text(encoding='utf-8'))]
+            while stack:
+                node = stack.pop()
+                if isinstance(node, dict):
+                    for problem in record_annotation_errors(node):
+                        errors.append(f'Invalid link annotation: {ref.relative_to(root).as_posix()}: {problem}')
+                    stack.extend(node.values())
+                elif isinstance(node, list):
+                    stack.extend(node)
         ui = folder / 'agents/openai.yaml'
         check(ui.exists(), f'Missing UI metadata: {name}')
         if ui.exists():
@@ -193,7 +219,7 @@ def validate(root=ROOT):
         actual = {
             p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in root.rglob('*')
-            if p.is_file() and '.git' not in p.parts and '__pycache__' not in p.parts and p.name != 'integrity.json'
+            if p.is_file() and '.git' not in p.parts and '__pycache__' not in p.parts and p.name not in {'integrity.json', LOCAL_FILE}
         }
         missing = sorted(set(integrity['files']) - set(actual))
         extra = sorted(set(actual) - set(integrity['files']))

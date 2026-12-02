@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased
+
+### Source-link recovery
+- **Agent protocol in every bundle.** Every skill's `references/research-contract.md` (identical to [RESEARCH_CONTRACT.md](RESEARCH_CONTRACT.md)) now has a "Source links" section:
+  - Agents choose the recorded link and recover a moved page from the old link within the same upstream project, in at most five attempts.
+  - They record replacements or failed searches in `.spontalign-link-updates.json` next to the installed skills, never inside skill folders.
+  - Full guide: [SOURCE_LINKS.md](SOURCE_LINKS.md).
+- **Maintainer fold-back.** New [`scripts/apply_link_updates.py`](../scripts/apply_link_updates.py):
+  - Validates collected updates, optionally checking each new link with `--check`.
+  - Annotates matching skill records with `current_url`, `url_status`, `url_checked_at`, `url_update_method` and `url_update_evidence`.
+  - Never changes the original `url`, source hashes or line extents.
+  - Registers each applied update in [`domains/link-updates.json`](../domains/link-updates.json).
+- **Validation.**
+  - `npm run validate` now checks that every bundled contract matches the shared contract, and that link annotations and registry entries are well formed.
+  - The agent-local link file is git-ignored and excluded from `integrity.json`.
+- **Tests.** 9 new Python tests (`tests/test_link_updates.py`) and 1 new Node installer test, which confirms the link file survives `install`, `update` and `uninstall`. Totals: 41 Node tests and 103 Python tests.
+
 ## 1.0.0 — Initial Public Release (2026-12-01)
 
 First public release of **SpontAlign-Autoresearch** by **GitsSaikat** (SpontAlign).

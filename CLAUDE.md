@@ -8,6 +8,11 @@ Use catalog.json: 1077 skills in 186 categories. The photonics, optics and elect
 
 All 1,077 skills include an operation scope and source-use record referencing upstream URLs and provenance metadata. Select documented definitions for executable operations, context for interpretation, and provenance for attribution. See [documented operations](docs/DOCUMENTED_OPERATIONS.md). Names, paths, and aliases remain stable.
 
+Moved upstream links follow [source links](docs/SOURCE_LINKS.md):
+- Agents record replacements in `.spontalign-link-updates.json`, outside skill folders.
+- Maintainers apply them with `scripts/apply_link_updates.py`. The script adds `current_url` annotations and never rewrites the original `url` or source hashes.
+- Every bundled `references/research-contract.md` must stay identical to `docs/RESEARCH_CONTRACT.md`.
+
 ## ML/GPU research module
 
 Added 20 focused workflows across six categories and enriched 13 existing research workflows. Select documented operation definitions, test a known-answer case, and preserve independent scientific confirmation. Run `npm run validate` (which runs all 21 validators including `scripts/validate_ml_gpu_module.py`).

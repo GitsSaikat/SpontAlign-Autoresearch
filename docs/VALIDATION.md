@@ -10,7 +10,7 @@ node --test                                             # Node.js installer, sel
 python3 -m unittest discover -s tests -p "test_*.py" -v # Python stdlib + optional NumPy/Stim/PyMatching reference unit tests
 ```
 
-GitHub Actions (`.github/workflows/validate.yml`) executes `npm run validate`, `node --test`, and the stdlib-only Python suite across `ubuntu-latest`, `macos-latest`, and `windows-latest` on Node 18 and 22, plus a dedicated `python-numpy-tests` job on `ubuntu-latest` that installs the optional NumPy, Stim, and PyMatching dependencies and executes all 94 Python unit tests with zero skips. Without NumPy, 20 tests skip cleanly; with NumPy but without Stim/PyMatching, one QEC memory test skips.
+GitHub Actions (`.github/workflows/validate.yml`) executes `npm run validate`, `node --test`, and the stdlib-only Python suite across `ubuntu-latest`, `macos-latest`, and `windows-latest` on Node 18 and 22, plus a dedicated `python-numpy-tests` job on `ubuntu-latest` that installs the optional NumPy, Stim, and PyMatching dependencies and executes the full Python unit-test suite with zero skips (94 tests at release 1.0.0; see the changelog for later additions). Without NumPy, 20 tests skip cleanly; with NumPy but without Stim/PyMatching, one QEC memory test skips.
 
 Structural, provenance, and installer checks do not execute third-party domain frameworks or prove independent scientific discovery. See [release-validation.json](release-validation.json) and [DOCUMENTED_OPERATIONS.md](DOCUMENTED_OPERATIONS.md) for current release details.
 
